@@ -3,20 +3,60 @@
   "bsDate": "७ मंसिर २०८३, सोमबार",
   "leadDispatch": {
     "kicker": "Lead Dispatch • OnlineKhabar",
-    "title": "121 arrested for theft and harassment on public transport",
-    "summary": "Kathmandu, November 29 Police have arrested 121 people, including a woman, for alleged involvement in theft, pickpocketing, robbery and harassment of female passengers on public transport in the Kathmandu Valley. The Kathmandu Valley Crime Investigation Office...",
+    "title": "PM Balen Shah unlikely to visit China in the immediate future despite Beijing invitation",
+    "summary": "Kathmandu, November 29 Chinese officials have invited Prime Minister Balen Shah to visit Beijing, but a trip is unlikely in the immediate future, according to officials on both sides. Two factors are making an early visit difficult. First, the necessary prepar...",
     "primaryLinkText": "Read on OnlineKhabar",
-    "primaryLinkUrl": "https://english.onlinekhabar.com/121-arrested-for-theft-and-harassment-on-public-transport.html"
+    "primaryLinkUrl": "https://english.onlinekhabar.com/balen-shah-visit-china-unsure.html"
   },
   "breakingTicker": [
-    "121 arrested for theft and harassment on public transport",
-    "Extreme Fight Night with 10 bouts in Thamel on December 5",
-    "Preparations and security arrangements underway for Bala Chaturdashi",
-    "Third edition of Everest Women’s Volleyball League to begin on December 21"
+    "PM Balen Shah unlikely to visit China in the immediate future despite Beijing invitation",
+    "Historic ruling on Rohingya genocide in Myanmar could alarm Israel",
+    "Govt focused on legal reforms to create investment-friendly environment: Minister Khanal",
+    "Nine of 54 milk samples fail tests in monitoring of 115 dairy shops"
   ],
   "activities": [
     {
       "id": "act-live-0",
+      "category": "Official & Diplomatic",
+      "time": "Nov 29, 2026",
+      "agency": "OnlineKhabar",
+      "title": "PM Balen Shah unlikely to visit China in the immediate future despite Beijing invitation",
+      "summary": "Kathmandu, November 29 Chinese officials have invited Prime Minister Balen Shah to visit Beijing, but a trip is unlikely in the immediate future, according to officials on both sides. Two factors are making an early visit difficult. First, the necessary prepar...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/balen-shah-visit-china-unsure.html"
+    },
+    {
+      "id": "act-live-1",
+      "category": "Judiciary & Law",
+      "time": "Nov 29, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Historic ruling on Rohingya genocide in Myanmar could alarm Israel",
+      "summary": "A historic ruling by the International Court of Justice (ICJ) on the Rohingya genocide in Myanmar could have serious implications for Israel. On November 19, at the International Court of Justice (ICJ) in The Hague, Presiding Judge Yuji Iwasawa delivered a thr...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/historic-ruling-on-rohingya-genocide-in-myanmar-could-alarm-israel.html"
+    },
+    {
+      "id": "act-live-2",
+      "category": "Official & Diplomatic",
+      "time": "Nov 29, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Govt focused on legal reforms to create investment-friendly environment: Minister Khanal",
+      "summary": "Kathmandu, November 29 Foreign Minister Shishir Khanal has said the government is working on legal amendments to create a favourable environment for industries, businesses and investment. Speaking at a meeting with residents of Kathmandu Constituency-6 on Sund...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/govt-focused-on-legal-reforms-to-create-investment-friendly-environment-minister-khanal.html"
+    },
+    {
+      "id": "act-live-3",
+      "category": "Domestic & Ministries",
+      "time": "Nov 29, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Nine of 54 milk samples fail tests in monitoring of 115 dairy shops",
+      "summary": "Kathmandu, November 29 Nine of the 54 milk samples tested during monitoring by the Department of Food Technology and Quality Control and its subordinate offices have been found adverse. The department inspected and monitored a total of 115 dairy shops and busi...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/nine-of-54-milk-samples-fail.html"
+    },
+    {
+      "id": "act-live-4",
       "category": "Judiciary & Law",
       "time": "Nov 29, 2026",
       "agency": "OnlineKhabar",
@@ -26,7 +66,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/121-arrested-for-theft-and-harassment-on-public-transport.html"
     },
     {
-      "id": "act-live-1",
+      "id": "act-live-5",
       "category": "Domestic & Ministries",
       "time": "Nov 29, 2026",
       "agency": "OnlineKhabar",
@@ -36,7 +76,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/extreme-fight-night-december-5.html"
     },
     {
-      "id": "act-live-2",
+      "id": "act-live-6",
       "category": "Official & Diplomatic",
       "time": "Nov 29, 2026",
       "agency": "OnlineKhabar",
@@ -46,7 +86,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/preparations-and-security-arrangements-underway-for-bala-chaturdashi.html"
     },
     {
-      "id": "act-live-3",
+      "id": "act-live-7",
       "category": "Domestic & Ministries",
       "time": "Nov 29, 2026",
       "agency": "OnlineKhabar",
@@ -56,7 +96,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/everest-womens-volleyball-december-21.html"
     },
     {
-      "id": "act-live-5",
+      "id": "act-live-9",
       "category": "Domestic & Ministries",
       "time": "Nov 29, 2026",
       "agency": "OnlineKhabar",
@@ -66,7 +106,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/four-injured-as-microbus-crashes-into-truck-in-simara.html"
     },
     {
-      "id": "act-live-6",
+      "id": "act-live-10",
       "category": "Official & Diplomatic",
       "time": "Nov 29, 2026",
       "agency": "OnlineKhabar",
@@ -76,7 +116,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/olympic-torch-reach-rara.html"
     },
     {
-      "id": "act-live-7",
+      "id": "act-live-11",
       "category": "Domestic & Ministries",
       "time": "Nov 29, 2026",
       "agency": "OnlineKhabar",
@@ -86,59 +126,19 @@
       "sourceUrl": "https://english.onlinekhabar.com/minister-shrestha-inspects-flood-hit-areas-in-myagdi-and-parbat.html"
     },
     {
-      "id": "act-live-9",
-      "category": "Domestic & Ministries",
-      "time": "Nov 29, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Infrastructure at Korala checkpoint remains incomplete four years after DPR survey",
-      "summary": "Mustang, November 29 Construction of the necessary physical infrastructure at the Korala border transit point has yet to begin, even though four years have passed since the detailed project report (DPR) survey was conducted. The government conducted the DPR su...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/infrastructure-at-korala-checkpoint-remains-incomplete-four-years-after-dpr-survey.html"
-    },
-    {
-      "id": "act-live-10",
-      "category": "Official & Diplomatic",
-      "time": "Nov 29, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Kenya’s Muriuki wins Nepalgunj Marathon, first foreign champion",
-      "summary": "Kathmandu, November 29 A foreign athlete has won the title of the 2nd Dhara Nepalgunj Marathon for the first time. Julius Muriuki of Kenya finished first in the marathon on Saturday, completing the set distance in 2:20:25. He received Rs 200,000 in cash, a tro...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/muriuki-wins-nepalgunj-marathon.html"
-    },
-    {
-      "id": "act-live-11",
-      "category": "Domestic & Ministries",
-      "time": "Nov 29, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Baitadi District Administration Office launches ‘faceless service’",
-      "summary": "Baitadi, November 29 The District Administration Office, Baitadi, has launched an online ‘faceless service’ as part of its e-governance initiative. The service allows people belonging to indigenous, Khas-Arya and Dalit communities to obtain identity verificati...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/baitadi-district-administration-office-launches-faceless-service.html"
-    },
-    {
       "id": "act-live-12",
-      "category": "Official & Diplomatic",
-      "time": "Nov 29, 2026",
-      "agency": "Nepal News",
-      "title": "Baitadi district administration starts ‘faceless service’ for select communities",
-      "summary": "BAITADI: The District Administration Office Baitadi has started a ‘faceless’ service online. According to the concept of e-governance, the office has begun providing services to verify indigenous, Khas-Arya, and Dalit communities online. Chief District Officer...",
-      "sourceName": "Nepal News",
-      "sourceUrl": "https://english.nepalnews.com/s/nation/baitadi-district-administration-starts-faceless-service-for-select-communities/"
-    },
-    {
-      "id": "act-live-13",
       "category": "Domestic & Ministries",
       "time": "Nov 29, 2026",
       "agency": "Nepal News",
-      "title": "Infrastructure at Korala checkpoint remain incomplete even after four years of DPR survey",
-      "summary": "MUSTANG: Construction work for building the necessary physical infrastructure has not started yet for building physical infrastructure at the Korola transit point here even though four years have gone by since the detailed project report (DPR) for the same was...",
+      "title": "Narayangadh–Muglin road closed for five hours daily to clear landslide",
+      "summary": "CHITWAN: The Narayangadh–Muglin road has been closed for five hours daily starting today. The road is to be closed for traffic to facilitate the removal of the risky section of the landslide at Tuinkhola. The Chitwan District Administration Office said that th...",
       "sourceName": "Nepal News",
-      "sourceUrl": "https://english.nepalnews.com/s/business/infrastructure-at-korala-checkpoint-remain-incomplete-even-after-four-years-of-dpr-survey/"
+      "sourceUrl": "https://english.nepalnews.com/s/nation/narayangadh-muglin-road-closed-for-five-hours-daily-to-clear-landslide/"
     }
   ],
   "protests": [
     {
-      "id": "prot-live-4",
+      "id": "prot-live-8",
       "zone": "National / Kathmandu",
       "location": "Kathmandu / Nepal",
       "date": "Nov 29, 2026",
@@ -149,7 +149,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/journalists-protest-at-rsp-office.html"
     },
     {
-      "id": "prot-live-17",
+      "id": "prot-live-18",
       "zone": "National / Kathmandu",
       "location": "Kathmandu / Nepal",
       "date": "Nov 29, 2026",
