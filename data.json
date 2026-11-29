@@ -3,20 +3,50 @@
   "bsDate": "७ मंसिर २०८३, सोमबार",
   "leadDispatch": {
     "kicker": "Lead Dispatch • OnlineKhabar",
-    "title": "Nepal Airlines cancels more Dammam flights as Saudi security crisis persists",
-    "summary": "Kathmandu, November 29 Airlines from Nepal and several other countries are continuing to suspend or cancel flights to Saudi Arabia, citing the security situation there. Regional air services have been disrupted after Yemen’s Houthi rebels attacked airports and...",
+    "title": "Deuba faction convention: aspirants for general secretary begin to emerge",
+    "summary": "With the Nepali Congress Deuba faction’s 15th General Convention approaching, aspirants for the general secretary post are beginning to emerge. The convention starts on December 7. Claims for the post are coming from former central members and even from leader...",
     "primaryLinkText": "Read on OnlineKhabar",
-    "primaryLinkUrl": "https://english.onlinekhabar.com/nepal-airlines-cancels-more-flights.html"
+    "primaryLinkUrl": "https://english.onlinekhabar.com/deuba-faction-general-secretary.html"
   },
   "breakingTicker": [
-    "Nepal Airlines cancels more Dammam flights as Saudi security crisis persists",
-    "Narayangadh–Muglin road to remain closed five hours daily from today",
-    "SpaceX’s million-satellite plan faces questions over pollution, safety and feasibility",
-    "Four percent of Nepal’s listed shares remain beyond the reach of Demat"
+    "Deuba faction convention: aspirants for general secretary begin to emerge",
+    "Nepal must finish top four in home playoff to keep ODI World Cup hopes alive",
+    "Finance Ministry authorised to extend MCC compact by one year",
+    "Nepal Airlines cancels more Dammam flights as Saudi security crisis persists"
   ],
   "activities": [
     {
       "id": "act-live-0",
+      "category": "Domestic & Ministries",
+      "time": "Nov 29, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Deuba faction convention: aspirants for general secretary begin to emerge",
+      "summary": "With the Nepali Congress Deuba faction’s 15th General Convention approaching, aspirants for the general secretary post are beginning to emerge. The convention starts on December 7. Claims for the post are coming from former central members and even from leader...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/deuba-faction-general-secretary.html"
+    },
+    {
+      "id": "act-live-1",
+      "category": "Domestic & Ministries",
+      "time": "Nov 29, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Nepal must finish top four in home playoff to keep ODI World Cup hopes alive",
+      "summary": "Nepal failed to finish in the top four of the ICC Men’s Cricket World Cup League 2. It must now play the Qualifier Play-off to keep alive its hopes of reaching the 2027 ODI World Cup. If Nepal finishes in the top four of the tournament, which will be held on h...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/nepal-must-finish-top-four-in-home.html"
+    },
+    {
+      "id": "act-live-2",
+      "category": "Domestic & Ministries",
+      "time": "Nov 29, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Finance Ministry authorised to extend MCC compact by one year",
+      "summary": "Kathmandu, November 29 The government has authorised the Ministry of Finance to extend the Millennium Challenge Corporation (MCC) compact by one year. Ministry sources said a Cabinet meeting authorised the ministry to extend the completion deadline for MCC com...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/finance-ministry-to-extend-mcc.html"
+    },
+    {
+      "id": "act-live-3",
       "category": "Domestic & Ministries",
       "time": "Nov 29, 2026",
       "agency": "OnlineKhabar",
@@ -26,7 +56,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/nepal-airlines-cancels-more-flights.html"
     },
     {
-      "id": "act-live-1",
+      "id": "act-live-4",
       "category": "Domestic & Ministries",
       "time": "Nov 29, 2026",
       "agency": "OnlineKhabar",
@@ -36,7 +66,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/narayangadh-muglin-road-to-closed.html"
     },
     {
-      "id": "act-live-2",
+      "id": "act-live-5",
       "category": "Domestic & Ministries",
       "time": "Nov 29, 2026",
       "agency": "OnlineKhabar",
@@ -46,7 +76,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/spacex-million-satellite-plan-musk.html"
     },
     {
-      "id": "act-live-3",
+      "id": "act-live-6",
       "category": "Domestic & Ministries",
       "time": "Nov 29, 2026",
       "agency": "OnlineKhabar",
@@ -56,7 +86,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/many-shares-remain-missing.html"
     },
     {
-      "id": "act-live-4",
+      "id": "act-live-7",
       "category": "Official & Diplomatic",
       "time": "Nov 29, 2026",
       "agency": "OnlineKhabar",
@@ -66,7 +96,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/govt-special-task-force-foreign-employment-fraud.html"
     },
     {
-      "id": "act-live-5",
+      "id": "act-live-8",
       "category": "Domestic & Ministries",
       "time": "Nov 29, 2026",
       "agency": "OnlineKhabar",
@@ -76,7 +106,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/the-ties-that-keep-us-connected-to-nepal.html"
     },
     {
-      "id": "act-live-6",
+      "id": "act-live-9",
       "category": "Judiciary & Law",
       "time": "Nov 29, 2026",
       "agency": "OnlineKhabar",
@@ -86,7 +116,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/inam-sapkota-torture-complaint-nhrc.html"
     },
     {
-      "id": "act-live-7",
+      "id": "act-live-10",
       "category": "Domestic & Ministries",
       "time": "Nov 29, 2026",
       "agency": "OnlineKhabar",
@@ -96,7 +126,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/rsp-lawmaker-seeks-equal-protocol-ranking-for-all-metropolitan-mayors-and-deputy-mayors.html"
     },
     {
-      "id": "act-live-8",
+      "id": "act-live-11",
       "category": "Domestic & Ministries",
       "time": "Nov 29, 2026",
       "agency": "OnlineKhabar",
@@ -104,36 +134,6 @@
       "summary": "Kathmandu, November 27 The lineup for the inaugural Nepal Football League (NFL) has been finalised, with teams representing Dharan, Birgunj and Surkhet selected to join the competition, bringing the total number of participating teams to 10. Nepal Football Lea...",
       "sourceName": "OnlineKhabar",
       "sourceUrl": "https://english.onlinekhabar.com/dharan-birgunj-surkhet-nepal-football-league.html"
-    },
-    {
-      "id": "act-live-9",
-      "category": "Judiciary & Law",
-      "time": "Nov 29, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Complaint filed with Human Rights Commission seeking protection of Inam Sapkota in police custody",
-      "summary": "Kathmandu, November 27 A complaint has been filed with the National Human Rights Commission (NHRC), seeking protection of the human rights of Inam Sapkota, who is currently in police custody. The commission confirmed that the complaint was received and registe...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/complaint-nhrc-inam-sapkota-safety.html"
-    },
-    {
-      "id": "act-live-10",
-      "category": "Judiciary & Law",
-      "time": "Nov 29, 2026",
-      "agency": "OnlineKhabar",
-      "title": "PM Balen briefs President Paudel on India visit, seeks approval for three pending ordinances",
-      "summary": "Kathmandu, November 27 Prime Minister Balendra Shah met President Ramchandra Paudel on Friday, four days after returning from his visit to India, following criticism for not paying a courtesy call on the President before leaving the country. During the meeting...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/balen-briefs-paudel-india-visit-ordinance.html"
-    },
-    {
-      "id": "act-live-11",
-      "category": "Judiciary & Law",
-      "time": "Nov 29, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Court extends former chief secretary Ek Narayan Aryal’s detention by four days",
-      "summary": "Kathmandu, November 27 The Kathmandu District Court has authorised police to keep former chief secretary Eknarayan Aryal in custody for four more days to investigate him. Shiva Khatiwada, spokesperson for the Kathmandu District Court, said on Friday that the c...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/court-extends-former-chief-secretary-ek-narayan-aryals-detention-by-four-days.html"
     }
   ],
   "protests": [
