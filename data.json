@@ -3,20 +3,50 @@
   "bsDate": "७ मंसिर २०८३, सोमबार",
   "leadDispatch": {
     "kicker": "Lead Dispatch • OnlineKhabar",
-    "title": "Deuba faction convention: aspirants for general secretary begin to emerge",
-    "summary": "With the Nepali Congress Deuba faction’s 15th General Convention approaching, aspirants for the general secretary post are beginning to emerge. The convention starts on December 7. Claims for the post are coming from former central members and even from leader...",
+    "title": "UK immigration crackdown leaves migrants anxious over future",
+    "summary": "Kathmandu, November 29 The dream of moving to the United Kingdom to study, work and eventually settle is becoming increasingly difficult for thousands of migrants as the British government tightens immigration rules. With successive changes to immigration poli...",
     "primaryLinkText": "Read on OnlineKhabar",
-    "primaryLinkUrl": "https://english.onlinekhabar.com/deuba-faction-general-secretary.html"
+    "primaryLinkUrl": "https://english.onlinekhabar.com/uk-immigration-crackdown.html"
   },
   "breakingTicker": [
-    "Deuba faction convention: aspirants for general secretary begin to emerge",
-    "Nepal must finish top four in home playoff to keep ODI World Cup hopes alive",
-    "Finance Ministry authorised to extend MCC compact by one year",
-    "Nepal Airlines cancels more Dammam flights as Saudi security crisis persists"
+    "UK immigration crackdown leaves migrants anxious over future",
+    "11 candidates shortlisted for Nepal Tourism Board CEO",
+    "Missing file exposes former chief secretary’s role in Malaysia worker scam",
+    "Deuba faction convention: aspirants for general secretary begin to emerge"
   ],
   "activities": [
     {
       "id": "act-live-0",
+      "category": "Domestic & Ministries",
+      "time": "Nov 29, 2026",
+      "agency": "OnlineKhabar",
+      "title": "UK immigration crackdown leaves migrants anxious over future",
+      "summary": "Kathmandu, November 29 The dream of moving to the United Kingdom to study, work and eventually settle is becoming increasingly difficult for thousands of migrants as the British government tightens immigration rules. With successive changes to immigration poli...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/uk-immigration-crackdown.html"
+    },
+    {
+      "id": "act-live-1",
+      "category": "Domestic & Ministries",
+      "time": "Nov 29, 2026",
+      "agency": "OnlineKhabar",
+      "title": "11 candidates shortlisted for Nepal Tourism Board CEO",
+      "summary": "Kathmandu, November 29 Eleven candidates have been shortlisted for the post of chief executive officer (CEO) of the Nepal Tourism Board (NTB). The candidates were shortlisted through a selection process based on strategic plans prepared under Section 6(5) of t...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/shortlist-nepal-tourism-board-ceo.html"
+    },
+    {
+      "id": "act-live-2",
+      "category": "Domestic & Ministries",
+      "time": "Nov 29, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Missing file exposes former chief secretary’s role in Malaysia worker scam",
+      "summary": "Kathmandu, November 29 A missing Labour Ministry file that had stalled an investigation into the illegal collection and transfer of money from Nepali workers bound for Malaysia has resurfaced, revealing key decisions signed by former chief secretary Ek Narayan...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/missing-file-malaysia-worker-scam.html"
+    },
+    {
+      "id": "act-live-3",
       "category": "Domestic & Ministries",
       "time": "Nov 29, 2026",
       "agency": "OnlineKhabar",
@@ -26,7 +56,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/deuba-faction-general-secretary.html"
     },
     {
-      "id": "act-live-1",
+      "id": "act-live-4",
       "category": "Domestic & Ministries",
       "time": "Nov 29, 2026",
       "agency": "OnlineKhabar",
@@ -36,7 +66,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/nepal-must-finish-top-four-in-home.html"
     },
     {
-      "id": "act-live-2",
+      "id": "act-live-5",
       "category": "Domestic & Ministries",
       "time": "Nov 29, 2026",
       "agency": "OnlineKhabar",
@@ -46,7 +76,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/finance-ministry-to-extend-mcc.html"
     },
     {
-      "id": "act-live-3",
+      "id": "act-live-6",
       "category": "Domestic & Ministries",
       "time": "Nov 29, 2026",
       "agency": "OnlineKhabar",
@@ -56,7 +86,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/nepal-airlines-cancels-more-flights.html"
     },
     {
-      "id": "act-live-4",
+      "id": "act-live-7",
       "category": "Domestic & Ministries",
       "time": "Nov 29, 2026",
       "agency": "OnlineKhabar",
@@ -66,7 +96,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/narayangadh-muglin-road-to-closed.html"
     },
     {
-      "id": "act-live-5",
+      "id": "act-live-8",
       "category": "Domestic & Ministries",
       "time": "Nov 29, 2026",
       "agency": "OnlineKhabar",
@@ -76,7 +106,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/spacex-million-satellite-plan-musk.html"
     },
     {
-      "id": "act-live-6",
+      "id": "act-live-9",
       "category": "Domestic & Ministries",
       "time": "Nov 29, 2026",
       "agency": "OnlineKhabar",
@@ -86,7 +116,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/many-shares-remain-missing.html"
     },
     {
-      "id": "act-live-7",
+      "id": "act-live-10",
       "category": "Official & Diplomatic",
       "time": "Nov 29, 2026",
       "agency": "OnlineKhabar",
@@ -96,7 +126,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/govt-special-task-force-foreign-employment-fraud.html"
     },
     {
-      "id": "act-live-8",
+      "id": "act-live-11",
       "category": "Domestic & Ministries",
       "time": "Nov 29, 2026",
       "agency": "OnlineKhabar",
@@ -104,49 +134,19 @@
       "summary": "My wife and I have lived in the United States for 20 years. While we often wish we could celebrate traditional festivals in Nepal with our parents and relatives, we have been fortunate to celebrate them with our vibrant Nepali community here. During our first ...",
       "sourceName": "OnlineKhabar",
       "sourceUrl": "https://english.onlinekhabar.com/the-ties-that-keep-us-connected-to-nepal.html"
-    },
-    {
-      "id": "act-live-9",
-      "category": "Judiciary & Law",
-      "time": "Nov 29, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Inam Sapkota alleges police torture, coercion in complaint to NHRC",
-      "summary": "Kathmandu, November 27 Inam Sapkota, who was arrested on allegations of acting as a fixer for high-profile individuals and facilitating illicit dealings, has filed a complaint with the National Human Rights Commission (NHRC), alleging that police subjected him...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/inam-sapkota-torture-complaint-nhrc.html"
-    },
-    {
-      "id": "act-live-10",
-      "category": "Domestic & Ministries",
-      "time": "Nov 29, 2026",
-      "agency": "OnlineKhabar",
-      "title": "RSP lawmaker seeks equal protocol ranking for all metropolitan mayors and deputy mayors",
-      "summary": "Kathmandu, November 27 Rastriya Swatantra Party (RSP) lawmaker Yagyamani Neupane has called for equal national protocol rankings for the mayors and deputy mayors of all metropolitan cities, arguing that the existing arrangement places Kathmandu’s elected repre...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/rsp-lawmaker-seeks-equal-protocol-ranking-for-all-metropolitan-mayors-and-deputy-mayors.html"
-    },
-    {
-      "id": "act-live-11",
-      "category": "Domestic & Ministries",
-      "time": "Nov 29, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Three new teams from Dharan, Birgunj and Surkhet complete lineup for Nepal Football League",
-      "summary": "Kathmandu, November 27 The lineup for the inaugural Nepal Football League (NFL) has been finalised, with teams representing Dharan, Birgunj and Surkhet selected to join the competition, bringing the total number of participating teams to 10. Nepal Football Lea...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/dharan-birgunj-surkhet-nepal-football-league.html"
     }
   ],
   "protests": [
     {
-      "id": "prot-live-11",
+      "id": "prot-live-12",
       "zone": "National / Kathmandu",
       "location": "Kathmandu / Nepal",
       "date": "Nov 29, 2026",
-      "group": "Bode squatters face eviction after food supply is stopped at temporary shelter",
-      "demand": "Kathmandu, November 27 Squatters living at a temporary holding centre in Bode, Bhaktapur, staged protests from early Friday morning after the government ordered them to vacate the premises. Residents, including elderly people and children, gathered with their ...",
+      "group": "Ukraine restricts media coverage of Russian attack damage, repair timelines at energy sites ahead of winter",
+      "demand": "KYIV: Ukraine on Saturday said it would restrict media outlets from publishing details about the impact of Russian strikes on critical infrastructure, tightening wartime reporting rules as Moscow steps up attacks on the country’s energy grid ahead of the winte...",
       "status": "Reported Today",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/bode-squatters-face-eviction-after-food-supply-is-stopped-at-temporary-shelter.html"
+      "sourceName": "Nepal News",
+      "sourceUrl": "https://english.nepalnews.com/s/international/ukraine-restricts-media-coverage-of-russian-attack-damage-repair-timelines-at-energy-sites-ahead-of-winter/"
     }
   ],
   "rumors": [
