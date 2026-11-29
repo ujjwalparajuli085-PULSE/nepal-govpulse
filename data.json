@@ -3,20 +3,40 @@
   "bsDate": "७ मंसिर २०८३, सोमबार",
   "leadDispatch": {
     "kicker": "Lead Dispatch • OnlineKhabar",
-    "title": "SpaceX’s million-satellite plan faces questions over pollution, safety and feasibility",
-    "summary": "This week, on the eve the Thanksgiving holiday, the United States Federal Communications Commission approved SpaceX’s plan to launch one million “Starmind” artificial intelligence (AI) data centre satellites. This decision reflects the convergence of a satelli...",
+    "title": "Nepal Airlines cancels more Dammam flights as Saudi security crisis persists",
+    "summary": "Kathmandu, November 29 Airlines from Nepal and several other countries are continuing to suspend or cancel flights to Saudi Arabia, citing the security situation there. Regional air services have been disrupted after Yemen’s Houthi rebels attacked airports and...",
     "primaryLinkText": "Read on OnlineKhabar",
-    "primaryLinkUrl": "https://english.onlinekhabar.com/spacex-million-satellite-plan-musk.html"
+    "primaryLinkUrl": "https://english.onlinekhabar.com/nepal-airlines-cancels-more-flights.html"
   },
   "breakingTicker": [
+    "Nepal Airlines cancels more Dammam flights as Saudi security crisis persists",
+    "Narayangadh–Muglin road to remain closed five hours daily from today",
     "SpaceX’s million-satellite plan faces questions over pollution, safety and feasibility",
-    "Four percent of Nepal’s listed shares remain beyond the reach of Demat",
-    "Government prepares special task force to curb foreign employment fraud",
-    "The ties that keep us connected to Nepal"
+    "Four percent of Nepal’s listed shares remain beyond the reach of Demat"
   ],
   "activities": [
     {
       "id": "act-live-0",
+      "category": "Domestic & Ministries",
+      "time": "Nov 29, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Nepal Airlines cancels more Dammam flights as Saudi security crisis persists",
+      "summary": "Kathmandu, November 29 Airlines from Nepal and several other countries are continuing to suspend or cancel flights to Saudi Arabia, citing the security situation there. Regional air services have been disrupted after Yemen’s Houthi rebels attacked airports and...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/nepal-airlines-cancels-more-flights.html"
+    },
+    {
+      "id": "act-live-1",
+      "category": "Domestic & Ministries",
+      "time": "Nov 29, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Narayangadh–Muglin road to remain closed five hours daily from today",
+      "summary": "Kathmandu, November 29 Vehicular movement along the Tuinkhola section of the Narayangadh–Muglin road will be halted for five hours every day from today. The measure aims to reduce the risks involved in clearing landslide debris in the area. The District Admini...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/narayangadh-muglin-road-to-closed.html"
+    },
+    {
+      "id": "act-live-2",
       "category": "Domestic & Ministries",
       "time": "Nov 29, 2026",
       "agency": "OnlineKhabar",
@@ -26,7 +46,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/spacex-million-satellite-plan-musk.html"
     },
     {
-      "id": "act-live-1",
+      "id": "act-live-3",
       "category": "Domestic & Ministries",
       "time": "Nov 29, 2026",
       "agency": "OnlineKhabar",
@@ -36,7 +56,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/many-shares-remain-missing.html"
     },
     {
-      "id": "act-live-2",
+      "id": "act-live-4",
       "category": "Official & Diplomatic",
       "time": "Nov 29, 2026",
       "agency": "OnlineKhabar",
@@ -46,7 +66,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/govt-special-task-force-foreign-employment-fraud.html"
     },
     {
-      "id": "act-live-3",
+      "id": "act-live-5",
       "category": "Domestic & Ministries",
       "time": "Nov 29, 2026",
       "agency": "OnlineKhabar",
@@ -56,7 +76,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/the-ties-that-keep-us-connected-to-nepal.html"
     },
     {
-      "id": "act-live-4",
+      "id": "act-live-6",
       "category": "Judiciary & Law",
       "time": "Nov 29, 2026",
       "agency": "OnlineKhabar",
@@ -66,7 +86,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/inam-sapkota-torture-complaint-nhrc.html"
     },
     {
-      "id": "act-live-5",
+      "id": "act-live-7",
       "category": "Domestic & Ministries",
       "time": "Nov 29, 2026",
       "agency": "OnlineKhabar",
@@ -76,7 +96,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/rsp-lawmaker-seeks-equal-protocol-ranking-for-all-metropolitan-mayors-and-deputy-mayors.html"
     },
     {
-      "id": "act-live-6",
+      "id": "act-live-8",
       "category": "Domestic & Ministries",
       "time": "Nov 29, 2026",
       "agency": "OnlineKhabar",
@@ -86,7 +106,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/dharan-birgunj-surkhet-nepal-football-league.html"
     },
     {
-      "id": "act-live-7",
+      "id": "act-live-9",
       "category": "Judiciary & Law",
       "time": "Nov 29, 2026",
       "agency": "OnlineKhabar",
@@ -96,7 +116,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/complaint-nhrc-inam-sapkota-safety.html"
     },
     {
-      "id": "act-live-8",
+      "id": "act-live-10",
       "category": "Judiciary & Law",
       "time": "Nov 29, 2026",
       "agency": "OnlineKhabar",
@@ -106,7 +126,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/balen-briefs-paudel-india-visit-ordinance.html"
     },
     {
-      "id": "act-live-9",
+      "id": "act-live-11",
       "category": "Judiciary & Law",
       "time": "Nov 29, 2026",
       "agency": "OnlineKhabar",
@@ -114,26 +134,6 @@
       "summary": "Kathmandu, November 27 The Kathmandu District Court has authorised police to keep former chief secretary Eknarayan Aryal in custody for four more days to investigate him. Shiva Khatiwada, spokesperson for the Kathmandu District Court, said on Friday that the c...",
       "sourceName": "OnlineKhabar",
       "sourceUrl": "https://english.onlinekhabar.com/court-extends-former-chief-secretary-ek-narayan-aryals-detention-by-four-days.html"
-    },
-    {
-      "id": "act-live-10",
-      "category": "Domestic & Ministries",
-      "time": "Nov 29, 2026",
-      "agency": "OnlineKhabar",
-      "title": "RSP leaders press government to convene Parliament session without delay",
-      "summary": "Kathmandu, November 27 Leaders of the ruling Rastriya Swatantra Party (RSP) have stepped up pressure on the government to convene the federal parliament session at the earliest, arguing that the delay has prevented discussions on important public concerns and ...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/rsp-press-govt-start-parliament.html"
-    },
-    {
-      "id": "act-live-12",
-      "category": "Domestic & Ministries",
-      "time": "Nov 29, 2026",
-      "agency": "Nepal News",
-      "title": "Legal profession must be dignified and responsible: Attorney General Kandel",
-      "summary": "GANDAKI: Attorney General Dr. Narayan Datta Kandel said the legal profession must be conducted with dignity and a strong sense of responsibility. Speaking at the closing session of a “Process-Based Training of Trainers” programme organized by the Nepal Bar Cou...",
-      "sourceName": "Nepal News",
-      "sourceUrl": "https://english.nepalnews.com/s/nation/legal-profession-must-be-dignified-and-responsible-attorney-general-kandel/"
     }
   ],
   "protests": [
