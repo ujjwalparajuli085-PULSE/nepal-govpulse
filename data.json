@@ -3,20 +3,30 @@
   "bsDate": "७ मंसिर २०८३, सोमबार",
   "leadDispatch": {
     "kicker": "Lead Dispatch • OnlineKhabar",
-    "title": "Anmol’s stardom earns back his remuneration in a single day: Saroj Neupane",
-    "summary": "The Nepali film market has never been stable. Even after managing to produce a film and setting its release date, filmmakers remain uncertain about whether it will perform well at the box office. This uncertainty stems from various factors, ranging from ordina...",
+    "title": "AIG Shah-led team leaves for China to attend Interpol General Assembly",
+    "summary": "Kathmandu, November 29 A team led by AIG Siddhi Bikram Shah has left for China to attend the 94th General Assembly of the International Criminal Police Organization (Interpol). The assembly, organised by the Interpol General Secretariat, will be held in Hong K...",
     "primaryLinkText": "Read on OnlineKhabar",
-    "primaryLinkUrl": "https://english.onlinekhabar.com/anmols-stardom-earns-back-his-remuneration-in-a-single-day-saroj-neupane.html"
+    "primaryLinkUrl": "https://english.onlinekhabar.com/aig-shah-led-team-leaves-for-china-to-attend-interpol-general-assembly.html"
   },
   "breakingTicker": [
+    "AIG Shah-led team leaves for China to attend Interpol General Assembly",
     "Anmol’s stardom earns back his remuneration in a single day: Saroj Neupane",
     "Nepal’s fiscal blind spots are bigger than its debt",
-    "Bridge construction to begin within a month, says minister",
-    "Khumbu Pasang Lhamu Rural Municipality scraps Sunday holiday"
+    "Bridge construction to begin within a month, says minister"
   ],
   "activities": [
     {
       "id": "act-live-0",
+      "category": "Judiciary & Law",
+      "time": "Nov 29, 2026",
+      "agency": "OnlineKhabar",
+      "title": "AIG Shah-led team leaves for China to attend Interpol General Assembly",
+      "summary": "Kathmandu, November 29 A team led by AIG Siddhi Bikram Shah has left for China to attend the 94th General Assembly of the International Criminal Police Organization (Interpol). The assembly, organised by the Interpol General Secretariat, will be held in Hong K...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/aig-shah-led-team-leaves-for-china-to-attend-interpol-general-assembly.html"
+    },
+    {
+      "id": "act-live-1",
       "category": "Domestic & Ministries",
       "time": "Nov 29, 2026",
       "agency": "OnlineKhabar",
@@ -26,7 +36,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/anmols-stardom-earns-back-his-remuneration-in-a-single-day-saroj-neupane.html"
     },
     {
-      "id": "act-live-1",
+      "id": "act-live-2",
       "category": "Domestic & Ministries",
       "time": "Nov 29, 2026",
       "agency": "OnlineKhabar",
@@ -36,7 +46,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/nepals-fiscal-blind-spots-are-bigger-than-its-debt.html"
     },
     {
-      "id": "act-live-2",
+      "id": "act-live-3",
       "category": "Official & Diplomatic",
       "time": "Nov 29, 2026",
       "agency": "OnlineKhabar",
@@ -46,7 +56,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/bridge-construction-to-begin-within-a-month-says-minister.html"
     },
     {
-      "id": "act-live-4",
+      "id": "act-live-5",
       "category": "Official & Diplomatic",
       "time": "Nov 29, 2026",
       "agency": "OnlineKhabar",
@@ -56,7 +66,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/khumbu-pasang-lhamu-rural-municipality-scraps-sunday-holiday.html"
     },
     {
-      "id": "act-live-5",
+      "id": "act-live-6",
       "category": "Domestic & Ministries",
       "time": "Nov 29, 2026",
       "agency": "OnlineKhabar",
@@ -66,7 +76,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/greater-janakpur-area-infrastructure-and-cultural-development-programme-handed-over-to-sub-metropolitan-city.html"
     },
     {
-      "id": "act-live-6",
+      "id": "act-live-7",
       "category": "Judiciary & Law",
       "time": "Nov 29, 2026",
       "agency": "OnlineKhabar",
@@ -76,7 +86,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/3-arrested-at-tribhuvan-international-airport-with-7-kg-of-thai-cannabis.html"
     },
     {
-      "id": "act-live-7",
+      "id": "act-live-8",
       "category": "Official & Diplomatic",
       "time": "Nov 29, 2026",
       "agency": "OnlineKhabar",
@@ -86,7 +96,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/25-year-old-rahisa-battles-kidney-failure-after-husband-abandons-family.html"
     },
     {
-      "id": "act-live-8",
+      "id": "act-live-9",
       "category": "Domestic & Ministries",
       "time": "Nov 29, 2026",
       "agency": "OnlineKhabar",
@@ -96,7 +106,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/thulagi-glacial-lake-manang-glof-risk.html"
     },
     {
-      "id": "act-live-10",
+      "id": "act-live-11",
       "category": "Domestic & Ministries",
       "time": "Nov 29, 2026",
       "agency": "OnlineKhabar",
@@ -106,39 +116,29 @@
       "sourceUrl": "https://english.onlinekhabar.com/batting-concern-world-cup-qualifier-playoff.html"
     },
     {
-      "id": "act-live-11",
-      "category": "Official & Diplomatic",
-      "time": "Nov 29, 2026",
-      "agency": "OnlineKhabar",
-      "title": "PM Balen Shah unlikely to visit China in the immediate future despite Beijing invitation",
-      "summary": "Kathmandu, November 29 Chinese officials have invited Prime Minister Balen Shah to visit Beijing, but a trip is unlikely in the immediate future, according to officials on both sides. Two factors are making an early visit difficult. First, the necessary prepar...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/balen-shah-visit-china-unsure.html"
-    },
-    {
       "id": "act-live-12",
       "category": "Domestic & Ministries",
       "time": "Nov 29, 2026",
       "agency": "Nepal News",
-      "title": "Security preparations stepped up for National Games in Surkhet",
-      "summary": "KATHMANDU: The authorities have intensified security preparations in Surkhet ahead of the opening of the 10th National Games, scheduled for December 2 at the Karnali Province Stadium in Birendranagar. A special security coordination meeting discussed arrangeme...",
+      "title": "Tech billionaires seek power without accountability or public consent",
+      "summary": "NEW YORK: Over several centuries, nation-states have come to define the international system and govern much of humanity. After emerging in modern Europe and spreading through colonialism, they eventually made it to every corner of the world through postwar de...",
       "sourceName": "Nepal News",
-      "sourceUrl": "https://english.nepalnews.com/s/sports/security-preparations-stepped-up-for-national-games-in-surkhet/"
+      "sourceUrl": "https://english.nepalnews.com/s/opinion/tech-billionaires-seek-power-without-accountability-or-public-consent/"
     },
     {
       "id": "act-live-13",
       "category": "Domestic & Ministries",
       "time": "Nov 29, 2026",
       "agency": "Nepal News",
-      "title": "Minister Lamsal says construction of Ghumaune bridge will resume within month",
-      "summary": "DAMAULI: Minister for Infrastructure Development, Sunil Lamsal, has pledged that the construction of a bridge over the Trishuli River at Ghumauneghat here will be commenced within a month. The bridge connects Aanbukhaireni rural municipality-5 in Tanahu, and B...",
+      "title": "Nepal Rastra Bank to mint 150 million five-rupee coins",
+      "summary": "KATHMANDU: Nepal Rastra Bank has initiated the process to produce 150 million new five-rupee coins to ensure a smooth supply in the market. The central bank has invited tenders from pre-qualified international companies for the design, minting, supply, and tra...",
       "sourceName": "Nepal News",
-      "sourceUrl": "https://english.nepalnews.com/s/nation/minister-lamsal-says-construction-of-ghumaune-bridge-will-resume-within-month/"
+      "sourceUrl": "https://english.nepalnews.com/s/business/nepal-rastra-bank-to-mint-150-million-five-rupee-coins/"
     }
   ],
   "protests": [
     {
-      "id": "prot-live-3",
+      "id": "prot-live-4",
       "zone": "National / Kathmandu",
       "location": "Kathmandu / Nepal",
       "date": "Nov 29, 2026",
@@ -149,7 +149,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/food-service-resumed-at-holding-centre-after-landless-squatters-stage-protest.html"
     },
     {
-      "id": "prot-live-9",
+      "id": "prot-live-10",
       "zone": "National / Kathmandu",
       "location": "Kathmandu / Nepal",
       "date": "Nov 29, 2026",
@@ -160,7 +160,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/teachers-federation-warns-of-decisive-protest-if-seven-demands-are-not-met.html"
     },
     {
-      "id": "prot-live-17",
+      "id": "prot-live-21",
       "zone": "National / Kathmandu",
       "location": "Kathmandu / Nepal",
       "date": "Nov 29, 2026",
