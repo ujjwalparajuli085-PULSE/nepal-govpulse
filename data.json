@@ -3,20 +3,60 @@
   "bsDate": "७ मंसिर २०८३, सोमबार",
   "leadDispatch": {
     "kicker": "Lead Dispatch • OnlineKhabar",
-    "title": "Thulagi glacial lake in Manang expands fourfold in seven years, raising flood risks",
-    "summary": "When Dhan Bahadur Gurung arrived in Manang in 1990 as a schoolteacher, Thulagi (Dona) Lake was a striking sight. Its blue waters, the glacier visible above it and streams flowing from the glacier made the landscape particularly beautiful. “That was a very beau...",
+    "title": "Khumbu Pasang Lhamu Rural Municipality scraps Sunday holiday",
+    "summary": "Kathmandu, November 29 Khumbu Pasang Lhamu Rural Municipality, home to Mount Everest, has scrapped the Sunday holiday. The decision was taken at the rural municipality’s 121st meeting held on Saturday. According to Chief Administrative Officer Dinesh Bhattarai...",
     "primaryLinkText": "Read on OnlineKhabar",
-    "primaryLinkUrl": "https://english.onlinekhabar.com/thulagi-glacial-lake-manang-glof-risk.html"
+    "primaryLinkUrl": "https://english.onlinekhabar.com/khumbu-pasang-lhamu-rural-municipality-scraps-sunday-holiday.html"
   },
   "breakingTicker": [
-    "Thulagi glacial lake in Manang expands fourfold in seven years, raising flood risks",
-    "Nepal’s batting remains a concern ahead of World Cup Qualifier Play-off",
-    "PM Balen Shah unlikely to visit China in the immediate future despite Beijing invitation",
-    "Historic ruling on Rohingya genocide in Myanmar could alarm Israel"
+    "Khumbu Pasang Lhamu Rural Municipality scraps Sunday holiday",
+    "Greater Janakpur Area infrastructure and cultural development programme handed over to sub-metropolitan city",
+    "3 arrested at Tribhuvan International Airport with 7 kg of Thai cannabis",
+    "25-year-old Rahisa battles kidney failure after husband abandons family"
   ],
   "activities": [
     {
       "id": "act-live-0",
+      "category": "Official & Diplomatic",
+      "time": "Nov 29, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Khumbu Pasang Lhamu Rural Municipality scraps Sunday holiday",
+      "summary": "Kathmandu, November 29 Khumbu Pasang Lhamu Rural Municipality, home to Mount Everest, has scrapped the Sunday holiday. The decision was taken at the rural municipality’s 121st meeting held on Saturday. According to Chief Administrative Officer Dinesh Bhattarai...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/khumbu-pasang-lhamu-rural-municipality-scraps-sunday-holiday.html"
+    },
+    {
+      "id": "act-live-1",
+      "category": "Domestic & Ministries",
+      "time": "Nov 29, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Greater Janakpur Area infrastructure and cultural development programme handed over to sub-metropolitan city",
+      "summary": "Kathmandu, November 29 The government has handed over the Greater Janakpur Area Infrastructure and Cultural Centre Development Programme to the sub-metropolitan city. The programme was transferred to the local government after the government introduced procedu...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/greater-janakpur-area-infrastructure-and-cultural-development-programme-handed-over-to-sub-metropolitan-city.html"
+    },
+    {
+      "id": "act-live-2",
+      "category": "Judiciary & Law",
+      "time": "Nov 29, 2026",
+      "agency": "OnlineKhabar",
+      "title": "3 arrested at Tribhuvan International Airport with 7 kg of Thai cannabis",
+      "summary": "Kathmandu, November 29 Three people have been arrested at Tribhuvan International Airport with seven kilogrammes of cannabis brought into Nepal from Thailand via Bangladesh. A team from the Nepal Police’s Narcotics Control Bureau arrested them while monitoring...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/3-arrested-at-tribhuvan-international-airport-with-7-kg-of-thai-cannabis.html"
+    },
+    {
+      "id": "act-live-3",
+      "category": "Official & Diplomatic",
+      "time": "Nov 29, 2026",
+      "agency": "OnlineKhabar",
+      "title": "25-year-old Rahisa battles kidney failure after husband abandons family",
+      "summary": "Siraha, November 29 Just 25 years old, Rahisa Khatun has two children to care for and dreams of securing a bright future for them. To make those dreams come true, Rahisa, a resident of Khoriya Natwa Tole in Ward No. 3 of Naraha Rural Municipality, Siraha, had ...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/25-year-old-rahisa-battles-kidney-failure-after-husband-abandons-family.html"
+    },
+    {
+      "id": "act-live-4",
       "category": "Domestic & Ministries",
       "time": "Nov 29, 2026",
       "agency": "OnlineKhabar",
@@ -26,7 +66,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/thulagi-glacial-lake-manang-glof-risk.html"
     },
     {
-      "id": "act-live-2",
+      "id": "act-live-6",
       "category": "Domestic & Ministries",
       "time": "Nov 29, 2026",
       "agency": "OnlineKhabar",
@@ -36,7 +76,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/batting-concern-world-cup-qualifier-playoff.html"
     },
     {
-      "id": "act-live-3",
+      "id": "act-live-7",
       "category": "Official & Diplomatic",
       "time": "Nov 29, 2026",
       "agency": "OnlineKhabar",
@@ -46,7 +86,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/balen-shah-visit-china-unsure.html"
     },
     {
-      "id": "act-live-4",
+      "id": "act-live-8",
       "category": "Judiciary & Law",
       "time": "Nov 29, 2026",
       "agency": "OnlineKhabar",
@@ -56,7 +96,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/historic-ruling-on-rohingya-genocide-in-myanmar-could-alarm-israel.html"
     },
     {
-      "id": "act-live-5",
+      "id": "act-live-9",
       "category": "Official & Diplomatic",
       "time": "Nov 29, 2026",
       "agency": "OnlineKhabar",
@@ -66,7 +106,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/govt-focused-on-legal-reforms-to-create-investment-friendly-environment-minister-khanal.html"
     },
     {
-      "id": "act-live-6",
+      "id": "act-live-10",
       "category": "Domestic & Ministries",
       "time": "Nov 29, 2026",
       "agency": "OnlineKhabar",
@@ -76,7 +116,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/nine-of-54-milk-samples-fail.html"
     },
     {
-      "id": "act-live-7",
+      "id": "act-live-11",
       "category": "Judiciary & Law",
       "time": "Nov 29, 2026",
       "agency": "OnlineKhabar",
@@ -86,59 +126,19 @@
       "sourceUrl": "https://english.onlinekhabar.com/121-arrested-for-theft-and-harassment-on-public-transport.html"
     },
     {
-      "id": "act-live-8",
-      "category": "Domestic & Ministries",
-      "time": "Nov 29, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Extreme Fight Night with 10 bouts in Thamel on December 5",
-      "summary": "Kathmandu, November 29 Extreme Fight Night (XFN), organised by Extreme Energy Drinks, Gymkhana Performance and Lock n Roll, will be held on December 5. Rahul Moktan of Gymkhana Performance, one of the organisers, said the fight night at the LOD Club in Thamel ...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/extreme-fight-night-december-5.html"
-    },
-    {
-      "id": "act-live-9",
-      "category": "Official & Diplomatic",
-      "time": "Nov 29, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Preparations and security arrangements underway for Bala Chaturdashi",
-      "summary": "File Kathmandu, November 29 Preparations have begun for the Bala Chaturdashi festival, which will be observed at the Pashupatinath Temple premises on December 7. The Pashupati Area Development Trust has held a security coordination meeting with representatives...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/preparations-and-security-arrangements-underway-for-bala-chaturdashi.html"
-    },
-    {
-      "id": "act-live-10",
-      "category": "Domestic & Ministries",
-      "time": "Nov 29, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Third edition of Everest Women’s Volleyball League to begin on December 21",
-      "summary": "Kathmandu, November 29 Red Bull Everest Women’s Volleyball League announces the return for its third edition from December 21 to 30. Ten days of women’s volleyball will take place at the Covered Hall, Dasarath Stadium, Tripureshwor, Kathmandu. The dates have b...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/everest-womens-volleyball-december-21.html"
-    },
-    {
       "id": "act-live-12",
       "category": "Domestic & Ministries",
       "time": "Nov 29, 2026",
       "agency": "Nepal News",
-      "title": "Army Club reaches women’s cricket final at National Games",
-      "summary": "KATHMANDU: The Tribhuvan Army Club defeated Sudurpashchim Province by seven wickets to reach the women’s cricket final of the 10th National Games on Saturday. Chasing a target of 70 runs, Army reached 70 for three in 10 overs. Kabita Kunwar remained unbeaten o...",
+      "title": "Five injured in jeep accident in Sindhuli",
+      "summary": "KATHMANDU: Five people, including the driver, were injured in a jeep accident at Jhunga in Dudhauli Municipality-3 of Sindhuli district on Sunday. The vehicle, bearing registration number Ba Pra 01-028 Cha 2783, was traveling from Kathmandu to Sunsari when it ...",
       "sourceName": "Nepal News",
-      "sourceUrl": "https://english.nepalnews.com/s/sports/army-club-reaches-womens-cricket-final-at-national-games/"
-    },
-    {
-      "id": "act-live-14",
-      "category": "Domestic & Ministries",
-      "time": "Nov 29, 2026",
-      "agency": "Nepal News",
-      "title": "Nepali Congress sets dates for district, provincial conventions",
-      "summary": "KATHMANDU: The Nepali Congress has finalized a schedule for its district and provincial conventions, with district-level gatherings planned for December and provincial conventions extending into early January. Party President Gagan Kumar Thapa said, following ...",
-      "sourceName": "Nepal News",
-      "sourceUrl": "https://english.nepalnews.com/s/politics/nepali-congress-sets-dates-for-district-provincial-conventions/"
+      "sourceUrl": "https://english.nepalnews.com/s/society/five-injured-in-jeep-accident-in-sindhuli/"
     }
   ],
   "protests": [
     {
-      "id": "prot-live-1",
+      "id": "prot-live-5",
       "zone": "National / Kathmandu",
       "location": "Kathmandu / Nepal",
       "date": "Nov 29, 2026",
@@ -149,18 +149,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/teachers-federation-warns-of-decisive-protest-if-seven-demands-are-not-met.html"
     },
     {
-      "id": "prot-live-11",
-      "zone": "National / Kathmandu",
-      "location": "Kathmandu / Nepal",
-      "date": "Nov 29, 2026",
-      "group": "Journalists’ federation stages one-hour sit-in at RSP office, demands repeal of ordinance",
-      "demand": "Kathmandu, November 29 The Federation of Nepali Journalists (FNJ), which has launched a protest movement demanding, among other things, the repeal of the Press Council ordinance, staged a one-hour sit-in at the central office of the Rastriya Swatantra Party (R...",
-      "status": "Reported Today",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/journalists-protest-at-rsp-office.html"
-    },
-    {
-      "id": "prot-live-13",
+      "id": "prot-live-14",
       "zone": "National / Kathmandu",
       "location": "Kathmandu / Nepal",
       "date": "Nov 29, 2026",
