@@ -117,23 +117,23 @@
     },
     {
       "id": "act-live-12",
-      "category": "Judiciary & Law",
+      "category": "Domestic & Ministries",
       "time": "Nov 29, 2026",
       "agency": "Nepal News",
-      "title": "AIG Shah-led team off to China to attend Interpol General Assembly",
-      "summary": "KATHMANDU: A Nepal Police team led by Additional Inspector General (AIG), Siddi Bikram Shah, left here today for China to attend the 94th session of the INTERPOL General Assembly. The INTERPOL General Assembly is being held from November 30 to December 3 in Ho...",
+      "title": "Speaker Aryal pledges private sector’s concern in lawmaking",
+      "summary": "CHITWAN: Speaker Dol Prasad Aryal said he was committed to making laws which are timely, technology-friendly and geographically appropriate so that it would be helpful to address the problems facing private sectors. The parliament pays heeds to the needs and s...",
       "sourceName": "Nepal News",
-      "sourceUrl": "https://english.nepalnews.com/s/security/aig-shah-led-team-off-to-china-to-attend-interpol-general-assembly/"
+      "sourceUrl": "https://english.nepalnews.com/s/politics/speaker-aryal-pledges-private-sectors-concern-in-lawmaking/"
     },
     {
       "id": "act-live-13",
-      "category": "Judiciary & Law",
+      "category": "Domestic & Ministries",
       "time": "Nov 29, 2026",
       "agency": "Nepal News",
-      "title": "Two foreigners arrested in Kathmandu with 3kg of cocaine",
-      "summary": "KATHMANDU: Police have seized 3kg of cocaine from a hotel in Thamel, Kathmandu, after the contraband successfully bypassed security checks at Tribhuvan International Airport. The Narcotics Control Bureau has arrested one South Korean and one Indian national in...",
+      "title": "Driver dies, four injured in jeep accident in Sindhuli",
+      "summary": "KATHMANDU: One person was killed and four others were injured in a jeep accident on the Madan Bhandari Highway in Sindhuli on Sunday. The incident occurred at Jhunga in Dudhauli Municipality-3 when the vehicle, travelling from Kathmandu to Sunsari, lost contro...",
       "sourceName": "Nepal News",
-      "sourceUrl": "https://english.nepalnews.com/s/crime-news/two-foreigners-arrested-in-kathmandu-with-3kg-of-cocaine/"
+      "sourceUrl": "https://english.nepalnews.com/s/society/driver-dies-four-injured-in-jeep-accident-in-sindhuli/"
     }
   ],
   "protests": [
@@ -158,17 +158,6 @@
       "status": "Reported Today",
       "sourceName": "OnlineKhabar",
       "sourceUrl": "https://english.onlinekhabar.com/teachers-federation-warns-of-decisive-protest-if-seven-demands-are-not-met.html"
-    },
-    {
-      "id": "prot-live-23",
-      "zone": "National / Kathmandu",
-      "location": "Kathmandu / Nepal",
-      "date": "Nov 29, 2026",
-      "group": "Confederation of Nepalese Teachers warns of decisive protest over unmet demands",
-      "demand": "KATHMANDU: The Confederation of Nepalese Teachers (CNT) has warned of a strong and decisive protest if the government fails to address teachers’ and school employees’ long-standing demands. In a statement signed by General Secretary Tul Bahadur Thapa and Chair...",
-      "status": "Reported Today",
-      "sourceName": "Nepal News",
-      "sourceUrl": "https://english.nepalnews.com/s/nation/confederation-of-nepalese-teachers-warns-of-decisive-protest-over-unmet-demands/"
     }
   ],
   "rumors": [
