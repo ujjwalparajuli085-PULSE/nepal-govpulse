@@ -3,20 +3,70 @@
   "bsDate": "७ मंसिर २०८३, सोमबार",
   "leadDispatch": {
     "kicker": "Lead Dispatch • OnlineKhabar",
-    "title": "UK immigration crackdown leaves migrants anxious over future",
-    "summary": "Kathmandu, November 29 The dream of moving to the United Kingdom to study, work and eventually settle is becoming increasingly difficult for thousands of migrants as the British government tightens immigration rules. With successive changes to immigration poli...",
+    "title": "Number of Nepalis in Australia tops 213,000, up nearly five-fold in a decade",
+    "summary": "Kathmandu, November 29 The number of Nepalis living in Australia has grown nearly five-fold over the past decade. According to a study titled “Nepali Diaspora in Australia”, released in 2026 by the Institute for Integrated Development Studies (IIDS), 213,580 p...",
     "primaryLinkText": "Read on OnlineKhabar",
-    "primaryLinkUrl": "https://english.onlinekhabar.com/uk-immigration-crackdown.html"
+    "primaryLinkUrl": "https://english.onlinekhabar.com/nepalis-in-australia-tops-213000.html"
   },
   "breakingTicker": [
-    "UK immigration crackdown leaves migrants anxious over future",
-    "11 candidates shortlisted for Nepal Tourism Board CEO",
-    "Missing file exposes former chief secretary’s role in Malaysia worker scam",
-    "Deuba faction convention: aspirants for general secretary begin to emerge"
+    "Number of Nepalis in Australia tops 213,000, up nearly five-fold in a decade",
+    "Nepali population in Australia nearly quintuples in a decade",
+    "Nepali Congress demands parliamentary probe into allegations of threats against detainee",
+    "Gold price rises by Rs 2,000 per tola"
   ],
   "activities": [
     {
       "id": "act-live-0",
+      "category": "Domestic & Ministries",
+      "time": "Nov 29, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Number of Nepalis in Australia tops 213,000, up nearly five-fold in a decade",
+      "summary": "Kathmandu, November 29 The number of Nepalis living in Australia has grown nearly five-fold over the past decade. According to a study titled “Nepali Diaspora in Australia”, released in 2026 by the Institute for Integrated Development Studies (IIDS), 213,580 p...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/nepalis-in-australia-tops-213000.html"
+    },
+    {
+      "id": "act-live-1",
+      "category": "Domestic & Ministries",
+      "time": "Nov 29, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Nepali population in Australia nearly quintuples in a decade",
+      "summary": "Kathmandu, November 29 The number of Nepalis living in Australia has increased nearly fivefold over the past decade, according to a study published by the Institute for Integrated Development Studies (IIDS). The study, titled Nepali Diaspora in Australia, foun...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/nepali-population-australia.html"
+    },
+    {
+      "id": "act-live-2",
+      "category": "Domestic & Ministries",
+      "time": "Nov 29, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Nepali Congress demands parliamentary probe into allegations of threats against detainee",
+      "summary": "Kathmandu, November 29 Bhishmaraj Angdembe, leader of the Nepali Congress parliamentary party, has called for the formation of a parliamentary investigation committee to examine allegations that detainee Inam Sapkota was threatened and pressured into giving st...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/congress-parliamentary-probe-inam-sapkota.html"
+    },
+    {
+      "id": "act-live-3",
+      "category": "Domestic & Ministries",
+      "time": "Nov 29, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Gold price rises by Rs 2,000 per tola",
+      "summary": "Kathmandu, November 29 The price of gold increased by Rs 2,000 per tola on Sunday, according to the Federation of Nepal Gold and Silver Dealers’ Associations. The federation has fixed the price of gold at Rs 248,100 per tola for today, up from Rs 246,100 on Sa...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/gold-price-rises-by-rs-2000-per-tola.html"
+    },
+    {
+      "id": "act-live-4",
+      "category": "Official & Diplomatic",
+      "time": "Nov 29, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Nepal Tourism Board cannot afford business as usual",
+      "summary": "Nepal has never lacked tourism potential. We have the Himalayas, a rich cultural and spiritual heritage, diverse landscapes, wildlife, adventure, hospitality and a geographical advantage that puts us next to two of the world’s largest tourism markets, India an...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/nepal-tourism-board-new-ideas.html"
+    },
+    {
+      "id": "act-live-5",
       "category": "Domestic & Ministries",
       "time": "Nov 29, 2026",
       "agency": "OnlineKhabar",
@@ -26,7 +76,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/uk-immigration-crackdown.html"
     },
     {
-      "id": "act-live-1",
+      "id": "act-live-6",
       "category": "Domestic & Ministries",
       "time": "Nov 29, 2026",
       "agency": "OnlineKhabar",
@@ -36,7 +86,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/shortlist-nepal-tourism-board-ceo.html"
     },
     {
-      "id": "act-live-2",
+      "id": "act-live-7",
       "category": "Domestic & Ministries",
       "time": "Nov 29, 2026",
       "agency": "OnlineKhabar",
@@ -46,7 +96,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/missing-file-malaysia-worker-scam.html"
     },
     {
-      "id": "act-live-3",
+      "id": "act-live-8",
       "category": "Domestic & Ministries",
       "time": "Nov 29, 2026",
       "agency": "OnlineKhabar",
@@ -56,7 +106,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/deuba-faction-general-secretary.html"
     },
     {
-      "id": "act-live-4",
+      "id": "act-live-9",
       "category": "Domestic & Ministries",
       "time": "Nov 29, 2026",
       "agency": "OnlineKhabar",
@@ -66,7 +116,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/nepal-must-finish-top-four-in-home.html"
     },
     {
-      "id": "act-live-5",
+      "id": "act-live-10",
       "category": "Domestic & Ministries",
       "time": "Nov 29, 2026",
       "agency": "OnlineKhabar",
@@ -76,7 +126,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/finance-ministry-to-extend-mcc.html"
     },
     {
-      "id": "act-live-6",
+      "id": "act-live-11",
       "category": "Domestic & Ministries",
       "time": "Nov 29, 2026",
       "agency": "OnlineKhabar",
@@ -84,61 +134,11 @@
       "summary": "Kathmandu, November 29 Airlines from Nepal and several other countries are continuing to suspend or cancel flights to Saudi Arabia, citing the security situation there. Regional air services have been disrupted after Yemen’s Houthi rebels attacked airports and...",
       "sourceName": "OnlineKhabar",
       "sourceUrl": "https://english.onlinekhabar.com/nepal-airlines-cancels-more-flights.html"
-    },
-    {
-      "id": "act-live-7",
-      "category": "Domestic & Ministries",
-      "time": "Nov 29, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Narayangadh–Muglin road to remain closed five hours daily from today",
-      "summary": "Kathmandu, November 29 Vehicular movement along the Tuinkhola section of the Narayangadh–Muglin road will be halted for five hours every day from today. The measure aims to reduce the risks involved in clearing landslide debris in the area. The District Admini...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/narayangadh-muglin-road-to-closed.html"
-    },
-    {
-      "id": "act-live-8",
-      "category": "Domestic & Ministries",
-      "time": "Nov 29, 2026",
-      "agency": "OnlineKhabar",
-      "title": "SpaceX’s million-satellite plan faces questions over pollution, safety and feasibility",
-      "summary": "This week, on the eve the Thanksgiving holiday, the United States Federal Communications Commission approved SpaceX’s plan to launch one million “Starmind” artificial intelligence (AI) data centre satellites. This decision reflects the convergence of a satelli...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/spacex-million-satellite-plan-musk.html"
-    },
-    {
-      "id": "act-live-9",
-      "category": "Domestic & Ministries",
-      "time": "Nov 29, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Four percent of Nepal’s listed shares remain beyond the reach of Demat",
-      "summary": "Kathmandu, November 27 Nearly 4 percent of the shares listed on Nepal’s stock market have yet to be dematerialised, leaving 846.8 million shares outside the electronic system even more than a decade after the introduction of mandatory Demat accounts. According...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/many-shares-remain-missing.html"
-    },
-    {
-      "id": "act-live-10",
-      "category": "Official & Diplomatic",
-      "time": "Nov 29, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Government prepares special task force to curb foreign employment fraud",
-      "summary": "Kathmandu, November 28 The government is preparing to form a special task force to tackle fraud and labour exploitation in foreign employment, including cases involving recruitment scams, workers being assigned jobs different from those promised, withheld wage...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/govt-special-task-force-foreign-employment-fraud.html"
-    },
-    {
-      "id": "act-live-11",
-      "category": "Domestic & Ministries",
-      "time": "Nov 29, 2026",
-      "agency": "OnlineKhabar",
-      "title": "The ties that keep us connected to Nepal",
-      "summary": "My wife and I have lived in the United States for 20 years. While we often wish we could celebrate traditional festivals in Nepal with our parents and relatives, we have been fortunate to celebrate them with our vibrant Nepali community here. During our first ...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/the-ties-that-keep-us-connected-to-nepal.html"
     }
   ],
   "protests": [
     {
-      "id": "prot-live-12",
+      "id": "prot-live-18",
       "zone": "National / Kathmandu",
       "location": "Kathmandu / Nepal",
       "date": "Nov 29, 2026",
