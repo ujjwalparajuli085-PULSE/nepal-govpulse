@@ -3,20 +3,40 @@
   "bsDate": "७ मंसिर २०८३, सोमबार",
   "leadDispatch": {
     "kicker": "Lead Dispatch • OnlineKhabar",
-    "title": "PM Balen Shah unlikely to visit China in the immediate future despite Beijing invitation",
-    "summary": "Kathmandu, November 29 Chinese officials have invited Prime Minister Balen Shah to visit Beijing, but a trip is unlikely in the immediate future, according to officials on both sides. Two factors are making an early visit difficult. First, the necessary prepar...",
+    "title": "Thulagi glacial lake in Manang expands fourfold in seven years, raising flood risks",
+    "summary": "When Dhan Bahadur Gurung arrived in Manang in 1990 as a schoolteacher, Thulagi (Dona) Lake was a striking sight. Its blue waters, the glacier visible above it and streams flowing from the glacier made the landscape particularly beautiful. “That was a very beau...",
     "primaryLinkText": "Read on OnlineKhabar",
-    "primaryLinkUrl": "https://english.onlinekhabar.com/balen-shah-visit-china-unsure.html"
+    "primaryLinkUrl": "https://english.onlinekhabar.com/thulagi-glacial-lake-manang-glof-risk.html"
   },
   "breakingTicker": [
+    "Thulagi glacial lake in Manang expands fourfold in seven years, raising flood risks",
+    "Nepal’s batting remains a concern ahead of World Cup Qualifier Play-off",
     "PM Balen Shah unlikely to visit China in the immediate future despite Beijing invitation",
-    "Historic ruling on Rohingya genocide in Myanmar could alarm Israel",
-    "Govt focused on legal reforms to create investment-friendly environment: Minister Khanal",
-    "Nine of 54 milk samples fail tests in monitoring of 115 dairy shops"
+    "Historic ruling on Rohingya genocide in Myanmar could alarm Israel"
   ],
   "activities": [
     {
       "id": "act-live-0",
+      "category": "Domestic & Ministries",
+      "time": "Nov 29, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Thulagi glacial lake in Manang expands fourfold in seven years, raising flood risks",
+      "summary": "When Dhan Bahadur Gurung arrived in Manang in 1990 as a schoolteacher, Thulagi (Dona) Lake was a striking sight. Its blue waters, the glacier visible above it and streams flowing from the glacier made the landscape particularly beautiful. “That was a very beau...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/thulagi-glacial-lake-manang-glof-risk.html"
+    },
+    {
+      "id": "act-live-2",
+      "category": "Domestic & Ministries",
+      "time": "Nov 29, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Nepal’s batting remains a concern ahead of World Cup Qualifier Play-off",
+      "summary": "Kathmandu, November 29 Nepal have several options across batting, all-rounders and bowling in their 15-member squad for the ICC Men’s Cricket World Cup Qualifier Play-off. But the team’s biggest concern remains its batting, which will need to deliver more cons...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/batting-concern-world-cup-qualifier-playoff.html"
+    },
+    {
+      "id": "act-live-3",
       "category": "Official & Diplomatic",
       "time": "Nov 29, 2026",
       "agency": "OnlineKhabar",
@@ -26,7 +46,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/balen-shah-visit-china-unsure.html"
     },
     {
-      "id": "act-live-1",
+      "id": "act-live-4",
       "category": "Judiciary & Law",
       "time": "Nov 29, 2026",
       "agency": "OnlineKhabar",
@@ -36,7 +56,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/historic-ruling-on-rohingya-genocide-in-myanmar-could-alarm-israel.html"
     },
     {
-      "id": "act-live-2",
+      "id": "act-live-5",
       "category": "Official & Diplomatic",
       "time": "Nov 29, 2026",
       "agency": "OnlineKhabar",
@@ -46,7 +66,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/govt-focused-on-legal-reforms-to-create-investment-friendly-environment-minister-khanal.html"
     },
     {
-      "id": "act-live-3",
+      "id": "act-live-6",
       "category": "Domestic & Ministries",
       "time": "Nov 29, 2026",
       "agency": "OnlineKhabar",
@@ -56,7 +76,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/nine-of-54-milk-samples-fail.html"
     },
     {
-      "id": "act-live-4",
+      "id": "act-live-7",
       "category": "Judiciary & Law",
       "time": "Nov 29, 2026",
       "agency": "OnlineKhabar",
@@ -66,7 +86,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/121-arrested-for-theft-and-harassment-on-public-transport.html"
     },
     {
-      "id": "act-live-5",
+      "id": "act-live-8",
       "category": "Domestic & Ministries",
       "time": "Nov 29, 2026",
       "agency": "OnlineKhabar",
@@ -76,7 +96,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/extreme-fight-night-december-5.html"
     },
     {
-      "id": "act-live-6",
+      "id": "act-live-9",
       "category": "Official & Diplomatic",
       "time": "Nov 29, 2026",
       "agency": "OnlineKhabar",
@@ -86,7 +106,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/preparations-and-security-arrangements-underway-for-bala-chaturdashi.html"
     },
     {
-      "id": "act-live-7",
+      "id": "act-live-10",
       "category": "Domestic & Ministries",
       "time": "Nov 29, 2026",
       "agency": "OnlineKhabar",
@@ -96,49 +116,40 @@
       "sourceUrl": "https://english.onlinekhabar.com/everest-womens-volleyball-december-21.html"
     },
     {
-      "id": "act-live-9",
-      "category": "Domestic & Ministries",
-      "time": "Nov 29, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Four injured as microbus crashes into truck in Simara",
-      "summary": "Kathmandu, November 29 Four people were injured when a microbus collided with a truck near Hulas in Jitpur Simara Sub-Metropolitan City-1 along the Birgunj-Pathlaiya road section in Bara district. The accident occurred near Hulas when a microbus (Ba Pra 03-001...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/four-injured-as-microbus-crashes-into-truck-in-simara.html"
-    },
-    {
-      "id": "act-live-10",
-      "category": "Official & Diplomatic",
-      "time": "Nov 29, 2026",
-      "agency": "OnlineKhabar",
-      "title": "National Games trophy and Olympic torch reach Rara",
-      "summary": "Mugu, November 29 The trophy and Olympic torch of the 10th National Games have reached Rara, a famous tourist destination in Karnali. The trophy and torch tour was launched to promote the National Games and to introduce Karnali’s natural and tourist heritage t...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/olympic-torch-reach-rara.html"
-    },
-    {
-      "id": "act-live-11",
-      "category": "Domestic & Ministries",
-      "time": "Nov 29, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Minister Shrestha inspects flood-hit areas in Myagdi and Parbat",
-      "summary": "File Myagdi, November 29 Energy, Water Resources and Irrigation Minister Biraj Bhakta Shrestha visited flood-damaged areas in Myagdi and Parbat on Saturday to assess the impact of flooding along the Kali Gandaki River. Accompanied by officials from the Departm...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/minister-shrestha-inspects-flood-hit-areas-in-myagdi-and-parbat.html"
-    },
-    {
       "id": "act-live-12",
       "category": "Domestic & Ministries",
       "time": "Nov 29, 2026",
       "agency": "Nepal News",
-      "title": "Narayangadh–Muglin road closed for five hours daily to clear landslide",
-      "summary": "CHITWAN: The Narayangadh–Muglin road has been closed for five hours daily starting today. The road is to be closed for traffic to facilitate the removal of the risky section of the landslide at Tuinkhola. The Chitwan District Administration Office said that th...",
+      "title": "Army Club reaches women’s cricket final at National Games",
+      "summary": "KATHMANDU: The Tribhuvan Army Club defeated Sudurpashchim Province by seven wickets to reach the women’s cricket final of the 10th National Games on Saturday. Chasing a target of 70 runs, Army reached 70 for three in 10 overs. Kabita Kunwar remained unbeaten o...",
       "sourceName": "Nepal News",
-      "sourceUrl": "https://english.nepalnews.com/s/nation/narayangadh-muglin-road-closed-for-five-hours-daily-to-clear-landslide/"
+      "sourceUrl": "https://english.nepalnews.com/s/sports/army-club-reaches-womens-cricket-final-at-national-games/"
+    },
+    {
+      "id": "act-live-14",
+      "category": "Domestic & Ministries",
+      "time": "Nov 29, 2026",
+      "agency": "Nepal News",
+      "title": "Nepali Congress sets dates for district, provincial conventions",
+      "summary": "KATHMANDU: The Nepali Congress has finalized a schedule for its district and provincial conventions, with district-level gatherings planned for December and provincial conventions extending into early January. Party President Gagan Kumar Thapa said, following ...",
+      "sourceName": "Nepal News",
+      "sourceUrl": "https://english.nepalnews.com/s/politics/nepali-congress-sets-dates-for-district-provincial-conventions/"
     }
   ],
   "protests": [
     {
-      "id": "prot-live-8",
+      "id": "prot-live-1",
+      "zone": "National / Kathmandu",
+      "location": "Kathmandu / Nepal",
+      "date": "Nov 29, 2026",
+      "group": "Teachers’ federation warns of decisive protest if seven demands are not met",
+      "demand": "Kathmandu, November 29 The Nepal Teachers’ Federation has warned of launching a decisive protest if the government fails to address its seven demands, accusing the government of being insensitive to the concerns of teachers and school employees. In a statement...",
+      "status": "Reported Today",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/teachers-federation-warns-of-decisive-protest-if-seven-demands-are-not-met.html"
+    },
+    {
+      "id": "prot-live-11",
       "zone": "National / Kathmandu",
       "location": "Kathmandu / Nepal",
       "date": "Nov 29, 2026",
@@ -149,15 +160,15 @@
       "sourceUrl": "https://english.onlinekhabar.com/journalists-protest-at-rsp-office.html"
     },
     {
-      "id": "prot-live-18",
+      "id": "prot-live-13",
       "zone": "National / Kathmandu",
       "location": "Kathmandu / Nepal",
       "date": "Nov 29, 2026",
-      "group": "Myanmar air strikes kill dozens at wedding venue, school and residential area",
-      "demand": "YANGON: Military air strikes have killed dozens of civilians in Myanmar, hitting a wedding venue, a school and a residential neighborhood in separate attacks, according to rescue workers and opposition authorities. At least 21 people were killed and 35 injured...",
+      "group": "Confederation of Nepalese Teachers warns of decisive protest over unmet demands",
+      "demand": "KATHMANDU: The Confederation of Nepalese Teachers (CNT) has warned of a strong and decisive protest if the government fails to address teachers’ and school employees’ long-standing demands. In a statement signed by General Secretary Tul Bahadur Thapa and Chair...",
       "status": "Reported Today",
       "sourceName": "Nepal News",
-      "sourceUrl": "https://english.nepalnews.com/s/international/myanmar-air-strikes-kill-dozens-at-wedding-venue-school-and-residential-area/"
+      "sourceUrl": "https://english.nepalnews.com/s/nation/confederation-of-nepalese-teachers-warns-of-decisive-protest-over-unmet-demands/"
     }
   ],
   "rumors": [
