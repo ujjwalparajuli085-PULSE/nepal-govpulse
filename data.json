@@ -3,20 +3,30 @@
   "bsDate": "७ मंसिर २०८३, सोमबार",
   "leadDispatch": {
     "kicker": "Lead Dispatch • OnlineKhabar",
-    "title": "Deuba says no one can ‘hijack’ Nepali Congress",
-    "summary": "Kathmandu, November 30 Former Nepali Congress president Sher Bahadur Deuba has said that no one can “hijack” the party, asserting that he remains its legitimate president because he was elected and has neither resigned nor been removed through a no-confidence ...",
+    "title": "Shares worth Rs 234.7 million purchased through margin lending in a single day",
+    "summary": "Kathmandu, November 30 Shares worth Rs 234.7 million were purchased through margin lending on Monday, the first day the Nepal Stock Exchange (NEPSE) began publishing daily data on such transactions. According to the exchange, shares of 81 companies were bought...",
     "primaryLinkText": "Read on OnlineKhabar",
-    "primaryLinkUrl": "https://english.onlinekhabar.com/deuba-says-no-one-can-hijack-nepali-congress.html"
+    "primaryLinkUrl": "https://english.onlinekhabar.com/margin-lending-nepse-purchase.html"
   },
   "breakingTicker": [
+    "Shares worth Rs 234.7 million purchased through margin lending in a single day",
     "Deuba says no one can ‘hijack’ Nepali Congress",
     "Democracy isn’t holding Nepal back. Weak institutions are.",
-    "Australia raises onshore visa application fees by A$1,500 across several categories",
-    "Cabinet makes four decisions on education, dairy development and railway management"
+    "Australia raises onshore visa application fees by A$1,500 across several categories"
   ],
   "activities": [
     {
       "id": "act-live-0",
+      "category": "Domestic & Ministries",
+      "time": "Nov 30, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Shares worth Rs 234.7 million purchased through margin lending in a single day",
+      "summary": "Kathmandu, November 30 Shares worth Rs 234.7 million were purchased through margin lending on Monday, the first day the Nepal Stock Exchange (NEPSE) began publishing daily data on such transactions. According to the exchange, shares of 81 companies were bought...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/margin-lending-nepse-purchase.html"
+    },
+    {
+      "id": "act-live-2",
       "category": "Domestic & Ministries",
       "time": "Nov 30, 2026",
       "agency": "OnlineKhabar",
@@ -26,7 +36,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/deuba-says-no-one-can-hijack-nepali-congress.html"
     },
     {
-      "id": "act-live-1",
+      "id": "act-live-3",
       "category": "Domestic & Ministries",
       "time": "Nov 30, 2026",
       "agency": "OnlineKhabar",
@@ -36,7 +46,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/democracy-isnt-holding-nepal-back-weak-institutions-are.html"
     },
     {
-      "id": "act-live-2",
+      "id": "act-live-4",
       "category": "Domestic & Ministries",
       "time": "Nov 30, 2026",
       "agency": "OnlineKhabar",
@@ -46,7 +56,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/australia-raises-visa-fee.html"
     },
     {
-      "id": "act-live-3",
+      "id": "act-live-5",
       "category": "Domestic & Ministries",
       "time": "Nov 30, 2026",
       "agency": "OnlineKhabar",
@@ -56,7 +66,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/cabinet-decisions-education-dairy-development-railway.html"
     },
     {
-      "id": "act-live-4",
+      "id": "act-live-6",
       "category": "Media & Civic",
       "time": "Nov 30, 2026",
       "agency": "OnlineKhabar",
@@ -66,7 +76,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/lamichhane-paudel-thank-stuart-law.html"
     },
     {
-      "id": "act-live-5",
+      "id": "act-live-7",
       "category": "Domestic & Ministries",
       "time": "Nov 30, 2026",
       "agency": "OnlineKhabar",
@@ -76,7 +86,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/ban-new-construction-rasuwa-flood-areas.html"
     },
     {
-      "id": "act-live-6",
+      "id": "act-live-8",
       "category": "Domestic & Ministries",
       "time": "Nov 30, 2026",
       "agency": "OnlineKhabar",
@@ -86,7 +96,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/govt-grants-loans-flood-rasuwa.html"
     },
     {
-      "id": "act-live-8",
+      "id": "act-live-10",
       "category": "Official & Diplomatic",
       "time": "Nov 30, 2026",
       "agency": "OnlineKhabar",
@@ -96,7 +106,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/iit-kanpur-int-campus-nepal.html"
     },
     {
-      "id": "act-live-9",
+      "id": "act-live-11",
       "category": "Domestic & Ministries",
       "time": "Nov 30, 2026",
       "agency": "OnlineKhabar",
@@ -106,39 +116,40 @@
       "sourceUrl": "https://english.onlinekhabar.com/dalit-surname-list-controversy.html"
     },
     {
-      "id": "act-live-10",
+      "id": "act-live-12",
       "category": "Domestic & Ministries",
       "time": "Nov 30, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Rabi Lamichhane says there is no friction between RSP and govt",
-      "summary": "Kathmandu, November 30 Rastriya Swatantra Party (RSP) chair Rabi Lamichhane has said there are no problems between the party and the government, adding that regular dialogue and coordination are underway to prevent disputes from emerging. Speaking at the inaug...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/rabi-lamichhane-says-there-is-no-friction-between-rsp-and-govt.html"
+      "agency": "Nepal News",
+      "title": "Bhote Koshi flood-affected people still staying in riverbank and temporary shelters",
+      "summary": "RASUWA: Residents affected by the Bhote Koshi flood are still staying on the riverbank and in temporary shelters. The locals of Syaphrubesi in Rasuwa, whose homes were destroyed by the flood in the Bhote Koshi River on August 26, are still forced to live on th...",
+      "sourceName": "Nepal News",
+      "sourceUrl": "https://english.nepalnews.com/s/society/bhote-koshi-flood-affected-people-still-staying-in-riverbank-and-temporary-shelters/"
     },
     {
-      "id": "act-live-11",
-      "category": "Judiciary & Law",
-      "time": "Nov 30, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Army and APF dominate full-contact karate",
-      "summary": "Surkhet, November 30 The departmental teams Tribhuvan Army Club and the Armed Police Force (APF) have dominated the full-contact karate event at the 10th National Games. In the competition, held at the covered hall near Karnali Stadium in Birendranagar, the Ar...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/army-and-apf-dominate-karate.html"
-    },
-    {
-      "id": "act-live-12",
-      "category": "Media & Civic",
+      "id": "act-live-13",
+      "category": "Domestic & Ministries",
       "time": "Nov 30, 2026",
       "agency": "Nepal News",
-      "title": "NC committed to freedom of expression, free press since establishment: party president Thapa",
-      "summary": "LALITPUR: President of the Nepali Congress (NC), Gagan Kumar Thapa, has expressed the party’s commitment to freedom of expression and the Press freedom. In his address to the Federation of Journalists (FNJ) today, Thapa expressed his full solidarity with the F...",
+      "title": "Two killed in truck-motorcycle collision in Hetauda",
+      "summary": "HETAUDA: Two people died and a child was injured following a collision between a truck and a motorcycle on the East-West Highway in Hetauda Sub-Metropolitan City-3, Makwanpur, on Nov. 29. The accident occurred at approximately 12:20 p.m. when a motorcycle, ide...",
       "sourceName": "Nepal News",
-      "sourceUrl": "https://english.nepalnews.com/s/politics/nc-committed-to-freedom-of-expression-free-press-since-establishment-party-president-thapa/"
+      "sourceUrl": "https://english.nepalnews.com/s/society/two-killed-in-truck-motorcycle-collision-in-hetauda/"
     }
   ],
   "protests": [
     {
-      "id": "prot-live-7",
+      "id": "prot-live-1",
+      "zone": "Maitighar Mandala",
+      "location": "Maitighar Mandala",
+      "date": "Nov 30, 2026",
+      "group": "Gen Z protest victims, families stage demonstration at Maitighar",
+      "demand": "Kathmandu, November 30 Injured participants of the Gen Z protest and family members of those killed during the protests staged a demonstration at Maitighar in Kathmandu on Monday. They moved to Maitighar after police took some family members of injured protest...",
+      "status": "Reported Today",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/gen-z-protest-victims-families-maitighar.html"
+    },
+    {
+      "id": "prot-live-9",
       "zone": "National / Kathmandu",
       "location": "Kathmandu / Nepal",
       "date": "Nov 30, 2026",
@@ -147,17 +158,6 @@
       "status": "Reported Today",
       "sourceName": "OnlineKhabar",
       "sourceUrl": "https://english.onlinekhabar.com/karnali-development-bank-protest-nrb.html"
-    },
-    {
-      "id": "prot-live-22",
-      "zone": "National / Kathmandu",
-      "location": "Kathmandu / Nepal",
-      "date": "Nov 30, 2026",
-      "group": "Teachers, employees of private schools launch protest, demanding pay rise",
-      "demand": "CHITWAN: Institutional schools in Chitwan remained closed today, due to the protests of teachers and employees who demand a hike in remuneration and other facilities. The protest was held at the call of the Institutional Schools Teachers’ Union (ISTU) Chitwan,...",
-      "status": "Reported Today",
-      "sourceName": "Nepal News",
-      "sourceUrl": "https://english.nepalnews.com/s/nation/teachers-employees-of-private-schools-launch-protest-demanding-pay-rise/"
     }
   ],
   "rumors": [
