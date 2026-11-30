@@ -3,20 +3,50 @@
   "bsDate": "७ मंसिर २०८३, सोमबार",
   "leadDispatch": {
     "kicker": "Lead Dispatch • OnlineKhabar",
-    "title": "Horaa Esports sits 13th after first day of PMGC group stage",
-    "summary": "Kathmandu, November 30 Nepal’s Horaa Esports is placed 13th in Group Green after the first day of the group stage of the PUBG Mobile Global Championship (PMGC), currently underway in Türkiye. Horaa collected 27 points from six matches on the opening day. It st...",
+    "title": "Former Nepal captain Gyanendra Malla appointed UAE batting coach",
+    "summary": "Kathmandu, November 30 Former Nepal national cricket team captain Gyanendra Malla has been appointed batting coach of the United Arab Emirates (UAE) cricket team. Malla has been included in the support staff of the UAE’s 15-member squad announced for the ICC C...",
     "primaryLinkText": "Read on OnlineKhabar",
-    "primaryLinkUrl": "https://english.onlinekhabar.com/horaa-esports-pmgc-group-stage.html"
+    "primaryLinkUrl": "https://english.onlinekhabar.com/gyanendra-malla-uae-batting-coach.html"
   },
   "breakingTicker": [
-    "Horaa Esports sits 13th after first day of PMGC group stage",
-    "AIG Shah-led team leaves for China to attend Interpol General Assembly",
-    "Anmol’s stardom earns back his remuneration in a single day: Saroj Neupane",
-    "Nepal’s fiscal blind spots are bigger than its debt"
+    "Former Nepal captain Gyanendra Malla appointed UAE batting coach",
+    "Nepalis pay nearly 60 per cent of healthcare costs out of pocket despite government programmes",
+    "Bidya Bhandari’s intervention reshapes UML’s internal power dynamics, puts Oli’s plans on hold",
+    "Horaa Esports sits 13th after first day of PMGC group stage"
   ],
   "activities": [
     {
       "id": "act-live-0",
+      "category": "Domestic & Ministries",
+      "time": "Nov 30, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Former Nepal captain Gyanendra Malla appointed UAE batting coach",
+      "summary": "Kathmandu, November 30 Former Nepal national cricket team captain Gyanendra Malla has been appointed batting coach of the United Arab Emirates (UAE) cricket team. Malla has been included in the support staff of the UAE’s 15-member squad announced for the ICC C...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/gyanendra-malla-uae-batting-coach.html"
+    },
+    {
+      "id": "act-live-1",
+      "category": "Domestic & Ministries",
+      "time": "Nov 30, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Nepalis pay nearly 60 per cent of healthcare costs out of pocket despite government programmes",
+      "summary": "Kathmandu, November 30 Despite government efforts to expand free basic healthcare, health insurance and financial assistance for disadvantaged citizens, patients in Nepal continue to bear the bulk of healthcare costs, paying for medicines, diagnostic tests, tr...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/healthcare-costs-govt-programme.html"
+    },
+    {
+      "id": "act-live-2",
+      "category": "Domestic & Ministries",
+      "time": "Nov 30, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Bidya Bhandari’s intervention reshapes UML’s internal power dynamics, puts Oli’s plans on hold",
+      "summary": "Kathmandu, November 30 CPN-UML had planned to hold a meeting of its Central Committee and a gathering of elected representatives alongside its national workers’ gathering on November 18–19. According to the party’s publicly announced schedule, the gathering of...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/bidya-bhandari-reshapes-uml-oli.html"
+    },
+    {
+      "id": "act-live-3",
       "category": "Domestic & Ministries",
       "time": "Nov 30, 2026",
       "agency": "OnlineKhabar",
@@ -26,7 +56,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/horaa-esports-pmgc-group-stage.html"
     },
     {
-      "id": "act-live-1",
+      "id": "act-live-4",
       "category": "Judiciary & Law",
       "time": "Nov 30, 2026",
       "agency": "OnlineKhabar",
@@ -36,7 +66,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/aig-shah-led-team-leaves-for-china-to-attend-interpol-general-assembly.html"
     },
     {
-      "id": "act-live-2",
+      "id": "act-live-5",
       "category": "Domestic & Ministries",
       "time": "Nov 30, 2026",
       "agency": "OnlineKhabar",
@@ -46,7 +76,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/anmols-stardom-earns-back-his-remuneration-in-a-single-day-saroj-neupane.html"
     },
     {
-      "id": "act-live-3",
+      "id": "act-live-6",
       "category": "Domestic & Ministries",
       "time": "Nov 30, 2026",
       "agency": "OnlineKhabar",
@@ -56,7 +86,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/nepals-fiscal-blind-spots-are-bigger-than-its-debt.html"
     },
     {
-      "id": "act-live-4",
+      "id": "act-live-7",
       "category": "Official & Diplomatic",
       "time": "Nov 30, 2026",
       "agency": "OnlineKhabar",
@@ -66,7 +96,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/bridge-construction-to-begin-within-a-month-says-minister.html"
     },
     {
-      "id": "act-live-6",
+      "id": "act-live-9",
       "category": "Official & Diplomatic",
       "time": "Nov 30, 2026",
       "agency": "OnlineKhabar",
@@ -76,7 +106,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/khumbu-pasang-lhamu-rural-municipality-scraps-sunday-holiday.html"
     },
     {
-      "id": "act-live-7",
+      "id": "act-live-10",
       "category": "Domestic & Ministries",
       "time": "Nov 30, 2026",
       "agency": "OnlineKhabar",
@@ -86,7 +116,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/greater-janakpur-area-infrastructure-and-cultural-development-programme-handed-over-to-sub-metropolitan-city.html"
     },
     {
-      "id": "act-live-8",
+      "id": "act-live-11",
       "category": "Judiciary & Law",
       "time": "Nov 30, 2026",
       "agency": "OnlineKhabar",
@@ -94,26 +124,6 @@
       "summary": "Kathmandu, November 29 Three people have been arrested at Tribhuvan International Airport with seven kilogrammes of cannabis brought into Nepal from Thailand via Bangladesh. A team from the Nepal Police’s Narcotics Control Bureau arrested them while monitoring...",
       "sourceName": "OnlineKhabar",
       "sourceUrl": "https://english.onlinekhabar.com/3-arrested-at-tribhuvan-international-airport-with-7-kg-of-thai-cannabis.html"
-    },
-    {
-      "id": "act-live-9",
-      "category": "Official & Diplomatic",
-      "time": "Nov 30, 2026",
-      "agency": "OnlineKhabar",
-      "title": "25-year-old Rahisa battles kidney failure after husband abandons family",
-      "summary": "Siraha, November 29 Just 25 years old, Rahisa Khatun has two children to care for and dreams of securing a bright future for them. To make those dreams come true, Rahisa, a resident of Khoriya Natwa Tole in Ward No. 3 of Naraha Rural Municipality, Siraha, had ...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/25-year-old-rahisa-battles-kidney-failure-after-husband-abandons-family.html"
-    },
-    {
-      "id": "act-live-10",
-      "category": "Domestic & Ministries",
-      "time": "Nov 30, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Thulagi glacial lake in Manang expands fourfold in seven years, raising flood risks",
-      "summary": "When Dhan Bahadur Gurung arrived in Manang in 1990 as a schoolteacher, Thulagi (Dona) Lake was a striking sight. Its blue waters, the glacier visible above it and streams flowing from the glacier made the landscape particularly beautiful. “That was a very beau...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/thulagi-glacial-lake-manang-glof-risk.html"
     },
     {
       "id": "act-live-12",
@@ -124,21 +134,11 @@
       "summary": "TRIVENI: A jeep went off the road in Duli, Ward No. 8 of Banfikot Rural Municipality, killing the driver and injuring five people last night. The jeep, (Lu 1 Ja 2160), was travelling from the district headquarters in Khalanga to Duli when it lost control and p...",
       "sourceName": "Nepal News",
       "sourceUrl": "https://english.nepalnews.com/s/nation/driver-dies-five-injured-in-jeep-crash-in-rukum-west/"
-    },
-    {
-      "id": "act-live-13",
-      "category": "Domestic & Ministries",
-      "time": "Nov 30, 2026",
-      "agency": "Nepal News",
-      "title": "Mostly fair conditions with some cloud cover in Himalayas",
-      "summary": "KATHMANDU: The country is currently under the partial influence of westerly winds. According to the meteorological forecasting division, skies will be partly cloudy in the Himalayan regions, while most other areas will remain mainly fair. Light rain or snowfal...",
-      "sourceName": "Nepal News",
-      "sourceUrl": "https://english.nepalnews.com/s/weather/mostly-fair-conditions-with-some-cloud-cover-in-himalayas/"
     }
   ],
   "protests": [
     {
-      "id": "prot-live-5",
+      "id": "prot-live-8",
       "zone": "National / Kathmandu",
       "location": "Kathmandu / Nepal",
       "date": "Nov 30, 2026",
@@ -147,17 +147,6 @@
       "status": "Reported Today",
       "sourceName": "OnlineKhabar",
       "sourceUrl": "https://english.onlinekhabar.com/food-service-resumed-at-holding-centre-after-landless-squatters-stage-protest.html"
-    },
-    {
-      "id": "prot-live-11",
-      "zone": "National / Kathmandu",
-      "location": "Kathmandu / Nepal",
-      "date": "Nov 30, 2026",
-      "group": "Teachers’ federation warns of decisive protest if seven demands are not met",
-      "demand": "Kathmandu, November 29 The Nepal Teachers’ Federation has warned of launching a decisive protest if the government fails to address its seven demands, accusing the government of being insensitive to the concerns of teachers and school employees. In a statement...",
-      "status": "Reported Today",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/teachers-federation-warns-of-decisive-protest-if-seven-demands-are-not-met.html"
     }
   ],
   "rumors": [
