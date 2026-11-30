@@ -3,20 +3,50 @@
   "bsDate": "७ मंसिर २०८३, सोमबार",
   "leadDispatch": {
     "kicker": "Lead Dispatch • OnlineKhabar",
-    "title": "IIT Kanpur proposes setting up its first international campus in Nepal",
-    "summary": "Kathmandu, November 30 The Indian Institute of Technology (IIT) Kanpur has proposed establishing its first international campus in Nepal, potentially becoming the third IIT to set up a campus outside India after IIT Madras and IIT Delhi. A senior official fami...",
+    "title": "Lamichhane, Paudel thank Stuart Law after his resignation",
+    "summary": "Kathmandu, November 30 Nepal captain Sandeep Lamichhane and former captain Rohit Paudel have thanked head coach Stuart Law following his resignation from the national cricket team. Both players took to social media to acknowledge their experiences with Law, pr...",
     "primaryLinkText": "Read on OnlineKhabar",
-    "primaryLinkUrl": "https://english.onlinekhabar.com/iit-kanpur-int-campus-nepal.html"
+    "primaryLinkUrl": "https://english.onlinekhabar.com/lamichhane-paudel-thank-stuart-law.html"
   },
   "breakingTicker": [
-    "IIT Kanpur proposes setting up its first international campus in Nepal",
-    "Dalit surname list controversy is unnecessary, says Minister Timilsina",
-    "Rabi Lamichhane says there is no friction between RSP and govt",
-    "Army and APF dominate full-contact karate"
+    "Lamichhane, Paudel thank Stuart Law after his resignation",
+    "Govt plans to ban new construction in Rasuwa-Bhotekoshi flood-affected areas",
+    "Government plans grants of up to Rs 800,000 and loans of Rs 2.5 million for flood-damaged homes",
+    "IIT Kanpur proposes setting up its first international campus in Nepal"
   ],
   "activities": [
     {
       "id": "act-live-0",
+      "category": "Media & Civic",
+      "time": "Nov 30, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Lamichhane, Paudel thank Stuart Law after his resignation",
+      "summary": "Kathmandu, November 30 Nepal captain Sandeep Lamichhane and former captain Rohit Paudel have thanked head coach Stuart Law following his resignation from the national cricket team. Both players took to social media to acknowledge their experiences with Law, pr...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/lamichhane-paudel-thank-stuart-law.html"
+    },
+    {
+      "id": "act-live-1",
+      "category": "Domestic & Ministries",
+      "time": "Nov 30, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Govt plans to ban new construction in Rasuwa-Bhotekoshi flood-affected areas",
+      "summary": "Kathmandu, November 30 The government is preparing to declare areas affected by the Rasuwa-Bhotekoshi floods as temporary no-construction zones, prohibiting the building of new structures within the flood-mark boundary. A meeting of the Executive Committee of ...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/ban-new-construction-rasuwa-flood-areas.html"
+    },
+    {
+      "id": "act-live-2",
+      "category": "Domestic & Ministries",
+      "time": "Nov 30, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Government plans grants of up to Rs 800,000 and loans of Rs 2.5 million for flood-damaged homes",
+      "summary": "Kathmandu, November 30 The government is preparing to provide grants of up to Rs 800,000 and concessional loans of up to Rs 2.5 million to rebuild homes damaged by the Rasuwa-Bhotekoshi disaster. A meeting of the Executive Committee of the National Disaster Ri...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/govt-grants-loans-flood-rasuwa.html"
+    },
+    {
+      "id": "act-live-4",
       "category": "Official & Diplomatic",
       "time": "Nov 30, 2026",
       "agency": "OnlineKhabar",
@@ -26,7 +56,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/iit-kanpur-int-campus-nepal.html"
     },
     {
-      "id": "act-live-1",
+      "id": "act-live-5",
       "category": "Domestic & Ministries",
       "time": "Nov 30, 2026",
       "agency": "OnlineKhabar",
@@ -36,7 +66,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/dalit-surname-list-controversy.html"
     },
     {
-      "id": "act-live-2",
+      "id": "act-live-6",
       "category": "Domestic & Ministries",
       "time": "Nov 30, 2026",
       "agency": "OnlineKhabar",
@@ -46,7 +76,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/rabi-lamichhane-says-there-is-no-friction-between-rsp-and-govt.html"
     },
     {
-      "id": "act-live-3",
+      "id": "act-live-7",
       "category": "Judiciary & Law",
       "time": "Nov 30, 2026",
       "agency": "OnlineKhabar",
@@ -56,7 +86,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/army-and-apf-dominate-karate.html"
     },
     {
-      "id": "act-live-4",
+      "id": "act-live-8",
       "category": "Domestic & Ministries",
       "time": "Nov 30, 2026",
       "agency": "OnlineKhabar",
@@ -66,7 +96,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/10th-national-games-trophy-and-olympic-torch-tour-reaches-kalikot.html"
     },
     {
-      "id": "act-live-5",
+      "id": "act-live-9",
       "category": "Judiciary & Law",
       "time": "Nov 30, 2026",
       "agency": "OnlineKhabar",
@@ -76,7 +106,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/nhrc-team-visits-inam-sapkotas.html"
     },
     {
-      "id": "act-live-6",
+      "id": "act-live-10",
       "category": "Domestic & Ministries",
       "time": "Nov 30, 2026",
       "agency": "OnlineKhabar",
@@ -86,7 +116,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/squatters-refuse-to-leave-holding-centres-without-housing-guarantees.html"
     },
     {
-      "id": "act-live-7",
+      "id": "act-live-11",
       "category": "Domestic & Ministries",
       "time": "Nov 30, 2026",
       "agency": "OnlineKhabar",
@@ -96,49 +126,30 @@
       "sourceUrl": "https://english.onlinekhabar.com/new-bridge-inaugurated-over-nawakhola-in-panchthar.html"
     },
     {
-      "id": "act-live-8",
+      "id": "act-live-12",
       "category": "Domestic & Ministries",
       "time": "Nov 30, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Govt decides to transfer Rail Department’s assets, liabilities and documents to Railway Board",
-      "summary": "Kathmandu, November 30 The government has decided to transfer all inventories, assets, liabilities and documents owned by the former Department of Railways and its subordinate railway, metro rail and monorail development projects to the Nepal Railway Board. In...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/govt-decides-to-transfer-rail-departments-assets-liabilities-and-documents-to-railway-board.html"
-    },
-    {
-      "id": "act-live-9",
-      "category": "Domestic & Ministries",
-      "time": "Nov 30, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Fees waived for copies of Class 10 marksheets for Bhotekoshi flood-affected students",
-      "summary": "Kathmandu, November 30 The government has decided to waive the fee for providing copies of Class 10 certificates and marksheets to students affected by the Rasuwa-Bhotekoshi flood whose documents were destroyed. Information and Communications Minister Bikram T...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/fees-waived-class-10-marksheets.html"
-    },
-    {
-      "id": "act-live-10",
-      "category": "Domestic & Ministries",
-      "time": "Nov 30, 2026",
-      "agency": "OnlineKhabar",
-      "title": "24 killed as bus carrying students plunges into gorge in Myanmar",
-      "summary": "Yangon, November 30 At least 24 people were killed and 14 others injured when a bus carrying students and teachers plunged into a gorge in central Myanmar on Sunday evening. The bus was carrying 38 people, including 19 students, teachers and staff members from...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/24-killed-as-bus-carrying-students-plunges-into-gorge-in-myanmar.html"
-    },
-    {
-      "id": "act-live-11",
-      "category": "Domestic & Ministries",
-      "time": "Nov 30, 2026",
-      "agency": "OnlineKhabar",
-      "title": "The unfinished Nepal journey of an outstanding coach",
-      "summary": "Australian coach Stuart Law, who had brought new energy and expectations to Nepali cricket, has resigned as head coach of the national team. Appointed for two years, he has left with about four months remaining on his contract. His resignation comes just befor...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/the-unfinished-nepal-journey-coach.html"
+      "agency": "Nepal News",
+      "title": "Deuba faction unveils logo for 15th general convention",
+      "summary": "KATHMANDU: The Nepali Congress faction led by former president Sher Bahadur Deuba has unveiled the official logo for its 15th general convention. The convention is scheduled to be held in Kathmandu starting on Nov. 21. The design of the logo features red, blue...",
+      "sourceName": "Nepal News",
+      "sourceUrl": "https://english.nepalnews.com/s/politics/deuba-faction-unveils-logo-for-15th-general-convention/"
     }
   ],
   "protests": [
     {
-      "id": "prot-live-12",
+      "id": "prot-live-3",
+      "zone": "National / Kathmandu",
+      "location": "Kathmandu / Nepal",
+      "date": "Nov 30, 2026",
+      "group": "Karnali Development Bank depositors stage protest at Nepal Rastra Bank over delayed refunds",
+      "demand": "Kathmandu, November 30 Depositors of troubled Karnali Development Bank have staged a protest outside Nepal Rastra Bank’s central office in Baluwatar, Kathmandu, demanding the return of their savings after years of waiting. The protest comes as the central bank...",
+      "status": "Reported Today",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/karnali-development-bank-protest-nrb.html"
+    },
+    {
+      "id": "prot-live-17",
       "zone": "National / Kathmandu",
       "location": "Kathmandu / Nepal",
       "date": "Nov 30, 2026",
