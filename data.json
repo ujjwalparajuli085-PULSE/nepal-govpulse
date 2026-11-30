@@ -3,20 +3,90 @@
   "bsDate": "७ मंसिर २०८३, सोमबार",
   "leadDispatch": {
     "kicker": "Lead Dispatch • OnlineKhabar",
-    "title": "Former Nepal captain Gyanendra Malla appointed UAE batting coach",
-    "summary": "Kathmandu, November 30 Former Nepal national cricket team captain Gyanendra Malla has been appointed batting coach of the United Arab Emirates (UAE) cricket team. Malla has been included in the support staff of the UAE’s 15-member squad announced for the ICC C...",
+    "title": "Metropolis commits to include climate change topics in school curriculum",
+    "summary": "Kathmandu, November 30 Kathmandu Metropolitan City has committed to prioritising the participation of children and youth in action against climate change. It has also announced that practical knowledge and skills on climate change, disaster risk reduction and ...",
     "primaryLinkText": "Read on OnlineKhabar",
-    "primaryLinkUrl": "https://english.onlinekhabar.com/gyanendra-malla-uae-batting-coach.html"
+    "primaryLinkUrl": "https://english.onlinekhabar.com/climate-change-in-school-curriculum.html"
   },
   "breakingTicker": [
-    "Former Nepal captain Gyanendra Malla appointed UAE batting coach",
-    "Nepalis pay nearly 60 per cent of healthcare costs out of pocket despite government programmes",
-    "Bidya Bhandari’s intervention reshapes UML’s internal power dynamics, puts Oli’s plans on hold",
-    "Horaa Esports sits 13th after first day of PMGC group stage"
+    "Metropolis commits to include climate change topics in school curriculum",
+    "CAN preparing to appoint interim coach for Play-off",
+    "Nepal head coach Stuart Law resigns",
+    "United Nations Tax Convention: A South Asian perspective and Nepal’s priorities"
   ],
   "activities": [
     {
       "id": "act-live-0",
+      "category": "Domestic & Ministries",
+      "time": "Nov 30, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Metropolis commits to include climate change topics in school curriculum",
+      "summary": "Kathmandu, November 30 Kathmandu Metropolitan City has committed to prioritising the participation of children and youth in action against climate change. It has also announced that practical knowledge and skills on climate change, disaster risk reduction and ...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/climate-change-in-school-curriculum.html"
+    },
+    {
+      "id": "act-live-1",
+      "category": "Official & Diplomatic",
+      "time": "Nov 30, 2026",
+      "agency": "OnlineKhabar",
+      "title": "CAN preparing to appoint interim coach for Play-off",
+      "summary": "Kathmandu, November 30 Cricket Association of Nepal (CAN) secretary Paras Khadka has said the association will appoint an interim head coach for the national team for the World Cup Qualifier Play-off. Khadka said CAN has begun the process of appointing an inte...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/can-to-appoint-interim-coach.html"
+    },
+    {
+      "id": "act-live-2",
+      "category": "Domestic & Ministries",
+      "time": "Nov 30, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Nepal head coach Stuart Law resigns",
+      "summary": "Kathmandu, November 30 Stuart Law, head coach of the Nepali national cricket team, has resigned. The Cricket Association of Nepal (CAN) said Law stepped down for personal and family reasons. According to CAN, he decided to leave because of unavoidable family c...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/nepal-head-coach-stuart-law-resigns.html"
+    },
+    {
+      "id": "act-live-3",
+      "category": "Domestic & Ministries",
+      "time": "Nov 30, 2026",
+      "agency": "OnlineKhabar",
+      "title": "United Nations Tax Convention: A South Asian perspective and Nepal’s priorities",
+      "summary": "The intergovernmental negotiations on the United Nations Tax Convention (UNTC), which is seen as a decisive moment for tax and fiscal justice, will take place in Nairobi, Kenya, from 30 November to 10 December 2026. At this historic juncture, a strong and unif...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/united-nations-tax-convention-nepal.html"
+    },
+    {
+      "id": "act-live-4",
+      "category": "Domestic & Ministries",
+      "time": "Nov 30, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Why is measles making a global comeback?",
+      "summary": "Kathmandu, November 30 Measles deaths worldwide fell to an estimated 72,000 in 2025, a 91 per cent decline from 2000, but vaccination gaps continue to threaten decades of progress against the highly contagious disease, according to the World Health Organizatio...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/measles-making-comeback.html"
+    },
+    {
+      "id": "act-live-5",
+      "category": "Domestic & Ministries",
+      "time": "Nov 30, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Students at Bode holding centre miss school as government bus doesn’t show up",
+      "summary": "Kathmandu, November 30 The government bus that takes students from the squatter shelter in Bode, Bhaktapur, to school and back home did not arrive to pick them up today. As a result, the students could not attend school. Jhawarlal Urau, who lives at the Agricu...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/students-bode-holding-miss-school.html"
+    },
+    {
+      "id": "act-live-6",
+      "category": "Domestic & Ministries",
+      "time": "Nov 30, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Cabinet meeting today",
+      "summary": "Kathmandu, November 30 The Council of Ministers is meeting today. The meeting will begin at 11 am at the Office of the Prime Minister and Council of Ministers in Singha Durbar, where ministers are expected to discuss agendas from various ministries and current...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/cabinet-meeting-today.html"
+    },
+    {
+      "id": "act-live-7",
       "category": "Domestic & Ministries",
       "time": "Nov 30, 2026",
       "agency": "OnlineKhabar",
@@ -26,7 +96,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/gyanendra-malla-uae-batting-coach.html"
     },
     {
-      "id": "act-live-1",
+      "id": "act-live-8",
       "category": "Domestic & Ministries",
       "time": "Nov 30, 2026",
       "agency": "OnlineKhabar",
@@ -36,7 +106,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/healthcare-costs-govt-programme.html"
     },
     {
-      "id": "act-live-2",
+      "id": "act-live-9",
       "category": "Domestic & Ministries",
       "time": "Nov 30, 2026",
       "agency": "OnlineKhabar",
@@ -46,7 +116,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/bidya-bhandari-reshapes-uml-oli.html"
     },
     {
-      "id": "act-live-3",
+      "id": "act-live-10",
       "category": "Domestic & Ministries",
       "time": "Nov 30, 2026",
       "agency": "OnlineKhabar",
@@ -56,7 +126,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/horaa-esports-pmgc-group-stage.html"
     },
     {
-      "id": "act-live-4",
+      "id": "act-live-11",
       "category": "Judiciary & Law",
       "time": "Nov 30, 2026",
       "agency": "OnlineKhabar",
@@ -64,76 +134,6 @@
       "summary": "Kathmandu, November 29 A team led by AIG Siddhi Bikram Shah has left for China to attend the 94th General Assembly of the International Criminal Police Organization (Interpol). The assembly, organised by the Interpol General Secretariat, will be held in Hong K...",
       "sourceName": "OnlineKhabar",
       "sourceUrl": "https://english.onlinekhabar.com/aig-shah-led-team-leaves-for-china-to-attend-interpol-general-assembly.html"
-    },
-    {
-      "id": "act-live-5",
-      "category": "Domestic & Ministries",
-      "time": "Nov 30, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Anmol’s stardom earns back his remuneration in a single day: Saroj Neupane",
-      "summary": "The Nepali film market has never been stable. Even after managing to produce a film and setting its release date, filmmakers remain uncertain about whether it will perform well at the box office. This uncertainty stems from various factors, ranging from ordina...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/anmols-stardom-earns-back-his-remuneration-in-a-single-day-saroj-neupane.html"
-    },
-    {
-      "id": "act-live-6",
-      "category": "Domestic & Ministries",
-      "time": "Nov 30, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Nepal’s fiscal blind spots are bigger than its debt",
-      "summary": "Nepal’s Finance Ministry knows with near-exact precision what the government owes. Public debt stood at Rs 2.974 trillion at the close of fiscal year 2025/26, equivalent to 45.07 percent of GDP, according to the Public Debt Management Office (PDMO). That was u...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/nepals-fiscal-blind-spots-are-bigger-than-its-debt.html"
-    },
-    {
-      "id": "act-live-7",
-      "category": "Official & Diplomatic",
-      "time": "Nov 30, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Bridge construction to begin within a month, says minister",
-      "summary": "Damauli (Tanahun), November 29 Minister for Infrastructure Development Sunil Lamsal has pledged to begin construction of the Ghumune Bridge connecting Tanahun and Chitwan within a month. He made the commitment against the backdrop of the bridge remaining incom...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/bridge-construction-to-begin-within-a-month-says-minister.html"
-    },
-    {
-      "id": "act-live-9",
-      "category": "Official & Diplomatic",
-      "time": "Nov 30, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Khumbu Pasang Lhamu Rural Municipality scraps Sunday holiday",
-      "summary": "Kathmandu, November 29 Khumbu Pasang Lhamu Rural Municipality, home to Mount Everest, has scrapped the Sunday holiday. The decision was taken at the rural municipality’s 121st meeting held on Saturday. According to Chief Administrative Officer Dinesh Bhattarai...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/khumbu-pasang-lhamu-rural-municipality-scraps-sunday-holiday.html"
-    },
-    {
-      "id": "act-live-10",
-      "category": "Domestic & Ministries",
-      "time": "Nov 30, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Greater Janakpur Area infrastructure and cultural development programme handed over to sub-metropolitan city",
-      "summary": "Kathmandu, November 29 The government has handed over the Greater Janakpur Area Infrastructure and Cultural Centre Development Programme to the sub-metropolitan city. The programme was transferred to the local government after the government introduced procedu...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/greater-janakpur-area-infrastructure-and-cultural-development-programme-handed-over-to-sub-metropolitan-city.html"
-    },
-    {
-      "id": "act-live-11",
-      "category": "Judiciary & Law",
-      "time": "Nov 30, 2026",
-      "agency": "OnlineKhabar",
-      "title": "3 arrested at Tribhuvan International Airport with 7 kg of Thai cannabis",
-      "summary": "Kathmandu, November 29 Three people have been arrested at Tribhuvan International Airport with seven kilogrammes of cannabis brought into Nepal from Thailand via Bangladesh. A team from the Nepal Police’s Narcotics Control Bureau arrested them while monitoring...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/3-arrested-at-tribhuvan-international-airport-with-7-kg-of-thai-cannabis.html"
-    },
-    {
-      "id": "act-live-12",
-      "category": "Domestic & Ministries",
-      "time": "Nov 30, 2026",
-      "agency": "Nepal News",
-      "title": "Driver dies; five injured in jeep crash in Rukum West",
-      "summary": "TRIVENI: A jeep went off the road in Duli, Ward No. 8 of Banfikot Rural Municipality, killing the driver and injuring five people last night. The jeep, (Lu 1 Ja 2160), was travelling from the district headquarters in Khalanga to Duli when it lost control and p...",
-      "sourceName": "Nepal News",
-      "sourceUrl": "https://english.nepalnews.com/s/nation/driver-dies-five-injured-in-jeep-crash-in-rukum-west/"
     }
   ],
   "protests": [
