@@ -3,20 +3,40 @@
   "bsDate": "७ मंसिर २०८३, सोमबार",
   "leadDispatch": {
     "kicker": "Lead Dispatch • OnlineKhabar",
-    "title": "Metropolis commits to include climate change topics in school curriculum",
-    "summary": "Kathmandu, November 30 Kathmandu Metropolitan City has committed to prioritising the participation of children and youth in action against climate change. It has also announced that practical knowledge and skills on climate change, disaster risk reduction and ...",
+    "title": "President to consult constitutional experts over three ordinances",
+    "summary": "Kathmandu, November 30 President Ram Chandra Paudel is scheduled to consult constitutional experts on Monday evening over three ordinances recommended by the government but yet to be issued. The President has invited constitutional experts to Shital Niwas for ...",
     "primaryLinkText": "Read on OnlineKhabar",
-    "primaryLinkUrl": "https://english.onlinekhabar.com/climate-change-in-school-curriculum.html"
+    "primaryLinkUrl": "https://english.onlinekhabar.com/president-consult-experts-ordinances.html"
   },
   "breakingTicker": [
+    "President to consult constitutional experts over three ordinances",
+    "Powerful earthquake hits Alaska, tsunami warning issued",
     "Metropolis commits to include climate change topics in school curriculum",
-    "CAN preparing to appoint interim coach for Play-off",
-    "Nepal head coach Stuart Law resigns",
-    "United Nations Tax Convention: A South Asian perspective and Nepal’s priorities"
+    "CAN preparing to appoint interim coach for Play-off"
   ],
   "activities": [
     {
       "id": "act-live-0",
+      "category": "Media & Civic",
+      "time": "Nov 30, 2026",
+      "agency": "OnlineKhabar",
+      "title": "President to consult constitutional experts over three ordinances",
+      "summary": "Kathmandu, November 30 President Ram Chandra Paudel is scheduled to consult constitutional experts on Monday evening over three ordinances recommended by the government but yet to be issued. The President has invited constitutional experts to Shital Niwas for ...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/president-consult-experts-ordinances.html"
+    },
+    {
+      "id": "act-live-1",
+      "category": "Domestic & Ministries",
+      "time": "Nov 30, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Powerful earthquake hits Alaska, tsunami warning issued",
+      "summary": "Kathmandu, November 30 A powerful earthquake has struck near the Aleutian Islands in the US state of Alaska. A tsunami warning has been issued for some nearby islands. According to the US Geological Survey (USGS), a magnitude 7.5 earthquake struck on Sunday. T...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/powerful-earthquake-hits-alaska.html"
+    },
+    {
+      "id": "act-live-2",
       "category": "Domestic & Ministries",
       "time": "Nov 30, 2026",
       "agency": "OnlineKhabar",
@@ -26,7 +46,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/climate-change-in-school-curriculum.html"
     },
     {
-      "id": "act-live-1",
+      "id": "act-live-3",
       "category": "Official & Diplomatic",
       "time": "Nov 30, 2026",
       "agency": "OnlineKhabar",
@@ -36,7 +56,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/can-to-appoint-interim-coach.html"
     },
     {
-      "id": "act-live-2",
+      "id": "act-live-4",
       "category": "Domestic & Ministries",
       "time": "Nov 30, 2026",
       "agency": "OnlineKhabar",
@@ -46,7 +66,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/nepal-head-coach-stuart-law-resigns.html"
     },
     {
-      "id": "act-live-3",
+      "id": "act-live-5",
       "category": "Domestic & Ministries",
       "time": "Nov 30, 2026",
       "agency": "OnlineKhabar",
@@ -56,7 +76,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/united-nations-tax-convention-nepal.html"
     },
     {
-      "id": "act-live-4",
+      "id": "act-live-6",
       "category": "Domestic & Ministries",
       "time": "Nov 30, 2026",
       "agency": "OnlineKhabar",
@@ -66,7 +86,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/measles-making-comeback.html"
     },
     {
-      "id": "act-live-5",
+      "id": "act-live-7",
       "category": "Domestic & Ministries",
       "time": "Nov 30, 2026",
       "agency": "OnlineKhabar",
@@ -76,7 +96,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/students-bode-holding-miss-school.html"
     },
     {
-      "id": "act-live-6",
+      "id": "act-live-8",
       "category": "Domestic & Ministries",
       "time": "Nov 30, 2026",
       "agency": "OnlineKhabar",
@@ -86,7 +106,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/cabinet-meeting-today.html"
     },
     {
-      "id": "act-live-7",
+      "id": "act-live-9",
       "category": "Domestic & Ministries",
       "time": "Nov 30, 2026",
       "agency": "OnlineKhabar",
@@ -96,7 +116,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/gyanendra-malla-uae-batting-coach.html"
     },
     {
-      "id": "act-live-8",
+      "id": "act-live-10",
       "category": "Domestic & Ministries",
       "time": "Nov 30, 2026",
       "agency": "OnlineKhabar",
@@ -106,7 +126,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/healthcare-costs-govt-programme.html"
     },
     {
-      "id": "act-live-9",
+      "id": "act-live-11",
       "category": "Domestic & Ministries",
       "time": "Nov 30, 2026",
       "agency": "OnlineKhabar",
@@ -114,26 +134,6 @@
       "summary": "Kathmandu, November 30 CPN-UML had planned to hold a meeting of its Central Committee and a gathering of elected representatives alongside its national workers’ gathering on November 18–19. According to the party’s publicly announced schedule, the gathering of...",
       "sourceName": "OnlineKhabar",
       "sourceUrl": "https://english.onlinekhabar.com/bidya-bhandari-reshapes-uml-oli.html"
-    },
-    {
-      "id": "act-live-10",
-      "category": "Domestic & Ministries",
-      "time": "Nov 30, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Horaa Esports sits 13th after first day of PMGC group stage",
-      "summary": "Kathmandu, November 30 Nepal’s Horaa Esports is placed 13th in Group Green after the first day of the group stage of the PUBG Mobile Global Championship (PMGC), currently underway in Türkiye. Horaa collected 27 points from six matches on the opening day. It st...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/horaa-esports-pmgc-group-stage.html"
-    },
-    {
-      "id": "act-live-11",
-      "category": "Judiciary & Law",
-      "time": "Nov 30, 2026",
-      "agency": "OnlineKhabar",
-      "title": "AIG Shah-led team leaves for China to attend Interpol General Assembly",
-      "summary": "Kathmandu, November 29 A team led by AIG Siddhi Bikram Shah has left for China to attend the 94th General Assembly of the International Criminal Police Organization (Interpol). The assembly, organised by the Interpol General Secretariat, will be held in Hong K...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/aig-shah-led-team-leaves-for-china-to-attend-interpol-general-assembly.html"
     }
   ],
   "protests": [
