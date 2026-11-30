@@ -3,20 +3,30 @@
   "bsDate": "७ मंसिर २०८३, सोमबार",
   "leadDispatch": {
     "kicker": "Lead Dispatch • OnlineKhabar",
-    "title": "AIG Shah-led team leaves for China to attend Interpol General Assembly",
-    "summary": "Kathmandu, November 29 A team led by AIG Siddhi Bikram Shah has left for China to attend the 94th General Assembly of the International Criminal Police Organization (Interpol). The assembly, organised by the Interpol General Secretariat, will be held in Hong K...",
+    "title": "Horaa Esports sits 13th after first day of PMGC group stage",
+    "summary": "Kathmandu, November 30 Nepal’s Horaa Esports is placed 13th in Group Green after the first day of the group stage of the PUBG Mobile Global Championship (PMGC), currently underway in Türkiye. Horaa collected 27 points from six matches on the opening day. It st...",
     "primaryLinkText": "Read on OnlineKhabar",
-    "primaryLinkUrl": "https://english.onlinekhabar.com/aig-shah-led-team-leaves-for-china-to-attend-interpol-general-assembly.html"
+    "primaryLinkUrl": "https://english.onlinekhabar.com/horaa-esports-pmgc-group-stage.html"
   },
   "breakingTicker": [
+    "Horaa Esports sits 13th after first day of PMGC group stage",
     "AIG Shah-led team leaves for China to attend Interpol General Assembly",
     "Anmol’s stardom earns back his remuneration in a single day: Saroj Neupane",
-    "Nepal’s fiscal blind spots are bigger than its debt",
-    "Bridge construction to begin within a month, says minister"
+    "Nepal’s fiscal blind spots are bigger than its debt"
   ],
   "activities": [
     {
       "id": "act-live-0",
+      "category": "Domestic & Ministries",
+      "time": "Nov 30, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Horaa Esports sits 13th after first day of PMGC group stage",
+      "summary": "Kathmandu, November 30 Nepal’s Horaa Esports is placed 13th in Group Green after the first day of the group stage of the PUBG Mobile Global Championship (PMGC), currently underway in Türkiye. Horaa collected 27 points from six matches on the opening day. It st...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/horaa-esports-pmgc-group-stage.html"
+    },
+    {
+      "id": "act-live-1",
       "category": "Judiciary & Law",
       "time": "Nov 30, 2026",
       "agency": "OnlineKhabar",
@@ -26,7 +36,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/aig-shah-led-team-leaves-for-china-to-attend-interpol-general-assembly.html"
     },
     {
-      "id": "act-live-1",
+      "id": "act-live-2",
       "category": "Domestic & Ministries",
       "time": "Nov 30, 2026",
       "agency": "OnlineKhabar",
@@ -36,7 +46,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/anmols-stardom-earns-back-his-remuneration-in-a-single-day-saroj-neupane.html"
     },
     {
-      "id": "act-live-2",
+      "id": "act-live-3",
       "category": "Domestic & Ministries",
       "time": "Nov 30, 2026",
       "agency": "OnlineKhabar",
@@ -46,7 +56,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/nepals-fiscal-blind-spots-are-bigger-than-its-debt.html"
     },
     {
-      "id": "act-live-3",
+      "id": "act-live-4",
       "category": "Official & Diplomatic",
       "time": "Nov 30, 2026",
       "agency": "OnlineKhabar",
@@ -56,7 +66,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/bridge-construction-to-begin-within-a-month-says-minister.html"
     },
     {
-      "id": "act-live-5",
+      "id": "act-live-6",
       "category": "Official & Diplomatic",
       "time": "Nov 30, 2026",
       "agency": "OnlineKhabar",
@@ -66,7 +76,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/khumbu-pasang-lhamu-rural-municipality-scraps-sunday-holiday.html"
     },
     {
-      "id": "act-live-6",
+      "id": "act-live-7",
       "category": "Domestic & Ministries",
       "time": "Nov 30, 2026",
       "agency": "OnlineKhabar",
@@ -76,7 +86,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/greater-janakpur-area-infrastructure-and-cultural-development-programme-handed-over-to-sub-metropolitan-city.html"
     },
     {
-      "id": "act-live-7",
+      "id": "act-live-8",
       "category": "Judiciary & Law",
       "time": "Nov 30, 2026",
       "agency": "OnlineKhabar",
@@ -86,7 +96,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/3-arrested-at-tribhuvan-international-airport-with-7-kg-of-thai-cannabis.html"
     },
     {
-      "id": "act-live-8",
+      "id": "act-live-9",
       "category": "Official & Diplomatic",
       "time": "Nov 30, 2026",
       "agency": "OnlineKhabar",
@@ -96,7 +106,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/25-year-old-rahisa-battles-kidney-failure-after-husband-abandons-family.html"
     },
     {
-      "id": "act-live-9",
+      "id": "act-live-10",
       "category": "Domestic & Ministries",
       "time": "Nov 30, 2026",
       "agency": "OnlineKhabar",
@@ -106,39 +116,29 @@
       "sourceUrl": "https://english.onlinekhabar.com/thulagi-glacial-lake-manang-glof-risk.html"
     },
     {
-      "id": "act-live-11",
-      "category": "Domestic & Ministries",
-      "time": "Nov 30, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Nepal’s batting remains a concern ahead of World Cup Qualifier Play-off",
-      "summary": "Kathmandu, November 29 Nepal have several options across batting, all-rounders and bowling in their 15-member squad for the ICC Men’s Cricket World Cup Qualifier Play-off. But the team’s biggest concern remains its batting, which will need to deliver more cons...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/batting-concern-world-cup-qualifier-playoff.html"
-    },
-    {
       "id": "act-live-12",
       "category": "Domestic & Ministries",
       "time": "Nov 30, 2026",
       "agency": "Nepal News",
-      "title": "Nepal News Evening Briefing | Sunday, November 29, 2026",
-      "summary": "KATHMANDU: Stay updated with Nepal News’ evening briefing, bringing you the day’s most important developments from Nepal and across the globe. From politics and economy to sports, entertainment, and culture, we deliver a concise roundup of the top news you nee...",
+      "title": "Driver dies; five injured in jeep crash in Rukum West",
+      "summary": "TRIVENI: A jeep went off the road in Duli, Ward No. 8 of Banfikot Rural Municipality, killing the driver and injuring five people last night. The jeep, (Lu 1 Ja 2160), was travelling from the district headquarters in Khalanga to Duli when it lost control and p...",
       "sourceName": "Nepal News",
-      "sourceUrl": "https://english.nepalnews.com/s/main-right/nepal-news-evening-briefing-sunday-november-29-2026/"
+      "sourceUrl": "https://english.nepalnews.com/s/nation/driver-dies-five-injured-in-jeep-crash-in-rukum-west/"
     },
     {
       "id": "act-live-13",
       "category": "Domestic & Ministries",
       "time": "Nov 30, 2026",
       "agency": "Nepal News",
-      "title": "Nepal News Evening Economic Brief – November 29, 2026",
-      "summary": "KATHMANDU: Nepal News presents today’s snapshot of Nepal’s economic activities. Get quick updates on major market movements, policy shifts, and financial developments shaping the economy of Nepal. Here are the key economic highlights for today: Nepal Rastra Ba...",
+      "title": "Mostly fair conditions with some cloud cover in Himalayas",
+      "summary": "KATHMANDU: The country is currently under the partial influence of westerly winds. According to the meteorological forecasting division, skies will be partly cloudy in the Himalayan regions, while most other areas will remain mainly fair. Light rain or snowfal...",
       "sourceName": "Nepal News",
-      "sourceUrl": "https://english.nepalnews.com/s/business/nepal-news-evening-economic-brief-november-29-2026/"
+      "sourceUrl": "https://english.nepalnews.com/s/weather/mostly-fair-conditions-with-some-cloud-cover-in-himalayas/"
     }
   ],
   "protests": [
     {
-      "id": "prot-live-4",
+      "id": "prot-live-5",
       "zone": "National / Kathmandu",
       "location": "Kathmandu / Nepal",
       "date": "Nov 30, 2026",
@@ -149,7 +149,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/food-service-resumed-at-holding-centre-after-landless-squatters-stage-protest.html"
     },
     {
-      "id": "prot-live-10",
+      "id": "prot-live-11",
       "zone": "National / Kathmandu",
       "location": "Kathmandu / Nepal",
       "date": "Nov 30, 2026",
