@@ -3,20 +3,30 @@
   "bsDate": "७ मंसिर २०८३, सोमबार",
   "leadDispatch": {
     "kicker": "Lead Dispatch • OnlineKhabar",
-    "title": "Shares worth Rs 234.7 million purchased through margin lending in a single day",
-    "summary": "Kathmandu, November 30 Shares worth Rs 234.7 million were purchased through margin lending on Monday, the first day the Nepal Stock Exchange (NEPSE) began publishing daily data on such transactions. According to the exchange, shares of 81 companies were bought...",
+    "title": "12 student organisations demand suspension of new programmes at TU-affiliated campuses",
+    "summary": "Kathmandu, December 1 Twelve student organisations have demanded that Tribhuvan University (TU) suspend the process of approving additional programmes, sections and student quotas at affiliated campuses. In a joint statement, the organisations called on the un...",
     "primaryLinkText": "Read on OnlineKhabar",
-    "primaryLinkUrl": "https://english.onlinekhabar.com/margin-lending-nepse-purchase.html"
+    "primaryLinkUrl": "https://english.onlinekhabar.com/suspension-new-programmes-tu-affiliated-campuses.html"
   },
   "breakingTicker": [
+    "12 student organisations demand suspension of new programmes at TU-affiliated campuses",
     "Shares worth Rs 234.7 million purchased through margin lending in a single day",
     "Deuba says no one can ‘hijack’ Nepali Congress",
-    "Democracy isn’t holding Nepal back. Weak institutions are.",
-    "Australia raises onshore visa application fees by A$1,500 across several categories"
+    "Democracy isn’t holding Nepal back. Weak institutions are."
   ],
   "activities": [
     {
       "id": "act-live-0",
+      "category": "Domestic & Ministries",
+      "time": "Dec 01, 2026",
+      "agency": "OnlineKhabar",
+      "title": "12 student organisations demand suspension of new programmes at TU-affiliated campuses",
+      "summary": "Kathmandu, December 1 Twelve student organisations have demanded that Tribhuvan University (TU) suspend the process of approving additional programmes, sections and student quotas at affiliated campuses. In a joint statement, the organisations called on the un...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/suspension-new-programmes-tu-affiliated-campuses.html"
+    },
+    {
+      "id": "act-live-1",
       "category": "Domestic & Ministries",
       "time": "Dec 01, 2026",
       "agency": "OnlineKhabar",
@@ -26,7 +36,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/margin-lending-nepse-purchase.html"
     },
     {
-      "id": "act-live-2",
+      "id": "act-live-3",
       "category": "Domestic & Ministries",
       "time": "Dec 01, 2026",
       "agency": "OnlineKhabar",
@@ -36,7 +46,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/deuba-says-no-one-can-hijack-nepali-congress.html"
     },
     {
-      "id": "act-live-3",
+      "id": "act-live-4",
       "category": "Domestic & Ministries",
       "time": "Dec 01, 2026",
       "agency": "OnlineKhabar",
@@ -46,7 +56,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/democracy-isnt-holding-nepal-back-weak-institutions-are.html"
     },
     {
-      "id": "act-live-4",
+      "id": "act-live-5",
       "category": "Domestic & Ministries",
       "time": "Dec 01, 2026",
       "agency": "OnlineKhabar",
@@ -56,7 +66,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/australia-raises-visa-fee.html"
     },
     {
-      "id": "act-live-5",
+      "id": "act-live-6",
       "category": "Domestic & Ministries",
       "time": "Dec 01, 2026",
       "agency": "OnlineKhabar",
@@ -66,7 +76,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/cabinet-decisions-education-dairy-development-railway.html"
     },
     {
-      "id": "act-live-6",
+      "id": "act-live-7",
       "category": "Media & Civic",
       "time": "Dec 01, 2026",
       "agency": "OnlineKhabar",
@@ -76,7 +86,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/lamichhane-paudel-thank-stuart-law.html"
     },
     {
-      "id": "act-live-7",
+      "id": "act-live-8",
       "category": "Domestic & Ministries",
       "time": "Dec 01, 2026",
       "agency": "OnlineKhabar",
@@ -86,7 +96,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/ban-new-construction-rasuwa-flood-areas.html"
     },
     {
-      "id": "act-live-8",
+      "id": "act-live-9",
       "category": "Domestic & Ministries",
       "time": "Dec 01, 2026",
       "agency": "OnlineKhabar",
@@ -96,7 +106,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/govt-grants-loans-flood-rasuwa.html"
     },
     {
-      "id": "act-live-10",
+      "id": "act-live-11",
       "category": "Official & Diplomatic",
       "time": "Dec 01, 2026",
       "agency": "OnlineKhabar",
@@ -104,16 +114,6 @@
       "summary": "Kathmandu, November 30 The Indian Institute of Technology (IIT) Kanpur has proposed establishing its first international campus in Nepal, potentially becoming the third IIT to set up a campus outside India after IIT Madras and IIT Delhi. A senior official fami...",
       "sourceName": "OnlineKhabar",
       "sourceUrl": "https://english.onlinekhabar.com/iit-kanpur-int-campus-nepal.html"
-    },
-    {
-      "id": "act-live-11",
-      "category": "Domestic & Ministries",
-      "time": "Dec 01, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Dalit surname list controversy is unnecessary, says Minister Timilsina",
-      "summary": "Kathmandu, November 30 Communications Minister Bikram Timilsina has said that the inclusion of some surnames in the Dalit list is not a new issue. He said that, rather than spreading negativity about the matter, people should look at the title of the relevant ...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/dalit-surname-list-controversy.html"
     },
     {
       "id": "act-live-12",
@@ -138,7 +138,7 @@
   ],
   "protests": [
     {
-      "id": "prot-live-1",
+      "id": "prot-live-2",
       "zone": "Maitighar Mandala",
       "location": "Maitighar Mandala",
       "date": "Dec 01, 2026",
@@ -149,7 +149,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/gen-z-protest-victims-families-maitighar.html"
     },
     {
-      "id": "prot-live-9",
+      "id": "prot-live-10",
       "zone": "National / Kathmandu",
       "location": "Kathmandu / Nepal",
       "date": "Dec 01, 2026",
