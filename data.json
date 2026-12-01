@@ -3,20 +3,70 @@
   "bsDate": "७ मंसिर २०८३, सोमबार",
   "leadDispatch": {
     "kicker": "Lead Dispatch • OnlineKhabar",
-    "title": "12 student organisations demand suspension of new programmes at TU-affiliated campuses",
-    "summary": "Kathmandu, December 1 Twelve student organisations have demanded that Tribhuvan University (TU) suspend the process of approving additional programmes, sections and student quotas at affiliated campuses. In a joint statement, the organisations called on the un...",
+    "title": "Parliament’s new House hall completed; testing and finishing work remain",
+    "summary": "Kathmandu, December 1 The meeting hall of the federal parliament’s new building at Singha Durbar has been completed. Until now, parliament meetings have been held in an alternative hall because the House of Representatives chamber was not ready. Work is underw...",
     "primaryLinkText": "Read on OnlineKhabar",
-    "primaryLinkUrl": "https://english.onlinekhabar.com/suspension-new-programmes-tu-affiliated-campuses.html"
+    "primaryLinkUrl": "https://english.onlinekhabar.com/parliaments-new-house-hall-completed.html"
   },
   "breakingTicker": [
-    "12 student organisations demand suspension of new programmes at TU-affiliated campuses",
-    "Shares worth Rs 234.7 million purchased through margin lending in a single day",
-    "Deuba says no one can ‘hijack’ Nepali Congress",
-    "Democracy isn’t holding Nepal back. Weak institutions are."
+    "Parliament’s new House hall completed; testing and finishing work remain",
+    "Horaa Esports knocked out of PMGC group stage after faltering in final match",
+    "Know everything about Nepal’s interim head coach Rajib Datta",
+    "Nearly six months after deadline, water jar embossing standards remain unenforced"
   ],
   "activities": [
     {
       "id": "act-live-0",
+      "category": "Domestic & Ministries",
+      "time": "Dec 01, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Parliament’s new House hall completed; testing and finishing work remain",
+      "summary": "Kathmandu, December 1 The meeting hall of the federal parliament’s new building at Singha Durbar has been completed. Until now, parliament meetings have been held in an alternative hall because the House of Representatives chamber was not ready. Work is underw...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/parliaments-new-house-hall-completed.html"
+    },
+    {
+      "id": "act-live-1",
+      "category": "Domestic & Ministries",
+      "time": "Dec 01, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Horaa Esports knocked out of PMGC group stage after faltering in final match",
+      "summary": "Kathmandu, December 1 Nepal’s Horaa Esports has been eliminated from the group stage of the PUBG Mobile Global Championship (PMGC) in Türkiye. Horaa was 13th after the first day. It needed to finish in the top 11 to compete in the Last Chance round, but it fin...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/horaa-esports-knocked-out-of-pmgc.html"
+    },
+    {
+      "id": "act-live-2",
+      "category": "Official & Diplomatic",
+      "time": "Dec 01, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Know everything about Nepal’s interim head coach Rajib Datta",
+      "summary": "Indian coach Rajib Datta has been appointed interim head coach of the Nepali national cricket team. The Cricket Association of Nepal (CAN) announced the appointment on Monday evening. Stuart Law resigned on the eve of the World Cup qualifier play-offs, leaving...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/interim-head-coach-rajib-datta.html"
+    },
+    {
+      "id": "act-live-3",
+      "category": "Domestic & Ministries",
+      "time": "Dec 01, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Nearly six months after deadline, water jar embossing standards remain unenforced",
+      "summary": "Kathmandu, December 1 Government’s deadline for identifying water jars through embossing has passed, while inspections continue to uncover hygiene lapses and substandard products. Bottled water producers have largely complied, but jar producers have yet to imp...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/water-jar-embossing-standards.html"
+    },
+    {
+      "id": "act-live-4",
+      "category": "Domestic & Ministries",
+      "time": "Dec 01, 2026",
+      "agency": "OnlineKhabar",
+      "title": "The making of a Wall Street executive, and the pull of home",
+      "summary": "Building a career on Wall Street, the world’s most influential financial centre, often takes decades of experience and professional networking. For Pravesh Rijal, however, the journey to a leadership position in American banking began relatively early. Today, ...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/pravesh-rijal-banking-finance-ai.html"
+    },
+    {
+      "id": "act-live-5",
       "category": "Domestic & Ministries",
       "time": "Dec 01, 2026",
       "agency": "OnlineKhabar",
@@ -26,7 +76,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/suspension-new-programmes-tu-affiliated-campuses.html"
     },
     {
-      "id": "act-live-1",
+      "id": "act-live-6",
       "category": "Domestic & Ministries",
       "time": "Dec 01, 2026",
       "agency": "OnlineKhabar",
@@ -36,7 +86,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/margin-lending-nepse-purchase.html"
     },
     {
-      "id": "act-live-3",
+      "id": "act-live-8",
       "category": "Domestic & Ministries",
       "time": "Dec 01, 2026",
       "agency": "OnlineKhabar",
@@ -46,7 +96,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/deuba-says-no-one-can-hijack-nepali-congress.html"
     },
     {
-      "id": "act-live-4",
+      "id": "act-live-9",
       "category": "Domestic & Ministries",
       "time": "Dec 01, 2026",
       "agency": "OnlineKhabar",
@@ -56,7 +106,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/democracy-isnt-holding-nepal-back-weak-institutions-are.html"
     },
     {
-      "id": "act-live-5",
+      "id": "act-live-10",
       "category": "Domestic & Ministries",
       "time": "Dec 01, 2026",
       "agency": "OnlineKhabar",
@@ -66,7 +116,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/australia-raises-visa-fee.html"
     },
     {
-      "id": "act-live-6",
+      "id": "act-live-11",
       "category": "Domestic & Ministries",
       "time": "Dec 01, 2026",
       "agency": "OnlineKhabar",
@@ -76,69 +126,19 @@
       "sourceUrl": "https://english.onlinekhabar.com/cabinet-decisions-education-dairy-development-railway.html"
     },
     {
-      "id": "act-live-7",
-      "category": "Media & Civic",
-      "time": "Dec 01, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Lamichhane, Paudel thank Stuart Law after his resignation",
-      "summary": "Kathmandu, November 30 Nepal captain Sandeep Lamichhane and former captain Rohit Paudel have thanked head coach Stuart Law following his resignation from the national cricket team. Both players took to social media to acknowledge their experiences with Law, pr...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/lamichhane-paudel-thank-stuart-law.html"
-    },
-    {
-      "id": "act-live-8",
-      "category": "Domestic & Ministries",
-      "time": "Dec 01, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Govt plans to ban new construction in Rasuwa-Bhotekoshi flood-affected areas",
-      "summary": "Kathmandu, November 30 The government is preparing to declare areas affected by the Rasuwa-Bhotekoshi floods as temporary no-construction zones, prohibiting the building of new structures within the flood-mark boundary. A meeting of the Executive Committee of ...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/ban-new-construction-rasuwa-flood-areas.html"
-    },
-    {
-      "id": "act-live-9",
-      "category": "Domestic & Ministries",
-      "time": "Dec 01, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Government plans grants of up to Rs 800,000 and loans of Rs 2.5 million for flood-damaged homes",
-      "summary": "Kathmandu, November 30 The government is preparing to provide grants of up to Rs 800,000 and concessional loans of up to Rs 2.5 million to rebuild homes damaged by the Rasuwa-Bhotekoshi disaster. A meeting of the Executive Committee of the National Disaster Ri...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/govt-grants-loans-flood-rasuwa.html"
-    },
-    {
-      "id": "act-live-11",
-      "category": "Official & Diplomatic",
-      "time": "Dec 01, 2026",
-      "agency": "OnlineKhabar",
-      "title": "IIT Kanpur proposes setting up its first international campus in Nepal",
-      "summary": "Kathmandu, November 30 The Indian Institute of Technology (IIT) Kanpur has proposed establishing its first international campus in Nepal, potentially becoming the third IIT to set up a campus outside India after IIT Madras and IIT Delhi. A senior official fami...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/iit-kanpur-int-campus-nepal.html"
-    },
-    {
       "id": "act-live-12",
-      "category": "Domestic & Ministries",
+      "category": "Judiciary & Law",
       "time": "Dec 01, 2026",
       "agency": "Nepal News",
-      "title": "Nepal News Evening Economic Brief – November 30, 2026",
-      "summary": "KATHMANDU: Nepal News presents today’s snapshot of Nepal’s economic activities. Get quick updates on major market movements, policy shifts, and financial developments shaping the economy of Nepal. Here are the key economic highlights for today: Nepal Rastra Ba...",
+      "title": "Nepal police transfers 139 deputy superintendents",
+      "summary": "KATHMANDU: The Nepal Police Headquarters has transferred 139 deputy superintendents of police (DSP). The transfers were made following a decision by the inspector general of police on Monday. The Human Resources Development Department, under the staff administ...",
       "sourceName": "Nepal News",
-      "sourceUrl": "https://english.nepalnews.com/s/business/nepal-news-evening-economic-brief-november-30-2026/"
-    },
-    {
-      "id": "act-live-13",
-      "category": "Domestic & Ministries",
-      "time": "Dec 01, 2026",
-      "agency": "Nepal News",
-      "title": "Government to integrate all tax services under single online system",
-      "summary": "KATHMANDU: The government is set to integrate all tax-related procedures provided by federal, provincial, and local levels into a single unified online system. According to the 25-point economic reform and recovery declaration released by the Ministry of Finan...",
-      "sourceName": "Nepal News",
-      "sourceUrl": "https://english.nepalnews.com/s/business/government-to-integrate-all-tax-services-under-single-online-system/"
+      "sourceUrl": "https://english.nepalnews.com/s/security/nepal-police-transfers-139-deputy-superintendents/"
     }
   ],
   "protests": [
     {
-      "id": "prot-live-2",
+      "id": "prot-live-7",
       "zone": "Maitighar Mandala",
       "location": "Maitighar Mandala",
       "date": "Dec 01, 2026",
@@ -147,17 +147,6 @@
       "status": "Reported Today",
       "sourceName": "OnlineKhabar",
       "sourceUrl": "https://english.onlinekhabar.com/gen-z-protest-victims-families-maitighar.html"
-    },
-    {
-      "id": "prot-live-10",
-      "zone": "National / Kathmandu",
-      "location": "Kathmandu / Nepal",
-      "date": "Dec 01, 2026",
-      "group": "Karnali Development Bank depositors stage protest at Nepal Rastra Bank over delayed refunds",
-      "demand": "Kathmandu, November 30 Depositors of troubled Karnali Development Bank have staged a protest outside Nepal Rastra Bank’s central office in Baluwatar, Kathmandu, demanding the return of their savings after years of waiting. The protest comes as the central bank...",
-      "status": "Reported Today",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/karnali-development-bank-protest-nrb.html"
     }
   ],
   "rumors": [
