@@ -3,20 +3,60 @@
   "bsDate": "७ मंसिर २०८३, सोमबार",
   "leadDispatch": {
     "kicker": "Lead Dispatch • OnlineKhabar",
-    "title": "Parliament’s new House hall completed; testing and finishing work remain",
-    "summary": "Kathmandu, December 1 The meeting hall of the federal parliament’s new building at Singha Durbar has been completed. Until now, parliament meetings have been held in an alternative hall because the House of Representatives chamber was not ready. Work is underw...",
+    "title": "Govt plans to decriminalise economic offences through sweeping legal reforms",
+    "summary": "Kathmandu, December 1 The government has announced plans to amend several existing laws to remove economic offences from the criminal justice system, proposing a shift towards financial penalties and compensation based on the nature and severity of violations....",
     "primaryLinkText": "Read on OnlineKhabar",
-    "primaryLinkUrl": "https://english.onlinekhabar.com/parliaments-new-house-hall-completed.html"
+    "primaryLinkUrl": "https://english.onlinekhabar.com/govt-decriminalise-economic-offences.html"
   },
   "breakingTicker": [
-    "Parliament’s new House hall completed; testing and finishing work remain",
-    "Horaa Esports knocked out of PMGC group stage after faltering in final match",
-    "Know everything about Nepal’s interim head coach Rajib Datta",
-    "Nearly six months after deadline, water jar embossing standards remain unenforced"
+    "Govt plans to decriminalise economic offences through sweeping legal reforms",
+    "Electricity VAT to be cut to 1 percent",
+    "First-time homebuyers to get mortgage loans repayable over 40 years",
+    "EU envoy: Nepal-Europe trade and investment far below potential"
   ],
   "activities": [
     {
       "id": "act-live-0",
+      "category": "Domestic & Ministries",
+      "time": "Dec 01, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Govt plans to decriminalise economic offences through sweeping legal reforms",
+      "summary": "Kathmandu, December 1 The government has announced plans to amend several existing laws to remove economic offences from the criminal justice system, proposing a shift towards financial penalties and compensation based on the nature and severity of violations....",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/govt-decriminalise-economic-offences.html"
+    },
+    {
+      "id": "act-live-1",
+      "category": "Domestic & Ministries",
+      "time": "Dec 01, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Electricity VAT to be cut to 1 percent",
+      "summary": "Kathmandu, December 1 The government has announced that it will reduce the 5 percent value-added tax (VAT) on electricity to 1 percent. Through the budget for the current fiscal year, the government had imposed a 5 percent VAT on household consumption above 15...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/electricity-vat-to-cut-to-1-percent.html"
+    },
+    {
+      "id": "act-live-2",
+      "category": "Domestic & Ministries",
+      "time": "Dec 01, 2026",
+      "agency": "OnlineKhabar",
+      "title": "First-time homebuyers to get mortgage loans repayable over 40 years",
+      "summary": "Kathmandu, December 1 Nepali citizens buying or constructing a home for the first time will be eligible for long-term mortgage loans repayable over up to 40 years under a new government reform plan. The Ministry of Finance announced the provision as part of it...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/first-time-homebuyers-loan-forty-years.html"
+    },
+    {
+      "id": "act-live-3",
+      "category": "Official & Diplomatic",
+      "time": "Dec 01, 2026",
+      "agency": "OnlineKhabar",
+      "title": "EU envoy: Nepal-Europe trade and investment far below potential",
+      "summary": "Luxembourg, December 1 Charles Whiteley, the European Union’s ambassador to Nepal, has said trade and investment between Nepal and Europe remain far below their potential. Addressing a seminar in Luxembourg virtually from Kathmandu, Whiteley said bilateral tra...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/eu-envoy-nepal-europe-trade.html"
+    },
+    {
+      "id": "act-live-4",
       "category": "Domestic & Ministries",
       "time": "Dec 01, 2026",
       "agency": "OnlineKhabar",
@@ -26,7 +66,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/parliaments-new-house-hall-completed.html"
     },
     {
-      "id": "act-live-1",
+      "id": "act-live-5",
       "category": "Domestic & Ministries",
       "time": "Dec 01, 2026",
       "agency": "OnlineKhabar",
@@ -36,7 +76,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/horaa-esports-knocked-out-of-pmgc.html"
     },
     {
-      "id": "act-live-2",
+      "id": "act-live-6",
       "category": "Official & Diplomatic",
       "time": "Dec 01, 2026",
       "agency": "OnlineKhabar",
@@ -46,7 +86,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/interim-head-coach-rajib-datta.html"
     },
     {
-      "id": "act-live-3",
+      "id": "act-live-7",
       "category": "Domestic & Ministries",
       "time": "Dec 01, 2026",
       "agency": "OnlineKhabar",
@@ -56,7 +96,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/water-jar-embossing-standards.html"
     },
     {
-      "id": "act-live-4",
+      "id": "act-live-8",
       "category": "Domestic & Ministries",
       "time": "Dec 01, 2026",
       "agency": "OnlineKhabar",
@@ -66,7 +106,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/pravesh-rijal-banking-finance-ai.html"
     },
     {
-      "id": "act-live-5",
+      "id": "act-live-9",
       "category": "Domestic & Ministries",
       "time": "Dec 01, 2026",
       "agency": "OnlineKhabar",
@@ -76,7 +116,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/suspension-new-programmes-tu-affiliated-campuses.html"
     },
     {
-      "id": "act-live-6",
+      "id": "act-live-10",
       "category": "Domestic & Ministries",
       "time": "Dec 01, 2026",
       "agency": "OnlineKhabar",
@@ -86,59 +126,19 @@
       "sourceUrl": "https://english.onlinekhabar.com/margin-lending-nepse-purchase.html"
     },
     {
-      "id": "act-live-8",
-      "category": "Domestic & Ministries",
-      "time": "Dec 01, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Deuba says no one can ‘hijack’ Nepali Congress",
-      "summary": "Kathmandu, November 30 Former Nepali Congress president Sher Bahadur Deuba has said that no one can “hijack” the party, asserting that he remains its legitimate president because he was elected and has neither resigned nor been removed through a no-confidence ...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/deuba-says-no-one-can-hijack-nepali-congress.html"
-    },
-    {
-      "id": "act-live-9",
-      "category": "Domestic & Ministries",
-      "time": "Dec 01, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Democracy isn’t holding Nepal back. Weak institutions are.",
-      "summary": "Nepal has changed its political system, rewritten its constitution and expanded political representation, yet the promise of economic prosperity remains largely unfulfilled. Unemployment, low productivity, limited industrial growth and the continued reliance o...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/democracy-isnt-holding-nepal-back-weak-institutions-are.html"
-    },
-    {
-      "id": "act-live-10",
-      "category": "Domestic & Ministries",
-      "time": "Dec 01, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Australia raises onshore visa application fees by A$1,500 across several categories",
-      "summary": "Sydney, November 30 Australia’s federal government has increased visa application fees for people applying from within the country, adding A$1,500 to charges across several visa categories. The new rules came into effect on Saturday, November 28, adding to an ...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/australia-raises-visa-fee.html"
-    },
-    {
-      "id": "act-live-11",
-      "category": "Domestic & Ministries",
-      "time": "Dec 01, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Cabinet makes four decisions on education, dairy development and railway management",
-      "summary": "Kathmandu, November 30 The Cabinet has made four decisions concerning education, agriculture and dairy development, railway management and relief for students affected by disasters. Minister for Information and Communications Bikram Timilsina said the Cabinet ...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/cabinet-decisions-education-dairy-development-railway.html"
-    },
-    {
       "id": "act-live-12",
-      "category": "Judiciary & Law",
+      "category": "Domestic & Ministries",
       "time": "Dec 01, 2026",
       "agency": "Nepal News",
-      "title": "Nepal police transfers 139 deputy superintendents",
-      "summary": "KATHMANDU: The Nepal Police Headquarters has transferred 139 deputy superintendents of police (DSP). The transfers were made following a decision by the inspector general of police on Monday. The Human Resources Development Department, under the staff administ...",
+      "title": "Minister directs timely completion of petroleum pipeline project",
+      "summary": "KATHMANDU: Minister for Industry, Commerce and Supplies Deepak Kumar Sah inspected the under-construction Siliguri-Charali petroleum pipeline and greenfield terminal project on Monday. During his site visit, the minister directed the project team to accelerate...",
       "sourceName": "Nepal News",
-      "sourceUrl": "https://english.nepalnews.com/s/security/nepal-police-transfers-139-deputy-superintendents/"
+      "sourceUrl": "https://english.nepalnews.com/s/nation/minister-directs-timely-completion-of-petroleum-pipeline-project/"
     }
   ],
   "protests": [
     {
-      "id": "prot-live-7",
+      "id": "prot-live-11",
       "zone": "Maitighar Mandala",
       "location": "Maitighar Mandala",
       "date": "Dec 01, 2026",
