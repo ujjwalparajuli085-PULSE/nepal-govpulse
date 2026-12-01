@@ -3,20 +3,50 @@
   "bsDate": "७ मंसिर २०८३, सोमबार",
   "leadDispatch": {
     "kicker": "Lead Dispatch • OnlineKhabar",
-    "title": "Former labour minister Sher Bahadur Kunwar set to be released in Malaysia worker fraud case",
-    "summary": "Kathmandu, December 1 Former Labour Minister Sher Bahadur Kunwar, who was arrested in connection with alleged fraud involving Nepali workers travelling to Malaysia, is set to be released on a bail guarantee after investigators found no direct evidence of his i...",
+    "title": "Court extends former chief secretary Ek Narayan Aryal’s remand by four days",
+    "summary": "Kathmandu, December 1 Former chief secretary Ek Narayan Aryal, arrested in connection with the alleged illegal transfer of money collected from Nepali workers seeking employment in Malaysia, has been remanded for four more days for further investigation. The c...",
     "primaryLinkText": "Read on OnlineKhabar",
-    "primaryLinkUrl": "https://english.onlinekhabar.com/sher-bahadur-kunwar-to-be-released.html"
+    "primaryLinkUrl": "https://english.onlinekhabar.com/ek-narayan-aryals-remand-extend.html"
   },
   "breakingTicker": [
-    "Former labour minister Sher Bahadur Kunwar set to be released in Malaysia worker fraud case",
-    "Court extends Inam Sapkota’s remand by 7 days",
-    "Mustang initiative offers LPG subsidies to protect Shrubland",
-    "Special prayers offered at Pashupatinath, Basukinath and Bhairavnath temples"
+    "Court extends former chief secretary Ek Narayan Aryal’s remand by four days",
+    "Doctors’ OPD consultation fees increased, new rates to take effect from December 16",
+    "New coach arrives, but Nepal’s World Cup hopes rest on players",
+    "Former labour minister Sher Bahadur Kunwar set to be released in Malaysia worker fraud case"
   ],
   "activities": [
     {
       "id": "act-live-0",
+      "category": "Judiciary & Law",
+      "time": "Dec 01, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Court extends former chief secretary Ek Narayan Aryal’s remand by four days",
+      "summary": "Kathmandu, December 1 Former chief secretary Ek Narayan Aryal, arrested in connection with the alleged illegal transfer of money collected from Nepali workers seeking employment in Malaysia, has been remanded for four more days for further investigation. The c...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/ek-narayan-aryals-remand-extend.html"
+    },
+    {
+      "id": "act-live-1",
+      "category": "Domestic & Ministries",
+      "time": "Dec 01, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Doctors’ OPD consultation fees increased, new rates to take effect from December 16",
+      "summary": "Kathmandu, December 1 Doctors’ outpatient consultation fees have been increased, with the revised rates set to come into effect from December 16, 2026. The Nepal Medical Association (NMA) and the Association of Private Health Institutions of Nepal (APHIN) join...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/opd-consultation-fees-increased.html"
+    },
+    {
+      "id": "act-live-2",
+      "category": "Domestic & Ministries",
+      "time": "Dec 01, 2026",
+      "agency": "OnlineKhabar",
+      "title": "New coach arrives, but Nepal’s World Cup hopes rest on players",
+      "summary": "Kathmandu, December 1 With just four days remaining before the ICC Cricket World Cup Qualifier Play-off begins, Nepal’s national cricket team has a new head coach. After former coach Stuart Law stepped down citing personal and family reasons, the Cricket Assoc...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/world-cup-hopes-rest-on-players.html"
+    },
+    {
+      "id": "act-live-3",
       "category": "Judiciary & Law",
       "time": "Dec 01, 2026",
       "agency": "OnlineKhabar",
@@ -26,7 +56,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/sher-bahadur-kunwar-to-be-released.html"
     },
     {
-      "id": "act-live-1",
+      "id": "act-live-4",
       "category": "Judiciary & Law",
       "time": "Dec 01, 2026",
       "agency": "OnlineKhabar",
@@ -36,7 +66,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/court-extends-inam-sapkotas-remand-by-7-days.html"
     },
     {
-      "id": "act-live-2",
+      "id": "act-live-5",
       "category": "Domestic & Ministries",
       "time": "Dec 01, 2026",
       "agency": "OnlineKhabar",
@@ -46,7 +76,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/mustang-initiative-offers-lpg-subsidies-to-protect-shrubland.html"
     },
     {
-      "id": "act-live-3",
+      "id": "act-live-6",
       "category": "Domestic & Ministries",
       "time": "Dec 01, 2026",
       "agency": "OnlineKhabar",
@@ -56,7 +86,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/special-prayers-offered-at-pashupatinath-basukinath-and-bhairavnath-temples.html"
     },
     {
-      "id": "act-live-4",
+      "id": "act-live-7",
       "category": "Domestic & Ministries",
       "time": "Dec 01, 2026",
       "agency": "OnlineKhabar",
@@ -66,7 +96,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/60-yemeni-soldiers-killed-in-houthi-cross-border-attack-near-saudi-border.html"
     },
     {
-      "id": "act-live-5",
+      "id": "act-live-8",
       "category": "Judiciary & Law",
       "time": "Dec 01, 2026",
       "agency": "OnlineKhabar",
@@ -76,7 +106,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/burnt-rs-500-and-rs-1000-banknotes-found-in-taplejung-cave.html"
     },
     {
-      "id": "act-live-6",
+      "id": "act-live-9",
       "category": "Domestic & Ministries",
       "time": "Dec 01, 2026",
       "agency": "OnlineKhabar",
@@ -86,7 +116,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/sarathi-withdrawn-from-theatres-amid-claims-of-inadequate-shows.html"
     },
     {
-      "id": "act-live-7",
+      "id": "act-live-10",
       "category": "Judiciary & Law",
       "time": "Dec 01, 2026",
       "agency": "OnlineKhabar",
@@ -96,7 +126,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/inam-sapkota-court-extension-custody.html"
     },
     {
-      "id": "act-live-8",
+      "id": "act-live-11",
       "category": "Domestic & Ministries",
       "time": "Dec 01, 2026",
       "agency": "OnlineKhabar",
@@ -104,36 +134,6 @@
       "summary": "Nepal has managed to keep monthly tourist arrivals above 100,000 on average in 2026. According to the Nepal Tourism Board, a total of 1,122,742 tourists visited Nepal in the 11 months to November 2026. The figures show an average of 102,067 tourists arriving e...",
       "sourceName": "OnlineKhabar",
       "sourceUrl": "https://english.onlinekhabar.com/nepal-receives-1-12-million-tourists.html"
-    },
-    {
-      "id": "act-live-9",
-      "category": "Official & Diplomatic",
-      "time": "Dec 01, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Nvidia CEO Jensen Huang to face congressional questioning amid national security probes",
-      "summary": "Kathmandu, December 1 Nvidia CEO Jensen Huang is set to appear before US lawmakers this week as Congress examines potential national security risks surrounding the chipmaker’s technology exports to China and questions the circumstances surrounding his return t...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/nvidia-jensen-huang-face-congress.html"
-    },
-    {
-      "id": "act-live-10",
-      "category": "Judiciary & Law",
-      "time": "Dec 01, 2026",
-      "agency": "OnlineKhabar",
-      "title": "SAARC Secretary General Topge pays courtesy call on Foreign Minister Khanal",
-      "summary": "Kathmandu, December 1 Dasho Sonam Tobgay, the 16th Secretary General of the South Asian Association for Regional Cooperation (SAARC), has paid a courtesy call on Foreign Minister Shishir Khanal. During the meeting at the Ministry of Foreign Affairs in Singha D...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/saarc-secretary-general-topge.html"
-    },
-    {
-      "id": "act-live-11",
-      "category": "Domestic & Ministries",
-      "time": "Dec 01, 2026",
-      "agency": "OnlineKhabar",
-      "title": "NEPSE gains 11.87 points as turnover exceeds Rs 5 billion",
-      "summary": "Kathmandu, December 1 The share market rose by 11.87 points on Tuesday, driven by a strong gain in the banking sector. The banking group, the most influential sector in the market, rose by 1.07 per cent, pushing the Nepal Stock Exchange (NEPSE) index up by 0.4...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/nepse-gains-11-87-points-as-turnover-exceeds-rs-5-billion.html"
     }
   ],
   "protests": [
