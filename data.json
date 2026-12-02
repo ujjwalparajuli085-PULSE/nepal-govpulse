@@ -3,20 +3,40 @@
   "bsDate": "७ मंसिर २०८३, सोमबार",
   "leadDispatch": {
     "kicker": "Lead Dispatch • OnlineKhabar",
-    "title": "Inam Sapkota tells NHRC he was abused in police custody",
-    "summary": "Kathmandu, December 1 Inam Sapkota, accused of having improper links with senior state officials, has given a four-hour statement to a team from the National Human Rights Commission, alleging that he was subjected to abuse and coercion while in police custody....",
+    "title": "Nepal Police proposes special riot-control unit with 1,678 personnel",
+    "summary": "Kathmandu, December 2 Nepal Police has proposed establishing a dedicated rapid-response unit for crowd and riot control, 15 months after the Gen Z movement exposed gaps in security preparedness, resources and coordination between Nepal Police and the Armed Pol...",
     "primaryLinkText": "Read on OnlineKhabar",
-    "primaryLinkUrl": "https://english.onlinekhabar.com/inam-sapkota-nhrc-abused-in-custody.html"
+    "primaryLinkUrl": "https://english.onlinekhabar.com/police-proposes-special-riot-control-unit.html"
   },
   "breakingTicker": [
+    "Nepal Police proposes special riot-control unit with 1,678 personnel",
+    "The Spanish left had a successful, viral online campaign. They still lost the election",
     "Inam Sapkota tells NHRC he was abused in police custody",
-    "Court extends former chief secretary Ek Narayan Aryal’s remand by four days",
-    "Doctors’ OPD consultation fees increased, new rates to take effect from December 16",
-    "New coach arrives, but Nepal’s World Cup hopes rest on players"
+    "Court extends former chief secretary Ek Narayan Aryal’s remand by four days"
   ],
   "activities": [
     {
       "id": "act-live-0",
+      "category": "Judiciary & Law",
+      "time": "Dec 02, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Nepal Police proposes special riot-control unit with 1,678 personnel",
+      "summary": "Kathmandu, December 2 Nepal Police has proposed establishing a dedicated rapid-response unit for crowd and riot control, 15 months after the Gen Z movement exposed gaps in security preparedness, resources and coordination between Nepal Police and the Armed Pol...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/police-proposes-special-riot-control-unit.html"
+    },
+    {
+      "id": "act-live-1",
+      "category": "Domestic & Ministries",
+      "time": "Dec 02, 2026",
+      "agency": "OnlineKhabar",
+      "title": "The Spanish left had a successful, viral online campaign. They still lost the election",
+      "summary": "Spain has gone right. The right-wing bloc, made up of the conservative People’s Party (PP) and the far-right Vox, secured an absolute majority in the November 29 general election, ousting Pedro Sánchez of the Spanish Socialist Party (PSOE). With turnout at 80%...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/spanish-left-viral-campaign-lost.html"
+    },
+    {
+      "id": "act-live-2",
       "category": "Judiciary & Law",
       "time": "Dec 02, 2026",
       "agency": "OnlineKhabar",
@@ -26,7 +46,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/inam-sapkota-nhrc-abused-in-custody.html"
     },
     {
-      "id": "act-live-1",
+      "id": "act-live-3",
       "category": "Judiciary & Law",
       "time": "Dec 02, 2026",
       "agency": "OnlineKhabar",
@@ -36,7 +56,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/ek-narayan-aryals-remand-extend.html"
     },
     {
-      "id": "act-live-2",
+      "id": "act-live-4",
       "category": "Domestic & Ministries",
       "time": "Dec 02, 2026",
       "agency": "OnlineKhabar",
@@ -46,7 +66,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/opd-consultation-fees-increased.html"
     },
     {
-      "id": "act-live-3",
+      "id": "act-live-5",
       "category": "Domestic & Ministries",
       "time": "Dec 02, 2026",
       "agency": "OnlineKhabar",
@@ -56,7 +76,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/world-cup-hopes-rest-on-players.html"
     },
     {
-      "id": "act-live-4",
+      "id": "act-live-6",
       "category": "Judiciary & Law",
       "time": "Dec 02, 2026",
       "agency": "OnlineKhabar",
@@ -66,7 +86,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/sher-bahadur-kunwar-to-be-released.html"
     },
     {
-      "id": "act-live-5",
+      "id": "act-live-7",
       "category": "Judiciary & Law",
       "time": "Dec 02, 2026",
       "agency": "OnlineKhabar",
@@ -76,7 +96,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/court-extends-inam-sapkotas-remand-by-7-days.html"
     },
     {
-      "id": "act-live-6",
+      "id": "act-live-8",
       "category": "Domestic & Ministries",
       "time": "Dec 02, 2026",
       "agency": "OnlineKhabar",
@@ -86,7 +106,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/mustang-initiative-offers-lpg-subsidies-to-protect-shrubland.html"
     },
     {
-      "id": "act-live-7",
+      "id": "act-live-9",
       "category": "Domestic & Ministries",
       "time": "Dec 02, 2026",
       "agency": "OnlineKhabar",
@@ -96,7 +116,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/special-prayers-offered-at-pashupatinath-basukinath-and-bhairavnath-temples.html"
     },
     {
-      "id": "act-live-8",
+      "id": "act-live-10",
       "category": "Domestic & Ministries",
       "time": "Dec 02, 2026",
       "agency": "OnlineKhabar",
@@ -106,7 +126,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/60-yemeni-soldiers-killed-in-houthi-cross-border-attack-near-saudi-border.html"
     },
     {
-      "id": "act-live-9",
+      "id": "act-live-11",
       "category": "Judiciary & Law",
       "time": "Dec 02, 2026",
       "agency": "OnlineKhabar",
@@ -114,26 +134,6 @@
       "summary": "Kathmandu, December 1 Banknotes in denominations of Rs 1,000 and Rs 500 have been found burnt inside a cave in Sirijanga Rural Municipality-2, Taplejung. Police have launched an investigation after receiving information about the discovery of a large quantity ...",
       "sourceName": "OnlineKhabar",
       "sourceUrl": "https://english.onlinekhabar.com/burnt-rs-500-and-rs-1000-banknotes-found-in-taplejung-cave.html"
-    },
-    {
-      "id": "act-live-10",
-      "category": "Domestic & Ministries",
-      "time": "Dec 02, 2026",
-      "agency": "OnlineKhabar",
-      "title": "‘Sarathi’ withdrawn from theatres amid claims of inadequate shows",
-      "summary": "Kathmandu, December 1 The Nepali film Sarathi, which was released on November 27, has been withdrawn from theatres from Monday, with its production team blaming distributors and cinema operators for failing to provide suitable showtimes. In a statement issued ...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/sarathi-withdrawn-from-theatres-amid-claims-of-inadequate-shows.html"
-    },
-    {
-      "id": "act-live-11",
-      "category": "Judiciary & Law",
-      "time": "Dec 02, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Inam Sapkota taken to court for extension of custody",
-      "summary": "Kathmandu, December 1 Inam Sapkota, a middleman currently in police custody, was taken to the Kathmandu District Court on Tuesday afternoon to seek an extension of his remand. The Kathmandu District Police Range is investigating Sapkota and others on money lau...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/inam-sapkota-court-extension-custody.html"
     }
   ],
   "protests": [
