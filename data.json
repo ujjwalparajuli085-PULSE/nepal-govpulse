@@ -3,20 +3,100 @@
   "bsDate": "७ मंसिर २०८३, सोमबार",
   "leadDispatch": {
     "kicker": "Lead Dispatch • OnlineKhabar",
-    "title": "Encroaching structures on TU land to be removed in phases",
-    "summary": "Kathmandu, December 2 Structures built by encroaching on Tribhuvan University (TU) land will be removed in phases. TU officials and Ishwar Raj Paudel, chief of the District Administration Office, Kathmandu, discussed the removal on Tuesday. At the meeting, TU ...",
+    "title": "11th National Games to be held in Madhesh Province in November 2028",
+    "summary": "Kathmandu, December 2 Prime Minister Balendra Shah has announced that the 11th National Games will be held in Madhesh Province in November 2028. Speaking after formally inaugurating the 10th National Games 2026, Shah said the next edition of the national sport...",
     "primaryLinkText": "Read on OnlineKhabar",
-    "primaryLinkUrl": "https://english.onlinekhabar.com/encroaching-structures-on-tu.html"
+    "primaryLinkUrl": "https://english.onlinekhabar.com/national-games-madhesh-province-2028.html"
   },
   "breakingTicker": [
-    "Encroaching structures on TU land to be removed in phases",
-    "15 held for attempting to overcharge passengers at Kathmandu and Pokhara airports",
-    "Warren Buffett, titan of the investment world, taught the power of patience in markets",
-    "Home Minister Sudan Gurung deflects questions on Sapkota case, police conduct and journalists"
+    "11th National Games to be held in Madhesh Province in November 2028",
+    "PM Balen Shah formally inaugurates 10th National Games",
+    "Startup entrepreneurs invited to apply for loans of up to Rs 2 million",
+    "Gold and silver prices edge up in Nepal"
   ],
   "activities": [
     {
       "id": "act-live-0",
+      "category": "Domestic & Ministries",
+      "time": "Dec 02, 2026",
+      "agency": "OnlineKhabar",
+      "title": "11th National Games to be held in Madhesh Province in November 2028",
+      "summary": "Kathmandu, December 2 Prime Minister Balendra Shah has announced that the 11th National Games will be held in Madhesh Province in November 2028. Speaking after formally inaugurating the 10th National Games 2026, Shah said the next edition of the national sport...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/national-games-madhesh-province-2028.html"
+    },
+    {
+      "id": "act-live-1",
+      "category": "Domestic & Ministries",
+      "time": "Dec 02, 2026",
+      "agency": "OnlineKhabar",
+      "title": "PM Balen Shah formally inaugurates 10th National Games",
+      "summary": "Kathmandu, December 2 Prime Minister Balen Shah has formally inaugurated the 10th National Games 2083. He opened the games at a special ceremony held at the stadium in Surkhet. Addressing the opening ceremony, Prime Minister Shah said he was proud to inaugurat...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/pm-balen-shah-10th-national-games.html"
+    },
+    {
+      "id": "act-live-2",
+      "category": "Domestic & Ministries",
+      "time": "Dec 02, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Startup entrepreneurs invited to apply for loans of up to Rs 2 million",
+      "summary": "Kathmandu, December 2 The Industrial Enterprise Development Institute has invited project proposals from eligible entrepreneurs seeking loans under the Startup Enterprise Loan Programme. The institute issued the call on Wednesday under the Startup Enterprise L...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/entrepreneurs-loans-govt.html"
+    },
+    {
+      "id": "act-live-3",
+      "category": "Domestic & Ministries",
+      "time": "Dec 02, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Gold and silver prices edge up in Nepal",
+      "summary": "Kathmandu, December 2 Gold prices increased by Rs 300 per tola on Wednesday, while silver rose by Rs 10, according to the Federation of Nepal Gold and Silver Dealers’ Association. The federation fixed the price of gold at Rs 244,300 per tola, up from Rs 244,00...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/gold-and-silver-prices-edge-up-in-nepal.html"
+    },
+    {
+      "id": "act-live-4",
+      "category": "Domestic & Ministries",
+      "time": "Dec 02, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Excitement ahead of 10th National Games opening (Photos)",
+      "summary": "Surkhet, December 2 The 10th National Games 2083 is being formally opened today. Grand preparations have been made for the inauguration, and the opening ceremony will begin shortly at Karnali Stadium in Surkhet. With a prime minister set to open the games for ...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/excitement-of-10th-national-games.html"
+    },
+    {
+      "id": "act-live-5",
+      "category": "Domestic & Ministries",
+      "time": "Dec 02, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Dahal says Sudurpaschim budget to be corrected within 10 days, NCP to quit government if UML refuses",
+      "summary": "Nepali Communist Party (NCP) convenor Pushpa Kamal Dahal has returned to Kathmandu after committing to hold talks with the UML to correct the flaws in the budget brought by the Sudurpaschim provincial government. Prachanda held discussions all day on Tuesday w...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/sudurpaschim-budget-to-be-corrected.html"
+    },
+    {
+      "id": "act-live-6",
+      "category": "Domestic & Ministries",
+      "time": "Dec 02, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Artist Ragini Upadhyay passes away",
+      "summary": "Kathmandu, December 2 Ragini Upadhyay (Grela), former chancellor of the Nepal Academy of Fine Arts, has passed away at the age of 67. She had been suffering from cancer for a long time. She died this morning at her residence in Balkot, Bhaktapur. Her body will...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/artist-ragini-upadhyay-passes-away.html"
+    },
+    {
+      "id": "act-live-7",
+      "category": "Domestic & Ministries",
+      "time": "Dec 02, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Old stockbrokers retain 75% of Nepal’s share market as new firms struggle to gain ground",
+      "summary": "Kathmandu, December 2 Despite expanding the number of stockbrokers to encourage competition, Nepal’s securities market remains dominated by established firms, which accounted for nearly 75 percent of total trading in Kartik (October 18 – November 16). The numb...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/old-stockbrokers-retain-nepse-earning.html"
+    },
+    {
+      "id": "act-live-8",
       "category": "Domestic & Ministries",
       "time": "Dec 02, 2026",
       "agency": "OnlineKhabar",
@@ -26,7 +106,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/encroaching-structures-on-tu.html"
     },
     {
-      "id": "act-live-1",
+      "id": "act-live-9",
       "category": "Domestic & Ministries",
       "time": "Dec 02, 2026",
       "agency": "OnlineKhabar",
@@ -36,7 +116,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/held-overcharge-passenger-airports.html"
     },
     {
-      "id": "act-live-2",
+      "id": "act-live-10",
       "category": "Domestic & Ministries",
       "time": "Dec 02, 2026",
       "agency": "OnlineKhabar",
@@ -46,7 +126,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/warren-buffett-investment-patience.html"
     },
     {
-      "id": "act-live-3",
+      "id": "act-live-11",
       "category": "Judiciary & Law",
       "time": "Dec 02, 2026",
       "agency": "OnlineKhabar",
@@ -54,86 +134,6 @@
       "summary": "Kathmandu, December 2 Home Minister Sudan Gurung faced more than three hours of questioning from lawmakers at the House State Affairs and Good Governance Committee on Tuesday, with much of the discussion centred on the Inam Sapkota case, allegations surroundin...",
       "sourceName": "OnlineKhabar",
       "sourceUrl": "https://english.onlinekhabar.com/home-minister-deflects-questions.html"
-    },
-    {
-      "id": "act-live-4",
-      "category": "Judiciary & Law",
-      "time": "Dec 02, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Nepal Police proposes special riot-control unit with 1,678 personnel",
-      "summary": "Kathmandu, December 2 Nepal Police has proposed establishing a dedicated rapid-response unit for crowd and riot control, 15 months after the Gen Z movement exposed gaps in security preparedness, resources and coordination between Nepal Police and the Armed Pol...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/police-proposes-special-riot-control-unit.html"
-    },
-    {
-      "id": "act-live-5",
-      "category": "Domestic & Ministries",
-      "time": "Dec 02, 2026",
-      "agency": "OnlineKhabar",
-      "title": "The Spanish left had a successful, viral online campaign. They still lost the election",
-      "summary": "Spain has gone right. The right-wing bloc, made up of the conservative People’s Party (PP) and the far-right Vox, secured an absolute majority in the November 29 general election, ousting Pedro Sánchez of the Spanish Socialist Party (PSOE). With turnout at 80%...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/spanish-left-viral-campaign-lost.html"
-    },
-    {
-      "id": "act-live-6",
-      "category": "Judiciary & Law",
-      "time": "Dec 02, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Inam Sapkota tells NHRC he was abused in police custody",
-      "summary": "Kathmandu, December 1 Inam Sapkota, accused of having improper links with senior state officials, has given a four-hour statement to a team from the National Human Rights Commission, alleging that he was subjected to abuse and coercion while in police custody....",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/inam-sapkota-nhrc-abused-in-custody.html"
-    },
-    {
-      "id": "act-live-7",
-      "category": "Judiciary & Law",
-      "time": "Dec 02, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Court extends former chief secretary Ek Narayan Aryal’s remand by four days",
-      "summary": "Kathmandu, December 1 Former chief secretary Ek Narayan Aryal, arrested in connection with the alleged illegal transfer of money collected from Nepali workers seeking employment in Malaysia, has been remanded for four more days for further investigation. The c...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/ek-narayan-aryals-remand-extend.html"
-    },
-    {
-      "id": "act-live-8",
-      "category": "Domestic & Ministries",
-      "time": "Dec 02, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Doctors’ OPD consultation fees increased, new rates to take effect from December 16",
-      "summary": "Kathmandu, December 1 Doctors’ outpatient consultation fees have been increased, with the revised rates set to come into effect from December 16, 2026. The Nepal Medical Association (NMA) and the Association of Private Health Institutions of Nepal (APHIN) join...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/opd-consultation-fees-increased.html"
-    },
-    {
-      "id": "act-live-9",
-      "category": "Domestic & Ministries",
-      "time": "Dec 02, 2026",
-      "agency": "OnlineKhabar",
-      "title": "New coach arrives, but Nepal’s World Cup hopes rest on players",
-      "summary": "Kathmandu, December 1 With just four days remaining before the ICC Cricket World Cup Qualifier Play-off begins, Nepal’s national cricket team has a new head coach. After former coach Stuart Law stepped down citing personal and family reasons, the Cricket Assoc...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/world-cup-hopes-rest-on-players.html"
-    },
-    {
-      "id": "act-live-10",
-      "category": "Judiciary & Law",
-      "time": "Dec 02, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Former labour minister Sher Bahadur Kunwar set to be released in Malaysia worker fraud case",
-      "summary": "Kathmandu, December 1 Former Labour Minister Sher Bahadur Kunwar, who was arrested in connection with alleged fraud involving Nepali workers travelling to Malaysia, is set to be released on a bail guarantee after investigators found no direct evidence of his i...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/sher-bahadur-kunwar-to-be-released.html"
-    },
-    {
-      "id": "act-live-11",
-      "category": "Judiciary & Law",
-      "time": "Dec 02, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Court extends Inam Sapkota’s remand by 7 days",
-      "summary": "Kathmandu, December 1 The Kathmandu District Court has extended the police custody of Inam Sapkota by seven days to allow further investigation into the case against him. The order was issued by a bench of Judge Tikendra Dahal. The Kathmandu District Police Ra...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/court-extends-inam-sapkotas-remand-by-7-days.html"
     }
   ],
   "protests": [
