@@ -3,20 +3,40 @@
   "bsDate": "७ मंसिर २०८३, सोमबार",
   "leadDispatch": {
     "kicker": "Lead Dispatch • OnlineKhabar",
-    "title": "Orientation programme held for newly appointed and nominated Nepali ambassadors",
-    "summary": "Kathmandu, December 2 An orientation programme has been organised for newly appointed and nominated Nepali ambassadors to various countries. Foreign Secretary Amrit Bahadur Rai addressed the inaugural session of the programme. Organised by the Institute of For...",
+    "title": "Prime Minister Balen Shah, Rabi Lamichhane arrive in Gorkha for Home Minister’s wedding",
+    "summary": "Kathmandu, December 2 Prime Minister Balen Shah and Rastriya Swatantra Party (RSP) Chair Rabi Lamichhane have arrived in Gorkha to attend the wedding of Home Minister Sudan Gurung, scheduled for Thursday. Shah reached Barpak a short while ago after attending t...",
     "primaryLinkText": "Read on OnlineKhabar",
-    "primaryLinkUrl": "https://english.onlinekhabar.com/orientation-programme-held-for-newly-appointed-and-nominated-nepali-ambassadors.html"
+    "primaryLinkUrl": "https://english.onlinekhabar.com/balen-rabi-gorkha-home-minister-wedding.html"
   },
   "breakingTicker": [
+    "Prime Minister Balen Shah, Rabi Lamichhane arrive in Gorkha for Home Minister’s wedding",
+    "Home Minister Sudan Gurung to marry in Gorkha’s Laprak",
     "Orientation programme held for newly appointed and nominated Nepali ambassadors",
-    "Chiri Babu Maharjan proposes merging Kathmandu Valley’s local units into a single metropolitan city",
-    "Three-day deadline issued to remove nursery and petrol pump structures from TU land",
-    "Banned pesticides in everyday rice: Consumer Forum seeks Rs 370 Million from 37 defendants"
+    "Chiri Babu Maharjan proposes merging Kathmandu Valley’s local units into a single metropolitan city"
   ],
   "activities": [
     {
       "id": "act-live-0",
+      "category": "Domestic & Ministries",
+      "time": "Dec 02, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Prime Minister Balen Shah, Rabi Lamichhane arrive in Gorkha for Home Minister’s wedding",
+      "summary": "Kathmandu, December 2 Prime Minister Balen Shah and Rastriya Swatantra Party (RSP) Chair Rabi Lamichhane have arrived in Gorkha to attend the wedding of Home Minister Sudan Gurung, scheduled for Thursday. Shah reached Barpak a short while ago after attending t...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/balen-rabi-gorkha-home-minister-wedding.html"
+    },
+    {
+      "id": "act-live-1",
+      "category": "Domestic & Ministries",
+      "time": "Dec 02, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Home Minister Sudan Gurung to marry in Gorkha’s Laprak",
+      "summary": "Kathmandu, December 2 Home Minister Sudan Gurung is set to marry his fiancée, Pencho Gurung, in Gorkha district on Thursday. Gurung has already arrived in Barpak for the wedding, which will take place at Pusudanda in Gupsi Pakhha, Laprak. The ceremony will fol...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/home-minister-sudan-gurung-to-marry-in-gorkhas-laprak.html"
+    },
+    {
+      "id": "act-live-2",
       "category": "Official & Diplomatic",
       "time": "Dec 02, 2026",
       "agency": "OnlineKhabar",
@@ -26,7 +46,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/orientation-programme-held-for-newly-appointed-and-nominated-nepali-ambassadors.html"
     },
     {
-      "id": "act-live-1",
+      "id": "act-live-3",
       "category": "Domestic & Ministries",
       "time": "Dec 02, 2026",
       "agency": "OnlineKhabar",
@@ -36,7 +56,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/chiri-babu-maharjan-merging-ktm-local-unit.html"
     },
     {
-      "id": "act-live-2",
+      "id": "act-live-4",
       "category": "Domestic & Ministries",
       "time": "Dec 02, 2026",
       "agency": "OnlineKhabar",
@@ -46,7 +66,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/three-day-deadline-tu-land.html"
     },
     {
-      "id": "act-live-3",
+      "id": "act-live-5",
       "category": "Judiciary & Law",
       "time": "Dec 02, 2026",
       "agency": "OnlineKhabar",
@@ -56,7 +76,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/banned-pesticides-in-everyday-rice-consumer-forum-seeks-rs-370-million-from-37-defendants.html"
     },
     {
-      "id": "act-live-4",
+      "id": "act-live-6",
       "category": "Judiciary & Law",
       "time": "Dec 02, 2026",
       "agency": "OnlineKhabar",
@@ -66,7 +86,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/bishwa-prakash-sharma-says-review-petition-against-congress-leadership-has-lost-relevance.html"
     },
     {
-      "id": "act-live-5",
+      "id": "act-live-7",
       "category": "Judiciary & Law",
       "time": "Dec 02, 2026",
       "agency": "OnlineKhabar",
@@ -76,7 +96,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/igp-kc-directs-police-officers-to-uphold-integrity-and-focus-on-crime-investigation.html"
     },
     {
-      "id": "act-live-6",
+      "id": "act-live-8",
       "category": "Judiciary & Law",
       "time": "Dec 02, 2026",
       "agency": "OnlineKhabar",
@@ -86,7 +106,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/one-arrested-with-3-505-kg-of-hashish-in-parsa.html"
     },
     {
-      "id": "act-live-7",
+      "id": "act-live-9",
       "category": "Domestic & Ministries",
       "time": "Dec 02, 2026",
       "agency": "OnlineKhabar",
@@ -96,7 +116,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/shark-tank-nepal-season-2-premieres-today-with-millions-in-investment-up-for-grabs.html"
     },
     {
-      "id": "act-live-8",
+      "id": "act-live-10",
       "category": "Domestic & Ministries",
       "time": "Dec 02, 2026",
       "agency": "OnlineKhabar",
@@ -106,34 +126,14 @@
       "sourceUrl": "https://english.onlinekhabar.com/nepse-gains-3-14-points-as-trading-volume-rises-to-rs-5-21-billion.html"
     },
     {
-      "id": "act-live-10",
-      "category": "Domestic & Ministries",
-      "time": "Dec 02, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Kathmandu Valley should be a city of people and culture, not just infrastructure: Sunita Dangol",
-      "summary": "Kathmandu, December 2 Kathmandu Metropolitan City’s Acting Mayor Sunita Dangol has said that Kathmandu Valley’s development should not be limited to infrastructure expansion. Speaking at the launch of the Kathmandu Valley Vision 2040, she said the valley shoul...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/kathmandu-valley-should-be-a-city-of-people-and-culture-not-just-infrastructure-sunita-dangol.html"
-    },
-    {
-      "id": "act-live-11",
-      "category": "Domestic & Ministries",
-      "time": "Dec 02, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Man rewarded Rs 100,000 for returning lost 3-tola gold chain",
-      "summary": "Arghakhanchi, December 2 Bishnu Bahadur Khatri of Khandaha, Malarani Rural Municipality-3, has been honoured with a cash reward of Rs 100,000 for finding and returning a lost three-tola gold chain to its owner. Khatri, a resident of Khandaha Bazar in Malarani-...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/man-rewarded-rs-100000-for-returning-lost-3-tola-gold-chain.html"
-    },
-    {
       "id": "act-live-12",
       "category": "Domestic & Ministries",
       "time": "Dec 02, 2026",
       "agency": "Nepal News",
-      "title": "Three nations exchange explosive ordnance disposal expertise in Panchkhal",
-      "summary": "KATHMANDU: An expert exchange program on explosive ordnance disposal has commenced at the Birendra Peace Operations Training Centre in Panchkhal, Kavrepalanchok. The initiative aims to address the growing security challenges and risks posed by the use of explo...",
+      "title": "High-level panel discusses policy barriers to energy sector development",
+      "summary": "KATHMANDU: A government-appointed high-level committee on energy sector development has discussed removing policy and procedural barriers to electricity production, domestic consumption and power trade. At a meeting held at the Ministry of Energy, Water Resour...",
       "sourceName": "Nepal News",
-      "sourceUrl": "https://english.nepalnews.com/s/security/three-nations-exchange-explosive-ordnance-disposal-expertise-in-panchkhal/"
+      "sourceUrl": "https://english.nepalnews.com/s/nation/high-level-panel-discusses-policy-barriers-to-energy-sector-development/"
     }
   ],
   "protests": [
@@ -151,7 +151,7 @@
   ],
   "rumors": [
     {
-      "id": "rum-live-9",
+      "id": "rum-live-11",
       "status": "Active Controversy",
       "title": "Man arrested for defrauding jewellery shops with fake payment statements",
       "circulatingOn": "OnlineKhabar (Dec 02, 2026)",
