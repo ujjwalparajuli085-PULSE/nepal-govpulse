@@ -3,20 +3,60 @@
   "bsDate": "७ मंसिर २०८३, सोमबार",
   "leadDispatch": {
     "kicker": "Lead Dispatch • OnlineKhabar",
-    "title": "Nepal Police proposes special riot-control unit with 1,678 personnel",
-    "summary": "Kathmandu, December 2 Nepal Police has proposed establishing a dedicated rapid-response unit for crowd and riot control, 15 months after the Gen Z movement exposed gaps in security preparedness, resources and coordination between Nepal Police and the Armed Pol...",
+    "title": "Encroaching structures on TU land to be removed in phases",
+    "summary": "Kathmandu, December 2 Structures built by encroaching on Tribhuvan University (TU) land will be removed in phases. TU officials and Ishwar Raj Paudel, chief of the District Administration Office, Kathmandu, discussed the removal on Tuesday. At the meeting, TU ...",
     "primaryLinkText": "Read on OnlineKhabar",
-    "primaryLinkUrl": "https://english.onlinekhabar.com/police-proposes-special-riot-control-unit.html"
+    "primaryLinkUrl": "https://english.onlinekhabar.com/encroaching-structures-on-tu.html"
   },
   "breakingTicker": [
-    "Nepal Police proposes special riot-control unit with 1,678 personnel",
-    "The Spanish left had a successful, viral online campaign. They still lost the election",
-    "Inam Sapkota tells NHRC he was abused in police custody",
-    "Court extends former chief secretary Ek Narayan Aryal’s remand by four days"
+    "Encroaching structures on TU land to be removed in phases",
+    "15 held for attempting to overcharge passengers at Kathmandu and Pokhara airports",
+    "Warren Buffett, titan of the investment world, taught the power of patience in markets",
+    "Home Minister Sudan Gurung deflects questions on Sapkota case, police conduct and journalists"
   ],
   "activities": [
     {
       "id": "act-live-0",
+      "category": "Domestic & Ministries",
+      "time": "Dec 02, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Encroaching structures on TU land to be removed in phases",
+      "summary": "Kathmandu, December 2 Structures built by encroaching on Tribhuvan University (TU) land will be removed in phases. TU officials and Ishwar Raj Paudel, chief of the District Administration Office, Kathmandu, discussed the removal on Tuesday. At the meeting, TU ...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/encroaching-structures-on-tu.html"
+    },
+    {
+      "id": "act-live-1",
+      "category": "Domestic & Ministries",
+      "time": "Dec 02, 2026",
+      "agency": "OnlineKhabar",
+      "title": "15 held for attempting to overcharge passengers at Kathmandu and Pokhara airports",
+      "summary": "Kathmandu, December 2 Fifteen people have been detained at Tribhuvan International Airport and Pokhara International Airport for allegedly demanding fares higher than the government-approved rates from passengers. Minister for Culture, Tourism and Civil Aviati...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/held-overcharge-passenger-airports.html"
+    },
+    {
+      "id": "act-live-2",
+      "category": "Domestic & Ministries",
+      "time": "Dec 02, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Warren Buffett, titan of the investment world, taught the power of patience in markets",
+      "summary": "Warren Buffett, the legendary investor and chairman of the conglomerate Berkshire Hathaway, has died at the age of 96. One of the most consequential figures of modern capitalism, Buffett was more than just a billionaire financier. He was a folk philosopher of ...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/warren-buffett-investment-patience.html"
+    },
+    {
+      "id": "act-live-3",
+      "category": "Judiciary & Law",
+      "time": "Dec 02, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Home Minister Sudan Gurung deflects questions on Sapkota case, police conduct and journalists",
+      "summary": "Kathmandu, December 2 Home Minister Sudan Gurung faced more than three hours of questioning from lawmakers at the House State Affairs and Good Governance Committee on Tuesday, with much of the discussion centred on the Inam Sapkota case, allegations surroundin...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/home-minister-deflects-questions.html"
+    },
+    {
+      "id": "act-live-4",
       "category": "Judiciary & Law",
       "time": "Dec 02, 2026",
       "agency": "OnlineKhabar",
@@ -26,7 +66,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/police-proposes-special-riot-control-unit.html"
     },
     {
-      "id": "act-live-1",
+      "id": "act-live-5",
       "category": "Domestic & Ministries",
       "time": "Dec 02, 2026",
       "agency": "OnlineKhabar",
@@ -36,7 +76,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/spanish-left-viral-campaign-lost.html"
     },
     {
-      "id": "act-live-2",
+      "id": "act-live-6",
       "category": "Judiciary & Law",
       "time": "Dec 02, 2026",
       "agency": "OnlineKhabar",
@@ -46,7 +86,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/inam-sapkota-nhrc-abused-in-custody.html"
     },
     {
-      "id": "act-live-3",
+      "id": "act-live-7",
       "category": "Judiciary & Law",
       "time": "Dec 02, 2026",
       "agency": "OnlineKhabar",
@@ -56,7 +96,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/ek-narayan-aryals-remand-extend.html"
     },
     {
-      "id": "act-live-4",
+      "id": "act-live-8",
       "category": "Domestic & Ministries",
       "time": "Dec 02, 2026",
       "agency": "OnlineKhabar",
@@ -66,7 +106,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/opd-consultation-fees-increased.html"
     },
     {
-      "id": "act-live-5",
+      "id": "act-live-9",
       "category": "Domestic & Ministries",
       "time": "Dec 02, 2026",
       "agency": "OnlineKhabar",
@@ -76,7 +116,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/world-cup-hopes-rest-on-players.html"
     },
     {
-      "id": "act-live-6",
+      "id": "act-live-10",
       "category": "Judiciary & Law",
       "time": "Dec 02, 2026",
       "agency": "OnlineKhabar",
@@ -86,7 +126,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/sher-bahadur-kunwar-to-be-released.html"
     },
     {
-      "id": "act-live-7",
+      "id": "act-live-11",
       "category": "Judiciary & Law",
       "time": "Dec 02, 2026",
       "agency": "OnlineKhabar",
@@ -94,46 +134,6 @@
       "summary": "Kathmandu, December 1 The Kathmandu District Court has extended the police custody of Inam Sapkota by seven days to allow further investigation into the case against him. The order was issued by a bench of Judge Tikendra Dahal. The Kathmandu District Police Ra...",
       "sourceName": "OnlineKhabar",
       "sourceUrl": "https://english.onlinekhabar.com/court-extends-inam-sapkotas-remand-by-7-days.html"
-    },
-    {
-      "id": "act-live-8",
-      "category": "Domestic & Ministries",
-      "time": "Dec 02, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Mustang initiative offers LPG subsidies to protect Shrubland",
-      "summary": "Mustang, December 1 An initiative to reduce the use of shrubs and bushes as household fuel in Upper Mustang is providing transport subsidies for liquefied petroleum gas (LPG), helping residents switch to cleaner energy while protecting the region’s fragile veg...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/mustang-initiative-offers-lpg-subsidies-to-protect-shrubland.html"
-    },
-    {
-      "id": "act-live-9",
-      "category": "Domestic & Ministries",
-      "time": "Dec 02, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Special prayers offered at Pashupatinath, Basukinath and Bhairavnath temples",
-      "summary": "Kathmandu, December 1 A morning procession was held in the Pashupati area, along with special prayers at the Pashupatinath, Basukinath and Bhairavnath temples, to mark the 22nd death anniversary of Chunchunnath Aghori Baba. On the occasion, the idol of Goddess...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/special-prayers-offered-at-pashupatinath-basukinath-and-bhairavnath-temples.html"
-    },
-    {
-      "id": "act-live-10",
-      "category": "Domestic & Ministries",
-      "time": "Dec 02, 2026",
-      "agency": "OnlineKhabar",
-      "title": "60 Yemeni soldiers killed in Houthi cross-border attack near Saudi border",
-      "summary": "Dubai, December 1 At least 60 Yemeni soldiers were killed and more than 150 others injured in an overnight missile attack by Houthi rebels near the Saudi Arabian border, Yemeni military sources said. According to three military sources, three missiles were fir...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/60-yemeni-soldiers-killed-in-houthi-cross-border-attack-near-saudi-border.html"
-    },
-    {
-      "id": "act-live-11",
-      "category": "Judiciary & Law",
-      "time": "Dec 02, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Burnt Rs 500 and Rs 1,000 banknotes found in Taplejung cave",
-      "summary": "Kathmandu, December 1 Banknotes in denominations of Rs 1,000 and Rs 500 have been found burnt inside a cave in Sirijanga Rural Municipality-2, Taplejung. Police have launched an investigation after receiving information about the discovery of a large quantity ...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/burnt-rs-500-and-rs-1000-banknotes-found-in-taplejung-cave.html"
     }
   ],
   "protests": [
