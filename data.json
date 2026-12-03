@@ -3,20 +3,100 @@
   "bsDate": "७ मंसिर २०८३, सोमबार",
   "leadDispatch": {
     "kicker": "Lead Dispatch • OnlineKhabar",
-    "title": "Foreign Minister Shishir Khanal to attend Doha Forum in Qatar",
-    "summary": "Kathmandu, December 3 Foreign Minister Shishir Khanal is set to leave for Qatar on Friday to participate in the 24th edition of the Doha Forum, scheduled to take place from December 5 to 7 in the Qatari capital. According to his secretariat, Khanal will attend...",
+    "title": "World Cup Qualifier Play-off tickets priced at Rs 200 and Rs 250",
+    "summary": "Kathmandu, December 3 Tickets for the ICC Cricket World Cup Qualifier Play-off matches in Nepal have been priced at Rs 200 for general seating and Rs 250 for premium seating. The Cricket Association of Nepal (CAN) has appointed Qatar-based Q Tickets and Events...",
     "primaryLinkText": "Read on OnlineKhabar",
-    "primaryLinkUrl": "https://english.onlinekhabar.com/foreign-minister-shishir-khanal-to-attend-doha-forum-in-qatar.html"
+    "primaryLinkUrl": "https://english.onlinekhabar.com/world-cup-qualifier-play-off-tickets-priced-at-rs-200-and-rs-250.html"
   },
   "breakingTicker": [
-    "Foreign Minister Shishir Khanal to attend Doha Forum in Qatar",
-    "Law Minister says legal hurdles prevented previous govts from delivering on development promises",
-    "NEPSE falls 6.70 points as trading turnover declines; banking stocks gain",
-    "Food Management and Trading Company purchases 46,500 quintals of paddy"
+    "World Cup Qualifier Play-off tickets priced at Rs 200 and Rs 250",
+    "President cites complexity as two ordinances remain under review",
+    "Army win men’s cricket gold at 10th National Games, defeat APF by seven runs",
+    "China pledges support to boost imports of Nepali products"
   ],
   "activities": [
     {
       "id": "act-live-0",
+      "category": "Domestic & Ministries",
+      "time": "Dec 03, 2026",
+      "agency": "OnlineKhabar",
+      "title": "World Cup Qualifier Play-off tickets priced at Rs 200 and Rs 250",
+      "summary": "Kathmandu, December 3 Tickets for the ICC Cricket World Cup Qualifier Play-off matches in Nepal have been priced at Rs 200 for general seating and Rs 250 for premium seating. The Cricket Association of Nepal (CAN) has appointed Qatar-based Q Tickets and Events...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/world-cup-qualifier-play-off-tickets-priced-at-rs-200-and-rs-250.html"
+    },
+    {
+      "id": "act-live-1",
+      "category": "Media & Civic",
+      "time": "Dec 03, 2026",
+      "agency": "OnlineKhabar",
+      "title": "President cites complexity as two ordinances remain under review",
+      "summary": "Kathmandu, December 3 President Ram Chandra Paudel has issued one of the three ordinances pending at the President’s Office, while keeping two others under review, citing the complexity of their provisions. The President’s Office announced on Thursday that Pau...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/president-complexity-ordinance.html"
+    },
+    {
+      "id": "act-live-2",
+      "category": "Judiciary & Law",
+      "time": "Dec 03, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Army win men’s cricket gold at 10th National Games, defeat APF by seven runs",
+      "summary": "Kathmandu, December 3 Tribhuvan Army Club have won the gold medal in men’s cricket at the 10th National Games. Army defeated the Armed Police Force (APF) Club by seven runs in the final held in Surkhet on Thursday to claim the gold medal. APF, who lost the fin...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/army-win-mens-cricket-gold-at-10th-national-games-defeat-apf-by-seven-runs.html"
+    },
+    {
+      "id": "act-live-3",
+      "category": "Official & Diplomatic",
+      "time": "Dec 03, 2026",
+      "agency": "OnlineKhabar",
+      "title": "China pledges support to boost imports of Nepali products",
+      "summary": "Kathmandu, December 3 Chinese Ambassador to Nepal Zhang Maoming has said that economic and trade cooperation between Nepal and China is further strengthening relations between the two countries. Addressing the international trade fair that began on Thursday at...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/china-pledges-support-to-boost-imports-of-nepali-products.html"
+    },
+    {
+      "id": "act-live-4",
+      "category": "Domestic & Ministries",
+      "time": "Dec 03, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Real estate transactions increase by 38 per cent, property values rise by up to 200 per cent",
+      "summary": "Kathmandu, December 3 Real estate transactions have picked up in the current fiscal year, with the number of transactions increasing by 38 per cent and property values rising by more than 200 per cent, according to a quarterly study by Nepal Rastra Bank. Accor...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/real-estate-transactions-increase-by-38-per-cent-property-values-rise-by-up-to-200-per-cent.html"
+    },
+    {
+      "id": "act-live-5",
+      "category": "Official & Diplomatic",
+      "time": "Dec 03, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Former King Gyanendra’s granddaughter Purnika to get married",
+      "summary": "Kathmandu, December 3 Purnika Rajyalaxmi Devi Shah, granddaughter of former King Gyanendra Shah, is set to get married. Phani Raj Pathak, the former king’s press secretary, said the wedding has been scheduled for Falgun 26 and 27. She is set to marry Srijit Ba...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/former-king-gyanendras-granddaughter-purnika-to-get-married.html"
+    },
+    {
+      "id": "act-live-6",
+      "category": "Domestic & Ministries",
+      "time": "Dec 03, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Govt allocates scholarship quotas for 140,284 disadvantaged students in grades 6 and 9",
+      "summary": "Kathmandu, December 3 The government has allocated scholarship quotas for 140,284 disadvantaged students studying in grades 6 and 9 for the current fiscal year. According to the Department of Education, scholarships have been allocated for 66,944 students in g...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/govt-scholarship-quotas-grade-6-9.html"
+    },
+    {
+      "id": "act-live-7",
+      "category": "Media & Civic",
+      "time": "Dec 03, 2026",
+      "agency": "OnlineKhabar",
+      "title": "President issues one of three pending ordinances",
+      "summary": "Kathmandu, December 3 President Ram Chandra Paudel has issued one of the three ordinances recommended by the government that had been pending at the President’s Office. The President’s Office announced the decision through a statement on Thursday. According to...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/president-issues-one-of-three-pending-ordinances.html"
+    },
+    {
+      "id": "act-live-8",
       "category": "Official & Diplomatic",
       "time": "Dec 03, 2026",
       "agency": "OnlineKhabar",
@@ -26,7 +106,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/foreign-minister-shishir-khanal-to-attend-doha-forum-in-qatar.html"
     },
     {
-      "id": "act-live-1",
+      "id": "act-live-9",
       "category": "Domestic & Ministries",
       "time": "Dec 03, 2026",
       "agency": "OnlineKhabar",
@@ -36,7 +116,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/legal-hurdles-prevent-reform.html"
     },
     {
-      "id": "act-live-2",
+      "id": "act-live-10",
       "category": "Domestic & Ministries",
       "time": "Dec 03, 2026",
       "agency": "OnlineKhabar",
@@ -46,7 +126,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/nepse-falls-6-70-points-as-trading-turnover-declines-banking-stocks-gain.html"
     },
     {
-      "id": "act-live-3",
+      "id": "act-live-11",
       "category": "Domestic & Ministries",
       "time": "Dec 03, 2026",
       "agency": "OnlineKhabar",
@@ -54,91 +134,11 @@
       "summary": "Kathmandu, December 3 The government-owned Food Management and Trading Company Limited has purchased 46,500 quintals of paddy as of Wednesday. The company began purchasing paddy from its provincial office in Dhangadhi on November 17. Three of its offices are n...",
       "sourceName": "OnlineKhabar",
       "sourceUrl": "https://english.onlinekhabar.com/food-management-and-trading-company-purchases-46500-quintals-of-paddy.html"
-    },
-    {
-      "id": "act-live-4",
-      "category": "Domestic & Ministries",
-      "time": "Dec 03, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Easy ways to wash heavy winter blankets at home",
-      "summary": "As winter sets in, blankets that have been stored away in cupboards or storage rooms for months begin to come out. Since they have not been used for a long time, they may have accumulated dust and developed an unpleasant smell. Therefore, it is important to cl...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/easy-ways-to-wash-heavy-winter-blankets-at-home.html"
-    },
-    {
-      "id": "act-live-5",
-      "category": "Domestic & Ministries",
-      "time": "Dec 03, 2026",
-      "agency": "OnlineKhabar",
-      "title": "The future of science in Nepal is too important to rush",
-      "summary": "If you’ve ever set up a telescope on a school ground somewhere outside the Valley, you’ll know the sound a child makes when Saturn first drifts into view. It’s half a gasp, half a giggle. After that, the questions just keep coming, until a teacher finally herd...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/future-of-science-in-nepal.html"
-    },
-    {
-      "id": "act-live-6",
-      "category": "Domestic & Ministries",
-      "time": "Dec 03, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Nepal Army chief highlights welfare and sustainability at ex-servicemen’s conference",
-      "summary": "Chitwan, December 3 Chief of Army Staff Ashok Raj Sigdel has said that efforts are underway to develop the Nepali Army into an institution capable of addressing current and future challenges. Addressing the Ex-Servicemen’s Conference 2083 held at Shree Naya Sa...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/nepal-army-chief-highlights-welfare-and-sustainability-at-ex-servicemens-conference.html"
-    },
-    {
-      "id": "act-live-7",
-      "category": "Judiciary & Law",
-      "time": "Dec 03, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Identities revealed of two killed in tipper collision in Panchkhal",
-      "summary": "Kavrepalanchok, December 3 The identities of the two people killed when a tipper truck hit motorcycles in Kavrepalanchok have been established. SP Rabin Karki, chief of the District Police Office in Kavrepalanchok, said the dead are Nikhil Majhi, about 22, and...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/identities-revealed-two-killed-tipper.html"
-    },
-    {
-      "id": "act-live-8",
-      "category": "Domestic & Ministries",
-      "time": "Dec 03, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Home Minister Gurung’s wedding held",
-      "summary": "Gorkha, December 3 Home Minister Sudhan Gurung’s wedding was held today according to traditional custom. He married in his home district of Gorkha. According to Laprak ward chair Kisan Gurung, the ceremony began at 8 am on Thursday at Pusudanda. Home Minister ...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/gurungs-wedding-held.html"
-    },
-    {
-      "id": "act-live-9",
-      "category": "Domestic & Ministries",
-      "time": "Dec 03, 2026",
-      "agency": "OnlineKhabar",
-      "title": "AI advances in mathematics raise fears over future of internet encryption",
-      "summary": "Kathmandu, December 3 Artificial intelligence’s growing ability to solve complex mathematical problems is raising concerns about the future of digital security, after Anthropic revealed that its AI models had found new ways to approach mathematical problems un...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/ai-mathematics-fear-internet-encryption.html"
-    },
-    {
-      "id": "act-live-10",
-      "category": "Judiciary & Law",
-      "time": "Dec 03, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Body of man killed in tiger attack yet to be recovered",
-      "summary": "Chitwan, December 3 The body of Krishna Devkota, who was killed in a tiger attack in Madi, Chitwan, has yet to be recovered. Devkota, 36, a resident of Ward No. 9 of Madi Municipality, was killed in a tiger attack on Wednesday evening. According to Police Insp...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/body-of-man-killed-in-tiger-attack-yet-to-be-recovered.html"
-    },
-    {
-      "id": "act-live-11",
-      "category": "Domestic & Ministries",
-      "time": "Dec 03, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Earning while studying at TU, with undergraduates getting up to Rs 400 and postgraduates up to Rs 500 a day",
-      "summary": "Tribhuvan University (TU) has put its “Earning While Studying” policy into effect. The university drew up a procedure for internships and began implementing the policy this year. “Students study, and they can also work for a fixed period. Payment has been set ...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/earning-while-studying-at-tu.html"
     }
   ],
   "protests": [
     {
-      "id": "prot-live-13",
+      "id": "prot-live-21",
       "zone": "National / Kathmandu",
       "location": "Kathmandu / Nepal",
       "date": "Dec 03, 2026",
