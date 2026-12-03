@@ -3,20 +3,60 @@
   "bsDate": "७ मंसिर २०८३, सोमबार",
   "leadDispatch": {
     "kicker": "Lead Dispatch • OnlineKhabar",
-    "title": "Prime Minister Balen Shah, Rabi Lamichhane arrive in Gorkha for Home Minister’s wedding",
-    "summary": "Kathmandu, December 2 Prime Minister Balen Shah and Rastriya Swatantra Party (RSP) Chair Rabi Lamichhane have arrived in Gorkha to attend the wedding of Home Minister Sudan Gurung, scheduled for Thursday. Shah reached Barpak a short while ago after attending t...",
+    "title": "Nepal face familiar and new challenges in World Cup Qualifier Play-off",
+    "summary": "Kathmandu, December 3 The ICC Cricket World Cup Qualifier Play-off is set to begin in Kathmandu this Friday, with all eight participating teams, including Nepal, announcing their final squads. Nepal will face seven opponents with different strengths and levels...",
     "primaryLinkText": "Read on OnlineKhabar",
-    "primaryLinkUrl": "https://english.onlinekhabar.com/balen-rabi-gorkha-home-minister-wedding.html"
+    "primaryLinkUrl": "https://english.onlinekhabar.com/nepal-world-cup-qualifier-opponent.html"
   },
   "breakingTicker": [
-    "Prime Minister Balen Shah, Rabi Lamichhane arrive in Gorkha for Home Minister’s wedding",
-    "Home Minister Sudan Gurung to marry in Gorkha’s Laprak",
-    "Orientation programme held for newly appointed and nominated Nepali ambassadors",
-    "Chiri Babu Maharjan proposes merging Kathmandu Valley’s local units into a single metropolitan city"
+    "Nepal face familiar and new challenges in World Cup Qualifier Play-off",
+    "More than 300,000 foreign tourists visit Mustang in 11 months",
+    "T2K finishes first day of PMGC Group Red in ninth place",
+    "Parliamentary committee meeting today to discuss private sector impact of Bhotekoshi disaster"
   ],
   "activities": [
     {
       "id": "act-live-0",
+      "category": "Domestic & Ministries",
+      "time": "Dec 03, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Nepal face familiar and new challenges in World Cup Qualifier Play-off",
+      "summary": "Kathmandu, December 3 The ICC Cricket World Cup Qualifier Play-off is set to begin in Kathmandu this Friday, with all eight participating teams, including Nepal, announcing their final squads. Nepal will face seven opponents with different strengths and levels...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/nepal-world-cup-qualifier-opponent.html"
+    },
+    {
+      "id": "act-live-1",
+      "category": "Official & Diplomatic",
+      "time": "Dec 03, 2026",
+      "agency": "OnlineKhabar",
+      "title": "More than 300,000 foreign tourists visit Mustang in 11 months",
+      "summary": "Kathmandu, December 3 More than 303,000 foreign tourists visited Mustang in the first 11 months of 2026, according to the Annapurna Conservation Area Project (ACAP), Jomsom office. Of the total visitors between January and November, 274,485 were from South Asi...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/foreign-tourists-visit-mustang.html"
+    },
+    {
+      "id": "act-live-2",
+      "category": "Domestic & Ministries",
+      "time": "Dec 03, 2026",
+      "agency": "OnlineKhabar",
+      "title": "T2K finishes first day of PMGC Group Red in ninth place",
+      "summary": "Kathmandu, December 3 Trained to Kill (T2K) has finished the first day of the Group Red stage of the PUBG Mobile Global Championship (PMGC) in ninth place in Türkiye. T2K collected 31 points from six matches to secure the ninth position. The Nepali team scored...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/t2k-finishes-first-day-of-pmgc-group-red-in-ninth-place.html"
+    },
+    {
+      "id": "act-live-3",
+      "category": "Domestic & Ministries",
+      "time": "Dec 03, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Parliamentary committee meeting today to discuss private sector impact of Bhotekoshi disaster",
+      "summary": "Kathmandu, December 3 A parliamentary special committee formed to examine the impact of climate change in the Himalayas, climate justice and the Bhotekoshi-Trishuli disaster is scheduled to meet on Thursday. According to the Federal Parliament Secretariat, the...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/private-sector-impact-bhotekoshi.html"
+    },
+    {
+      "id": "act-live-4",
       "category": "Domestic & Ministries",
       "time": "Dec 03, 2026",
       "agency": "OnlineKhabar",
@@ -26,7 +66,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/balen-rabi-gorkha-home-minister-wedding.html"
     },
     {
-      "id": "act-live-1",
+      "id": "act-live-5",
       "category": "Domestic & Ministries",
       "time": "Dec 03, 2026",
       "agency": "OnlineKhabar",
@@ -36,7 +76,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/home-minister-sudan-gurung-to-marry-in-gorkhas-laprak.html"
     },
     {
-      "id": "act-live-2",
+      "id": "act-live-6",
       "category": "Official & Diplomatic",
       "time": "Dec 03, 2026",
       "agency": "OnlineKhabar",
@@ -46,7 +86,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/orientation-programme-held-for-newly-appointed-and-nominated-nepali-ambassadors.html"
     },
     {
-      "id": "act-live-3",
+      "id": "act-live-7",
       "category": "Domestic & Ministries",
       "time": "Dec 03, 2026",
       "agency": "OnlineKhabar",
@@ -56,7 +96,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/chiri-babu-maharjan-merging-ktm-local-unit.html"
     },
     {
-      "id": "act-live-4",
+      "id": "act-live-8",
       "category": "Domestic & Ministries",
       "time": "Dec 03, 2026",
       "agency": "OnlineKhabar",
@@ -66,7 +106,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/three-day-deadline-tu-land.html"
     },
     {
-      "id": "act-live-5",
+      "id": "act-live-9",
       "category": "Judiciary & Law",
       "time": "Dec 03, 2026",
       "agency": "OnlineKhabar",
@@ -76,7 +116,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/banned-pesticides-in-everyday-rice-consumer-forum-seeks-rs-370-million-from-37-defendants.html"
     },
     {
-      "id": "act-live-6",
+      "id": "act-live-10",
       "category": "Judiciary & Law",
       "time": "Dec 03, 2026",
       "agency": "OnlineKhabar",
@@ -86,7 +126,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/bishwa-prakash-sharma-says-review-petition-against-congress-leadership-has-lost-relevance.html"
     },
     {
-      "id": "act-live-7",
+      "id": "act-live-11",
       "category": "Judiciary & Law",
       "time": "Dec 03, 2026",
       "agency": "OnlineKhabar",
@@ -94,46 +134,6 @@
       "summary": "Kathmandu, December 2 IGP Dr Manoj Kumar KC has said police personnel must prioritise citizen-centred service delivery and fulfil their responsibilities effectively through innovative approaches. He made the remarks while addressing DSPs who have recently been...",
       "sourceName": "OnlineKhabar",
       "sourceUrl": "https://english.onlinekhabar.com/igp-kc-directs-police-officers-to-uphold-integrity-and-focus-on-crime-investigation.html"
-    },
-    {
-      "id": "act-live-8",
-      "category": "Judiciary & Law",
-      "time": "Dec 03, 2026",
-      "agency": "OnlineKhabar",
-      "title": "One arrested with 3.505 kg of hashish in Parsa",
-      "summary": "Birgunj (Parsa), December 2 The Armed Police Force (APF) in Parsa has arrested a man with 3.505 kilograms of hashish. An APF team arrested him with the drugs from beneath a suspension bridge at Banjari Chowk in Chhipaharmai Rural Municipality-4. According to A...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/one-arrested-with-3-505-kg-of-hashish-in-parsa.html"
-    },
-    {
-      "id": "act-live-9",
-      "category": "Domestic & Ministries",
-      "time": "Dec 03, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Shark Tank Nepal Season 2 premieres today, with millions in investment up for grabs",
-      "summary": "Kathmandu, December 2 Entrepreneurs aspiring to launch new businesses in Nepal will once again have an opportunity to turn their ideas into investments. Shark Tank Nepal, a platform where entrepreneurs present their business ideas, hard work and potential to i...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/shark-tank-nepal-season-2-premieres-today-with-millions-in-investment-up-for-grabs.html"
-    },
-    {
-      "id": "act-live-10",
-      "category": "Domestic & Ministries",
-      "time": "Dec 03, 2026",
-      "agency": "OnlineKhabar",
-      "title": "NEPSE gains 3.14 points as trading volume rises to Rs 5.21 billion",
-      "summary": "Kathmandu, December 2 The Nepal Stock Exchange (NEPSE) index rose by 3.14 points on Wednesday to close at 2,631 points. The index had gained 11.87 points on the previous trading day. Trading volume also increased. Shares worth Rs 5.21 billion were traded on We...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/nepse-gains-3-14-points-as-trading-volume-rises-to-rs-5-21-billion.html"
-    },
-    {
-      "id": "act-live-12",
-      "category": "Domestic & Ministries",
-      "time": "Dec 03, 2026",
-      "agency": "Nepal News",
-      "title": "Reconstruction of flood-damaged Bhote Koshi hydropower projects remains uncertain",
-      "summary": "KATHMANDU: More than three months after the Aug. 26 floods in the Bhote Koshi River damaged 14 hydropower projects in Rasuwa and Nuwakot, a clear reconstruction plan has yet to emerge. Preliminary estimates indicate physical and financial losses exceeding Rs 1...",
-      "sourceName": "Nepal News",
-      "sourceUrl": "https://english.nepalnews.com/s/nation/reconstruction-of-flood-damaged-bhote-koshi-hydropower-projects-remains-uncertain/"
     }
   ],
   "protests": [
