@@ -3,20 +3,70 @@
   "bsDate": "७ मंसिर २०८३, सोमबार",
   "leadDispatch": {
     "kicker": "Lead Dispatch • OnlineKhabar",
-    "title": "Nepal face familiar and new challenges in World Cup Qualifier Play-off",
-    "summary": "Kathmandu, December 3 The ICC Cricket World Cup Qualifier Play-off is set to begin in Kathmandu this Friday, with all eight participating teams, including Nepal, announcing their final squads. Nepal will face seven opponents with different strengths and levels...",
+    "title": "Indian Embassy expresses grief over the passing of Ragini Upadhyay",
+    "summary": "Kathmandu, December 3 The Indian Embassy in Kathmandu has expressed deep condolences on the passing of renowned Nepali artist Ragini Upadhyay. A team, including Indian Ambassador to Nepal Sudhakar Dalela, visited the Nepal Academy of Fine Arts office in Naxal ...",
     "primaryLinkText": "Read on OnlineKhabar",
-    "primaryLinkUrl": "https://english.onlinekhabar.com/nepal-world-cup-qualifier-opponent.html"
+    "primaryLinkUrl": "https://english.onlinekhabar.com/indian-embassy-grief-ragini-upadhyay.html"
   },
   "breakingTicker": [
-    "Nepal face familiar and new challenges in World Cup Qualifier Play-off",
-    "More than 300,000 foreign tourists visit Mustang in 11 months",
-    "T2K finishes first day of PMGC Group Red in ninth place",
-    "Parliamentary committee meeting today to discuss private sector impact of Bhotekoshi disaster"
+    "Indian Embassy expresses grief over the passing of Ragini Upadhyay",
+    "Dressed in Gurung attire, Home Minister Gurung leaves Barpak as a groom",
+    "The Nepali entrepreneur taking momo and Nepali flavours across Kuwait",
+    "Power supply to be disrupted in parts of Kathmandu Valley for five days"
   ],
   "activities": [
     {
       "id": "act-live-0",
+      "category": "Official & Diplomatic",
+      "time": "Dec 03, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Indian Embassy expresses grief over the passing of Ragini Upadhyay",
+      "summary": "Kathmandu, December 3 The Indian Embassy in Kathmandu has expressed deep condolences on the passing of renowned Nepali artist Ragini Upadhyay. A team, including Indian Ambassador to Nepal Sudhakar Dalela, visited the Nepal Academy of Fine Arts office in Naxal ...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/indian-embassy-grief-ragini-upadhyay.html"
+    },
+    {
+      "id": "act-live-1",
+      "category": "Domestic & Ministries",
+      "time": "Dec 03, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Dressed in Gurung attire, Home Minister Gurung leaves Barpak as a groom",
+      "summary": "Kathmandu, December 3 Home Minister Sudhan Gurung, as the groom, has dressed in the traditional attire of his own community and is accompanied by a wedding procession. He set out from Barpak to bring home his bride. The procession is heading toward Pusudanda, ...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/gurung-leaves-barpak-as-a-groom.html"
+    },
+    {
+      "id": "act-live-2",
+      "category": "Domestic & Ministries",
+      "time": "Dec 03, 2026",
+      "agency": "OnlineKhabar",
+      "title": "The Nepali entrepreneur taking momo and Nepali flavours across Kuwait",
+      "summary": "When Raju Karki arrived in Kathmandu from Chhatrakot, Gulmi, in 2006, he was 21 and uncertain about what the future held. He had completed his School Leaving Certificate (SLC) and somehow managed to finish his higher secondary education, but financial and othe...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/raju-karki-nepali-cuisine-global-food.html"
+    },
+    {
+      "id": "act-live-3",
+      "category": "Domestic & Ministries",
+      "time": "Dec 03, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Power supply to be disrupted in parts of Kathmandu Valley for five days",
+      "summary": "Kathmandu, December 3 The Nepal Electricity Authority (NEA) has announced scheduled power cuts in various parts of Kathmandu Valley for five days from December 3 to 7 to carry out underground electricity cable installation work. The NEA’s Ratnapark Distributio...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/power-supply-disrupted-kathmandu.html"
+    },
+    {
+      "id": "act-live-4",
+      "category": "Judiciary & Law",
+      "time": "Dec 03, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Oli turns against his own chief minister, seeks to topple Koshi government",
+      "summary": "Kathmandu, December 3 CPN-UML Chair KP Sharma Oli has summoned Koshi Province Chief Minister Hikmat Kumar Karki to his residence in Gundu and pressured him to resign after the chief minister refused to step down. However, Karki maintained his position during a...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/oli-seeks-to-topple-koshi-government.html"
+    },
+    {
+      "id": "act-live-5",
       "category": "Domestic & Ministries",
       "time": "Dec 03, 2026",
       "agency": "OnlineKhabar",
@@ -26,7 +76,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/nepal-world-cup-qualifier-opponent.html"
     },
     {
-      "id": "act-live-1",
+      "id": "act-live-6",
       "category": "Official & Diplomatic",
       "time": "Dec 03, 2026",
       "agency": "OnlineKhabar",
@@ -36,7 +86,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/foreign-tourists-visit-mustang.html"
     },
     {
-      "id": "act-live-2",
+      "id": "act-live-7",
       "category": "Domestic & Ministries",
       "time": "Dec 03, 2026",
       "agency": "OnlineKhabar",
@@ -46,7 +96,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/t2k-finishes-first-day-of-pmgc-group-red-in-ninth-place.html"
     },
     {
-      "id": "act-live-3",
+      "id": "act-live-8",
       "category": "Domestic & Ministries",
       "time": "Dec 03, 2026",
       "agency": "OnlineKhabar",
@@ -56,7 +106,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/private-sector-impact-bhotekoshi.html"
     },
     {
-      "id": "act-live-4",
+      "id": "act-live-9",
       "category": "Domestic & Ministries",
       "time": "Dec 03, 2026",
       "agency": "OnlineKhabar",
@@ -66,7 +116,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/balen-rabi-gorkha-home-minister-wedding.html"
     },
     {
-      "id": "act-live-5",
+      "id": "act-live-10",
       "category": "Domestic & Ministries",
       "time": "Dec 03, 2026",
       "agency": "OnlineKhabar",
@@ -76,7 +126,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/home-minister-sudan-gurung-to-marry-in-gorkhas-laprak.html"
     },
     {
-      "id": "act-live-6",
+      "id": "act-live-11",
       "category": "Official & Diplomatic",
       "time": "Dec 03, 2026",
       "agency": "OnlineKhabar",
@@ -84,56 +134,6 @@
       "summary": "Kathmandu, December 2 An orientation programme has been organised for newly appointed and nominated Nepali ambassadors to various countries. Foreign Secretary Amrit Bahadur Rai addressed the inaugural session of the programme. Organised by the Institute of For...",
       "sourceName": "OnlineKhabar",
       "sourceUrl": "https://english.onlinekhabar.com/orientation-programme-held-for-newly-appointed-and-nominated-nepali-ambassadors.html"
-    },
-    {
-      "id": "act-live-7",
-      "category": "Domestic & Ministries",
-      "time": "Dec 03, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Chiri Babu Maharjan proposes merging Kathmandu Valley’s local units into a single metropolitan city",
-      "summary": "Kathmandu, December 2 Lalitpur Metropolitan City Mayor Chiri Babu Maharjan has proposed merging the 18 local government units in Kathmandu Valley into a single metropolitan city, arguing that the existing administrative structure is making integrated developme...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/chiri-babu-maharjan-merging-ktm-local-unit.html"
-    },
-    {
-      "id": "act-live-8",
-      "category": "Domestic & Ministries",
-      "time": "Dec 03, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Three-day deadline issued to remove nursery and petrol pump structures from TU land",
-      "summary": "Kathmandu, December 2 A notice has been posted directing those operating a nursery and petrol pump on encroached Tribhuvan University (TU) land to remove their structures and vacate the premises within three days. The District Administration Office has warned ...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/three-day-deadline-tu-land.html"
-    },
-    {
-      "id": "act-live-9",
-      "category": "Judiciary & Law",
-      "time": "Dec 03, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Banned pesticides in everyday rice: Consumer Forum seeks Rs 370 Million from 37 defendants",
-      "summary": "Kathmandu, December 2 A compensation lawsuit worth Rs 370 million has been filed at the Consumer Court in Tripureshwor, alleging that rice commonly cooked in Nepali households contains residues of banned and highly toxic chemical pesticides. The case was filed...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/banned-pesticides-in-everyday-rice-consumer-forum-seeks-rs-370-million-from-37-defendants.html"
-    },
-    {
-      "id": "act-live-10",
-      "category": "Judiciary & Law",
-      "time": "Dec 03, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Bishwa Prakash Sharma says review petition against Congress leadership has lost relevance",
-      "summary": "Kathmandu, December 2 Nepali Congress Senior Vice-President Bishwa Prakash Sharma has told the Supreme Court that the review petition filed by former Vice-President Purna Bahadur Khadka has lost its relevance following the election of a new party leadership. I...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/bishwa-prakash-sharma-says-review-petition-against-congress-leadership-has-lost-relevance.html"
-    },
-    {
-      "id": "act-live-11",
-      "category": "Judiciary & Law",
-      "time": "Dec 03, 2026",
-      "agency": "OnlineKhabar",
-      "title": "IGP KC directs police officers to uphold integrity and focus on crime investigation",
-      "summary": "Kathmandu, December 2 IGP Dr Manoj Kumar KC has said police personnel must prioritise citizen-centred service delivery and fulfil their responsibilities effectively through innovative approaches. He made the remarks while addressing DSPs who have recently been...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/igp-kc-directs-police-officers-to-uphold-integrity-and-focus-on-crime-investigation.html"
     }
   ],
   "protests": [
