@@ -3,20 +3,60 @@
   "bsDate": "७ मंसिर २०८३, सोमबार",
   "leadDispatch": {
     "kicker": "Lead Dispatch • OnlineKhabar",
-    "title": "Light rain and snowfall likely in high Himalayan regions, fog expected in Tarai and valleys",
-    "summary": "Kathmandu, December 4 Nepal is currently experiencing a partial influence of westerly winds. According to the Meteorological Forecasting Division of the Department of Hydrology and Meteorology, the weather is partly cloudy across the country. Fog and haze have...",
+    "title": "Gold price rises by Rs 1,300 per tola, silver falls by Rs 80",
+    "summary": "Kathmandu, December 4 The price of gold increased by Rs 1,300 per tola on Friday, while silver became cheaper by Rs 80. The Federation of Nepal Gold and Silver Dealers’ Association has set the price of gold at Rs 251,000 per tola for Friday, up from Rs 249,700...",
     "primaryLinkText": "Read on OnlineKhabar",
-    "primaryLinkUrl": "https://english.onlinekhabar.com/light-rain-and-snowfall-likely-in-high-himalayan-regions-fog-expected-in-tarai-and-valleys.html"
+    "primaryLinkUrl": "https://english.onlinekhabar.com/gold-price-rises-7.html"
   },
   "breakingTicker": [
-    "Light rain and snowfall likely in high Himalayan regions, fog expected in Tarai and valleys",
-    "Nepal Army to recruit around 5,500 personnel",
-    "10 construction companies blacklisted",
-    "Power supply to be disrupted for four hours in parts of Kathmandu and Lalitpur on Saturday and Sunday"
+    "Gold price rises by Rs 1,300 per tola, silver falls by Rs 80",
+    "How the Nvidia chip-smuggling scandal exposes China’s access to US technology",
+    "Paddy production increases in Dang",
+    "UK university loses sponsorship licence, affecting over 1,500 international students, including 300 Nepalis"
   ],
   "activities": [
     {
       "id": "act-live-0",
+      "category": "Domestic & Ministries",
+      "time": "Dec 04, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Gold price rises by Rs 1,300 per tola, silver falls by Rs 80",
+      "summary": "Kathmandu, December 4 The price of gold increased by Rs 1,300 per tola on Friday, while silver became cheaper by Rs 80. The Federation of Nepal Gold and Silver Dealers’ Association has set the price of gold at Rs 251,000 per tola for Friday, up from Rs 249,700...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/gold-price-rises-7.html"
+    },
+    {
+      "id": "act-live-1",
+      "category": "Official & Diplomatic",
+      "time": "Dec 04, 2026",
+      "agency": "OnlineKhabar",
+      "title": "How the Nvidia chip-smuggling scandal exposes China’s access to US technology",
+      "summary": "Washington, December 4 Nvidia CEO Jensen Huang has acknowledged that the company’s powerful artificial intelligence chips are being smuggled abroad, intensifying scrutiny over how China continues to access advanced US computing technology despite Washington’s ...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/nvidia-chip-smuggling-china.html"
+    },
+    {
+      "id": "act-live-2",
+      "category": "Domestic & Ministries",
+      "time": "Dec 04, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Paddy production increases in Dang",
+      "summary": "Dang, December 4 Monsoon paddy production in Dang has increased by 6,729 metric tonnes this year compared to last year. According to the Agriculture Knowledge Centre, Dang, paddy was cultivated on 34,448 hectares this year, producing a total of 165,755 metric ...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/paddy-production-increases-in-dang.html"
+    },
+    {
+      "id": "act-live-3",
+      "category": "Domestic & Ministries",
+      "time": "Dec 04, 2026",
+      "agency": "OnlineKhabar",
+      "title": "UK university loses sponsorship licence, affecting over 1,500 international students, including 300 Nepalis",
+      "summary": "London, December 4 The UK Home Office has revoked Buckinghamshire New University’s licence to sponsor international students. Following the government’s decision to revoke the licence on Thursday, more than 1,500 international students studying at the universi...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/uk-university-loses-sponsorship-licence-affecting-over-1500-international-students-including-300-nepalis.html"
+    },
+    {
+      "id": "act-live-4",
       "category": "Domestic & Ministries",
       "time": "Dec 04, 2026",
       "agency": "OnlineKhabar",
@@ -26,7 +66,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/light-rain-and-snowfall-likely-in-high-himalayan-regions-fog-expected-in-tarai-and-valleys.html"
     },
     {
-      "id": "act-live-1",
+      "id": "act-live-5",
       "category": "Domestic & Ministries",
       "time": "Dec 04, 2026",
       "agency": "OnlineKhabar",
@@ -36,7 +76,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/nepal-army-to-recruit-around-5500-personnel.html"
     },
     {
-      "id": "act-live-2",
+      "id": "act-live-6",
       "category": "Domestic & Ministries",
       "time": "Dec 04, 2026",
       "agency": "OnlineKhabar",
@@ -46,7 +86,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/10-construction-companies-blacklisted.html"
     },
     {
-      "id": "act-live-3",
+      "id": "act-live-7",
       "category": "Domestic & Ministries",
       "time": "Dec 04, 2026",
       "agency": "OnlineKhabar",
@@ -56,7 +96,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/power-supply-to-be-disrupted-for-four-hours-in-parts-of-kathmandu-and-lalitpur-on-saturday-and-sunday.html"
     },
     {
-      "id": "act-live-4",
+      "id": "act-live-8",
       "category": "Domestic & Ministries",
       "time": "Dec 04, 2026",
       "agency": "OnlineKhabar",
@@ -66,7 +106,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/deuba-factions-sudurpaschim-provincial-convention-postponed.html"
     },
     {
-      "id": "act-live-5",
+      "id": "act-live-9",
       "category": "Official & Diplomatic",
       "time": "Dec 04, 2026",
       "agency": "OnlineKhabar",
@@ -76,7 +116,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/minister-paudel-says-efforts-intensified-to-remove-nepal-from-eu-air-safety-list.html"
     },
     {
-      "id": "act-live-6",
+      "id": "act-live-10",
       "category": "Judiciary & Law",
       "time": "Dec 04, 2026",
       "agency": "OnlineKhabar",
@@ -86,7 +126,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/malaysian-ambassadors-workers-scam.html"
     },
     {
-      "id": "act-live-7",
+      "id": "act-live-11",
       "category": "Domestic & Ministries",
       "time": "Dec 04, 2026",
       "agency": "OnlineKhabar",
@@ -94,46 +134,6 @@
       "summary": "Chitwan, December 4 A tiger that killed a local resident in Madi Municipality of Chitwan was tranquilised and captured on Thursday morning. The tiger was captured after it entered a cowshed belonging to Hariprasad Bhandari in Tamtas, Ward 9 of Madi Municipalit...",
       "sourceName": "OnlineKhabar",
       "sourceUrl": "https://english.onlinekhabar.com/maneater-tiger-madi-captured.html"
-    },
-    {
-      "id": "act-live-8",
-      "category": "Domestic & Ministries",
-      "time": "Dec 04, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Australia’s migration politics put Nepal’s students and education ties at risk",
-      "summary": "The global higher education landscape is undergoing significant political and economic changes, challenging the core principles of international academic exchange. Among the world’s four major study destinations—the United States, the United Kingdom, Canada an...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/australia-migration-politics-nepals-students-risk.html"
-    },
-    {
-      "id": "act-live-9",
-      "category": "Domestic & Ministries",
-      "time": "Dec 04, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Nepal to showcase 23 major infrastructure projects at investment summit next week",
-      "summary": "Kathmandu, December 4 Nepal is preparing to showcase 23 major infrastructure projects to domestic and international investors at the Nepal Infrastructure Summit 2026, scheduled to take place in Kathmandu on December 9 and 10. The two-day conference aims to att...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/investment-summit-next-projects.html"
-    },
-    {
-      "id": "act-live-10",
-      "category": "Media & Civic",
-      "time": "Dec 04, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Balen faces pushback from Paudel and Aryal over ordinance spree",
-      "summary": "Kathmandu, December 4 President Ramchandra Paudel has withheld two government-recommended ordinances for further study, raising questions over the government’s growing reliance on executive lawmaking despite commanding a two-thirds majority in Parliament. Of t...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/balen-paudel-aryal-ordinance.html"
-    },
-    {
-      "id": "act-live-11",
-      "category": "Official & Diplomatic",
-      "time": "Dec 04, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Govt limits employees to one foreign trip a year, tightens fuel-use rules",
-      "summary": "Kathmandu, December 3 The government has issued two separate circulars directing public bodies to control fuel consumption in official vehicles and regulate foreign visits by government employees as part of efforts to curb public expenditure. The Office of the...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/govt-limits-foreign-trip-of-employee.html"
     }
   ],
   "protests": [
