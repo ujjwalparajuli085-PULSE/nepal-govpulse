@@ -3,20 +3,90 @@
   "bsDate": "७ मंसिर २०८३, सोमबार",
   "leadDispatch": {
     "kicker": "Lead Dispatch • OnlineKhabar",
-    "title": "Prisoner who escaped from Humla jail arrested",
-    "summary": "Humla, December 4 A prisoner who escaped from the Humla District Prison has been arrested. Dev Jung Sarki of Sarkegad Rural Municipality-1 escaped on Thursday afternoon while sunbathing. He was arrested from Lekh village in Kharpunath Rural Municipality-4, sai...",
+    "title": "Another bomb threat at Amitabh Bachchan’s bungalow, Jalsa",
+    "summary": "Kathmandu, December 4 Bollywood actor Amitabh Bachchan’s Mumbai residence, Jalsa, has once again been targeted with a threat. This time, the threat came through an email. According to the email, the bungalow could be attacked between December 12 and 31. Gujara...",
     "primaryLinkText": "Read on OnlineKhabar",
-    "primaryLinkUrl": "https://english.onlinekhabar.com/prisoner-who-escaped-arrested.html"
+    "primaryLinkUrl": "https://english.onlinekhabar.com/another-bomb-threat-amitabh-bachchans.html"
   },
   "breakingTicker": [
-    "Prisoner who escaped from Humla jail arrested",
-    "Koshi Chief Minister Karki rules out resignation, says no change in government is imminent",
-    "NRB issues Rs 30 billion bond to absorb excess liquidity from banking system",
-    "Him Parbat Hydropower’s IPO opens to the public"
+    "Another bomb threat at Amitabh Bachchan’s bungalow, Jalsa",
+    "At least 62 killed in two days of violence in Indonesia’s Papua region",
+    "PM Shah in Pokhara after Home Minister’s wedding, stays at resort on Phewa shore",
+    "Brown heroin and pistol seized in Siraha after police fire warning shot, two arrested"
   ],
   "activities": [
     {
       "id": "act-live-0",
+      "category": "Domestic & Ministries",
+      "time": "Dec 04, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Another bomb threat at Amitabh Bachchan’s bungalow, Jalsa",
+      "summary": "Kathmandu, December 4 Bollywood actor Amitabh Bachchan’s Mumbai residence, Jalsa, has once again been targeted with a threat. This time, the threat came through an email. According to the email, the bungalow could be attacked between December 12 and 31. Gujara...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/another-bomb-threat-amitabh-bachchans.html"
+    },
+    {
+      "id": "act-live-1",
+      "category": "Judiciary & Law",
+      "time": "Dec 04, 2026",
+      "agency": "OnlineKhabar",
+      "title": "At least 62 killed in two days of violence in Indonesia’s Papua region",
+      "summary": "Jakarta, December 4 At least 62 people have been killed and 69 injured in two days of violent clashes linked to the independence movement on the island of Papua in eastern Indonesia, police said. According to police spokesperson Johnny Isir, those injured incl...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/at-least-62-killed-in-two-days-of-violence-in-indonesias-papua-region.html"
+    },
+    {
+      "id": "act-live-2",
+      "category": "Domestic & Ministries",
+      "time": "Dec 04, 2026",
+      "agency": "OnlineKhabar",
+      "title": "PM Shah in Pokhara after Home Minister’s wedding, stays at resort on Phewa shore",
+      "summary": "Pokhara, December 4 Prime Minister Balen Shah has been staying at the Dorje Resort & Spa in Pokhara since Thursday evening, after attending Home Minister Sudhan Gurung’s wedding in Gorkha. Prime Minister Shah and his wife reached Barpak in Gorkha on Wednesday ...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/pm-shah-in-pokhara.html"
+    },
+    {
+      "id": "act-live-3",
+      "category": "Judiciary & Law",
+      "time": "Dec 04, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Brown heroin and pistol seized in Siraha after police fire warning shot, two arrested",
+      "summary": "Siraha, December 4 Police have arrested two people after firing a round in the air during a raid on suspected drug trafficking in Mirchaiya, Siraha. Brown heroin and a pistol were recovered from those arrested. A joint team of the Area Police Office, Mirchaiya...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/brown-heroin-pistol-two-arrested.html"
+    },
+    {
+      "id": "act-live-4",
+      "category": "Official & Diplomatic",
+      "time": "Dec 04, 2026",
+      "agency": "OnlineKhabar",
+      "title": "No Nepali players included in final list for IPL auction",
+      "summary": "Kathmandu, December 4 None of the Nepali players who registered for the Indian Premier League (IPL) 2027 auction has made it to the final list. Ten Nepali players had registered for the auction. All ten were left out of the final list released by the Board of ...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/no-nepali-players-list.html"
+    },
+    {
+      "id": "act-live-5",
+      "category": "Domestic & Ministries",
+      "time": "Dec 04, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Agriculture committee explores expanding Mahabharat’s coffee farming model to other areas",
+      "summary": "Kavrepalanchok, December 4 With commercial coffee farming flourishing in Mahabharat Rural Municipality of Kavrepalanchok, visits by teams from various sectors to observe and study the practice have increased, bringing the rural municipality and its “Mahabharat...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/agriculture-committee-explores-expanding-mahabharats-coffee-farming-model-to-other-areas.html"
+    },
+    {
+      "id": "act-live-6",
+      "category": "Domestic & Ministries",
+      "time": "Dec 04, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Nepal’s T2K Esports advance to PMGC Last Chance round",
+      "summary": "Kathmandu, December 4 Nepali esports team Trained to Kill (T2K) has advanced to the Last Chance round of the PUBG Mobile Global Championship (PMGC), currently being held in Türkiye. T2K finished ninth in Group Red with 68 points, as the group stage ended on Th...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/t2k-esports-to-pmgc-last-chance-round.html"
+    },
+    {
+      "id": "act-live-7",
       "category": "Judiciary & Law",
       "time": "Dec 04, 2026",
       "agency": "OnlineKhabar",
@@ -26,7 +96,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/prisoner-who-escaped-arrested.html"
     },
     {
-      "id": "act-live-1",
+      "id": "act-live-8",
       "category": "Media & Civic",
       "time": "Dec 04, 2026",
       "agency": "OnlineKhabar",
@@ -36,7 +106,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/koshi-chief-minister-karki-rules-out-resignation-says-no-change-in-government-is-imminent.html"
     },
     {
-      "id": "act-live-2",
+      "id": "act-live-9",
       "category": "Domestic & Ministries",
       "time": "Dec 04, 2026",
       "agency": "OnlineKhabar",
@@ -46,7 +116,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/nrb-issues-rs-30-billion-bond-to-absorb-excess-liquidity-from-banking-system.html"
     },
     {
-      "id": "act-live-3",
+      "id": "act-live-10",
       "category": "Domestic & Ministries",
       "time": "Dec 04, 2026",
       "agency": "OnlineKhabar",
@@ -56,7 +126,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/him-parbat-hydropowers-ipo.html"
     },
     {
-      "id": "act-live-4",
+      "id": "act-live-11",
       "category": "Domestic & Ministries",
       "time": "Dec 04, 2026",
       "agency": "OnlineKhabar",
@@ -64,76 +134,6 @@
       "summary": "Kathmandu, December 4 Tribhuvan University (TU) has increased the remuneration under its ‘Earn While You Learn’ programme. Revising its internship guidelines, the university has introduced provisions allowing students from bachelor’s to PhD levels to gain work...",
       "sourceName": "OnlineKhabar",
       "sourceUrl": "https://english.onlinekhabar.com/tu-increases-remuneration-under-earn-while-you-learn-programme-to-rs-900-1500-a-day.html"
-    },
-    {
-      "id": "act-live-5",
-      "category": "Judiciary & Law",
-      "time": "Dec 04, 2026",
-      "agency": "OnlineKhabar",
-      "title": "1,438 kg of marijuana seized in Khotang, one arrested",
-      "summary": "Khotang, December 4 Police have seized a large quantity of marijuana in Khotang. A total of 1,438 kg and 850 grams of marijuana was found hidden in a false bottom of a truck bearing registration number Pra 1-01-001 Kha 3781. The truck was heading from Bhojpur ...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/1438-kg-of-marijuana-seized.html"
-    },
-    {
-      "id": "act-live-6",
-      "category": "Domestic & Ministries",
-      "time": "Dec 04, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Fruits get pricier in Kathmandu, Nepali oranges up 53 percent in 18 days",
-      "summary": "Kathmandu, December 4 Wholesale prices of most fruits have risen since the start of the Nepali month of Mangsir (mid-November). According to the comparative average price list for November 17 to December 4, released by the Kalimati Fruits and Vegetable Market ...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/fruits-get-pricier-in-kathmandu.html"
-    },
-    {
-      "id": "act-live-7",
-      "category": "Domestic & Ministries",
-      "time": "Dec 04, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Gold price rises by Rs 1,300 per tola, silver falls by Rs 80",
-      "summary": "Kathmandu, December 4 The price of gold increased by Rs 1,300 per tola on Friday, while silver became cheaper by Rs 80. The Federation of Nepal Gold and Silver Dealers’ Association has set the price of gold at Rs 251,000 per tola for Friday, up from Rs 249,700...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/gold-price-rises-7.html"
-    },
-    {
-      "id": "act-live-8",
-      "category": "Official & Diplomatic",
-      "time": "Dec 04, 2026",
-      "agency": "OnlineKhabar",
-      "title": "How the Nvidia chip-smuggling scandal exposes China’s access to US technology",
-      "summary": "Washington, December 4 Nvidia CEO Jensen Huang has acknowledged that the company’s powerful artificial intelligence chips are being smuggled abroad, intensifying scrutiny over how China continues to access advanced US computing technology despite Washington’s ...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/nvidia-chip-smuggling-china.html"
-    },
-    {
-      "id": "act-live-9",
-      "category": "Domestic & Ministries",
-      "time": "Dec 04, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Paddy production increases in Dang",
-      "summary": "Dang, December 4 Monsoon paddy production in Dang has increased by 6,729 metric tonnes this year compared to last year. According to the Agriculture Knowledge Centre, Dang, paddy was cultivated on 34,448 hectares this year, producing a total of 165,755 metric ...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/paddy-production-increases-in-dang.html"
-    },
-    {
-      "id": "act-live-10",
-      "category": "Domestic & Ministries",
-      "time": "Dec 04, 2026",
-      "agency": "OnlineKhabar",
-      "title": "UK university loses sponsorship licence, affecting over 1,500 international students, including 300 Nepalis",
-      "summary": "London, December 4 The UK Home Office has revoked Buckinghamshire New University’s licence to sponsor international students. Following the government’s decision to revoke the licence on Thursday, more than 1,500 international students studying at the universi...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/uk-university-loses-sponsorship-licence-affecting-over-1500-international-students-including-300-nepalis.html"
-    },
-    {
-      "id": "act-live-11",
-      "category": "Domestic & Ministries",
-      "time": "Dec 04, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Light rain and snowfall likely in high Himalayan regions, fog expected in Tarai and valleys",
-      "summary": "Kathmandu, December 4 Nepal is currently experiencing a partial influence of westerly winds. According to the Meteorological Forecasting Division of the Department of Hydrology and Meteorology, the weather is partly cloudy across the country. Fog and haze have...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/light-rain-and-snowfall-likely-in-high-himalayan-regions-fog-expected-in-tarai-and-valleys.html"
     }
   ],
   "protests": [
