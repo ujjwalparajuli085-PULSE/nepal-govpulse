@@ -3,20 +3,40 @@
   "bsDate": "७ मंसिर २०८३, सोमबार",
   "leadDispatch": {
     "kicker": "Lead Dispatch • OnlineKhabar",
-    "title": "KUMON Nepal holds seminar on rethinking mathematics education in AI era",
-    "summary": "Kathmandu, December 4 KUMON Nepal, under IGC Business Holding, hosted its 3rd seminar, titled “Bridging the Gap in Learning Mathematics: Through the KUMON Method,” in Kathmandu on Friday. The event gathered international education representatives, school leade...",
+    "title": "Supreme Court orders hospital, immigration department not to obstruct kidney transplant of Bangladeshi patient",
+    "summary": "Kathmandu, December 4 Supreme Court has issued an interim order directing the Department of Immigration and Mediciti Hospital not to obstruct the kidney transplant and continued treatment of a Bangladeshi woman whose visa expired while she was receiving medica...",
     "primaryLinkText": "Read on OnlineKhabar",
-    "primaryLinkUrl": "https://english.onlinekhabar.com/kumon-nepal-holds-seminar.html"
+    "primaryLinkUrl": "https://english.onlinekhabar.com/supreme-court-orders-hospital-immigration-department-not-to-obstruct-kidney-transplant-of-bangladeshi-patient.html"
   },
   "breakingTicker": [
+    "Supreme Court orders hospital, immigration department not to obstruct kidney transplant of Bangladeshi patient",
+    "Prachanda says foreign influence is weakening nationalism in Nepal’s education sector",
     "KUMON Nepal holds seminar on rethinking mathematics education in AI era",
-    "Special general convention was internal destruction, an undesirable act: Bimalendra Nidhi",
-    "NEPSE falls 16 points as turnover rises",
-    "Deuba calls Gagan Thapa a ‘foreign agent’, claims to be the real Nepali Congress"
+    "Special general convention was internal destruction, an undesirable act: Bimalendra Nidhi"
   ],
   "activities": [
     {
       "id": "act-live-0",
+      "category": "Judiciary & Law",
+      "time": "Dec 04, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Supreme Court orders hospital, immigration department not to obstruct kidney transplant of Bangladeshi patient",
+      "summary": "Kathmandu, December 4 Supreme Court has issued an interim order directing the Department of Immigration and Mediciti Hospital not to obstruct the kidney transplant and continued treatment of a Bangladeshi woman whose visa expired while she was receiving medica...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/supreme-court-orders-hospital-immigration-department-not-to-obstruct-kidney-transplant-of-bangladeshi-patient.html"
+    },
+    {
+      "id": "act-live-2",
+      "category": "Official & Diplomatic",
+      "time": "Dec 04, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Prachanda says foreign influence is weakening nationalism in Nepal’s education sector",
+      "summary": "Kathmandu, December 4 Nepali Communist Party (NCP) coordinator Pushpa Kamal Dahal ‘Prachanda’ has expressed concern that growing foreign pressure and interference in Nepal’s education sector are weakening students’ sense of nationalism, patriotism and love for...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/prachanda-foreign-weakan-nationalism.html"
+    },
+    {
+      "id": "act-live-3",
       "category": "Domestic & Ministries",
       "time": "Dec 04, 2026",
       "agency": "OnlineKhabar",
@@ -26,7 +46,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/kumon-nepal-holds-seminar.html"
     },
     {
-      "id": "act-live-1",
+      "id": "act-live-4",
       "category": "Domestic & Ministries",
       "time": "Dec 04, 2026",
       "agency": "OnlineKhabar",
@@ -36,7 +56,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/general-convention-destruction-nidhi.html"
     },
     {
-      "id": "act-live-2",
+      "id": "act-live-5",
       "category": "Domestic & Ministries",
       "time": "Dec 04, 2026",
       "agency": "OnlineKhabar",
@@ -46,7 +66,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/nepse-falls-16-points.html"
     },
     {
-      "id": "act-live-3",
+      "id": "act-live-6",
       "category": "Official & Diplomatic",
       "time": "Dec 04, 2026",
       "agency": "OnlineKhabar",
@@ -56,7 +76,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/deuba-calls-gagan-foreign-agent.html"
     },
     {
-      "id": "act-live-4",
+      "id": "act-live-7",
       "category": "Domestic & Ministries",
       "time": "Dec 04, 2026",
       "agency": "OnlineKhabar",
@@ -66,7 +86,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/from-business-to-institution-the-founders-role-in-building-organisational-culture.html"
     },
     {
-      "id": "act-live-5",
+      "id": "act-live-8",
       "category": "Domestic & Ministries",
       "time": "Dec 04, 2026",
       "agency": "OnlineKhabar",
@@ -76,7 +96,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/how-strong-is-sher-bahadur-deubas-faction-in-the-nepali-congress.html"
     },
     {
-      "id": "act-live-6",
+      "id": "act-live-9",
       "category": "Domestic & Ministries",
       "time": "Dec 04, 2026",
       "agency": "OnlineKhabar",
@@ -86,7 +106,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/nepals-batting-collapse-hands-italy-comfortable-victory.html"
     },
     {
-      "id": "act-live-7",
+      "id": "act-live-10",
       "category": "Official & Diplomatic",
       "time": "Dec 04, 2026",
       "agency": "OnlineKhabar",
@@ -96,7 +116,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/free-visa-free-ticket-to-be-scrapped.html"
     },
     {
-      "id": "act-live-8",
+      "id": "act-live-11",
       "category": "Domestic & Ministries",
       "time": "Dec 04, 2026",
       "agency": "OnlineKhabar",
@@ -106,34 +126,14 @@
       "sourceUrl": "https://english.onlinekhabar.com/musikots-15-bed-hospital-building-completed-handover-delayed-over-unpaid-dues.html"
     },
     {
-      "id": "act-live-9",
-      "category": "Judiciary & Law",
-      "time": "Dec 04, 2026",
-      "agency": "OnlineKhabar",
-      "title": "9 Indian women arrested in Kathmandu for snatching gold chain",
-      "summary": "Kathmandu, December 4 Police have arrested nine Indian women on suspicion of snatching a chain from around someone’s neck and trying to flee in Tokha, Kathmandu. According to the District Police Range, Kathmandu, a woman snatched a gold chain near Grand Hospit...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/9-indian-women-arrested.html"
-    },
-    {
-      "id": "act-live-10",
+      "id": "act-live-12",
       "category": "Official & Diplomatic",
       "time": "Dec 04, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Cold increases in Karnali, snowfall likely in five districts",
-      "summary": "Surkhet, December 4 The cold is intensifying in Karnali Province. Snowfall and rain are likely in the province’s mountain and high hill districts, while dense haze, fog and a cold wave have made the weather colder in the Surkhet valley. The change in weather c...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/cold-increases-in-karnali.html"
-    },
-    {
-      "id": "act-live-11",
-      "category": "Official & Diplomatic",
-      "time": "Dec 04, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Bharatpur mayoral race heats up before polls are even announced",
-      "summary": "The government has not yet announced a date for the local elections; however, talk about mayoral aspirants has already begun in Bharatpur Metropolitan City. Aspirants from the ruling Rastriya Swatantra Party (RSP), the main opposition Nepali Congress, the CPN-...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/bharatpur-mayoral-race-heats-up.html"
+      "agency": "Nepal News",
+      "title": "Nvidia CEO admits company chips are being smuggled into China",
+      "summary": "WASHINGTON: The Nvidia CEO Jensen Huang told US senators Thursday that he believes the company’s artificial intelligence chips have been smuggled into China, while denying that the company knowingly facilitated the transfers. During a three-hour public hearing...",
+      "sourceName": "Nepal News",
+      "sourceUrl": "https://english.nepalnews.com/s/international/nvidia-ceo-admits-company-chips-are-being-smuggled-into-china/"
     }
   ],
   "protests": [
@@ -151,14 +151,14 @@
   ],
   "rumors": [
     {
-      "id": "rum-live-11",
+      "id": "rum-live-1",
       "status": "Active Controversy",
-      "title": "Man arrested for defrauding jewellery shops with fake payment statements",
-      "circulatingOn": "OnlineKhabar (Dec 03, 2026)",
-      "claim": "Man arrested for defrauding jewellery shops with fake payment statements",
-      "verification": "Kathmandu, December 2 A man has been arrested on the charge of defrauding jewellery shops by presenting fake online payment statements. The arrested man has been identified as 28-year-old Monu Babu Sah, a resident of Anamnagar, originally from Nagarain Municip...",
+      "title": "Nepal Telecom rejects report on billing system, denies Rs 10 billion loss",
+      "circulatingOn": "OnlineKhabar (Dec 04, 2026)",
+      "claim": "Nepal Telecom rejects report on billing system, denies Rs 10 billion loss",
+      "verification": "Kathmandu, December 4 Nepal Telecom has rejected an Onlinekhabar report alleging that its billing system has caused network disruptions and financial losses of more than Rs 10 billion over five years, describing the article as “factually incorrect and baseless...",
       "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/man-arrested-for-defrauding-jewellery-shops-with-fake-payment-statements.html"
+      "sourceUrl": "https://english.onlinekhabar.com/nepal-telecom-rejects-report-billing-system.html"
     }
   ],
   "forexRates": [
