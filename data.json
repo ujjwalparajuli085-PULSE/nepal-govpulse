@@ -3,20 +3,30 @@
   "bsDate": "७ मंसिर २०८३, सोमबार",
   "leadDispatch": {
     "kicker": "Lead Dispatch • OnlineKhabar",
-    "title": "Govt limits employees to one foreign trip a year, tightens fuel-use rules",
-    "summary": "Kathmandu, December 3 The government has issued two separate circulars directing public bodies to control fuel consumption in official vehicles and regulate foreign visits by government employees as part of efforts to curb public expenditure. The Office of the...",
+    "title": "Balen faces pushback from Paudel and Aryal over ordinance spree",
+    "summary": "Kathmandu, December 4 President Ramchandra Paudel has withheld two government-recommended ordinances for further study, raising questions over the government’s growing reliance on executive lawmaking despite commanding a two-thirds majority in Parliament. Of t...",
     "primaryLinkText": "Read on OnlineKhabar",
-    "primaryLinkUrl": "https://english.onlinekhabar.com/govt-limits-foreign-trip-of-employee.html"
+    "primaryLinkUrl": "https://english.onlinekhabar.com/balen-paudel-aryal-ordinance.html"
   },
   "breakingTicker": [
+    "Balen faces pushback from Paudel and Aryal over ordinance spree",
     "Govt limits employees to one foreign trip a year, tightens fuel-use rules",
     "NEPSE to introduce free-float-based benchmark index by December",
-    "Kathmandu Metropolitan City steps up night patrols, fines four for illegal waste dumping",
-    "World Cup Qualifier Play-off tickets priced at Rs 200 and Rs 250"
+    "Kathmandu Metropolitan City steps up night patrols, fines four for illegal waste dumping"
   ],
   "activities": [
     {
       "id": "act-live-0",
+      "category": "Media & Civic",
+      "time": "Dec 04, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Balen faces pushback from Paudel and Aryal over ordinance spree",
+      "summary": "Kathmandu, December 4 President Ramchandra Paudel has withheld two government-recommended ordinances for further study, raising questions over the government’s growing reliance on executive lawmaking despite commanding a two-thirds majority in Parliament. Of t...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/balen-paudel-aryal-ordinance.html"
+    },
+    {
+      "id": "act-live-1",
       "category": "Official & Diplomatic",
       "time": "Dec 04, 2026",
       "agency": "OnlineKhabar",
@@ -26,7 +36,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/govt-limits-foreign-trip-of-employee.html"
     },
     {
-      "id": "act-live-1",
+      "id": "act-live-2",
       "category": "Domestic & Ministries",
       "time": "Dec 04, 2026",
       "agency": "OnlineKhabar",
@@ -36,7 +46,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/nepse-free-float-benchmark-index.html"
     },
     {
-      "id": "act-live-2",
+      "id": "act-live-3",
       "category": "Domestic & Ministries",
       "time": "Dec 04, 2026",
       "agency": "OnlineKhabar",
@@ -46,7 +56,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/kmc-fines-illegal-waste-dumping.html"
     },
     {
-      "id": "act-live-3",
+      "id": "act-live-4",
       "category": "Domestic & Ministries",
       "time": "Dec 04, 2026",
       "agency": "OnlineKhabar",
@@ -56,7 +66,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/world-cup-qualifier-play-off-tickets-priced-at-rs-200-and-rs-250.html"
     },
     {
-      "id": "act-live-4",
+      "id": "act-live-5",
       "category": "Media & Civic",
       "time": "Dec 04, 2026",
       "agency": "OnlineKhabar",
@@ -66,7 +76,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/president-complexity-ordinance.html"
     },
     {
-      "id": "act-live-5",
+      "id": "act-live-6",
       "category": "Judiciary & Law",
       "time": "Dec 04, 2026",
       "agency": "OnlineKhabar",
@@ -76,7 +86,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/army-win-mens-cricket-gold-at-10th-national-games-defeat-apf-by-seven-runs.html"
     },
     {
-      "id": "act-live-6",
+      "id": "act-live-7",
       "category": "Official & Diplomatic",
       "time": "Dec 04, 2026",
       "agency": "OnlineKhabar",
@@ -86,7 +96,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/china-pledges-support-to-boost-imports-of-nepali-products.html"
     },
     {
-      "id": "act-live-7",
+      "id": "act-live-8",
       "category": "Domestic & Ministries",
       "time": "Dec 04, 2026",
       "agency": "OnlineKhabar",
@@ -96,7 +106,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/real-estate-transactions-increase-by-38-per-cent-property-values-rise-by-up-to-200-per-cent.html"
     },
     {
-      "id": "act-live-8",
+      "id": "act-live-9",
       "category": "Official & Diplomatic",
       "time": "Dec 04, 2026",
       "agency": "OnlineKhabar",
@@ -106,7 +116,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/former-king-gyanendras-granddaughter-purnika-to-get-married.html"
     },
     {
-      "id": "act-live-9",
+      "id": "act-live-10",
       "category": "Domestic & Ministries",
       "time": "Dec 04, 2026",
       "agency": "OnlineKhabar",
@@ -116,7 +126,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/govt-scholarship-quotas-grade-6-9.html"
     },
     {
-      "id": "act-live-10",
+      "id": "act-live-11",
       "category": "Media & Civic",
       "time": "Dec 04, 2026",
       "agency": "OnlineKhabar",
@@ -124,16 +134,6 @@
       "summary": "Kathmandu, December 3 President Ram Chandra Paudel has issued one of the three ordinances recommended by the government that had been pending at the President’s Office. The President’s Office announced the decision through a statement on Thursday. According to...",
       "sourceName": "OnlineKhabar",
       "sourceUrl": "https://english.onlinekhabar.com/president-issues-one-of-three-pending-ordinances.html"
-    },
-    {
-      "id": "act-live-11",
-      "category": "Official & Diplomatic",
-      "time": "Dec 04, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Foreign Minister Shishir Khanal to attend Doha Forum in Qatar",
-      "summary": "Kathmandu, December 3 Foreign Minister Shishir Khanal is set to leave for Qatar on Friday to participate in the 24th edition of the Doha Forum, scheduled to take place from December 5 to 7 in the Qatari capital. According to his secretariat, Khanal will attend...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/foreign-minister-shishir-khanal-to-attend-doha-forum-in-qatar.html"
     }
   ],
   "protests": [
