@@ -3,20 +3,60 @@
   "bsDate": "७ मंसिर २०८३, सोमबार",
   "leadDispatch": {
     "kicker": "Lead Dispatch • OnlineKhabar",
-    "title": "From business to institution: The founder’s role in building organisational culture",
-    "summary": "Discussions about entrepreneurship in Nepal tend to focus on capital, policy and infrastructure. These are essential conditions for starting a business. However, once a business is up and running, questions such as how to organise it, retain skilled staff and ...",
+    "title": "KUMON Nepal holds seminar on rethinking mathematics education in AI era",
+    "summary": "Kathmandu, December 4 KUMON Nepal, under IGC Business Holding, hosted its 3rd seminar, titled “Bridging the Gap in Learning Mathematics: Through the KUMON Method,” in Kathmandu on Friday. The event gathered international education representatives, school leade...",
     "primaryLinkText": "Read on OnlineKhabar",
-    "primaryLinkUrl": "https://english.onlinekhabar.com/from-business-to-institution-the-founders-role-in-building-organisational-culture.html"
+    "primaryLinkUrl": "https://english.onlinekhabar.com/kumon-nepal-holds-seminar.html"
   },
   "breakingTicker": [
-    "From business to institution: The founder’s role in building organisational culture",
-    "How strong is Sher Bahadur Deuba’s faction in the Nepali Congress?",
-    "Nepal’s batting collapse hands Italy comfortable victory",
-    "Free visa, free ticket system to be scrapped to curb foreign employment fraud: Minister Yadav"
+    "KUMON Nepal holds seminar on rethinking mathematics education in AI era",
+    "Special general convention was internal destruction, an undesirable act: Bimalendra Nidhi",
+    "NEPSE falls 16 points as turnover rises",
+    "Deuba calls Gagan Thapa a ‘foreign agent’, claims to be the real Nepali Congress"
   ],
   "activities": [
     {
       "id": "act-live-0",
+      "category": "Domestic & Ministries",
+      "time": "Dec 04, 2026",
+      "agency": "OnlineKhabar",
+      "title": "KUMON Nepal holds seminar on rethinking mathematics education in AI era",
+      "summary": "Kathmandu, December 4 KUMON Nepal, under IGC Business Holding, hosted its 3rd seminar, titled “Bridging the Gap in Learning Mathematics: Through the KUMON Method,” in Kathmandu on Friday. The event gathered international education representatives, school leade...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/kumon-nepal-holds-seminar.html"
+    },
+    {
+      "id": "act-live-1",
+      "category": "Domestic & Ministries",
+      "time": "Dec 04, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Special general convention was internal destruction, an undesirable act: Bimalendra Nidhi",
+      "summary": "Kathmandu, December 4 Bimalendra Nidhi, a leader of the Deuba faction of the Nepali Congress, has described the party’s special general convention as “internal destruction”. Nidhi made the remark on Friday while addressing the inauguration of the Deuba faction...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/general-convention-destruction-nidhi.html"
+    },
+    {
+      "id": "act-live-2",
+      "category": "Domestic & Ministries",
+      "time": "Dec 04, 2026",
+      "agency": "OnlineKhabar",
+      "title": "NEPSE falls 16 points as turnover rises",
+      "summary": "Kathmandu, December 4 The stock market declined by 16.16 points on Friday, bringing the NEPSE index down to 2,608. The market had fallen by 6.70 points the previous day. It had gained 3.14 points on Wednesday and 11.87 points on Tuesday. Turnover rose slightly...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/nepse-falls-16-points.html"
+    },
+    {
+      "id": "act-live-3",
+      "category": "Official & Diplomatic",
+      "time": "Dec 04, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Deuba calls Gagan Thapa a ‘foreign agent’, claims to be the real Nepali Congress",
+      "summary": "Kathmandu, December 4 Former Nepali Congress president Sher Bahadur Deuba has targeted party president Gagan Thapa, referring to him as a “foreign agent” and claiming that his own faction represents the real Nepali Congress. Addressing the Bagmati Province con...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/deuba-calls-gagan-foreign-agent.html"
+    },
+    {
+      "id": "act-live-4",
       "category": "Domestic & Ministries",
       "time": "Dec 04, 2026",
       "agency": "OnlineKhabar",
@@ -26,7 +66,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/from-business-to-institution-the-founders-role-in-building-organisational-culture.html"
     },
     {
-      "id": "act-live-1",
+      "id": "act-live-5",
       "category": "Domestic & Ministries",
       "time": "Dec 04, 2026",
       "agency": "OnlineKhabar",
@@ -36,7 +76,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/how-strong-is-sher-bahadur-deubas-faction-in-the-nepali-congress.html"
     },
     {
-      "id": "act-live-2",
+      "id": "act-live-6",
       "category": "Domestic & Ministries",
       "time": "Dec 04, 2026",
       "agency": "OnlineKhabar",
@@ -46,7 +86,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/nepals-batting-collapse-hands-italy-comfortable-victory.html"
     },
     {
-      "id": "act-live-3",
+      "id": "act-live-7",
       "category": "Official & Diplomatic",
       "time": "Dec 04, 2026",
       "agency": "OnlineKhabar",
@@ -56,7 +96,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/free-visa-free-ticket-to-be-scrapped.html"
     },
     {
-      "id": "act-live-4",
+      "id": "act-live-8",
       "category": "Domestic & Ministries",
       "time": "Dec 04, 2026",
       "agency": "OnlineKhabar",
@@ -66,7 +106,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/musikots-15-bed-hospital-building-completed-handover-delayed-over-unpaid-dues.html"
     },
     {
-      "id": "act-live-5",
+      "id": "act-live-9",
       "category": "Judiciary & Law",
       "time": "Dec 04, 2026",
       "agency": "OnlineKhabar",
@@ -76,7 +116,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/9-indian-women-arrested.html"
     },
     {
-      "id": "act-live-6",
+      "id": "act-live-10",
       "category": "Official & Diplomatic",
       "time": "Dec 04, 2026",
       "agency": "OnlineKhabar",
@@ -86,7 +126,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/cold-increases-in-karnali.html"
     },
     {
-      "id": "act-live-7",
+      "id": "act-live-11",
       "category": "Official & Diplomatic",
       "time": "Dec 04, 2026",
       "agency": "OnlineKhabar",
@@ -94,46 +134,6 @@
       "summary": "The government has not yet announced a date for the local elections; however, talk about mayoral aspirants has already begun in Bharatpur Metropolitan City. Aspirants from the ruling Rastriya Swatantra Party (RSP), the main opposition Nepali Congress, the CPN-...",
       "sourceName": "OnlineKhabar",
       "sourceUrl": "https://english.onlinekhabar.com/bharatpur-mayoral-race-heats-up.html"
-    },
-    {
-      "id": "act-live-8",
-      "category": "Domestic & Ministries",
-      "time": "Dec 04, 2026",
-      "agency": "OnlineKhabar",
-      "title": "A Nepali doctor’s journey of perseverance",
-      "summary": "For Sagar Dhital, 39, the journey to becoming a doctor began with a childhood shaped by poverty, limited opportunities and his mother’s determination to educate her children. Growing up in Katunje, Kavrepalanchok, electricity and roads were unavailable. Reachi...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/a-nepali-doctors-journey-of-perseverance.html"
-    },
-    {
-      "id": "act-live-9",
-      "category": "Domestic & Ministries",
-      "time": "Dec 04, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Another bomb threat at Amitabh Bachchan’s bungalow, Jalsa",
-      "summary": "Kathmandu, December 4 Bollywood actor Amitabh Bachchan’s Mumbai residence, Jalsa, has once again been targeted with a threat. This time, the threat came through an email. According to the email, the bungalow could be attacked between December 12 and 31. Gujara...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/another-bomb-threat-amitabh-bachchans.html"
-    },
-    {
-      "id": "act-live-10",
-      "category": "Judiciary & Law",
-      "time": "Dec 04, 2026",
-      "agency": "OnlineKhabar",
-      "title": "At least 62 killed in two days of violence in Indonesia’s Papua region",
-      "summary": "Jakarta, December 4 At least 62 people have been killed and 69 injured in two days of violent clashes linked to the independence movement on the island of Papua in eastern Indonesia, police said. According to police spokesperson Johnny Isir, those injured incl...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/at-least-62-killed-in-two-days-of-violence-in-indonesias-papua-region.html"
-    },
-    {
-      "id": "act-live-11",
-      "category": "Domestic & Ministries",
-      "time": "Dec 04, 2026",
-      "agency": "OnlineKhabar",
-      "title": "PM Shah in Pokhara after Home Minister’s wedding, stays at resort on Phewa shore",
-      "summary": "Pokhara, December 4 Prime Minister Balen Shah has been staying at the Dorje Resort & Spa in Pokhara since Thursday evening, after attending Home Minister Sudhan Gurung’s wedding in Gorkha. Prime Minister Shah and his wife reached Barpak in Gorkha on Wednesday ...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/pm-shah-in-pokhara.html"
     }
   ],
   "protests": [
