@@ -3,20 +3,110 @@
   "bsDate": "७ मंसिर २०८३, सोमबार",
   "leadDispatch": {
     "kicker": "Lead Dispatch • OnlineKhabar",
-    "title": "Nepal to showcase 23 major infrastructure projects at investment summit next week",
-    "summary": "Kathmandu, December 4 Nepal is preparing to showcase 23 major infrastructure projects to domestic and international investors at the Nepal Infrastructure Summit 2026, scheduled to take place in Kathmandu on December 9 and 10. The two-day conference aims to att...",
+    "title": "Light rain and snowfall likely in high Himalayan regions, fog expected in Tarai and valleys",
+    "summary": "Kathmandu, December 4 Nepal is currently experiencing a partial influence of westerly winds. According to the Meteorological Forecasting Division of the Department of Hydrology and Meteorology, the weather is partly cloudy across the country. Fog and haze have...",
     "primaryLinkText": "Read on OnlineKhabar",
-    "primaryLinkUrl": "https://english.onlinekhabar.com/investment-summit-next-projects.html"
+    "primaryLinkUrl": "https://english.onlinekhabar.com/light-rain-and-snowfall-likely-in-high-himalayan-regions-fog-expected-in-tarai-and-valleys.html"
   },
   "breakingTicker": [
-    "Nepal to showcase 23 major infrastructure projects at investment summit next week",
-    "Balen faces pushback from Paudel and Aryal over ordinance spree",
-    "Govt limits employees to one foreign trip a year, tightens fuel-use rules",
-    "NEPSE to introduce free-float-based benchmark index by December"
+    "Light rain and snowfall likely in high Himalayan regions, fog expected in Tarai and valleys",
+    "Nepal Army to recruit around 5,500 personnel",
+    "10 construction companies blacklisted",
+    "Power supply to be disrupted for four hours in parts of Kathmandu and Lalitpur on Saturday and Sunday"
   ],
   "activities": [
     {
       "id": "act-live-0",
+      "category": "Domestic & Ministries",
+      "time": "Dec 04, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Light rain and snowfall likely in high Himalayan regions, fog expected in Tarai and valleys",
+      "summary": "Kathmandu, December 4 Nepal is currently experiencing a partial influence of westerly winds. According to the Meteorological Forecasting Division of the Department of Hydrology and Meteorology, the weather is partly cloudy across the country. Fog and haze have...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/light-rain-and-snowfall-likely-in-high-himalayan-regions-fog-expected-in-tarai-and-valleys.html"
+    },
+    {
+      "id": "act-live-1",
+      "category": "Domestic & Ministries",
+      "time": "Dec 04, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Nepal Army to recruit around 5,500 personnel",
+      "summary": "Kathmandu, December 4 The Nepal Army has invited applications for open competition to fill vacancies in military and various follower-category positions. Through the recruitment drive, the army plans to recruit around 5,500 personnel. According to a notice pub...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/nepal-army-to-recruit-around-5500-personnel.html"
+    },
+    {
+      "id": "act-live-2",
+      "category": "Domestic & Ministries",
+      "time": "Dec 04, 2026",
+      "agency": "OnlineKhabar",
+      "title": "10 construction companies blacklisted",
+      "summary": "Kathmandu, December 4 The Public Procurement Monitoring Office has blacklisted 10 construction companies and suppliers. The office, which operates under the Office of the Prime Minister and Council of Ministers, decided to blacklist the 10 construction compani...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/10-construction-companies-blacklisted.html"
+    },
+    {
+      "id": "act-live-3",
+      "category": "Domestic & Ministries",
+      "time": "Dec 04, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Power supply to be disrupted for four hours in parts of Kathmandu and Lalitpur on Saturday and Sunday",
+      "summary": "Kathmandu, December 4 Electricity supply will be disrupted in various areas of Kathmandu and Lalitpur on Saturday and Sunday as maintenance and upgradation work continues at the 132 kV Syuchatar Substation to make the power supply system in the Kathmandu Valle...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/power-supply-to-be-disrupted-for-four-hours-in-parts-of-kathmandu-and-lalitpur-on-saturday-and-sunday.html"
+    },
+    {
+      "id": "act-live-4",
+      "category": "Domestic & Ministries",
+      "time": "Dec 04, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Deuba faction’s Sudurpaschim provincial convention postponed",
+      "summary": "Dhangadhi, December 4 The Sudurpaschim Province convention of the Nepali Congress’s Sher Bahadur Deuba faction has been postponed until further notice. Deuba inaugurated the convention on Tuesday, but it has been suspended until further notice. Meghraj Khadka,...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/deuba-factions-sudurpaschim-provincial-convention-postponed.html"
+    },
+    {
+      "id": "act-live-5",
+      "category": "Official & Diplomatic",
+      "time": "Dec 04, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Minister Paudel says efforts intensified to remove Nepal from EU air safety list",
+      "summary": "Kathmandu, December 4 Minister for Culture, Tourism and Civil Aviation Khadkaraj Paudel (Ganesh) has said that legal, institutional, technical and diplomatic efforts have been intensified to remove Nepal from the European Union (EU) Air Safety List. Paudel sai...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/minister-paudel-says-efforts-intensified-to-remove-nepal-from-eu-air-safety-list.html"
+    },
+    {
+      "id": "act-live-6",
+      "category": "Judiciary & Law",
+      "time": "Dec 04, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Three Malaysian ambassadors linked to alleged scam in Nepali workers’ medical tests",
+      "summary": "Kathmandu, December 4 Three Malaysian ambassadors to Nepal have been linked to an alleged scam involving medical examinations of Nepali workers seeking employment in Malaysia, according to an investigation by the Central Investigation Bureau (CIB) of Nepal Pol...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/malaysian-ambassadors-workers-scam.html"
+    },
+    {
+      "id": "act-live-7",
+      "category": "Domestic & Ministries",
+      "time": "Dec 04, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Tiger that killed a man in Chitwan’s Madi captured",
+      "summary": "Chitwan, December 4 A tiger that killed a local resident in Madi Municipality of Chitwan was tranquilised and captured on Thursday morning. The tiger was captured after it entered a cowshed belonging to Hariprasad Bhandari in Tamtas, Ward 9 of Madi Municipalit...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/maneater-tiger-madi-captured.html"
+    },
+    {
+      "id": "act-live-8",
+      "category": "Domestic & Ministries",
+      "time": "Dec 04, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Australia’s migration politics put Nepal’s students and education ties at risk",
+      "summary": "The global higher education landscape is undergoing significant political and economic changes, challenging the core principles of international academic exchange. Among the world’s four major study destinations—the United States, the United Kingdom, Canada an...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/australia-migration-politics-nepals-students-risk.html"
+    },
+    {
+      "id": "act-live-9",
       "category": "Domestic & Ministries",
       "time": "Dec 04, 2026",
       "agency": "OnlineKhabar",
@@ -26,7 +116,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/investment-summit-next-projects.html"
     },
     {
-      "id": "act-live-1",
+      "id": "act-live-10",
       "category": "Media & Civic",
       "time": "Dec 04, 2026",
       "agency": "OnlineKhabar",
@@ -36,7 +126,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/balen-paudel-aryal-ordinance.html"
     },
     {
-      "id": "act-live-2",
+      "id": "act-live-11",
       "category": "Official & Diplomatic",
       "time": "Dec 04, 2026",
       "agency": "OnlineKhabar",
@@ -44,96 +134,6 @@
       "summary": "Kathmandu, December 3 The government has issued two separate circulars directing public bodies to control fuel consumption in official vehicles and regulate foreign visits by government employees as part of efforts to curb public expenditure. The Office of the...",
       "sourceName": "OnlineKhabar",
       "sourceUrl": "https://english.onlinekhabar.com/govt-limits-foreign-trip-of-employee.html"
-    },
-    {
-      "id": "act-live-3",
-      "category": "Domestic & Ministries",
-      "time": "Dec 04, 2026",
-      "agency": "OnlineKhabar",
-      "title": "NEPSE to introduce free-float-based benchmark index by December",
-      "summary": "Kathmandu, December 3 The Nepal Stock Exchange (NEPSE) has pledged to introduce a new benchmark index based on free-float shares by December, saying final preparations are underway to develop an index that better reflects the actual state of Nepal’s securities...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/nepse-free-float-benchmark-index.html"
-    },
-    {
-      "id": "act-live-4",
-      "category": "Domestic & Ministries",
-      "time": "Dec 04, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Kathmandu Metropolitan City steps up night patrols, fines four for illegal waste dumping",
-      "summary": "Kathmandu, December 3 Kathmandu Metropolitan City has intensified nighttime monitoring to curb the illegal dumping of waste in public places, fining four individuals and establishments on Wednesday night. The monitoring was carried out by the metropolis’s Envi...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/kmc-fines-illegal-waste-dumping.html"
-    },
-    {
-      "id": "act-live-5",
-      "category": "Domestic & Ministries",
-      "time": "Dec 04, 2026",
-      "agency": "OnlineKhabar",
-      "title": "World Cup Qualifier Play-off tickets priced at Rs 200 and Rs 250",
-      "summary": "Kathmandu, December 3 Tickets for the ICC Cricket World Cup Qualifier Play-off matches in Nepal have been priced at Rs 200 for general seating and Rs 250 for premium seating. The Cricket Association of Nepal (CAN) has appointed Qatar-based Q Tickets and Events...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/world-cup-qualifier-play-off-tickets-priced-at-rs-200-and-rs-250.html"
-    },
-    {
-      "id": "act-live-6",
-      "category": "Media & Civic",
-      "time": "Dec 04, 2026",
-      "agency": "OnlineKhabar",
-      "title": "President cites complexity as two ordinances remain under review",
-      "summary": "Kathmandu, December 3 President Ram Chandra Paudel has issued one of the three ordinances pending at the President’s Office, while keeping two others under review, citing the complexity of their provisions. The President’s Office announced on Thursday that Pau...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/president-complexity-ordinance.html"
-    },
-    {
-      "id": "act-live-7",
-      "category": "Judiciary & Law",
-      "time": "Dec 04, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Army win men’s cricket gold at 10th National Games, defeat APF by seven runs",
-      "summary": "Kathmandu, December 3 Tribhuvan Army Club have won the gold medal in men’s cricket at the 10th National Games. Army defeated the Armed Police Force (APF) Club by seven runs in the final held in Surkhet on Thursday to claim the gold medal. APF, who lost the fin...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/army-win-mens-cricket-gold-at-10th-national-games-defeat-apf-by-seven-runs.html"
-    },
-    {
-      "id": "act-live-8",
-      "category": "Official & Diplomatic",
-      "time": "Dec 04, 2026",
-      "agency": "OnlineKhabar",
-      "title": "China pledges support to boost imports of Nepali products",
-      "summary": "Kathmandu, December 3 Chinese Ambassador to Nepal Zhang Maoming has said that economic and trade cooperation between Nepal and China is further strengthening relations between the two countries. Addressing the international trade fair that began on Thursday at...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/china-pledges-support-to-boost-imports-of-nepali-products.html"
-    },
-    {
-      "id": "act-live-9",
-      "category": "Domestic & Ministries",
-      "time": "Dec 04, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Real estate transactions increase by 38 per cent, property values rise by up to 200 per cent",
-      "summary": "Kathmandu, December 3 Real estate transactions have picked up in the current fiscal year, with the number of transactions increasing by 38 per cent and property values rising by more than 200 per cent, according to a quarterly study by Nepal Rastra Bank. Accor...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/real-estate-transactions-increase-by-38-per-cent-property-values-rise-by-up-to-200-per-cent.html"
-    },
-    {
-      "id": "act-live-10",
-      "category": "Official & Diplomatic",
-      "time": "Dec 04, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Former King Gyanendra’s granddaughter Purnika to get married",
-      "summary": "Kathmandu, December 3 Purnika Rajyalaxmi Devi Shah, granddaughter of former King Gyanendra Shah, is set to get married. Phani Raj Pathak, the former king’s press secretary, said the wedding has been scheduled for Falgun 26 and 27. She is set to marry Srijit Ba...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/former-king-gyanendras-granddaughter-purnika-to-get-married.html"
-    },
-    {
-      "id": "act-live-11",
-      "category": "Domestic & Ministries",
-      "time": "Dec 04, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Govt allocates scholarship quotas for 140,284 disadvantaged students in grades 6 and 9",
-      "summary": "Kathmandu, December 3 The government has allocated scholarship quotas for 140,284 disadvantaged students studying in grades 6 and 9 for the current fiscal year. According to the Department of Education, scholarships have been allocated for 66,944 students in g...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/govt-scholarship-quotas-grade-6-9.html"
     }
   ],
   "protests": [
