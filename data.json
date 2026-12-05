@@ -3,20 +3,30 @@
   "bsDate": "७ मंसिर २०८३, सोमबार",
   "leadDispatch": {
     "kicker": "Lead Dispatch • OnlineKhabar",
-    "title": "Once Deuba’s trusted lieutenant, Purna Bahadur Khadka now stands alone",
-    "summary": "Kathmandu, December 5 Nepali Congress leader Purna Bahadur Khadka was never particularly forthcoming with the press, but his political influence often kept him in the news. As long as Sher Bahadur Deuba led the party, Khadka wielded considerable influence both...",
+    "title": "Govt declares 3,292 missing flood victims dead, clearing way for families to receive relief",
+    "summary": "Kathmandu, December 4 The government has officially declared 3,292 people who went missing in the floods of August 26 dead, clearing the way for their families to receive relief payments and complete essential legal and administrative procedures. The declarati...",
     "primaryLinkText": "Read on OnlineKhabar",
-    "primaryLinkUrl": "https://english.onlinekhabar.com/purna-bahadur-khadka-stands-alone.html"
+    "primaryLinkUrl": "https://english.onlinekhabar.com/declare-missing-flood-victim-dead.html"
   },
   "breakingTicker": [
+    "Govt declares 3,292 missing flood victims dead, clearing way for families to receive relief",
     "Once Deuba’s trusted lieutenant, Purna Bahadur Khadka now stands alone",
     "Eight years on, gold deposit scheme remains unused by commercial banks",
-    "How one Nepali researcher is changing the way governments think about health",
-    "Supreme Court orders hospital, immigration department not to obstruct kidney transplant of Bangladeshi patient"
+    "How one Nepali researcher is changing the way governments think about health"
   ],
   "activities": [
     {
       "id": "act-live-0",
+      "category": "Domestic & Ministries",
+      "time": "Dec 05, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Govt declares 3,292 missing flood victims dead, clearing way for families to receive relief",
+      "summary": "Kathmandu, December 4 The government has officially declared 3,292 people who went missing in the floods of August 26 dead, clearing the way for their families to receive relief payments and complete essential legal and administrative procedures. The declarati...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/declare-missing-flood-victim-dead.html"
+    },
+    {
+      "id": "act-live-1",
       "category": "Domestic & Ministries",
       "time": "Dec 05, 2026",
       "agency": "OnlineKhabar",
@@ -26,7 +36,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/purna-bahadur-khadka-stands-alone.html"
     },
     {
-      "id": "act-live-1",
+      "id": "act-live-2",
       "category": "Domestic & Ministries",
       "time": "Dec 05, 2026",
       "agency": "OnlineKhabar",
@@ -36,7 +46,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/gold-deposit-scheme-unused.html"
     },
     {
-      "id": "act-live-2",
+      "id": "act-live-3",
       "category": "Domestic & Ministries",
       "time": "Dec 05, 2026",
       "agency": "OnlineKhabar",
@@ -46,7 +56,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/udaya-narayan-yadav-health-policy.html"
     },
     {
-      "id": "act-live-3",
+      "id": "act-live-4",
       "category": "Judiciary & Law",
       "time": "Dec 05, 2026",
       "agency": "OnlineKhabar",
@@ -56,7 +66,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/supreme-court-orders-hospital-immigration-department-not-to-obstruct-kidney-transplant-of-bangladeshi-patient.html"
     },
     {
-      "id": "act-live-5",
+      "id": "act-live-6",
       "category": "Official & Diplomatic",
       "time": "Dec 05, 2026",
       "agency": "OnlineKhabar",
@@ -66,7 +76,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/prachanda-foreign-weakan-nationalism.html"
     },
     {
-      "id": "act-live-6",
+      "id": "act-live-7",
       "category": "Domestic & Ministries",
       "time": "Dec 05, 2026",
       "agency": "OnlineKhabar",
@@ -76,7 +86,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/kumon-nepal-holds-seminar.html"
     },
     {
-      "id": "act-live-7",
+      "id": "act-live-8",
       "category": "Domestic & Ministries",
       "time": "Dec 05, 2026",
       "agency": "OnlineKhabar",
@@ -86,7 +96,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/general-convention-destruction-nidhi.html"
     },
     {
-      "id": "act-live-8",
+      "id": "act-live-9",
       "category": "Domestic & Ministries",
       "time": "Dec 05, 2026",
       "agency": "OnlineKhabar",
@@ -96,7 +106,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/nepse-falls-16-points.html"
     },
     {
-      "id": "act-live-9",
+      "id": "act-live-10",
       "category": "Official & Diplomatic",
       "time": "Dec 05, 2026",
       "agency": "OnlineKhabar",
@@ -106,7 +116,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/deuba-calls-gagan-foreign-agent.html"
     },
     {
-      "id": "act-live-10",
+      "id": "act-live-11",
       "category": "Domestic & Ministries",
       "time": "Dec 05, 2026",
       "agency": "OnlineKhabar",
@@ -116,24 +126,14 @@
       "sourceUrl": "https://english.onlinekhabar.com/from-business-to-institution-the-founders-role-in-building-organisational-culture.html"
     },
     {
-      "id": "act-live-11",
-      "category": "Domestic & Ministries",
-      "time": "Dec 05, 2026",
-      "agency": "OnlineKhabar",
-      "title": "How strong is Sher Bahadur Deuba’s faction in the Nepali Congress?",
-      "summary": "Kathmandu, December 4 Former Nepali Congress president Sher Bahadur Deuba’s faction is preparing to hold its own 15th general convention, two months after the party’s establishment faction completed its convention. The Deuba faction has scheduled its conventio...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/how-strong-is-sher-bahadur-deubas-faction-in-the-nepali-congress.html"
-    },
-    {
       "id": "act-live-12",
       "category": "Domestic & Ministries",
       "time": "Dec 05, 2026",
       "agency": "Nepal News",
-      "title": "Trump touts his tariffs at TSMC Arizona expansion as Taiwan firm to invest additional $100 billion",
-      "summary": "WASHINGTON DC: US President Donald Trump touted his tariff policies on Friday even as Taiwanese semiconductor giant TSMC announced plans to inject an additional USD 100 billion into its American operations. TSMC Chief Executive Officer CC Wei unveiled the fres...",
+      "title": "Dr. Shesh Narayan Poudel appointed director general of Department of Transport Management",
+      "summary": "KATHMANDU: The Ministry of Infrastructure Development has appointed Joint Secretary Dr. Shesh Narayan Poudel as the new Director General of the Department of Transport Management. Dr. Poudel, who brings both administrative and technical experience to the role,...",
       "sourceName": "Nepal News",
-      "sourceUrl": "https://english.nepalnews.com/s/international/trump-touts-his-tariffs-at-tsmc-arizona-expansion-as-taiwan-firm-to-invest-additional-100-billion/"
+      "sourceUrl": "https://english.nepalnews.com/s/nation/dr-shesh-narayan-poudel-appointed-director-general-of-department-of-transport-management/"
     }
   ],
   "protests": [
@@ -151,7 +151,7 @@
   ],
   "rumors": [
     {
-      "id": "rum-live-4",
+      "id": "rum-live-5",
       "status": "Active Controversy",
       "title": "Nepal Telecom rejects report on billing system, denies Rs 10 billion loss",
       "circulatingOn": "OnlineKhabar (Dec 05, 2026)",
