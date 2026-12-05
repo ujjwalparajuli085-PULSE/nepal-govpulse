@@ -3,20 +3,30 @@
   "bsDate": "७ मंसिर २०८३, सोमबार",
   "leadDispatch": {
     "kicker": "Lead Dispatch • OnlineKhabar",
-    "title": "Supreme Court orders hospital, immigration department not to obstruct kidney transplant of Bangladeshi patient",
-    "summary": "Kathmandu, December 4 Supreme Court has issued an interim order directing the Department of Immigration and Mediciti Hospital not to obstruct the kidney transplant and continued treatment of a Bangladeshi woman whose visa expired while she was receiving medica...",
+    "title": "How one Nepali researcher is changing the way governments think about health",
+    "summary": "Dr Uday Narayan Yadav, 36, grew up in a family where making ends meet was a daily struggle. His father herded buffaloes and sold milk to support the family. Born in Rani, Ward 13 of Biratnagar Metropolitan City, Yadav’s early life was far removed from the worl...",
     "primaryLinkText": "Read on OnlineKhabar",
-    "primaryLinkUrl": "https://english.onlinekhabar.com/supreme-court-orders-hospital-immigration-department-not-to-obstruct-kidney-transplant-of-bangladeshi-patient.html"
+    "primaryLinkUrl": "https://english.onlinekhabar.com/udaya-narayan-yadav-health-policy.html"
   },
   "breakingTicker": [
+    "How one Nepali researcher is changing the way governments think about health",
     "Supreme Court orders hospital, immigration department not to obstruct kidney transplant of Bangladeshi patient",
     "Prachanda says foreign influence is weakening nationalism in Nepal’s education sector",
-    "KUMON Nepal holds seminar on rethinking mathematics education in AI era",
-    "Special general convention was internal destruction, an undesirable act: Bimalendra Nidhi"
+    "KUMON Nepal holds seminar on rethinking mathematics education in AI era"
   ],
   "activities": [
     {
       "id": "act-live-0",
+      "category": "Domestic & Ministries",
+      "time": "Dec 05, 2026",
+      "agency": "OnlineKhabar",
+      "title": "How one Nepali researcher is changing the way governments think about health",
+      "summary": "Dr Uday Narayan Yadav, 36, grew up in a family where making ends meet was a daily struggle. His father herded buffaloes and sold milk to support the family. Born in Rani, Ward 13 of Biratnagar Metropolitan City, Yadav’s early life was far removed from the worl...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/udaya-narayan-yadav-health-policy.html"
+    },
+    {
+      "id": "act-live-1",
       "category": "Judiciary & Law",
       "time": "Dec 05, 2026",
       "agency": "OnlineKhabar",
@@ -26,7 +36,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/supreme-court-orders-hospital-immigration-department-not-to-obstruct-kidney-transplant-of-bangladeshi-patient.html"
     },
     {
-      "id": "act-live-2",
+      "id": "act-live-3",
       "category": "Official & Diplomatic",
       "time": "Dec 05, 2026",
       "agency": "OnlineKhabar",
@@ -36,7 +46,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/prachanda-foreign-weakan-nationalism.html"
     },
     {
-      "id": "act-live-3",
+      "id": "act-live-4",
       "category": "Domestic & Ministries",
       "time": "Dec 05, 2026",
       "agency": "OnlineKhabar",
@@ -46,7 +56,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/kumon-nepal-holds-seminar.html"
     },
     {
-      "id": "act-live-4",
+      "id": "act-live-5",
       "category": "Domestic & Ministries",
       "time": "Dec 05, 2026",
       "agency": "OnlineKhabar",
@@ -56,7 +66,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/general-convention-destruction-nidhi.html"
     },
     {
-      "id": "act-live-5",
+      "id": "act-live-6",
       "category": "Domestic & Ministries",
       "time": "Dec 05, 2026",
       "agency": "OnlineKhabar",
@@ -66,7 +76,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/nepse-falls-16-points.html"
     },
     {
-      "id": "act-live-6",
+      "id": "act-live-7",
       "category": "Official & Diplomatic",
       "time": "Dec 05, 2026",
       "agency": "OnlineKhabar",
@@ -76,7 +86,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/deuba-calls-gagan-foreign-agent.html"
     },
     {
-      "id": "act-live-7",
+      "id": "act-live-8",
       "category": "Domestic & Ministries",
       "time": "Dec 05, 2026",
       "agency": "OnlineKhabar",
@@ -86,7 +96,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/from-business-to-institution-the-founders-role-in-building-organisational-culture.html"
     },
     {
-      "id": "act-live-8",
+      "id": "act-live-9",
       "category": "Domestic & Ministries",
       "time": "Dec 05, 2026",
       "agency": "OnlineKhabar",
@@ -96,7 +106,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/how-strong-is-sher-bahadur-deubas-faction-in-the-nepali-congress.html"
     },
     {
-      "id": "act-live-9",
+      "id": "act-live-10",
       "category": "Domestic & Ministries",
       "time": "Dec 05, 2026",
       "agency": "OnlineKhabar",
@@ -106,7 +116,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/nepals-batting-collapse-hands-italy-comfortable-victory.html"
     },
     {
-      "id": "act-live-10",
+      "id": "act-live-11",
       "category": "Official & Diplomatic",
       "time": "Dec 05, 2026",
       "agency": "OnlineKhabar",
@@ -114,16 +124,6 @@
       "summary": "Kathmandu, December 4 Minister for Youth, Labour and Employment Ramjee Yadav has said the government is moving to end the “free visa, free ticket” system to curb fraud in the foreign employment sector. Speaking at a program organised by the Department of Forei...",
       "sourceName": "OnlineKhabar",
       "sourceUrl": "https://english.onlinekhabar.com/free-visa-free-ticket-to-be-scrapped.html"
-    },
-    {
-      "id": "act-live-11",
-      "category": "Domestic & Ministries",
-      "time": "Dec 05, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Musikot’s 15-bed hospital building completed, handover delayed over unpaid dues",
-      "summary": "Gulmi, December 4 Construction of a 15-bed basic hospital building at Wamitaksar in Ward No. 7 of Musikot Municipality, Gulmi, has been completed. However, the building has yet to be handed over to the municipality because the construction contractor has not r...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/musikots-15-bed-hospital-building-completed-handover-delayed-over-unpaid-dues.html"
     },
     {
       "id": "act-live-12",
@@ -151,7 +151,7 @@
   ],
   "rumors": [
     {
-      "id": "rum-live-1",
+      "id": "rum-live-2",
       "status": "Active Controversy",
       "title": "Nepal Telecom rejects report on billing system, denies Rs 10 billion loss",
       "circulatingOn": "OnlineKhabar (Dec 05, 2026)",
