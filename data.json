@@ -3,20 +3,50 @@
   "bsDate": "७ मंसिर २०८३, सोमबार",
   "leadDispatch": {
     "kicker": "Lead Dispatch • OnlineKhabar",
-    "title": "Nepali Congress calls rival 15th general convention activities illegal",
-    "summary": "Kathmandu, December 6 The Nepali Congress has described activities being carried out at Khula Manch under the banner of a committee preparing for the party’s 15th regular general convention as unauthorised and illegal, warning against the misuse of its four-st...",
+    "title": "Fire at cold storage facility inflicts damage worth 50 million rupees",
+    "summary": "Rolpa, December 6 Property worth 55.5 million rupees was damaged after a fire broke out at a cold storage facility in Rolpa. According to Police Inspector Krishna Shrestha, Information Officer at the District Police Office, the fire broke out last night at a c...",
     "primaryLinkText": "Read on OnlineKhabar",
-    "primaryLinkUrl": "https://english.onlinekhabar.com/nepali-congress-rival-convention-illegal.html"
+    "primaryLinkUrl": "https://english.onlinekhabar.com/fire-at-cold-storage-facility-inflicts-damage-worth-50-million-rupees.html"
   },
   "breakingTicker": [
-    "Nepali Congress calls rival 15th general convention activities illegal",
-    "Dadi Sapkota and the art of preserving Nepal’s forgotten histories",
-    "DNA tests identify 13 victims of Bhotekoshi floods, remains handed over to families",
-    "18 civil society leaders urge govt to convene Parliament immediately"
+    "Fire at cold storage facility inflicts damage worth 50 million rupees",
+    "Absconding cheque dishonour case convict arrested",
+    "A washing machine, a lifetime of expectations and the price of women’s time",
+    "Nepali Congress calls rival 15th general convention activities illegal"
   ],
   "activities": [
     {
-      "id": "act-live-0",
+      "id": "act-live-1",
+      "category": "Judiciary & Law",
+      "time": "Dec 06, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Fire at cold storage facility inflicts damage worth 50 million rupees",
+      "summary": "Rolpa, December 6 Property worth 55.5 million rupees was damaged after a fire broke out at a cold storage facility in Rolpa. According to Police Inspector Krishna Shrestha, Information Officer at the District Police Office, the fire broke out last night at a c...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/fire-at-cold-storage-facility-inflicts-damage-worth-50-million-rupees.html"
+    },
+    {
+      "id": "act-live-2",
+      "category": "Judiciary & Law",
+      "time": "Dec 06, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Absconding cheque dishonour case convict arrested",
+      "summary": "Kathmandu, December 6 Gokarna Basnet, 38, of Sotang Rural Municipality-3, Solukhumbu, who had been absconding in a cheque dishonour case, has been arrested. Basnet was sentenced by the Kathmandu District Court on August 17 to six months in prison, a fine equiv...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/absconding-cheque-dishonour-case-convict-arrested.html"
+    },
+    {
+      "id": "act-live-3",
+      "category": "Official & Diplomatic",
+      "time": "Dec 06, 2026",
+      "agency": "OnlineKhabar",
+      "title": "A washing machine, a lifetime of expectations and the price of women’s time",
+      "summary": "I cannot remember exactly when I first saw a washing machine advertisement, but I vividly recall watching commercials for Whirlpool washing machines on either Zee TV or Star Plus. The technology fascinated me. It seemed almost magical: Indian women dressed in ...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/washing-machine-price-of-womens-time.html"
+    },
+    {
+      "id": "act-live-4",
       "category": "Domestic & Ministries",
       "time": "Dec 06, 2026",
       "agency": "OnlineKhabar",
@@ -26,7 +56,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/nepali-congress-rival-convention-illegal.html"
     },
     {
-      "id": "act-live-1",
+      "id": "act-live-5",
       "category": "Official & Diplomatic",
       "time": "Dec 06, 2026",
       "agency": "OnlineKhabar",
@@ -36,7 +66,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/dadi-sapkota-preserving-nepal.html"
     },
     {
-      "id": "act-live-2",
+      "id": "act-live-6",
       "category": "Domestic & Ministries",
       "time": "Dec 06, 2026",
       "agency": "OnlineKhabar",
@@ -46,7 +76,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/dna-victims-bhotekoshi-floods-handed-families.html"
     },
     {
-      "id": "act-live-3",
+      "id": "act-live-7",
       "category": "Media & Civic",
       "time": "Dec 06, 2026",
       "agency": "OnlineKhabar",
@@ -56,7 +86,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/18-civil-society-leaders-urge-govt-to-convene-parliament-immediately.html"
     },
     {
-      "id": "act-live-4",
+      "id": "act-live-8",
       "category": "Domestic & Ministries",
       "time": "Dec 06, 2026",
       "agency": "OnlineKhabar",
@@ -66,7 +96,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/bhim-rawal-questions-govt-over-virtual-cabinet-meetings-asks-if-it-will-hold-meetings-on-facebook-next.html"
     },
     {
-      "id": "act-live-5",
+      "id": "act-live-9",
       "category": "Domestic & Ministries",
       "time": "Dec 06, 2026",
       "agency": "OnlineKhabar",
@@ -76,7 +106,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/janakpurdham-installs-41-tourism-information-and-directional-signboards-for-visitors.html"
     },
     {
-      "id": "act-live-6",
+      "id": "act-live-10",
       "category": "Media & Civic",
       "time": "Dec 06, 2026",
       "agency": "OnlineKhabar",
@@ -86,7 +116,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/president-has-no-authority-to-withhold-ordinances-says-asim-shah.html"
     },
     {
-      "id": "act-live-7",
+      "id": "act-live-11",
       "category": "Domestic & Ministries",
       "time": "Dec 06, 2026",
       "agency": "OnlineKhabar",
@@ -96,57 +126,27 @@
       "sourceUrl": "https://english.onlinekhabar.com/lamichhane-rsp-old-politics-problem.html"
     },
     {
-      "id": "act-live-8",
-      "category": "Domestic & Ministries",
-      "time": "Dec 06, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Technical study conducted in flood-affected areas of Dhaulagiri",
-      "summary": "Myagdi, December 6 A team of experts from the Ministry of Energy, Water Resources and Irrigation has conducted a technical study of flood-affected areas in the Dhaulagiri region. The team inspected flood damage along the banks of the Kaligandaki, Myagdi and Da...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/technical-study-conducted-in-flood-affected-areas-of-dhaulagiri.html"
-    },
-    {
-      "id": "act-live-10",
-      "category": "Domestic & Ministries",
-      "time": "Dec 06, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Preparations for Bala Chaturdashi Mela at Pashupatinath in final stage, parking and toilets free",
-      "summary": "Kathmandu, December 6 Preparations for the Bala Chaturdashi fair to be held at the Pashupati area on Monday have reached their final stage. The Pashupati Area Development Trust said preparations for the annual fair, held at Pashupatinath Temple on the 13th day...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/preparations-for-bala-chaturdashi-mela-at-pashupatinath-in-final-stage-parking-and-toilets-free.html"
-    },
-    {
-      "id": "act-live-11",
-      "category": "Domestic & Ministries",
-      "time": "Dec 06, 2026",
-      "agency": "OnlineKhabar",
-      "title": "62 per cent of soil samples in Karnali show pH-related problems",
-      "summary": "Karnali, December 6 Sixty-two per cent of soil samples tested in Karnali Province have shown problems related to acidity and alkalinity. Of the samples tested, 53 per cent were found to be acidic and nine per cent alkaline. The findings were presented in a pap...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/62-per-cent-of-soil-samples-in-karnali-show-ph-related-problems.html"
-    },
-    {
       "id": "act-live-12",
       "category": "Domestic & Ministries",
       "time": "Dec 06, 2026",
       "agency": "Nepal News",
-      "title": "Purbanchal University’s MBBS program faces faculty shortage and hospital infrastructure crisis",
-      "summary": "MORANG: After two decades of effort and waiting, Bachelor of Medicine, Bachelor of Surgery classes began at the School of Medicine under Purbanchal University in Gothgaun, Sundarharaicha Municipality, Morang. However, because there are not enough professors, a...",
+      "title": "World Cup Qualifiers Play-off: Nepal secures victory against Uganda",
+      "summary": "KATHMANDU: Nepal has registered its first win in the ICC ODI Cricket World Cup Qualifiers Play-off tournament. In the match held at TU International Cricket Ground today, Nepal defeated Uganda by 66 runs. Chasing a target of 210 runs set by Nepal, Uganda was b...",
       "sourceName": "Nepal News",
-      "sourceUrl": "https://english.nepalnews.com/s/health/purbanchal-universitys-mbbs-program-faces-faculty-shortage-and-hospital-infrastructure-crisis/"
+      "sourceUrl": "https://english.nepalnews.com/s/sports/world-cup-qualifiers-play-off-nepal-secures-victory-against-uganda/"
     }
   ],
   "protests": [
     {
-      "id": "prot-live-9",
+      "id": "prot-live-0",
       "zone": "National / Kathmandu",
       "location": "Kathmandu / Nepal",
       "date": "Dec 06, 2026",
-      "group": "Houthi rebels claim eight killed, 10 injured in Saudi airstrikes in Yemen",
-      "demand": "Sanaa, December 6 Yemen’s Houthi rebel group has claimed that at least eight people were killed and 10 others injured in Saudi airstrikes on Saturday. The latest attacks come amid escalating cross-border tensions between Yemen and Saudi Arabia. According to Al...",
+      "group": "Milk producers in Kavrepalanchowk demand price rise for raw milks",
+      "demand": "Banepa ( Kavrepalanchowk), December 6 Milk producers in Kavrepalanchowk have announced a programme of protest, demanding a prompt rise in the price of raw milk. In connection with this, a delegation from the Kavrepalanchowk District Milks Producers Cooperative...",
       "status": "Reported Today",
       "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/houthi-rebels-claim-eight-killed-10-injured-in-saudi-airstrikes-in-yemen.html"
+      "sourceUrl": "https://english.onlinekhabar.com/milk-producers-in-kavrepalanchowk-demand-price-rise-for-raw-milks.html"
     }
   ],
   "rumors": [
