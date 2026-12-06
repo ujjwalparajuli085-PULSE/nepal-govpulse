@@ -3,20 +3,40 @@
   "bsDate": "७ मंसिर २०८३, सोमबार",
   "leadDispatch": {
     "kicker": "Lead Dispatch • OnlineKhabar",
-    "title": "Fire at cold storage facility inflicts damage worth 50 million rupees",
-    "summary": "Rolpa, December 6 Property worth 55.5 million rupees was damaged after a fire broke out at a cold storage facility in Rolpa. According to Police Inspector Krishna Shrestha, Information Officer at the District Police Office, the fire broke out last night at a c...",
+    "title": "Deuba faction agrees on seven vice-presidents, seven general secretaries",
+    "summary": "Kathmandu, December 6 The Sher Bahadur Deuba faction of the Nepali Congress has reached an agreement to have seven vice-presidents, seven general secretaries and 15 joint general secretaries under its proposed party statute. The agreement was reached during di...",
     "primaryLinkText": "Read on OnlineKhabar",
-    "primaryLinkUrl": "https://english.onlinekhabar.com/fire-at-cold-storage-facility-inflicts-damage-worth-50-million-rupees.html"
+    "primaryLinkUrl": "https://english.onlinekhabar.com/deuba-faction-agrees-on-seven-vice-presidents-seven-general-secretaries.html"
   },
   "breakingTicker": [
+    "Deuba faction agrees on seven vice-presidents, seven general secretaries",
+    "Foreign Minister Khanal holds talks with Qatar’s labour minister in Doha",
     "Fire at cold storage facility inflicts damage worth 50 million rupees",
-    "Absconding cheque dishonour case convict arrested",
-    "A washing machine, a lifetime of expectations and the price of women’s time",
-    "Nepali Congress calls rival 15th general convention activities illegal"
+    "Absconding cheque dishonour case convict arrested"
   ],
   "activities": [
     {
+      "id": "act-live-0",
+      "category": "Domestic & Ministries",
+      "time": "Dec 06, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Deuba faction agrees on seven vice-presidents, seven general secretaries",
+      "summary": "Kathmandu, December 6 The Sher Bahadur Deuba faction of the Nepali Congress has reached an agreement to have seven vice-presidents, seven general secretaries and 15 joint general secretaries under its proposed party statute. The agreement was reached during di...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/deuba-faction-agrees-on-seven-vice-presidents-seven-general-secretaries.html"
+    },
+    {
       "id": "act-live-1",
+      "category": "Official & Diplomatic",
+      "time": "Dec 06, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Foreign Minister Khanal holds talks with Qatar’s labour minister in Doha",
+      "summary": "Kathmandu, December 6 Foreign Minister Shishir Khanal held bilateral talks with Qatar’s Minister of Labour, Dr Ali bin Saeed bin Samikh Al Marri, in Doha, the capital of Qatar. According to the Ministry of Foreign Affairs, the two ministers discussed various m...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/foreign-minister-khanal-holds-talks-with-qatars-labour-minister-in-doha.html"
+    },
+    {
+      "id": "act-live-3",
       "category": "Judiciary & Law",
       "time": "Dec 06, 2026",
       "agency": "OnlineKhabar",
@@ -26,7 +46,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/fire-at-cold-storage-facility-inflicts-damage-worth-50-million-rupees.html"
     },
     {
-      "id": "act-live-2",
+      "id": "act-live-4",
       "category": "Judiciary & Law",
       "time": "Dec 06, 2026",
       "agency": "OnlineKhabar",
@@ -36,7 +56,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/absconding-cheque-dishonour-case-convict-arrested.html"
     },
     {
-      "id": "act-live-3",
+      "id": "act-live-5",
       "category": "Official & Diplomatic",
       "time": "Dec 06, 2026",
       "agency": "OnlineKhabar",
@@ -46,7 +66,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/washing-machine-price-of-womens-time.html"
     },
     {
-      "id": "act-live-4",
+      "id": "act-live-6",
       "category": "Domestic & Ministries",
       "time": "Dec 06, 2026",
       "agency": "OnlineKhabar",
@@ -56,7 +76,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/nepali-congress-rival-convention-illegal.html"
     },
     {
-      "id": "act-live-5",
+      "id": "act-live-7",
       "category": "Official & Diplomatic",
       "time": "Dec 06, 2026",
       "agency": "OnlineKhabar",
@@ -66,7 +86,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/dadi-sapkota-preserving-nepal.html"
     },
     {
-      "id": "act-live-6",
+      "id": "act-live-8",
       "category": "Domestic & Ministries",
       "time": "Dec 06, 2026",
       "agency": "OnlineKhabar",
@@ -76,7 +96,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/dna-victims-bhotekoshi-floods-handed-families.html"
     },
     {
-      "id": "act-live-7",
+      "id": "act-live-9",
       "category": "Media & Civic",
       "time": "Dec 06, 2026",
       "agency": "OnlineKhabar",
@@ -86,7 +106,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/18-civil-society-leaders-urge-govt-to-convene-parliament-immediately.html"
     },
     {
-      "id": "act-live-8",
+      "id": "act-live-10",
       "category": "Domestic & Ministries",
       "time": "Dec 06, 2026",
       "agency": "OnlineKhabar",
@@ -96,7 +116,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/bhim-rawal-questions-govt-over-virtual-cabinet-meetings-asks-if-it-will-hold-meetings-on-facebook-next.html"
     },
     {
-      "id": "act-live-9",
+      "id": "act-live-11",
       "category": "Domestic & Ministries",
       "time": "Dec 06, 2026",
       "agency": "OnlineKhabar",
@@ -106,39 +126,19 @@
       "sourceUrl": "https://english.onlinekhabar.com/janakpurdham-installs-41-tourism-information-and-directional-signboards-for-visitors.html"
     },
     {
-      "id": "act-live-10",
-      "category": "Media & Civic",
-      "time": "Dec 06, 2026",
-      "agency": "OnlineKhabar",
-      "title": "President has no authority to withhold ordinances, says Asim Shah",
-      "summary": "Kathmandu, December 6 Asim Shah, political adviser to Prime Minister Balen Shah and general secretary of the Rastriya Swatantra Party (RSP), has said that issuing ordinances recommended by the government is part of the President’s constitutional role. With two...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/president-has-no-authority-to-withhold-ordinances-says-asim-shah.html"
-    },
-    {
-      "id": "act-live-11",
-      "category": "Domestic & Ministries",
-      "time": "Dec 06, 2026",
-      "agency": "OnlineKhabar",
-      "title": "The 8 warning signs Rabi Lamichhane sees in RSP",
-      "summary": "Kathmandu, December 6 Rastriya Swatantra Party (RSP) chair Rabi Lamichhane has expressed concern that the party may be drifting towards the same political practices it was established to challenge, urging its leaders, cadres and members to reflect on their con...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/lamichhane-rsp-old-politics-problem.html"
-    },
-    {
       "id": "act-live-12",
-      "category": "Domestic & Ministries",
+      "category": "Official & Diplomatic",
       "time": "Dec 06, 2026",
       "agency": "Nepal News",
-      "title": "World Cup Qualifiers Play-off: Nepal secures victory against Uganda",
-      "summary": "KATHMANDU: Nepal has registered its first win in the ICC ODI Cricket World Cup Qualifiers Play-off tournament. In the match held at TU International Cricket Ground today, Nepal defeated Uganda by 66 runs. Chasing a target of 210 runs set by Nepal, Uganda was b...",
+      "title": "Minister Khanal, Qatari Labour Minister discuss welfare of Nepali workers",
+      "summary": "KATHMANDU: Minister for Foreign Affairs, Shisir Khanal, held a meeting with Qatar’s Minister of Labour, Dr Ali bin Saeed bin Samikh Al Marri, in Doha today. The meeting focused on strengthening bilateral cooperation in the labour sector and safeguarding the ri...",
       "sourceName": "Nepal News",
-      "sourceUrl": "https://english.nepalnews.com/s/sports/world-cup-qualifiers-play-off-nepal-secures-victory-against-uganda/"
+      "sourceUrl": "https://english.nepalnews.com/s/diplomacy/minister-khanal-qatari-labour-minister-discuss-welfare-of-nepali-workers/"
     }
   ],
   "protests": [
     {
-      "id": "prot-live-0",
+      "id": "prot-live-2",
       "zone": "National / Kathmandu",
       "location": "Kathmandu / Nepal",
       "date": "Dec 06, 2026",
