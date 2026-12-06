@@ -3,20 +3,70 @@
   "bsDate": "७ मंसिर २०८३, सोमबार",
   "leadDispatch": {
     "kicker": "Lead Dispatch • OnlineKhabar",
-    "title": "Technical study conducted in flood-affected areas of Dhaulagiri",
-    "summary": "Myagdi, December 6 A team of experts from the Ministry of Energy, Water Resources and Irrigation has conducted a technical study of flood-affected areas in the Dhaulagiri region. The team inspected flood damage along the banks of the Kaligandaki, Myagdi and Da...",
+    "title": "18 civil society leaders urge govt to convene Parliament immediately",
+    "summary": "Kathmandu, December 6 Civil society leaders have expressed concern that the current government, which commands nearly a two-thirds majority, is attempting to govern through ordinances without convening a parliamentary session. Issuing a joint appeal on Sunday,...",
     "primaryLinkText": "Read on OnlineKhabar",
-    "primaryLinkUrl": "https://english.onlinekhabar.com/technical-study-conducted-in-flood-affected-areas-of-dhaulagiri.html"
+    "primaryLinkUrl": "https://english.onlinekhabar.com/18-civil-society-leaders-urge-govt-to-convene-parliament-immediately.html"
   },
   "breakingTicker": [
-    "Technical study conducted in flood-affected areas of Dhaulagiri",
-    "Preparations for Bala Chaturdashi Mela at Pashupatinath in final stage, parking and toilets free",
-    "62 per cent of soil samples in Karnali show pH-related problems",
-    "10th National Games: Nepal Police crowned karate champions"
+    "18 civil society leaders urge govt to convene Parliament immediately",
+    "Bhim Rawal questions govt over virtual Cabinet meetings, asks if it will hold meetings on Facebook next",
+    "Janakpurdham installs 41 tourism information and directional signboards for visitors",
+    "President has no authority to withhold ordinances, says Asim Shah"
   ],
   "activities": [
     {
       "id": "act-live-0",
+      "category": "Media & Civic",
+      "time": "Dec 06, 2026",
+      "agency": "OnlineKhabar",
+      "title": "18 civil society leaders urge govt to convene Parliament immediately",
+      "summary": "Kathmandu, December 6 Civil society leaders have expressed concern that the current government, which commands nearly a two-thirds majority, is attempting to govern through ordinances without convening a parliamentary session. Issuing a joint appeal on Sunday,...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/18-civil-society-leaders-urge-govt-to-convene-parliament-immediately.html"
+    },
+    {
+      "id": "act-live-1",
+      "category": "Domestic & Ministries",
+      "time": "Dec 06, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Bhim Rawal questions govt over virtual Cabinet meetings, asks if it will hold meetings on Facebook next",
+      "summary": "Kathmandu, December 6 Nepali Communist Party leader Dr Bhim Bahadur Rawal has strongly objected to the Cabinet holding a virtual meeting. Speaking at the launch of the book The Path We Walked with Comrade Pushpa Lal and Beyond, written by Ekaraj Pandey, on Sun...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/bhim-rawal-questions-govt-over-virtual-cabinet-meetings-asks-if-it-will-hold-meetings-on-facebook-next.html"
+    },
+    {
+      "id": "act-live-2",
+      "category": "Domestic & Ministries",
+      "time": "Dec 06, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Janakpurdham installs 41 tourism information and directional signboards for visitors",
+      "summary": "Kathmandu, December 6 A total of 41 tourism information boards and directional signboards have been installed in Janakpurdham, a major religious and cultural tourism destination, to make it easier for visitors to navigate the city. The boards and signs were in...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/janakpurdham-installs-41-tourism-information-and-directional-signboards-for-visitors.html"
+    },
+    {
+      "id": "act-live-3",
+      "category": "Media & Civic",
+      "time": "Dec 06, 2026",
+      "agency": "OnlineKhabar",
+      "title": "President has no authority to withhold ordinances, says Asim Shah",
+      "summary": "Kathmandu, December 6 Asim Shah, political adviser to Prime Minister Balen Shah and general secretary of the Rastriya Swatantra Party (RSP), has said that issuing ordinances recommended by the government is part of the President’s constitutional role. With two...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/president-has-no-authority-to-withhold-ordinances-says-asim-shah.html"
+    },
+    {
+      "id": "act-live-4",
+      "category": "Domestic & Ministries",
+      "time": "Dec 06, 2026",
+      "agency": "OnlineKhabar",
+      "title": "The 8 warning signs Rabi Lamichhane sees in RSP",
+      "summary": "Kathmandu, December 6 Rastriya Swatantra Party (RSP) chair Rabi Lamichhane has expressed concern that the party may be drifting towards the same political practices it was established to challenge, urging its leaders, cadres and members to reflect on their con...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/lamichhane-rsp-old-politics-problem.html"
+    },
+    {
+      "id": "act-live-5",
       "category": "Domestic & Ministries",
       "time": "Dec 06, 2026",
       "agency": "OnlineKhabar",
@@ -26,7 +76,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/technical-study-conducted-in-flood-affected-areas-of-dhaulagiri.html"
     },
     {
-      "id": "act-live-2",
+      "id": "act-live-7",
       "category": "Domestic & Ministries",
       "time": "Dec 06, 2026",
       "agency": "OnlineKhabar",
@@ -36,7 +86,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/preparations-for-bala-chaturdashi-mela-at-pashupatinath-in-final-stage-parking-and-toilets-free.html"
     },
     {
-      "id": "act-live-3",
+      "id": "act-live-8",
       "category": "Domestic & Ministries",
       "time": "Dec 06, 2026",
       "agency": "OnlineKhabar",
@@ -46,7 +96,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/62-per-cent-of-soil-samples-in-karnali-show-ph-related-problems.html"
     },
     {
-      "id": "act-live-4",
+      "id": "act-live-9",
       "category": "Judiciary & Law",
       "time": "Dec 06, 2026",
       "agency": "OnlineKhabar",
@@ -56,7 +106,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/nepal-police-crowned-karate-champions.html"
     },
     {
-      "id": "act-live-5",
+      "id": "act-live-10",
       "category": "Official & Diplomatic",
       "time": "Dec 06, 2026",
       "agency": "OnlineKhabar",
@@ -66,7 +116,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/bangladesh-india-sheikh-hasina-return.html"
     },
     {
-      "id": "act-live-6",
+      "id": "act-live-11",
       "category": "Domestic & Ministries",
       "time": "Dec 06, 2026",
       "agency": "OnlineKhabar",
@@ -76,69 +126,19 @@
       "sourceUrl": "https://english.onlinekhabar.com/kanchanpur-farmers-cultivate-turmeric-on-181-hectares-annual-output-exceeds-2081-tonnes.html"
     },
     {
-      "id": "act-live-7",
-      "category": "Judiciary & Law",
-      "time": "Dec 06, 2026",
-      "agency": "OnlineKhabar",
-      "title": "‘I still want to play for the national team’: Saraswati Chaudhary",
-      "summary": "Surkhet, December 6 Veteran volleyball player Saraswati Chaudhary, who has returned from Australia after two years, has made her comeback on the domestic court at the 10th National Games 2083. She returned to the National Games on Sunday, playing for her forme...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/i-still-want-play-saraswati-chaudhary.html"
-    },
-    {
-      "id": "act-live-8",
-      "category": "Judiciary & Law",
-      "time": "Dec 06, 2026",
-      "agency": "OnlineKhabar",
-      "title": "1 killed, another injured in motorcycle-truck collision in Dhankuta",
-      "summary": "Dhankuta, December 7 One person died, and another was injured when a motorcycle collided with a truck at Baguwa Khola in Sangurigadhi Rural Municipality-1, Dhankuta. According to police, the motorcycle, bearing registration number Province 1-02-040 Pa 6460, wa...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/1-killed-another-injured-in-motorcycle-truck-collision-in-dhankuta.html"
-    },
-    {
-      "id": "act-live-9",
-      "category": "Domestic & Ministries",
-      "time": "Dec 06, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Govt drops Bhrikutimandap from infrastructure summit project list",
-      "summary": "Kathmandu, December 6 The government has removed Bhrikutimandap from the list of projects to be showcased at the upcoming Nepal Infrastructure Summit. Bhrikutimandap had been among 23 major projects. After it was dropped from the project bank list, only 22 rem...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/govt-drops-bhrikutimandap.html"
-    },
-    {
-      "id": "act-live-10",
-      "category": "Media & Civic",
-      "time": "Dec 06, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Anthropic, OpenAI find cryptography ‘weaknesses’ but rule out immediate threat",
-      "summary": "Washington, December 6 Artificial intelligence companies OpenAI and Anthropic have independently identified weaknesses in cryptographic protocols but say their findings do not pose an immediate threat to the public. In a joint statement on Saturday, the two co...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/anthropic-openai-cryptography.html"
-    },
-    {
-      "id": "act-live-11",
-      "category": "Domestic & Ministries",
-      "time": "Dec 06, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Karnali and Gandaki share points in women’s football",
-      "summary": "Kathmandu, December 6 Karnali and Gandaki provinces have drawn in the women’s football competition of the 10th National Games. Both teams scored one goal each in the opening match, played at Karnali Stadium on Sunday morning. Each side took one point from the ...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/karnali-and-gandaki-share-points.html"
-    },
-    {
       "id": "act-live-12",
-      "category": "Judiciary & Law",
+      "category": "Domestic & Ministries",
       "time": "Dec 06, 2026",
       "agency": "Nepal News",
-      "title": "Kanchanpur police arrests 322 persons for drug trafficking in seven months",
-      "summary": "MAHENDRANAGAR: The District Police, Kanchanpur has arrested 322 persons on charge of involvement in drug trafficking and sale and distribution in the past seven-and-half months. Police Inspector Birendra Singh Thapa informed that 317 men and five women were ap...",
+      "title": "Experts’ team conducts technical assessment of flood-hit areas",
+      "summary": "MYAGDI: A team, comprising experts from the Ministry for Energy, Water Resources and Irrigation, carried out a technical assessment of the areas affected by the Dhaulagiri floods. The team visited the lower areas of Kaligangadaki, Myagdi and Daramkhola rivers ...",
       "sourceName": "Nepal News",
-      "sourceUrl": "https://english.nepalnews.com/s/crime-news/kanchanpur-police-arrests-322-persons-for-drug-trafficking-in-seven-months/"
+      "sourceUrl": "https://english.nepalnews.com/s/nation/experts-team-conducts-technical-assessment-of-flood-hit-areas/"
     }
   ],
   "protests": [
     {
-      "id": "prot-live-1",
+      "id": "prot-live-6",
       "zone": "National / Kathmandu",
       "location": "Kathmandu / Nepal",
       "date": "Dec 06, 2026",
