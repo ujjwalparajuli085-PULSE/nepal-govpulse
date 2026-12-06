@@ -3,20 +3,100 @@
   "bsDate": "७ मंसिर २०८३, सोमबार",
   "leadDispatch": {
     "kicker": "Lead Dispatch • OnlineKhabar",
-    "title": "77 people infected with HIV in Rolpa",
-    "summary": "Kathmandu, December 6 The number of people infected with HIV in Rolpa has reached 77. According to figures released by the District Health Office, Rolpa, 77 people in the district are living with HIV. Of them, 42 are men and 35 are women. The health office sai...",
+    "title": "Govt drops Bhrikutimandap from infrastructure summit project list",
+    "summary": "Kathmandu, December 6 The government has removed Bhrikutimandap from the list of projects to be showcased at the upcoming Nepal Infrastructure Summit. Bhrikutimandap had been among 23 major projects. After it was dropped from the project bank list, only 22 rem...",
     "primaryLinkText": "Read on OnlineKhabar",
-    "primaryLinkUrl": "https://english.onlinekhabar.com/77-people-infected-with-hiv-in-rolpa.html"
+    "primaryLinkUrl": "https://english.onlinekhabar.com/govt-drops-bhrikutimandap.html"
   },
   "breakingTicker": [
-    "77 people infected with HIV in Rolpa",
-    "How export controls on Nvidia chips are supposed to work to protect US national security",
-    "Nature Conservation Monument unveiled in Chitwan’s Kasara",
-    "Guita Hiti restored with $275,000 US grant"
+    "Govt drops Bhrikutimandap from infrastructure summit project list",
+    "Anthropic, OpenAI find cryptography ‘weaknesses’ but rule out immediate threat",
+    "Karnali and Gandaki share points in women’s football",
+    "Gold price jumps Rs 6,200 per tola"
   ],
   "activities": [
     {
       "id": "act-live-0",
+      "category": "Domestic & Ministries",
+      "time": "Dec 06, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Govt drops Bhrikutimandap from infrastructure summit project list",
+      "summary": "Kathmandu, December 6 The government has removed Bhrikutimandap from the list of projects to be showcased at the upcoming Nepal Infrastructure Summit. Bhrikutimandap had been among 23 major projects. After it was dropped from the project bank list, only 22 rem...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/govt-drops-bhrikutimandap.html"
+    },
+    {
+      "id": "act-live-1",
+      "category": "Media & Civic",
+      "time": "Dec 06, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Anthropic, OpenAI find cryptography ‘weaknesses’ but rule out immediate threat",
+      "summary": "Washington, December 6 Artificial intelligence companies OpenAI and Anthropic have independently identified weaknesses in cryptographic protocols but say their findings do not pose an immediate threat to the public. In a joint statement on Saturday, the two co...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/anthropic-openai-cryptography.html"
+    },
+    {
+      "id": "act-live-2",
+      "category": "Domestic & Ministries",
+      "time": "Dec 06, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Karnali and Gandaki share points in women’s football",
+      "summary": "Kathmandu, December 6 Karnali and Gandaki provinces have drawn in the women’s football competition of the 10th National Games. Both teams scored one goal each in the opening match, played at Karnali Stadium on Sunday morning. Each side took one point from the ...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/karnali-and-gandaki-share-points.html"
+    },
+    {
+      "id": "act-live-3",
+      "category": "Domestic & Ministries",
+      "time": "Dec 06, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Gold price jumps Rs 6,200 per tola",
+      "summary": "Kathmandu, December 6 Gold prices surged by Rs 6,200 per tola in the domestic market on Sunday, reaching Rs 257,200, according to the Federation of Nepal Gold and Silver Dealers’ Associations. The latest rate marks a sharp increase from Friday, when hallmark g...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/gold-price-jumps.html"
+    },
+    {
+      "id": "act-live-4",
+      "category": "Domestic & Ministries",
+      "time": "Dec 06, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Oli calls himself ‘new and fresh’ leader after UML convention",
+      "summary": "Dolakha, December 6 CPN-UML Chair KP Sharma Oli has said he is the party’s newly elected leader, insisting that he secured the position through the votes of party delegates and workers rather than assuming it by force. Speaking at a press conference in Dolakha...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/oli-calls-himself-new-and-fresh-leader-after-uml-convention.html"
+    },
+    {
+      "id": "act-live-5",
+      "category": "Domestic & Ministries",
+      "time": "Dec 06, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Rasuwa floods leave 1,538 missing as government releases Rs 244.4 million in relief",
+      "summary": "Rasuwa, December 6 The District Administration Office in Rasuwa has released an official report detailing the human and infrastructural losses caused by the Bhotekoshi floods, with 1,538 people reported missing in the district. According to Assistant Chief Dis...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/rasuwa-floods-govt-releases-fund.html"
+    },
+    {
+      "id": "act-live-6",
+      "category": "Domestic & Ministries",
+      "time": "Dec 06, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Party will act the day corruption is detected in government: Lamichhane",
+      "summary": "Kathmandu, December 6 Rastriya Swatantra Party (RSP) Chair Rabi Lamichhane has said the party itself will stand against the government the day it detects any whiff of corruption. Addressing a Bagmati Province-level training programme on Sunday, Chair Lamichhan...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/party-will-act-the-day-corruption.html"
+    },
+    {
+      "id": "act-live-7",
+      "category": "Judiciary & Law",
+      "time": "Dec 06, 2026",
+      "agency": "OnlineKhabar",
+      "title": "322 people arrested in drug cases in Kanchanpur in seven and a half months",
+      "summary": "Mahendranagar, December 6 A total of 322 people have been arrested in Kanchanpur over the past seven and a half months on charges of drug trafficking and sale. Of them, 317 are men, and five are women. According to Police Inspector Birendra Singh Thapa of the ...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/322-people-arrested-in-cases.html"
+    },
+    {
+      "id": "act-live-8",
       "category": "Domestic & Ministries",
       "time": "Dec 06, 2026",
       "agency": "OnlineKhabar",
@@ -26,7 +106,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/77-people-infected-with-hiv-in-rolpa.html"
     },
     {
-      "id": "act-live-1",
+      "id": "act-live-9",
       "category": "Domestic & Ministries",
       "time": "Dec 06, 2026",
       "agency": "OnlineKhabar",
@@ -36,7 +116,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/nvidia-chips-us-national-security.html"
     },
     {
-      "id": "act-live-2",
+      "id": "act-live-10",
       "category": "Domestic & Ministries",
       "time": "Dec 06, 2026",
       "agency": "OnlineKhabar",
@@ -46,7 +126,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/nature-conservation-monument-unveiled.html"
     },
     {
-      "id": "act-live-3",
+      "id": "act-live-11",
       "category": "Official & Diplomatic",
       "time": "Dec 06, 2026",
       "agency": "OnlineKhabar",
@@ -54,86 +134,6 @@
       "summary": "Kathmandu, December 6 Megan Bolden, chargé d’affaires at the US Embassy in Nepal, and Lalitpur Metropolitan City Mayor Chiribabu Maharjan jointly inaugurated the stone spout by cutting a ribbon on Saturday. The ceremony was held at the historic stone spout in ...",
       "sourceName": "OnlineKhabar",
       "sourceUrl": "https://english.onlinekhabar.com/guita-hiti-restored.html"
-    },
-    {
-      "id": "act-live-4",
-      "category": "Domestic & Ministries",
-      "time": "Dec 06, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Film Lab 101 to host film production workshop",
-      "summary": "Kathmandu, December 6 Film Lab 101, in collaboration with the British Council, is set to organise a film production workshop from December 25 to 29, 2026. Emerging and established film professionals, aged 18 and above, will be selected for the five-day, intens...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/film-lab-101-to-host.html"
-    },
-    {
-      "id": "act-live-5",
-      "category": "Domestic & Ministries",
-      "time": "Dec 06, 2026",
-      "agency": "OnlineKhabar",
-      "title": "‘Rediscovery of Discoveries’ released",
-      "summary": "Kathmandu, December 6 ‘Rediscovery of Discoveries’, written by litterateur Kedar Vashistha, was formally launched on Saturday at the Nepal Academy. It is said to reflect the country’s academic, historical and archaeological significance. Bibhushan Timsina tran...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/rediscovery-of-discoveries-released.html"
-    },
-    {
-      "id": "act-live-6",
-      "category": "Judiciary & Law",
-      "time": "Dec 06, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Police investigate missing iPhone and damaged luggage at Pokhara airport",
-      "summary": "Pokhara, December 6 Nepal Police are investigating a complaint involving a missing iPhone and damaged luggage at Pokhara International Airport, with the tourism minister saying those found responsible for any wrongdoing will face action. Minister for Culture, ...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/missing-iphone-pokhara-airport.html"
-    },
-    {
-      "id": "act-live-7",
-      "category": "Domestic & Ministries",
-      "time": "Dec 06, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Nepal Airlines is heading towards another crisis",
-      "summary": "Kathmandu, December 6 Prime Minister Balen Shah presented Nepal Airlines as one of the state-owned enterprises showing signs of recovery, citing rising revenue, improved seat occupancy and loan repayments. But the national flag carrier’s financial records pain...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/nepal-airlines-heading-towards-crisis.html"
-    },
-    {
-      "id": "act-live-8",
-      "category": "Domestic & Ministries",
-      "time": "Dec 06, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Deuba faction proposes Hindu state provision and ‘supreme leader’ role for former Nepali Congress chief",
-      "summary": "Kathmandu, December 6 District and provincial presidents aligned with the Sher Bahadur Deuba faction of the Nepali Congress have proposed incorporating a provision to establish Nepal as a Sanatan Hindu state into the party statute, while also creating a senior...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/deuba-supreme-leader-role.html"
-    },
-    {
-      "id": "act-live-9",
-      "category": "Domestic & Ministries",
-      "time": "Dec 06, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Oli and Prachanda signal election alliances as old political forces weigh cooperation against new rivals",
-      "summary": "Kathmandu, December 6 Nepal’s established political parties are beginning to explore electoral cooperation ahead of the next local and provincial elections, with CPN-UML chair KP Sharma Oli and Nepali Communist Party coordinator Pushpa Kamal Dahal ‘Prachanda’ ...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/oli-prachanda-election-alliance.html"
-    },
-    {
-      "id": "act-live-10",
-      "category": "Domestic & Ministries",
-      "time": "Dec 06, 2026",
-      "agency": "OnlineKhabar",
-      "title": "The problem with performative activism",
-      "summary": "There is something rather troubling about the way we practise activism today. We have become remarkably good at identifying problems, naming injustices, organising conversations and producing photographs that demonstrate our concern. We know how to make an iss...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/problem-with-performative-activism.html"
-    },
-    {
-      "id": "act-live-11",
-      "category": "Domestic & Ministries",
-      "time": "Dec 06, 2026",
-      "agency": "OnlineKhabar",
-      "title": "With the manuscript abroad, Nardevi’s mask repair knowledge survives through oral tradition",
-      "summary": "As the Nardevi Naach was celebrated from November 25 to 28 this year, it is important to reflect on one of its most integral elements, the sacred mask. The dance enters a significant ritual cycle every twelve years, during which existing deity masks are repair...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/with-the-manuscript-abroad-nardevis.html"
     }
   ],
   "protests": [
