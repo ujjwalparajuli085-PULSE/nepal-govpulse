@@ -3,20 +3,80 @@
   "bsDate": "७ मंसिर २०८३, सोमबार",
   "leadDispatch": {
     "kicker": "Lead Dispatch • OnlineKhabar",
-    "title": "Police investigate missing iPhone and damaged luggage at Pokhara airport",
-    "summary": "Pokhara, December 6 Nepal Police are investigating a complaint involving a missing iPhone and damaged luggage at Pokhara International Airport, with the tourism minister saying those found responsible for any wrongdoing will face action. Minister for Culture, ...",
+    "title": "77 people infected with HIV in Rolpa",
+    "summary": "Kathmandu, December 6 The number of people infected with HIV in Rolpa has reached 77. According to figures released by the District Health Office, Rolpa, 77 people in the district are living with HIV. Of them, 42 are men and 35 are women. The health office sai...",
     "primaryLinkText": "Read on OnlineKhabar",
-    "primaryLinkUrl": "https://english.onlinekhabar.com/missing-iphone-pokhara-airport.html"
+    "primaryLinkUrl": "https://english.onlinekhabar.com/77-people-infected-with-hiv-in-rolpa.html"
   },
   "breakingTicker": [
-    "Police investigate missing iPhone and damaged luggage at Pokhara airport",
-    "Nepal Airlines is heading towards another crisis",
-    "Deuba faction proposes Hindu state provision and ‘supreme leader’ role for former Nepali Congress chief",
-    "Oli and Prachanda signal election alliances as old political forces weigh cooperation against new rivals"
+    "77 people infected with HIV in Rolpa",
+    "How export controls on Nvidia chips are supposed to work to protect US national security",
+    "Nature Conservation Monument unveiled in Chitwan’s Kasara",
+    "Guita Hiti restored with $275,000 US grant"
   ],
   "activities": [
     {
       "id": "act-live-0",
+      "category": "Domestic & Ministries",
+      "time": "Dec 06, 2026",
+      "agency": "OnlineKhabar",
+      "title": "77 people infected with HIV in Rolpa",
+      "summary": "Kathmandu, December 6 The number of people infected with HIV in Rolpa has reached 77. According to figures released by the District Health Office, Rolpa, 77 people in the district are living with HIV. Of them, 42 are men and 35 are women. The health office sai...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/77-people-infected-with-hiv-in-rolpa.html"
+    },
+    {
+      "id": "act-live-1",
+      "category": "Domestic & Ministries",
+      "time": "Dec 06, 2026",
+      "agency": "OnlineKhabar",
+      "title": "How export controls on Nvidia chips are supposed to work to protect US national security",
+      "summary": "The resignation and sudden rehiring of Nvidia CEO Jensen Huang has dominated the technology and political news cycle in recent days. While the details surrounding Huang’s alleged affair with a suspected Chinese spy and the presumed pressure by the U.S. governm...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/nvidia-chips-us-national-security.html"
+    },
+    {
+      "id": "act-live-2",
+      "category": "Domestic & Ministries",
+      "time": "Dec 06, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Nature Conservation Monument unveiled in Chitwan’s Kasara",
+      "summary": "Kathmandu, December 6 A “Nature Conservation Monument” has been unveiled at Kasara, the headquarters of Chitwan National Park. The unveiling marks 50 years since the Nepali Army was deployed to protect nature and the environment. Lieutenant General Anup Jung T...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/nature-conservation-monument-unveiled.html"
+    },
+    {
+      "id": "act-live-3",
+      "category": "Official & Diplomatic",
+      "time": "Dec 06, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Guita Hiti restored with $275,000 US grant",
+      "summary": "Kathmandu, December 6 Megan Bolden, chargé d’affaires at the US Embassy in Nepal, and Lalitpur Metropolitan City Mayor Chiribabu Maharjan jointly inaugurated the stone spout by cutting a ribbon on Saturday. The ceremony was held at the historic stone spout in ...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/guita-hiti-restored.html"
+    },
+    {
+      "id": "act-live-4",
+      "category": "Domestic & Ministries",
+      "time": "Dec 06, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Film Lab 101 to host film production workshop",
+      "summary": "Kathmandu, December 6 Film Lab 101, in collaboration with the British Council, is set to organise a film production workshop from December 25 to 29, 2026. Emerging and established film professionals, aged 18 and above, will be selected for the five-day, intens...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/film-lab-101-to-host.html"
+    },
+    {
+      "id": "act-live-5",
+      "category": "Domestic & Ministries",
+      "time": "Dec 06, 2026",
+      "agency": "OnlineKhabar",
+      "title": "‘Rediscovery of Discoveries’ released",
+      "summary": "Kathmandu, December 6 ‘Rediscovery of Discoveries’, written by litterateur Kedar Vashistha, was formally launched on Saturday at the Nepal Academy. It is said to reflect the country’s academic, historical and archaeological significance. Bibhushan Timsina tran...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/rediscovery-of-discoveries-released.html"
+    },
+    {
+      "id": "act-live-6",
       "category": "Judiciary & Law",
       "time": "Dec 06, 2026",
       "agency": "OnlineKhabar",
@@ -26,7 +86,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/missing-iphone-pokhara-airport.html"
     },
     {
-      "id": "act-live-1",
+      "id": "act-live-7",
       "category": "Domestic & Ministries",
       "time": "Dec 06, 2026",
       "agency": "OnlineKhabar",
@@ -36,7 +96,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/nepal-airlines-heading-towards-crisis.html"
     },
     {
-      "id": "act-live-2",
+      "id": "act-live-8",
       "category": "Domestic & Ministries",
       "time": "Dec 06, 2026",
       "agency": "OnlineKhabar",
@@ -46,7 +106,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/deuba-supreme-leader-role.html"
     },
     {
-      "id": "act-live-3",
+      "id": "act-live-9",
       "category": "Domestic & Ministries",
       "time": "Dec 06, 2026",
       "agency": "OnlineKhabar",
@@ -56,7 +116,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/oli-prachanda-election-alliance.html"
     },
     {
-      "id": "act-live-4",
+      "id": "act-live-10",
       "category": "Domestic & Ministries",
       "time": "Dec 06, 2026",
       "agency": "OnlineKhabar",
@@ -66,7 +126,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/problem-with-performative-activism.html"
     },
     {
-      "id": "act-live-5",
+      "id": "act-live-11",
       "category": "Domestic & Ministries",
       "time": "Dec 06, 2026",
       "agency": "OnlineKhabar",
@@ -74,66 +134,6 @@
       "summary": "As the Nardevi Naach was celebrated from November 25 to 28 this year, it is important to reflect on one of its most integral elements, the sacred mask. The dance enters a significant ritual cycle every twelve years, during which existing deity masks are repair...",
       "sourceName": "OnlineKhabar",
       "sourceUrl": "https://english.onlinekhabar.com/with-the-manuscript-abroad-nardevis.html"
-    },
-    {
-      "id": "act-live-6",
-      "category": "Domestic & Ministries",
-      "time": "Dec 06, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Govt declares 3,292 missing flood victims dead, clearing way for families to receive relief",
-      "summary": "Kathmandu, December 4 The government has officially declared 3,292 people who went missing in the floods of August 26 dead, clearing the way for their families to receive relief payments and complete essential legal and administrative procedures. The declarati...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/declare-missing-flood-victim-dead.html"
-    },
-    {
-      "id": "act-live-7",
-      "category": "Domestic & Ministries",
-      "time": "Dec 06, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Once Deuba’s trusted lieutenant, Purna Bahadur Khadka now stands alone",
-      "summary": "Kathmandu, December 5 Nepali Congress leader Purna Bahadur Khadka was never particularly forthcoming with the press, but his political influence often kept him in the news. As long as Sher Bahadur Deuba led the party, Khadka wielded considerable influence both...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/purna-bahadur-khadka-stands-alone.html"
-    },
-    {
-      "id": "act-live-8",
-      "category": "Domestic & Ministries",
-      "time": "Dec 06, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Eight years on, gold deposit scheme remains unused by commercial banks",
-      "summary": "Kathmandu, December 4 A scheme allowing commercial banks in Nepal to accept gold and silver jewellery as deposits and pay interest on them has remained largely unused, nearly eight years after the government first introduced the policy. Despite the government’...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/gold-deposit-scheme-unused.html"
-    },
-    {
-      "id": "act-live-9",
-      "category": "Domestic & Ministries",
-      "time": "Dec 06, 2026",
-      "agency": "OnlineKhabar",
-      "title": "How one Nepali researcher is changing the way governments think about health",
-      "summary": "Dr Uday Narayan Yadav, 36, grew up in a family where making ends meet was a daily struggle. His father herded buffaloes and sold milk to support the family. Born in Rani, Ward 13 of Biratnagar Metropolitan City, Yadav’s early life was far removed from the worl...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/udaya-narayan-yadav-health-policy.html"
-    },
-    {
-      "id": "act-live-10",
-      "category": "Judiciary & Law",
-      "time": "Dec 06, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Supreme Court orders hospital, immigration department not to obstruct kidney transplant of Bangladeshi patient",
-      "summary": "Kathmandu, December 4 Supreme Court has issued an interim order directing the Department of Immigration and Mediciti Hospital not to obstruct the kidney transplant and continued treatment of a Bangladeshi woman whose visa expired while she was receiving medica...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/supreme-court-orders-hospital-immigration-department-not-to-obstruct-kidney-transplant-of-bangladeshi-patient.html"
-    },
-    {
-      "id": "act-live-12",
-      "category": "Domestic & Ministries",
-      "time": "Dec 06, 2026",
-      "agency": "Nepal News",
-      "title": "National Assembly holds dialogue with Electoral College",
-      "summary": "KATHMANDU: The Federal Parliament’s National Assembly is holding a two-day interaction programme with the Electoral College across all seven provinces. Under the theme “The National Assembly’s Responsibility in Strengthening Federalism: Coordination and Partne...",
-      "sourceName": "Nepal News",
-      "sourceUrl": "https://english.nepalnews.com/s/politics/national-assembly-holds-dialogue-with-electoral-college/"
     }
   ],
   "protests": [
