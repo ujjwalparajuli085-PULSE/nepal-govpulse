@@ -3,20 +3,50 @@
   "bsDate": "७ मंसिर २०८३, सोमबार",
   "leadDispatch": {
     "kicker": "Lead Dispatch • OnlineKhabar",
-    "title": "18 civil society leaders urge govt to convene Parliament immediately",
-    "summary": "Kathmandu, December 6 Civil society leaders have expressed concern that the current government, which commands nearly a two-thirds majority, is attempting to govern through ordinances without convening a parliamentary session. Issuing a joint appeal on Sunday,...",
+    "title": "Nepali Congress calls rival 15th general convention activities illegal",
+    "summary": "Kathmandu, December 6 The Nepali Congress has described activities being carried out at Khula Manch under the banner of a committee preparing for the party’s 15th regular general convention as unauthorised and illegal, warning against the misuse of its four-st...",
     "primaryLinkText": "Read on OnlineKhabar",
-    "primaryLinkUrl": "https://english.onlinekhabar.com/18-civil-society-leaders-urge-govt-to-convene-parliament-immediately.html"
+    "primaryLinkUrl": "https://english.onlinekhabar.com/nepali-congress-rival-convention-illegal.html"
   },
   "breakingTicker": [
-    "18 civil society leaders urge govt to convene Parliament immediately",
-    "Bhim Rawal questions govt over virtual Cabinet meetings, asks if it will hold meetings on Facebook next",
-    "Janakpurdham installs 41 tourism information and directional signboards for visitors",
-    "President has no authority to withhold ordinances, says Asim Shah"
+    "Nepali Congress calls rival 15th general convention activities illegal",
+    "Dadi Sapkota and the art of preserving Nepal’s forgotten histories",
+    "DNA tests identify 13 victims of Bhotekoshi floods, remains handed over to families",
+    "18 civil society leaders urge govt to convene Parliament immediately"
   ],
   "activities": [
     {
       "id": "act-live-0",
+      "category": "Domestic & Ministries",
+      "time": "Dec 06, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Nepali Congress calls rival 15th general convention activities illegal",
+      "summary": "Kathmandu, December 6 The Nepali Congress has described activities being carried out at Khula Manch under the banner of a committee preparing for the party’s 15th regular general convention as unauthorised and illegal, warning against the misuse of its four-st...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/nepali-congress-rival-convention-illegal.html"
+    },
+    {
+      "id": "act-live-1",
+      "category": "Official & Diplomatic",
+      "time": "Dec 06, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Dadi Sapkota and the art of preserving Nepal’s forgotten histories",
+      "summary": "A photograph taken decades ago. An animal displaying an unusual behaviour in the forest. A foreigner who spent years in Nepal and carries memories of a country that has since changed. A Nepali migrant struggling to survive in Europe. These may seem like unrela...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/dadi-sapkota-preserving-nepal.html"
+    },
+    {
+      "id": "act-live-2",
+      "category": "Domestic & Ministries",
+      "time": "Dec 06, 2026",
+      "agency": "OnlineKhabar",
+      "title": "DNA tests identify 13 victims of Bhotekoshi floods, remains handed over to families",
+      "summary": "Kathmandu, December 6 Remains of victims recovered after the Bhotekoshi floods on August 26 have been handed over to their families following DNA identification. A total of 1,445 samples were collected from bodies and human remains recovered from different par...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/dna-victims-bhotekoshi-floods-handed-families.html"
+    },
+    {
+      "id": "act-live-3",
       "category": "Media & Civic",
       "time": "Dec 06, 2026",
       "agency": "OnlineKhabar",
@@ -26,7 +56,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/18-civil-society-leaders-urge-govt-to-convene-parliament-immediately.html"
     },
     {
-      "id": "act-live-1",
+      "id": "act-live-4",
       "category": "Domestic & Ministries",
       "time": "Dec 06, 2026",
       "agency": "OnlineKhabar",
@@ -36,7 +66,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/bhim-rawal-questions-govt-over-virtual-cabinet-meetings-asks-if-it-will-hold-meetings-on-facebook-next.html"
     },
     {
-      "id": "act-live-2",
+      "id": "act-live-5",
       "category": "Domestic & Ministries",
       "time": "Dec 06, 2026",
       "agency": "OnlineKhabar",
@@ -46,7 +76,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/janakpurdham-installs-41-tourism-information-and-directional-signboards-for-visitors.html"
     },
     {
-      "id": "act-live-3",
+      "id": "act-live-6",
       "category": "Media & Civic",
       "time": "Dec 06, 2026",
       "agency": "OnlineKhabar",
@@ -56,7 +86,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/president-has-no-authority-to-withhold-ordinances-says-asim-shah.html"
     },
     {
-      "id": "act-live-4",
+      "id": "act-live-7",
       "category": "Domestic & Ministries",
       "time": "Dec 06, 2026",
       "agency": "OnlineKhabar",
@@ -66,7 +96,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/lamichhane-rsp-old-politics-problem.html"
     },
     {
-      "id": "act-live-5",
+      "id": "act-live-8",
       "category": "Domestic & Ministries",
       "time": "Dec 06, 2026",
       "agency": "OnlineKhabar",
@@ -76,7 +106,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/technical-study-conducted-in-flood-affected-areas-of-dhaulagiri.html"
     },
     {
-      "id": "act-live-7",
+      "id": "act-live-10",
       "category": "Domestic & Ministries",
       "time": "Dec 06, 2026",
       "agency": "OnlineKhabar",
@@ -86,7 +116,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/preparations-for-bala-chaturdashi-mela-at-pashupatinath-in-final-stage-parking-and-toilets-free.html"
     },
     {
-      "id": "act-live-8",
+      "id": "act-live-11",
       "category": "Domestic & Ministries",
       "time": "Dec 06, 2026",
       "agency": "OnlineKhabar",
@@ -96,49 +126,19 @@
       "sourceUrl": "https://english.onlinekhabar.com/62-per-cent-of-soil-samples-in-karnali-show-ph-related-problems.html"
     },
     {
-      "id": "act-live-9",
-      "category": "Judiciary & Law",
-      "time": "Dec 06, 2026",
-      "agency": "OnlineKhabar",
-      "title": "10th National Games: Nepal Police crowned karate champions",
-      "summary": "Surkhet, December 6 Nepal Police Club has been crowned karate champion at the 10th National Games. The police dominated the sport, winning gold in nine of the 19 events. According to the final results, Police finished with nine gold, one silver and four bronze...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/nepal-police-crowned-karate-champions.html"
-    },
-    {
-      "id": "act-live-10",
-      "category": "Official & Diplomatic",
-      "time": "Dec 06, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Bangladesh and India locked in standoff over Sheikh Hasina’s possible return",
-      "summary": "Kathmandu, December 6 Bangladesh’s ousted prime minister Sheikh Hasina has vowed to return home by the end of December, but Dhaka is insisting that she be extradited from India, where she has been living since fleeing the country in August 2024. India, meanwhi...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/bangladesh-india-sheikh-hasina-return.html"
-    },
-    {
-      "id": "act-live-11",
-      "category": "Domestic & Ministries",
-      "time": "Dec 06, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Kanchanpur farmers cultivate turmeric on 181 hectares, annual output exceeds 2,081 tonnes",
-      "summary": "Kanchanpur, December 6 Farmers in Kutiyakawar, Ward 10 of Dodhara Chandani Municipality in Kanchanpur, have increasingly taken up turmeric cultivation after earning good returns from the crop. As turmeric farming has become more profitable than paddy and wheat...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/kanchanpur-farmers-cultivate-turmeric-on-181-hectares-annual-output-exceeds-2081-tonnes.html"
-    },
-    {
       "id": "act-live-12",
       "category": "Domestic & Ministries",
       "time": "Dec 06, 2026",
       "agency": "Nepal News",
-      "title": "Experts’ team conducts technical assessment of flood-hit areas",
-      "summary": "MYAGDI: A team, comprising experts from the Ministry for Energy, Water Resources and Irrigation, carried out a technical assessment of the areas affected by the Dhaulagiri floods. The team visited the lower areas of Kaligangadaki, Myagdi and Daramkhola rivers ...",
+      "title": "Purbanchal University’s MBBS program faces faculty shortage and hospital infrastructure crisis",
+      "summary": "MORANG: After two decades of effort and waiting, Bachelor of Medicine, Bachelor of Surgery classes began at the School of Medicine under Purbanchal University in Gothgaun, Sundarharaicha Municipality, Morang. However, because there are not enough professors, a...",
       "sourceName": "Nepal News",
-      "sourceUrl": "https://english.nepalnews.com/s/nation/experts-team-conducts-technical-assessment-of-flood-hit-areas/"
+      "sourceUrl": "https://english.nepalnews.com/s/health/purbanchal-universitys-mbbs-program-faces-faculty-shortage-and-hospital-infrastructure-crisis/"
     }
   ],
   "protests": [
     {
-      "id": "prot-live-6",
+      "id": "prot-live-9",
       "zone": "National / Kathmandu",
       "location": "Kathmandu / Nepal",
       "date": "Dec 06, 2026",
