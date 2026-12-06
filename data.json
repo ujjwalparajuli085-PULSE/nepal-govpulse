@@ -3,20 +3,100 @@
   "bsDate": "७ मंसिर २०८३, सोमबार",
   "leadDispatch": {
     "kicker": "Lead Dispatch • OnlineKhabar",
-    "title": "Govt drops Bhrikutimandap from infrastructure summit project list",
-    "summary": "Kathmandu, December 6 The government has removed Bhrikutimandap from the list of projects to be showcased at the upcoming Nepal Infrastructure Summit. Bhrikutimandap had been among 23 major projects. After it was dropped from the project bank list, only 22 rem...",
+    "title": "Technical study conducted in flood-affected areas of Dhaulagiri",
+    "summary": "Myagdi, December 6 A team of experts from the Ministry of Energy, Water Resources and Irrigation has conducted a technical study of flood-affected areas in the Dhaulagiri region. The team inspected flood damage along the banks of the Kaligandaki, Myagdi and Da...",
     "primaryLinkText": "Read on OnlineKhabar",
-    "primaryLinkUrl": "https://english.onlinekhabar.com/govt-drops-bhrikutimandap.html"
+    "primaryLinkUrl": "https://english.onlinekhabar.com/technical-study-conducted-in-flood-affected-areas-of-dhaulagiri.html"
   },
   "breakingTicker": [
-    "Govt drops Bhrikutimandap from infrastructure summit project list",
-    "Anthropic, OpenAI find cryptography ‘weaknesses’ but rule out immediate threat",
-    "Karnali and Gandaki share points in women’s football",
-    "Gold price jumps Rs 6,200 per tola"
+    "Technical study conducted in flood-affected areas of Dhaulagiri",
+    "Preparations for Bala Chaturdashi Mela at Pashupatinath in final stage, parking and toilets free",
+    "62 per cent of soil samples in Karnali show pH-related problems",
+    "10th National Games: Nepal Police crowned karate champions"
   ],
   "activities": [
     {
       "id": "act-live-0",
+      "category": "Domestic & Ministries",
+      "time": "Dec 06, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Technical study conducted in flood-affected areas of Dhaulagiri",
+      "summary": "Myagdi, December 6 A team of experts from the Ministry of Energy, Water Resources and Irrigation has conducted a technical study of flood-affected areas in the Dhaulagiri region. The team inspected flood damage along the banks of the Kaligandaki, Myagdi and Da...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/technical-study-conducted-in-flood-affected-areas-of-dhaulagiri.html"
+    },
+    {
+      "id": "act-live-2",
+      "category": "Domestic & Ministries",
+      "time": "Dec 06, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Preparations for Bala Chaturdashi Mela at Pashupatinath in final stage, parking and toilets free",
+      "summary": "Kathmandu, December 6 Preparations for the Bala Chaturdashi fair to be held at the Pashupati area on Monday have reached their final stage. The Pashupati Area Development Trust said preparations for the annual fair, held at Pashupatinath Temple on the 13th day...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/preparations-for-bala-chaturdashi-mela-at-pashupatinath-in-final-stage-parking-and-toilets-free.html"
+    },
+    {
+      "id": "act-live-3",
+      "category": "Domestic & Ministries",
+      "time": "Dec 06, 2026",
+      "agency": "OnlineKhabar",
+      "title": "62 per cent of soil samples in Karnali show pH-related problems",
+      "summary": "Karnali, December 6 Sixty-two per cent of soil samples tested in Karnali Province have shown problems related to acidity and alkalinity. Of the samples tested, 53 per cent were found to be acidic and nine per cent alkaline. The findings were presented in a pap...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/62-per-cent-of-soil-samples-in-karnali-show-ph-related-problems.html"
+    },
+    {
+      "id": "act-live-4",
+      "category": "Judiciary & Law",
+      "time": "Dec 06, 2026",
+      "agency": "OnlineKhabar",
+      "title": "10th National Games: Nepal Police crowned karate champions",
+      "summary": "Surkhet, December 6 Nepal Police Club has been crowned karate champion at the 10th National Games. The police dominated the sport, winning gold in nine of the 19 events. According to the final results, Police finished with nine gold, one silver and four bronze...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/nepal-police-crowned-karate-champions.html"
+    },
+    {
+      "id": "act-live-5",
+      "category": "Official & Diplomatic",
+      "time": "Dec 06, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Bangladesh and India locked in standoff over Sheikh Hasina’s possible return",
+      "summary": "Kathmandu, December 6 Bangladesh’s ousted prime minister Sheikh Hasina has vowed to return home by the end of December, but Dhaka is insisting that she be extradited from India, where she has been living since fleeing the country in August 2024. India, meanwhi...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/bangladesh-india-sheikh-hasina-return.html"
+    },
+    {
+      "id": "act-live-6",
+      "category": "Domestic & Ministries",
+      "time": "Dec 06, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Kanchanpur farmers cultivate turmeric on 181 hectares, annual output exceeds 2,081 tonnes",
+      "summary": "Kanchanpur, December 6 Farmers in Kutiyakawar, Ward 10 of Dodhara Chandani Municipality in Kanchanpur, have increasingly taken up turmeric cultivation after earning good returns from the crop. As turmeric farming has become more profitable than paddy and wheat...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/kanchanpur-farmers-cultivate-turmeric-on-181-hectares-annual-output-exceeds-2081-tonnes.html"
+    },
+    {
+      "id": "act-live-7",
+      "category": "Judiciary & Law",
+      "time": "Dec 06, 2026",
+      "agency": "OnlineKhabar",
+      "title": "‘I still want to play for the national team’: Saraswati Chaudhary",
+      "summary": "Surkhet, December 6 Veteran volleyball player Saraswati Chaudhary, who has returned from Australia after two years, has made her comeback on the domestic court at the 10th National Games 2083. She returned to the National Games on Sunday, playing for her forme...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/i-still-want-play-saraswati-chaudhary.html"
+    },
+    {
+      "id": "act-live-8",
+      "category": "Judiciary & Law",
+      "time": "Dec 06, 2026",
+      "agency": "OnlineKhabar",
+      "title": "1 killed, another injured in motorcycle-truck collision in Dhankuta",
+      "summary": "Dhankuta, December 7 One person died, and another was injured when a motorcycle collided with a truck at Baguwa Khola in Sangurigadhi Rural Municipality-1, Dhankuta. According to police, the motorcycle, bearing registration number Province 1-02-040 Pa 6460, wa...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/1-killed-another-injured-in-motorcycle-truck-collision-in-dhankuta.html"
+    },
+    {
+      "id": "act-live-9",
       "category": "Domestic & Ministries",
       "time": "Dec 06, 2026",
       "agency": "OnlineKhabar",
@@ -26,7 +106,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/govt-drops-bhrikutimandap.html"
     },
     {
-      "id": "act-live-1",
+      "id": "act-live-10",
       "category": "Media & Civic",
       "time": "Dec 06, 2026",
       "agency": "OnlineKhabar",
@@ -36,7 +116,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/anthropic-openai-cryptography.html"
     },
     {
-      "id": "act-live-2",
+      "id": "act-live-11",
       "category": "Domestic & Ministries",
       "time": "Dec 06, 2026",
       "agency": "OnlineKhabar",
@@ -46,107 +126,27 @@
       "sourceUrl": "https://english.onlinekhabar.com/karnali-and-gandaki-share-points.html"
     },
     {
-      "id": "act-live-3",
-      "category": "Domestic & Ministries",
-      "time": "Dec 06, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Gold price jumps Rs 6,200 per tola",
-      "summary": "Kathmandu, December 6 Gold prices surged by Rs 6,200 per tola in the domestic market on Sunday, reaching Rs 257,200, according to the Federation of Nepal Gold and Silver Dealers’ Associations. The latest rate marks a sharp increase from Friday, when hallmark g...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/gold-price-jumps.html"
-    },
-    {
-      "id": "act-live-4",
-      "category": "Domestic & Ministries",
-      "time": "Dec 06, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Oli calls himself ‘new and fresh’ leader after UML convention",
-      "summary": "Dolakha, December 6 CPN-UML Chair KP Sharma Oli has said he is the party’s newly elected leader, insisting that he secured the position through the votes of party delegates and workers rather than assuming it by force. Speaking at a press conference in Dolakha...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/oli-calls-himself-new-and-fresh-leader-after-uml-convention.html"
-    },
-    {
-      "id": "act-live-5",
-      "category": "Domestic & Ministries",
-      "time": "Dec 06, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Rasuwa floods leave 1,538 missing as government releases Rs 244.4 million in relief",
-      "summary": "Rasuwa, December 6 The District Administration Office in Rasuwa has released an official report detailing the human and infrastructural losses caused by the Bhotekoshi floods, with 1,538 people reported missing in the district. According to Assistant Chief Dis...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/rasuwa-floods-govt-releases-fund.html"
-    },
-    {
-      "id": "act-live-6",
-      "category": "Domestic & Ministries",
-      "time": "Dec 06, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Party will act the day corruption is detected in government: Lamichhane",
-      "summary": "Kathmandu, December 6 Rastriya Swatantra Party (RSP) Chair Rabi Lamichhane has said the party itself will stand against the government the day it detects any whiff of corruption. Addressing a Bagmati Province-level training programme on Sunday, Chair Lamichhan...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/party-will-act-the-day-corruption.html"
-    },
-    {
-      "id": "act-live-7",
+      "id": "act-live-12",
       "category": "Judiciary & Law",
       "time": "Dec 06, 2026",
-      "agency": "OnlineKhabar",
-      "title": "322 people arrested in drug cases in Kanchanpur in seven and a half months",
-      "summary": "Mahendranagar, December 6 A total of 322 people have been arrested in Kanchanpur over the past seven and a half months on charges of drug trafficking and sale. Of them, 317 are men, and five are women. According to Police Inspector Birendra Singh Thapa of the ...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/322-people-arrested-in-cases.html"
-    },
-    {
-      "id": "act-live-8",
-      "category": "Domestic & Ministries",
-      "time": "Dec 06, 2026",
-      "agency": "OnlineKhabar",
-      "title": "77 people infected with HIV in Rolpa",
-      "summary": "Kathmandu, December 6 The number of people infected with HIV in Rolpa has reached 77. According to figures released by the District Health Office, Rolpa, 77 people in the district are living with HIV. Of them, 42 are men and 35 are women. The health office sai...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/77-people-infected-with-hiv-in-rolpa.html"
-    },
-    {
-      "id": "act-live-9",
-      "category": "Domestic & Ministries",
-      "time": "Dec 06, 2026",
-      "agency": "OnlineKhabar",
-      "title": "How export controls on Nvidia chips are supposed to work to protect US national security",
-      "summary": "The resignation and sudden rehiring of Nvidia CEO Jensen Huang has dominated the technology and political news cycle in recent days. While the details surrounding Huang’s alleged affair with a suspected Chinese spy and the presumed pressure by the U.S. governm...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/nvidia-chips-us-national-security.html"
-    },
-    {
-      "id": "act-live-10",
-      "category": "Domestic & Ministries",
-      "time": "Dec 06, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Nature Conservation Monument unveiled in Chitwan’s Kasara",
-      "summary": "Kathmandu, December 6 A “Nature Conservation Monument” has been unveiled at Kasara, the headquarters of Chitwan National Park. The unveiling marks 50 years since the Nepali Army was deployed to protect nature and the environment. Lieutenant General Anup Jung T...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/nature-conservation-monument-unveiled.html"
-    },
-    {
-      "id": "act-live-11",
-      "category": "Official & Diplomatic",
-      "time": "Dec 06, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Guita Hiti restored with $275,000 US grant",
-      "summary": "Kathmandu, December 6 Megan Bolden, chargé d’affaires at the US Embassy in Nepal, and Lalitpur Metropolitan City Mayor Chiribabu Maharjan jointly inaugurated the stone spout by cutting a ribbon on Saturday. The ceremony was held at the historic stone spout in ...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/guita-hiti-restored.html"
+      "agency": "Nepal News",
+      "title": "Kanchanpur police arrests 322 persons for drug trafficking in seven months",
+      "summary": "MAHENDRANAGAR: The District Police, Kanchanpur has arrested 322 persons on charge of involvement in drug trafficking and sale and distribution in the past seven-and-half months. Police Inspector Birendra Singh Thapa informed that 317 men and five women were ap...",
+      "sourceName": "Nepal News",
+      "sourceUrl": "https://english.nepalnews.com/s/crime-news/kanchanpur-police-arrests-322-persons-for-drug-trafficking-in-seven-months/"
     }
   ],
   "protests": [
     {
-      "id": "prot-live-21",
+      "id": "prot-live-1",
       "zone": "National / Kathmandu",
       "location": "Kathmandu / Nepal",
-      "date": "Dec 03, 2026",
-      "group": "Russian drone strikes kill at least 25 across Ukraine, damage German embassy",
-      "demand": "KYIV: The Russian drone attacks killed at least 25 people across Ukraine and damaged the German Embassy in Kyiv, Ukrainian officials said Wednesday. More than 90 people were injured nationwide. At least 10 people were killed in the capital, where a strike also...",
+      "date": "Dec 06, 2026",
+      "group": "Houthi rebels claim eight killed, 10 injured in Saudi airstrikes in Yemen",
+      "demand": "Sanaa, December 6 Yemen’s Houthi rebel group has claimed that at least eight people were killed and 10 others injured in Saudi airstrikes on Saturday. The latest attacks come amid escalating cross-border tensions between Yemen and Saudi Arabia. According to Al...",
       "status": "Reported Today",
-      "sourceName": "Nepal News",
-      "sourceUrl": "https://english.nepalnews.com/s/international/russian-drone-strikes-kill-at-least-25-across-ukraine-damage-german-embassy/"
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/houthi-rebels-claim-eight-killed-10-injured-in-saudi-airstrikes-in-yemen.html"
     }
   ],
   "rumors": [
