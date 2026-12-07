@@ -3,20 +3,40 @@
   "bsDate": "७ मंसिर २०८३, सोमबार",
   "leadDispatch": {
     "kicker": "Lead Dispatch • OnlineKhabar",
-    "title": "Deuba faction agrees on seven vice-presidents, seven general secretaries",
-    "summary": "Kathmandu, December 6 The Sher Bahadur Deuba faction of the Nepali Congress has reached an agreement to have seven vice-presidents, seven general secretaries and 15 joint general secretaries under its proposed party statute. The agreement was reached during di...",
+    "title": "Opposition prepares to seek parliamentary session through constitutional provision",
+    "summary": "Kathmandu, December 7 Opposition parties are preparing to use a constitutional provision to demand the convening of Parliament, as the government continues to recommend ordinances instead of calling a parliamentary session. The parties are discussing collectin...",
     "primaryLinkText": "Read on OnlineKhabar",
-    "primaryLinkUrl": "https://english.onlinekhabar.com/deuba-faction-agrees-on-seven-vice-presidents-seven-general-secretaries.html"
+    "primaryLinkUrl": "https://english.onlinekhabar.com/oppn-parliament-session-start-plan.html"
   },
   "breakingTicker": [
+    "Opposition prepares to seek parliamentary session through constitutional provision",
+    "Govt pushes new ordinances as pressure mounts on President to clear pending bills",
     "Deuba faction agrees on seven vice-presidents, seven general secretaries",
-    "Foreign Minister Khanal holds talks with Qatar’s labour minister in Doha",
-    "Fire at cold storage facility inflicts damage worth 50 million rupees",
-    "Absconding cheque dishonour case convict arrested"
+    "Foreign Minister Khanal holds talks with Qatar’s labour minister in Doha"
   ],
   "activities": [
     {
       "id": "act-live-0",
+      "category": "Media & Civic",
+      "time": "Dec 07, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Opposition prepares to seek parliamentary session through constitutional provision",
+      "summary": "Kathmandu, December 7 Opposition parties are preparing to use a constitutional provision to demand the convening of Parliament, as the government continues to recommend ordinances instead of calling a parliamentary session. The parties are discussing collectin...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/oppn-parliament-session-start-plan.html"
+    },
+    {
+      "id": "act-live-1",
+      "category": "Official & Diplomatic",
+      "time": "Dec 07, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Govt pushes new ordinances as pressure mounts on President to clear pending bills",
+      "summary": "Kathmandu, December 7 The government has recommended another ordinance to President Ram Chandra Paudel, this time covering investment and infrastructure, even as pressure mounts from opposition parties and other quarters to convene Parliament. The latest recom...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/ordinances-pressure-on-president.html"
+    },
+    {
+      "id": "act-live-2",
       "category": "Domestic & Ministries",
       "time": "Dec 07, 2026",
       "agency": "OnlineKhabar",
@@ -26,7 +46,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/deuba-faction-agrees-on-seven-vice-presidents-seven-general-secretaries.html"
     },
     {
-      "id": "act-live-1",
+      "id": "act-live-3",
       "category": "Official & Diplomatic",
       "time": "Dec 07, 2026",
       "agency": "OnlineKhabar",
@@ -36,7 +56,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/foreign-minister-khanal-holds-talks-with-qatars-labour-minister-in-doha.html"
     },
     {
-      "id": "act-live-3",
+      "id": "act-live-5",
       "category": "Judiciary & Law",
       "time": "Dec 07, 2026",
       "agency": "OnlineKhabar",
@@ -46,7 +66,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/fire-at-cold-storage-facility-inflicts-damage-worth-50-million-rupees.html"
     },
     {
-      "id": "act-live-4",
+      "id": "act-live-6",
       "category": "Judiciary & Law",
       "time": "Dec 07, 2026",
       "agency": "OnlineKhabar",
@@ -56,7 +76,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/absconding-cheque-dishonour-case-convict-arrested.html"
     },
     {
-      "id": "act-live-5",
+      "id": "act-live-7",
       "category": "Official & Diplomatic",
       "time": "Dec 07, 2026",
       "agency": "OnlineKhabar",
@@ -66,7 +86,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/washing-machine-price-of-womens-time.html"
     },
     {
-      "id": "act-live-6",
+      "id": "act-live-8",
       "category": "Domestic & Ministries",
       "time": "Dec 07, 2026",
       "agency": "OnlineKhabar",
@@ -76,7 +96,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/nepali-congress-rival-convention-illegal.html"
     },
     {
-      "id": "act-live-7",
+      "id": "act-live-9",
       "category": "Official & Diplomatic",
       "time": "Dec 07, 2026",
       "agency": "OnlineKhabar",
@@ -86,7 +106,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/dadi-sapkota-preserving-nepal.html"
     },
     {
-      "id": "act-live-8",
+      "id": "act-live-10",
       "category": "Domestic & Ministries",
       "time": "Dec 07, 2026",
       "agency": "OnlineKhabar",
@@ -96,7 +116,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/dna-victims-bhotekoshi-floods-handed-families.html"
     },
     {
-      "id": "act-live-9",
+      "id": "act-live-11",
       "category": "Media & Civic",
       "time": "Dec 07, 2026",
       "agency": "OnlineKhabar",
@@ -106,39 +126,19 @@
       "sourceUrl": "https://english.onlinekhabar.com/18-civil-society-leaders-urge-govt-to-convene-parliament-immediately.html"
     },
     {
-      "id": "act-live-10",
-      "category": "Domestic & Ministries",
-      "time": "Dec 07, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Bhim Rawal questions govt over virtual Cabinet meetings, asks if it will hold meetings on Facebook next",
-      "summary": "Kathmandu, December 6 Nepali Communist Party leader Dr Bhim Bahadur Rawal has strongly objected to the Cabinet holding a virtual meeting. Speaking at the launch of the book The Path We Walked with Comrade Pushpa Lal and Beyond, written by Ekaraj Pandey, on Sun...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/bhim-rawal-questions-govt-over-virtual-cabinet-meetings-asks-if-it-will-hold-meetings-on-facebook-next.html"
-    },
-    {
-      "id": "act-live-11",
-      "category": "Domestic & Ministries",
-      "time": "Dec 07, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Janakpurdham installs 41 tourism information and directional signboards for visitors",
-      "summary": "Kathmandu, December 6 A total of 41 tourism information boards and directional signboards have been installed in Janakpurdham, a major religious and cultural tourism destination, to make it easier for visitors to navigate the city. The boards and signs were in...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/janakpurdham-installs-41-tourism-information-and-directional-signboards-for-visitors.html"
-    },
-    {
       "id": "act-live-12",
-      "category": "Official & Diplomatic",
+      "category": "Domestic & Ministries",
       "time": "Dec 07, 2026",
       "agency": "Nepal News",
-      "title": "Light rain and snowfall likely in Koshi, Bagmati and Gandaki provinces",
-      "summary": "KATHMANDU: Generally cloudy conditions will prevail in the mountainous areas of the country today, with partly cloudy conditions in the hilly areas of the country and the Tarai areas of Koshi and Madhesh Provinces. The weather will remain mainly fair in the re...",
+      "title": "Kathmandu valley records rise in minimum temperature",
+      "summary": "KATHMANDU: The Kathmandu Valley recorded a rise in its minimum temperature on Monday compared to the previous day. According to the Department of Hydrology and Meteorology, the minimum temperature was measured at 8.4 degrees Celsius at 5:45 am on Monday. On Su...",
       "sourceName": "Nepal News",
-      "sourceUrl": "https://english.nepalnews.com/s/weather/light-rain-and-snowfall-likely-in-koshi-bagmati-and-gandaki-provinces/"
+      "sourceUrl": "https://english.nepalnews.com/s/weather/kathmandu-valley-records-rise-in-minimum-temperature-2/"
     }
   ],
   "protests": [
     {
-      "id": "prot-live-2",
+      "id": "prot-live-4",
       "zone": "National / Kathmandu",
       "location": "Kathmandu / Nepal",
       "date": "Dec 07, 2026",
