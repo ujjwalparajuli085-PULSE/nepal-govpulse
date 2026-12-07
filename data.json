@@ -3,16 +3,16 @@
   "bsDate": "७ मंसिर २०८३, सोमबार",
   "leadDispatch": {
     "kicker": "Lead Dispatch • OnlineKhabar",
-    "title": "Robot presents garlands to Deuba and Shashank at Nepali Congress Convention",
-    "summary": "Kathmandu, December 7 The convention of the Sher Bahadur Deuba faction of the Nepali Congress began at Khulamanch in Kathmandu on Monday. CPN-UML Chair KP Sharma Oli and CPN co-coordinator Madhav Kumar Nepal, among others, attended the event. A robot was a not...",
+    "title": "Oli expresses confidence Nepali Congress will get justice amid party dispute",
+    "summary": "Kathmandu, December 7 CPN-UML Chair KP Sharma Oli has expressed confidence that the Nepali Congress will receive justice, while criticising what he described as pressure on state institutions and the judiciary. Addressing the 15th general convention organised ...",
     "primaryLinkText": "Read on OnlineKhabar",
-    "primaryLinkUrl": "https://english.onlinekhabar.com/robot-presents-garlands-to-deuba-and-shashank-at-nepali-congress-convention.html"
+    "primaryLinkUrl": "https://english.onlinekhabar.com/oli-nepali-congress-party-dispute.html"
   },
   "breakingTicker": [
-    "Robot presents garlands to Deuba and Shashank at Nepali Congress Convention",
-    "Land acquisition biggest challenge in waste management, says Minister Lamsal",
-    "NEPSE falls below 2,600 points as microfinance stocks rise",
-    "Nepali Congress asks Election Commission to stop alleged misuse of party name, flag and symbol"
+    "Oli expresses confidence Nepali Congress will get justice amid party dispute",
+    "Prakash Sharan Mahat questions ‘new faces’ narrative after NC’s electoral defeat",
+    "Opposition parties to meet Speaker, renew demand for parliamentary session",
+    "Himalayan Bullion accused of unauthorised physical and virtual silver trading"
   ],
   "activities": [
     {
@@ -20,13 +20,63 @@
       "category": "Domestic & Ministries",
       "time": "Dec 07, 2026",
       "agency": "OnlineKhabar",
+      "title": "Oli expresses confidence Nepali Congress will get justice amid party dispute",
+      "summary": "Kathmandu, December 7 CPN-UML Chair KP Sharma Oli has expressed confidence that the Nepali Congress will receive justice, while criticising what he described as pressure on state institutions and the judiciary. Addressing the 15th general convention organised ...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/oli-nepali-congress-party-dispute.html"
+    },
+    {
+      "id": "act-live-1",
+      "category": "Domestic & Ministries",
+      "time": "Dec 07, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Prakash Sharan Mahat questions ‘new faces’ narrative after NC’s electoral defeat",
+      "summary": "Kathmandu, December 7 Nepali Congress leader Prakash Sharan Mahat has questioned whether the push to field new faces in the party after the Gen Z uprising delivered the promised electoral results, pointing to the party’s decline in seats in the recent House of...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/prakash-sharan-mahat-electoral-defeat.html"
+    },
+    {
+      "id": "act-live-2",
+      "category": "Domestic & Ministries",
+      "time": "Dec 07, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Opposition parties to meet Speaker, renew demand for parliamentary session",
+      "summary": "Kathmandu, December 7 Opposition parties are preparing to meet Speaker Dol Prasad Aryal to renew their demand for a parliamentary session, warning that they may approach the President if the government continues to ignore their request. At a meeting held at th...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/opposition-parties-special-parliament-session.html"
+    },
+    {
+      "id": "act-live-3",
+      "category": "Media & Civic",
+      "time": "Dec 07, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Himalayan Bullion accused of unauthorised physical and virtual silver trading",
+      "summary": "Kathmandu, December 7 You may have come across advertisements on social media offering opportunities to buy silver bars. Some people may even have been persuaded to purchase silver after seeing such promotions. The company may also offer to sell silver on the ...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/himalayan-bullion-accused-of-unauthorised-physical-and-virtual-silver-trading.html"
+    },
+    {
+      "id": "act-live-4",
+      "category": "Official & Diplomatic",
+      "time": "Dec 07, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Yangesh named to FIPRESCI jury at International Film Festival of Kerala",
+      "summary": "Kathmandu, December 7 Writer, journalist and film critic Yangesh has been named a member of the FIPRESCI jury at the International Film Festival of Kerala (IFFK) in India. Organised by the Kerala State Chalachitra Academy, the festival will be held in Thiruvan...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/yangesh-named-to-fipresci.html"
+    },
+    {
+      "id": "act-live-5",
+      "category": "Domestic & Ministries",
+      "time": "Dec 07, 2026",
+      "agency": "OnlineKhabar",
       "title": "Robot presents garlands to Deuba and Shashank at Nepali Congress Convention",
-      "summary": "Kathmandu, December 7 The convention of the Sher Bahadur Deuba faction of the Nepali Congress began at Khulamanch in Kathmandu on Monday. CPN-UML Chair KP Sharma Oli and CPN co-coordinator Madhav Kumar Nepal, among others, attended the event. A robot was a not...",
+      "summary": "Kathmandu, December 7 The convention of the Sher Bahadur Deuba faction of the Nepali Congress began at Khulamanch in Kathmandu on Monday. CPN-UML Chair KP Sharma Oli and NCP co-coordinator Madhav Kumar Nepal, among others, attended the event. A robot was a not...",
       "sourceName": "OnlineKhabar",
       "sourceUrl": "https://english.onlinekhabar.com/robot-presents-garlands-to-deuba-and-shashank-at-nepali-congress-convention.html"
     },
     {
-      "id": "act-live-1",
+      "id": "act-live-6",
       "category": "Domestic & Ministries",
       "time": "Dec 07, 2026",
       "agency": "OnlineKhabar",
@@ -36,7 +86,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/land-acquisition-biggest-challenge-in-waste-management-says-minister-lamsal.html"
     },
     {
-      "id": "act-live-2",
+      "id": "act-live-7",
       "category": "Domestic & Ministries",
       "time": "Dec 07, 2026",
       "agency": "OnlineKhabar",
@@ -46,7 +96,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/nepse-falls-below-2600-points-as-microfinance-stocks-rise.html"
     },
     {
-      "id": "act-live-3",
+      "id": "act-live-8",
       "category": "Domestic & Ministries",
       "time": "Dec 07, 2026",
       "agency": "OnlineKhabar",
@@ -56,7 +106,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/nepali-congress-deuba-convention-complain.html"
     },
     {
-      "id": "act-live-4",
+      "id": "act-live-9",
       "category": "Media & Civic",
       "time": "Dec 07, 2026",
       "agency": "OnlineKhabar",
@@ -66,7 +116,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/opposition-urges-government.html"
     },
     {
-      "id": "act-live-5",
+      "id": "act-live-10",
       "category": "Domestic & Ministries",
       "time": "Dec 07, 2026",
       "agency": "OnlineKhabar",
@@ -76,7 +126,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/australia-awards-scholarships-2027soc.html"
     },
     {
-      "id": "act-live-6",
+      "id": "act-live-11",
       "category": "Domestic & Ministries",
       "time": "Dec 07, 2026",
       "agency": "OnlineKhabar",
@@ -84,56 +134,6 @@
       "summary": "Kathmandu, December 7 Nepali Congress President Gagan Thapa has accused the government of moving towards an authoritarian path, alleging that it is encouraging parallel activities within his party to weaken its ability to challenge government decisions. Speaki...",
       "sourceName": "OnlineKhabar",
       "sourceUrl": "https://english.onlinekhabar.com/gagan-thapa-govt-authoritarian.html"
-    },
-    {
-      "id": "act-live-7",
-      "category": "Official & Diplomatic",
-      "time": "Dec 07, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Mandala Theatre’s ‘Jiudo Manche’ to be staged across all seven provinces",
-      "summary": "Kathmandu, December 7 Mandala Theatre Nepal has launched a nationwide tour of its new play, Jiudo Manche, with performances scheduled across all seven provinces. The tour, which began on December 7 and will run until December 20, aims to promote messages of ju...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/mandala-theatres-jiudo-manche.html"
-    },
-    {
-      "id": "act-live-8",
-      "category": "Domestic & Ministries",
-      "time": "Dec 07, 2026",
-      "agency": "OnlineKhabar",
-      "title": "4 common parenting mistakes that disrupt children’s sleep",
-      "summary": "Many parents complain that their children wake up repeatedly at night, take a long time to fall asleep and consequently do not get enough sleep. Some parents become concerned that the problem may be related to an underlying health condition. However, certain c...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/4-common-parenting-mistakes-that-disrupt-childrens-sleep.html"
-    },
-    {
-      "id": "act-live-9",
-      "category": "Domestic & Ministries",
-      "time": "Dec 07, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Economic prosperity not possible through government’s sole efforts: President Paudel",
-      "summary": "Kathmandu, December 7 President Ramchandra Paudel has said sustainable economic prosperity can be achieved only through cooperation among the private sector, workers, farmers, financial institutions and civil society. He said a country’s economic prosperity ca...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/economic-prosperity-not-possible.html"
-    },
-    {
-      "id": "act-live-10",
-      "category": "Domestic & Ministries",
-      "time": "Dec 07, 2026",
-      "agency": "OnlineKhabar",
-      "title": "New building for Ayurved Health Centre in Jumla",
-      "summary": "Jumla, December 7 The Ayurved Health Centre here has got a new building. It is located at Chandannath Municipality-10 in the district. The three-story building was constructed at a cost of Rs 67.5 million, according to the chief of the Centre, Yadav Prasad Upa...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/new-building-for-ayurved-health-centre-in-jumla.html"
-    },
-    {
-      "id": "act-live-12",
-      "category": "Domestic & Ministries",
-      "time": "Dec 07, 2026",
-      "agency": "Nepal News",
-      "title": "Deuba faction of Nepali Congress holds 15th convention in Kathmandu",
-      "summary": "KATHMANDU: The faction led by former Nepali Congress president Sher Bahadur Deuba is holding the inaugural ceremony of its 15th general convention at Khulamanch in Kathmandu. Convention representatives from across the country are arriving at the venue, accompa...",
-      "sourceName": "Nepal News",
-      "sourceUrl": "https://english.nepalnews.com/s/politics/deuba-faction-of-nepali-congress-holds-15th-convention-in-kathmandu/"
     }
   ],
   "protests": [
