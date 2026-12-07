@@ -3,20 +3,40 @@
   "bsDate": "७ मंसिर २०८३, सोमबार",
   "leadDispatch": {
     "kicker": "Lead Dispatch • OnlineKhabar",
-    "title": "Deuba faction begins parallel Nepali Congress convention in Kathmandu",
-    "summary": "Kathmandu, December 7 The Sher Bahadur Deuba faction of the Nepali Congress is beginning its 15th regular general convention today, with the three-day event set to open at Kathmandu’s Khula Manch. More than 8,000 delegates are expected to take part, according ...",
+    "title": "Nepal Airlines’ leadership crisis takes another turn with new ordinance",
+    "summary": "Kathmandu, December 7 Nepal Airlines Corporation has gone through five leadership changes since the Gen Z uprising, but the national flag carrier is still without a permanent chief. A succession of temporary appointments and disputed selections has left the fi...",
     "primaryLinkText": "Read on OnlineKhabar",
-    "primaryLinkUrl": "https://english.onlinekhabar.com/deuba-faction-convention.html"
+    "primaryLinkUrl": "https://english.onlinekhabar.com/nepal-airlines-leadership-crisis.html"
   },
   "breakingTicker": [
+    "Nepal Airlines’ leadership crisis takes another turn with new ordinance",
+    "Opposition parties discuss strategy to push for parliamentary session",
     "Deuba faction begins parallel Nepali Congress convention in Kathmandu",
-    "At 80, Deuba is fighting to retain his place in a divided Nepali Congress",
-    "Opposition prepares to seek parliamentary session through constitutional provision",
-    "Govt pushes new ordinances as pressure mounts on President to clear pending bills"
+    "At 80, Deuba is fighting to retain his place in a divided Nepali Congress"
   ],
   "activities": [
     {
       "id": "act-live-0",
+      "category": "Media & Civic",
+      "time": "Dec 07, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Nepal Airlines’ leadership crisis takes another turn with new ordinance",
+      "summary": "Kathmandu, December 7 Nepal Airlines Corporation has gone through five leadership changes since the Gen Z uprising, but the national flag carrier is still without a permanent chief. A succession of temporary appointments and disputed selections has left the fi...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/nepal-airlines-leadership-crisis.html"
+    },
+    {
+      "id": "act-live-1",
+      "category": "Judiciary & Law",
+      "time": "Dec 07, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Opposition parties discuss strategy to push for parliamentary session",
+      "summary": "Kathmandu, December 7 Opposition parties are preparing to discuss their next political strategy, with a meeting scheduled for 2pm today. The discussions come as the government continues to recommend ordinances instead of summoning a session of Parliament. Oppo...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/opposition-parties-strategy.html"
+    },
+    {
+      "id": "act-live-2",
       "category": "Domestic & Ministries",
       "time": "Dec 07, 2026",
       "agency": "OnlineKhabar",
@@ -26,7 +46,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/deuba-faction-convention.html"
     },
     {
-      "id": "act-live-1",
+      "id": "act-live-3",
       "category": "Domestic & Ministries",
       "time": "Dec 07, 2026",
       "agency": "OnlineKhabar",
@@ -36,7 +56,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/deuba-refuses-to-retire.html"
     },
     {
-      "id": "act-live-2",
+      "id": "act-live-4",
       "category": "Media & Civic",
       "time": "Dec 07, 2026",
       "agency": "OnlineKhabar",
@@ -46,7 +66,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/oppn-parliament-session-start-plan.html"
     },
     {
-      "id": "act-live-3",
+      "id": "act-live-5",
       "category": "Official & Diplomatic",
       "time": "Dec 07, 2026",
       "agency": "OnlineKhabar",
@@ -56,7 +76,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/ordinances-pressure-on-president.html"
     },
     {
-      "id": "act-live-4",
+      "id": "act-live-6",
       "category": "Domestic & Ministries",
       "time": "Dec 07, 2026",
       "agency": "OnlineKhabar",
@@ -66,7 +86,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/deuba-faction-agrees-on-seven-vice-presidents-seven-general-secretaries.html"
     },
     {
-      "id": "act-live-5",
+      "id": "act-live-7",
       "category": "Official & Diplomatic",
       "time": "Dec 07, 2026",
       "agency": "OnlineKhabar",
@@ -76,7 +96,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/foreign-minister-khanal-holds-talks-with-qatars-labour-minister-in-doha.html"
     },
     {
-      "id": "act-live-7",
+      "id": "act-live-9",
       "category": "Judiciary & Law",
       "time": "Dec 07, 2026",
       "agency": "OnlineKhabar",
@@ -86,7 +106,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/fire-at-cold-storage-facility-inflicts-damage-worth-50-million-rupees.html"
     },
     {
-      "id": "act-live-8",
+      "id": "act-live-10",
       "category": "Judiciary & Law",
       "time": "Dec 07, 2026",
       "agency": "OnlineKhabar",
@@ -96,7 +116,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/absconding-cheque-dishonour-case-convict-arrested.html"
     },
     {
-      "id": "act-live-9",
+      "id": "act-live-11",
       "category": "Official & Diplomatic",
       "time": "Dec 07, 2026",
       "agency": "OnlineKhabar",
@@ -106,39 +126,19 @@
       "sourceUrl": "https://english.onlinekhabar.com/washing-machine-price-of-womens-time.html"
     },
     {
-      "id": "act-live-10",
-      "category": "Domestic & Ministries",
-      "time": "Dec 07, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Nepali Congress calls rival 15th general convention activities illegal",
-      "summary": "Kathmandu, December 6 The Nepali Congress has described activities being carried out at Khula Manch under the banner of a committee preparing for the party’s 15th regular general convention as unauthorised and illegal, warning against the misuse of its four-st...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/nepali-congress-rival-convention-illegal.html"
-    },
-    {
-      "id": "act-live-11",
-      "category": "Official & Diplomatic",
-      "time": "Dec 07, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Dadi Sapkota and the art of preserving Nepal’s forgotten histories",
-      "summary": "A photograph taken decades ago. An animal displaying an unusual behaviour in the forest. A foreigner who spent years in Nepal and carries memories of a country that has since changed. A Nepali migrant struggling to survive in Europe. These may seem like unrela...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/dadi-sapkota-preserving-nepal.html"
-    },
-    {
       "id": "act-live-12",
       "category": "Domestic & Ministries",
       "time": "Dec 07, 2026",
       "agency": "Nepal News",
-      "title": "Body of missing 15-year-old boy found after nine days",
-      "summary": "KATHMANDU: The body of a 15-year-old boy who went missing after falling into the Marsyangdi River in Tanahu has been recovered after nine days. Ankit Gurung, a resident of Bharatpur Metropolitan City-6 in Chitwan, was found at Golaghat in Chitwan. The incident...",
+      "title": "Israel’s Eisenkot says he has formed a new government for parliament approval",
+      "summary": "JERUSALEM: Israeli opposition leader Gadi Eisenkot said Sunday he has formed a new government for parliament’s approval, a significant step toward his coalition’s goal to unseat Benjamin Netanyahu, the longest-serving prime minister in the country’s history. E...",
       "sourceName": "Nepal News",
-      "sourceUrl": "https://english.nepalnews.com/s/society/body-of-missing-15-year-old-boy-found-after-nine-days/"
+      "sourceUrl": "https://english.nepalnews.com/s/international/israels-eisenkot-says-he-has-formed-a-new-government-for-parliament-approval/"
     }
   ],
   "protests": [
     {
-      "id": "prot-live-6",
+      "id": "prot-live-8",
       "zone": "National / Kathmandu",
       "location": "Kathmandu / Nepal",
       "date": "Dec 07, 2026",
