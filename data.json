@@ -3,20 +3,40 @@
   "bsDate": "७ मंसिर २०८३, सोमबार",
   "leadDispatch": {
     "kicker": "Lead Dispatch • OnlineKhabar",
-    "title": "Opposition prepares to seek parliamentary session through constitutional provision",
-    "summary": "Kathmandu, December 7 Opposition parties are preparing to use a constitutional provision to demand the convening of Parliament, as the government continues to recommend ordinances instead of calling a parliamentary session. The parties are discussing collectin...",
+    "title": "Deuba faction begins parallel Nepali Congress convention in Kathmandu",
+    "summary": "Kathmandu, December 7 The Sher Bahadur Deuba faction of the Nepali Congress is beginning its 15th regular general convention today, with the three-day event set to open at Kathmandu’s Khula Manch. More than 8,000 delegates are expected to take part, according ...",
     "primaryLinkText": "Read on OnlineKhabar",
-    "primaryLinkUrl": "https://english.onlinekhabar.com/oppn-parliament-session-start-plan.html"
+    "primaryLinkUrl": "https://english.onlinekhabar.com/deuba-faction-convention.html"
   },
   "breakingTicker": [
+    "Deuba faction begins parallel Nepali Congress convention in Kathmandu",
+    "At 80, Deuba is fighting to retain his place in a divided Nepali Congress",
     "Opposition prepares to seek parliamentary session through constitutional provision",
-    "Govt pushes new ordinances as pressure mounts on President to clear pending bills",
-    "Deuba faction agrees on seven vice-presidents, seven general secretaries",
-    "Foreign Minister Khanal holds talks with Qatar’s labour minister in Doha"
+    "Govt pushes new ordinances as pressure mounts on President to clear pending bills"
   ],
   "activities": [
     {
       "id": "act-live-0",
+      "category": "Domestic & Ministries",
+      "time": "Dec 07, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Deuba faction begins parallel Nepali Congress convention in Kathmandu",
+      "summary": "Kathmandu, December 7 The Sher Bahadur Deuba faction of the Nepali Congress is beginning its 15th regular general convention today, with the three-day event set to open at Kathmandu’s Khula Manch. More than 8,000 delegates are expected to take part, according ...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/deuba-faction-convention.html"
+    },
+    {
+      "id": "act-live-1",
+      "category": "Domestic & Ministries",
+      "time": "Dec 07, 2026",
+      "agency": "OnlineKhabar",
+      "title": "At 80, Deuba is fighting to retain his place in a divided Nepali Congress",
+      "summary": "Kathmandu, December 7 Just 17 months ago, former prime minister Sher Bahadur Deuba was speaking openly about retirement and his desire to leave behind a united Nepali Congress. Now, at the age of 80, he is leading efforts to organise a parallel general convent...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/deuba-refuses-to-retire.html"
+    },
+    {
+      "id": "act-live-2",
       "category": "Media & Civic",
       "time": "Dec 07, 2026",
       "agency": "OnlineKhabar",
@@ -26,7 +46,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/oppn-parliament-session-start-plan.html"
     },
     {
-      "id": "act-live-1",
+      "id": "act-live-3",
       "category": "Official & Diplomatic",
       "time": "Dec 07, 2026",
       "agency": "OnlineKhabar",
@@ -36,7 +56,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/ordinances-pressure-on-president.html"
     },
     {
-      "id": "act-live-2",
+      "id": "act-live-4",
       "category": "Domestic & Ministries",
       "time": "Dec 07, 2026",
       "agency": "OnlineKhabar",
@@ -46,7 +66,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/deuba-faction-agrees-on-seven-vice-presidents-seven-general-secretaries.html"
     },
     {
-      "id": "act-live-3",
+      "id": "act-live-5",
       "category": "Official & Diplomatic",
       "time": "Dec 07, 2026",
       "agency": "OnlineKhabar",
@@ -56,7 +76,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/foreign-minister-khanal-holds-talks-with-qatars-labour-minister-in-doha.html"
     },
     {
-      "id": "act-live-5",
+      "id": "act-live-7",
       "category": "Judiciary & Law",
       "time": "Dec 07, 2026",
       "agency": "OnlineKhabar",
@@ -66,7 +86,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/fire-at-cold-storage-facility-inflicts-damage-worth-50-million-rupees.html"
     },
     {
-      "id": "act-live-6",
+      "id": "act-live-8",
       "category": "Judiciary & Law",
       "time": "Dec 07, 2026",
       "agency": "OnlineKhabar",
@@ -76,7 +96,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/absconding-cheque-dishonour-case-convict-arrested.html"
     },
     {
-      "id": "act-live-7",
+      "id": "act-live-9",
       "category": "Official & Diplomatic",
       "time": "Dec 07, 2026",
       "agency": "OnlineKhabar",
@@ -86,7 +106,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/washing-machine-price-of-womens-time.html"
     },
     {
-      "id": "act-live-8",
+      "id": "act-live-10",
       "category": "Domestic & Ministries",
       "time": "Dec 07, 2026",
       "agency": "OnlineKhabar",
@@ -96,7 +116,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/nepali-congress-rival-convention-illegal.html"
     },
     {
-      "id": "act-live-9",
+      "id": "act-live-11",
       "category": "Official & Diplomatic",
       "time": "Dec 07, 2026",
       "agency": "OnlineKhabar",
@@ -106,39 +126,19 @@
       "sourceUrl": "https://english.onlinekhabar.com/dadi-sapkota-preserving-nepal.html"
     },
     {
-      "id": "act-live-10",
-      "category": "Domestic & Ministries",
-      "time": "Dec 07, 2026",
-      "agency": "OnlineKhabar",
-      "title": "DNA tests identify 13 victims of Bhotekoshi floods, remains handed over to families",
-      "summary": "Kathmandu, December 6 Remains of victims recovered after the Bhotekoshi floods on August 26 have been handed over to their families following DNA identification. A total of 1,445 samples were collected from bodies and human remains recovered from different par...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/dna-victims-bhotekoshi-floods-handed-families.html"
-    },
-    {
-      "id": "act-live-11",
-      "category": "Media & Civic",
-      "time": "Dec 07, 2026",
-      "agency": "OnlineKhabar",
-      "title": "18 civil society leaders urge govt to convene Parliament immediately",
-      "summary": "Kathmandu, December 6 Civil society leaders have expressed concern that the current government, which commands nearly a two-thirds majority, is attempting to govern through ordinances without convening a parliamentary session. Issuing a joint appeal on Sunday,...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/18-civil-society-leaders-urge-govt-to-convene-parliament-immediately.html"
-    },
-    {
       "id": "act-live-12",
       "category": "Domestic & Ministries",
       "time": "Dec 07, 2026",
       "agency": "Nepal News",
-      "title": "Kathmandu valley records rise in minimum temperature",
-      "summary": "KATHMANDU: The Kathmandu Valley recorded a rise in its minimum temperature on Monday compared to the previous day. According to the Department of Hydrology and Meteorology, the minimum temperature was measured at 8.4 degrees Celsius at 5:45 am on Monday. On Su...",
+      "title": "Body of missing 15-year-old boy found after nine days",
+      "summary": "KATHMANDU: The body of a 15-year-old boy who went missing after falling into the Marsyangdi River in Tanahu has been recovered after nine days. Ankit Gurung, a resident of Bharatpur Metropolitan City-6 in Chitwan, was found at Golaghat in Chitwan. The incident...",
       "sourceName": "Nepal News",
-      "sourceUrl": "https://english.nepalnews.com/s/weather/kathmandu-valley-records-rise-in-minimum-temperature-2/"
+      "sourceUrl": "https://english.nepalnews.com/s/society/body-of-missing-15-year-old-boy-found-after-nine-days/"
     }
   ],
   "protests": [
     {
-      "id": "prot-live-4",
+      "id": "prot-live-6",
       "zone": "National / Kathmandu",
       "location": "Kathmandu / Nepal",
       "date": "Dec 07, 2026",
