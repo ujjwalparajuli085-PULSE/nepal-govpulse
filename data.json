@@ -3,20 +3,40 @@
   "bsDate": "७ मंसिर २०८३, सोमबार",
   "leadDispatch": {
     "kicker": "Lead Dispatch • OnlineKhabar",
-    "title": "Oli expresses confidence Nepali Congress will get justice amid party dispute",
-    "summary": "Kathmandu, December 7 CPN-UML Chair KP Sharma Oli has expressed confidence that the Nepali Congress will receive justice, while criticising what he described as pressure on state institutions and the judiciary. Addressing the 15th general convention organised ...",
+    "title": "Deuba hints at Shashanka Koirala as his preferred successor in party presidency",
+    "summary": "Kathmandu, December 7 Former Nepali Congress president Sher Bahadur Deuba has suggested that Shashanka Koirala would be a suitable candidate to lead the party under his faction, saying he would prefer the next president to be elected unopposed. Addressing the ...",
     "primaryLinkText": "Read on OnlineKhabar",
-    "primaryLinkUrl": "https://english.onlinekhabar.com/oli-nepali-congress-party-dispute.html"
+    "primaryLinkUrl": "https://english.onlinekhabar.com/deuba-shashanka-koirala-presidency.html"
   },
   "breakingTicker": [
+    "Deuba hints at Shashanka Koirala as his preferred successor in party presidency",
+    "Oli turns Deuba arrest speculation into a warning to the government",
     "Oli expresses confidence Nepali Congress will get justice amid party dispute",
-    "Prakash Sharan Mahat questions ‘new faces’ narrative after NC’s electoral defeat",
-    "Opposition parties to meet Speaker, renew demand for parliamentary session",
-    "Himalayan Bullion accused of unauthorised physical and virtual silver trading"
+    "Prakash Sharan Mahat questions ‘new faces’ narrative after NC’s electoral defeat"
   ],
   "activities": [
     {
       "id": "act-live-0",
+      "category": "Domestic & Ministries",
+      "time": "Dec 07, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Deuba hints at Shashanka Koirala as his preferred successor in party presidency",
+      "summary": "Kathmandu, December 7 Former Nepali Congress president Sher Bahadur Deuba has suggested that Shashanka Koirala would be a suitable candidate to lead the party under his faction, saying he would prefer the next president to be elected unopposed. Addressing the ...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/deuba-shashanka-koirala-presidency.html"
+    },
+    {
+      "id": "act-live-1",
+      "category": "Judiciary & Law",
+      "time": "Dec 07, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Oli turns Deuba arrest speculation into a warning to the government",
+      "summary": "Kathmandu, December 7 CPN-UML Chair KP Sharma Oli has strongly criticised public remarks suggesting that former prime minister Sher Bahadur Deuba could be arrested, calling them disrespectful and warning the government against targeting political leaders. Addr...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/oli-turns-deuba-arrest-speculation-into-a-warning-to-the-government.html"
+    },
+    {
+      "id": "act-live-2",
       "category": "Domestic & Ministries",
       "time": "Dec 07, 2026",
       "agency": "OnlineKhabar",
@@ -26,7 +46,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/oli-nepali-congress-party-dispute.html"
     },
     {
-      "id": "act-live-1",
+      "id": "act-live-3",
       "category": "Domestic & Ministries",
       "time": "Dec 07, 2026",
       "agency": "OnlineKhabar",
@@ -36,7 +56,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/prakash-sharan-mahat-electoral-defeat.html"
     },
     {
-      "id": "act-live-2",
+      "id": "act-live-4",
       "category": "Domestic & Ministries",
       "time": "Dec 07, 2026",
       "agency": "OnlineKhabar",
@@ -46,7 +66,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/opposition-parties-special-parliament-session.html"
     },
     {
-      "id": "act-live-3",
+      "id": "act-live-5",
       "category": "Media & Civic",
       "time": "Dec 07, 2026",
       "agency": "OnlineKhabar",
@@ -56,7 +76,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/himalayan-bullion-accused-of-unauthorised-physical-and-virtual-silver-trading.html"
     },
     {
-      "id": "act-live-4",
+      "id": "act-live-6",
       "category": "Official & Diplomatic",
       "time": "Dec 07, 2026",
       "agency": "OnlineKhabar",
@@ -66,7 +86,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/yangesh-named-to-fipresci.html"
     },
     {
-      "id": "act-live-5",
+      "id": "act-live-7",
       "category": "Domestic & Ministries",
       "time": "Dec 07, 2026",
       "agency": "OnlineKhabar",
@@ -76,7 +96,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/robot-presents-garlands-to-deuba-and-shashank-at-nepali-congress-convention.html"
     },
     {
-      "id": "act-live-6",
+      "id": "act-live-8",
       "category": "Domestic & Ministries",
       "time": "Dec 07, 2026",
       "agency": "OnlineKhabar",
@@ -86,7 +106,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/land-acquisition-biggest-challenge-in-waste-management-says-minister-lamsal.html"
     },
     {
-      "id": "act-live-7",
+      "id": "act-live-9",
       "category": "Domestic & Ministries",
       "time": "Dec 07, 2026",
       "agency": "OnlineKhabar",
@@ -96,7 +116,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/nepse-falls-below-2600-points-as-microfinance-stocks-rise.html"
     },
     {
-      "id": "act-live-8",
+      "id": "act-live-10",
       "category": "Domestic & Ministries",
       "time": "Dec 07, 2026",
       "agency": "OnlineKhabar",
@@ -106,7 +126,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/nepali-congress-deuba-convention-complain.html"
     },
     {
-      "id": "act-live-9",
+      "id": "act-live-11",
       "category": "Media & Civic",
       "time": "Dec 07, 2026",
       "agency": "OnlineKhabar",
@@ -114,26 +134,6 @@
       "summary": "Kathmandu, December 7 Opposition parties have demanded that a parliament session be convened as soon as possible. After a meeting of opposition parties at Singha Durbar on Monday, RPP parliamentary party leader Gyanendra Shahi said the government itself would ...",
       "sourceName": "OnlineKhabar",
       "sourceUrl": "https://english.onlinekhabar.com/opposition-urges-government.html"
-    },
-    {
-      "id": "act-live-10",
-      "category": "Domestic & Ministries",
-      "time": "Dec 07, 2026",
-      "agency": "OnlineKhabar",
-      "title": "16 Nepalis awarded Australia Awards Scholarships for postgraduate studies",
-      "summary": "Kathmandu, December 7 Sixteen Nepalis have received the Australian government’s Australia Awards Scholarships to pursue master’s degrees at universities in Australia in 2027. Minister for Information and Communication Dr Bikram Timilsina and Australian Ambassa...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/australia-awards-scholarships-2027soc.html"
-    },
-    {
-      "id": "act-live-11",
-      "category": "Domestic & Ministries",
-      "time": "Dec 07, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Gagan Thapa accuses govt of taking an increasingly authoritarian path",
-      "summary": "Kathmandu, December 7 Nepali Congress President Gagan Thapa has accused the government of moving towards an authoritarian path, alleging that it is encouraging parallel activities within his party to weaken its ability to challenge government decisions. Speaki...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/gagan-thapa-govt-authoritarian.html"
     }
   ],
   "protests": [
