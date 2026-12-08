@@ -3,20 +3,80 @@
   "bsDate": "७ मंसिर २०८३, सोमबार",
   "leadDispatch": {
     "kicker": "Lead Dispatch • OnlineKhabar",
-    "title": "Nepal’s MCC Compact gets one-year extension, deadline pushed to August 2029",
-    "summary": "Kathmandu, December 8 Millennium Challenge Corporation (MCC) Compact has been extended by one year after both the Nepali and US governments signed an amendment to the agreement, giving more time to complete projects funded under the American grant. Finance Min...",
+    "title": "24 Mugu women receive tourist guide training",
+    "summary": "Mugu, December 8 A total of 24 women from Chhayanath Rara Municipality in Mugu are participating in a seven-day tourist guide training programme aimed at increasing women’s participation in the tourism sector and creating employment opportunities. The training...",
     "primaryLinkText": "Read on OnlineKhabar",
-    "primaryLinkUrl": "https://english.onlinekhabar.com/mcc-compact-one-year-extension.html"
+    "primaryLinkUrl": "https://english.onlinekhabar.com/24-mugu-women-receive-tourist-guide-training.html"
   },
   "breakingTicker": [
-    "Nepal’s MCC Compact gets one-year extension, deadline pushed to August 2029",
-    "The violence women carry from childhood to old age",
-    "Indonesian ambassador and Industry Minister Sah discuss expanding trade and investment cooperation",
-    "Lamichhane proposes e-voting at meeting of party leaders"
+    "24 Mugu women receive tourist guide training",
+    "National Youth Council to run free online classes for Section Officer exam",
+    "Deuba faction’s Central Working Committee to meet to pass general convention reports",
+    "Govt extends disaster-hit status of 16 local units in 5 districts by 3 months"
   ],
   "activities": [
     {
       "id": "act-live-0",
+      "category": "Domestic & Ministries",
+      "time": "Dec 08, 2026",
+      "agency": "OnlineKhabar",
+      "title": "24 Mugu women receive tourist guide training",
+      "summary": "Mugu, December 8 A total of 24 women from Chhayanath Rara Municipality in Mugu are participating in a seven-day tourist guide training programme aimed at increasing women’s participation in the tourism sector and creating employment opportunities. The training...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/24-mugu-women-receive-tourist-guide-training.html"
+    },
+    {
+      "id": "act-live-1",
+      "category": "Official & Diplomatic",
+      "time": "Dec 08, 2026",
+      "agency": "OnlineKhabar",
+      "title": "National Youth Council to run free online classes for Section Officer exam",
+      "summary": "Kathmandu, December 8 The National Youth Council will run a free online preparation class for the first paper of the Public Service Commission’s Section Officer exam. The class will begin this evening at 7 pm. Both young people who have applied earlier and any...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/classes-for-section-officer-exam.html"
+    },
+    {
+      "id": "act-live-2",
+      "category": "Domestic & Ministries",
+      "time": "Dec 08, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Deuba faction’s Central Working Committee to meet to pass general convention reports",
+      "summary": "Kathmandu, December 8 The Central Working Committee of the Deuba faction of the Nepali Congress is set to hold a meeting to pass the reports to be presented at the closed session of its ongoing general convention. According to Deepak Kuinkel, coordinator of th...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/deuba-factions-central-working.html"
+    },
+    {
+      "id": "act-live-3",
+      "category": "Domestic & Ministries",
+      "time": "Dec 08, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Govt extends disaster-hit status of 16 local units in 5 districts by 3 months",
+      "summary": "Kathmandu, December 8 The government has extended the designation of local units in five districts affected by the Rasuwa Bhotekoshi floods as disaster-hit areas for another three months. The extension was made in accordance with a Cabinet decision, extending ...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/govt-extends-disaster-hit-status-of-16-local-units-in-5-districts-by-3-months.html"
+    },
+    {
+      "id": "act-live-4",
+      "category": "Domestic & Ministries",
+      "time": "Dec 08, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Govt reopens applications for Food Management Company CEO",
+      "summary": "Kathmandu, December 8 The government has invited fresh applications for the vacant position of chief executive officer (CEO) of the state-owned Food Management and Trading Company Limited. The Ministry of Industry, Commerce and Supplies issued a new vacancy no...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/govt-reopens-applications-for-food-management-company-ceo.html"
+    },
+    {
+      "id": "act-live-5",
+      "category": "Media & Civic",
+      "time": "Dec 08, 2026",
+      "agency": "OnlineKhabar",
+      "title": "President Paudel seeks clarification on land-related ordinance",
+      "summary": "Kathmandu, December 8 President Ram Chandra Paudel has raised questions about the ordinance amending the Land Act recommended by the government, prompting ministers to brief him on its proposed provisions. On Tuesday morning, Rastriya Swatantra Party (RSP) cha...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/president-clarification-land-ordinance.html"
+    },
+    {
+      "id": "act-live-6",
       "category": "Domestic & Ministries",
       "time": "Dec 08, 2026",
       "agency": "OnlineKhabar",
@@ -26,7 +86,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/mcc-compact-one-year-extension.html"
     },
     {
-      "id": "act-live-1",
+      "id": "act-live-7",
       "category": "Judiciary & Law",
       "time": "Dec 08, 2026",
       "agency": "OnlineKhabar",
@@ -36,7 +96,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/violence-women-carry-for-life.html"
     },
     {
-      "id": "act-live-2",
+      "id": "act-live-8",
       "category": "Judiciary & Law",
       "time": "Dec 08, 2026",
       "agency": "OnlineKhabar",
@@ -46,7 +106,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/indonesian-ambassador-minister-sah.html"
     },
     {
-      "id": "act-live-3",
+      "id": "act-live-9",
       "category": "Domestic & Ministries",
       "time": "Dec 08, 2026",
       "agency": "OnlineKhabar",
@@ -56,7 +116,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/lamichhane-proposes-e-voting.html"
     },
     {
-      "id": "act-live-4",
+      "id": "act-live-10",
       "category": "Domestic & Ministries",
       "time": "Dec 08, 2026",
       "agency": "OnlineKhabar",
@@ -66,7 +126,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/kulman-ghising-visits-remote-nagu.html"
     },
     {
-      "id": "act-live-5",
+      "id": "act-live-11",
       "category": "Media & Civic",
       "time": "Dec 08, 2026",
       "agency": "OnlineKhabar",
@@ -74,66 +134,6 @@
       "summary": "Kathmandu, December 8 Rastriya Swatantra Party (RSP) chair Rabi Lamichhane has briefed President Ram Chandra Paudel on the ordinances recommended by the government. Lamichhane went to the President’s residence, Sheetal Niwas, on Tuesday morning with three mini...",
       "sourceName": "OnlineKhabar",
       "sourceUrl": "https://english.onlinekhabar.com/lamichhane-briefs-ordinances.html"
-    },
-    {
-      "id": "act-live-6",
-      "category": "Media & Civic",
-      "time": "Dec 08, 2026",
-      "agency": "OnlineKhabar",
-      "title": "10 ordinances reach President’s Office, another to be sent today",
-      "summary": "Kathmandu, December 8 The government has recommended that the President issue 10 ordinances amending various acts. According to a minister, 10 ordinances seeking to amend 31 different acts have already reached the Office of the President. The minister said the...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/10-ordinances-sent-to-presidents.html"
-    },
-    {
-      "id": "act-live-7",
-      "category": "Judiciary & Law",
-      "time": "Dec 08, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Former KVDA commissioner Bhaikaji Tiwari arrested",
-      "summary": "Kathmandu, December 8 Bhaikaji Tiwari, a former commissioner of the Kathmandu Valley Development Authority (KVDA), has been arrested. He was arrested on charges of misusing a loan taken from a bank. Senior Superintendent of Police (SSP) Anupam Shumsher Rana of...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/bhaikaji-tiwari-arrested.html"
-    },
-    {
-      "id": "act-live-8",
-      "category": "Domestic & Ministries",
-      "time": "Dec 08, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Nepal A lose to Bahrain by 6 runs",
-      "summary": "Kathmandu, December 8 Nepal A suffered their first defeat in the ongoing Gelephu T20 series in Bhutan. Nepal A lost to Bahrain by 6 runs in a match played on Tuesday. In the match, which was reduced to 18 overs, Nepal chased a target of 147 set by Bahrain. The...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/nepal-a-lose-to-bahrain-by-6-runs.html"
-    },
-    {
-      "id": "act-live-9",
-      "category": "Domestic & Ministries",
-      "time": "Dec 08, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Too early to talk about contesting election, says acting mayor Dangol",
-      "summary": "Kathmandu, December 8 Kathmandu Metropolitan City’s acting mayor, Sunita Dangol, has said it is too early to talk about whether she will contest the election, as no election date has been set. She made the remarks on Tuesday in response to questions from journ...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/too-early-to-talk-about-election.html"
-    },
-    {
-      "id": "act-live-10",
-      "category": "Official & Diplomatic",
-      "time": "Dec 08, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Staging of ‘Bir Ganesh Man’ play extended after positive audience response",
-      "summary": "Kathmandu, December 8 The run of the play ‘Bir Ganesh Man’ at Sarwanam Theatre has been extended after a positive response from audiences. The play was earlier scheduled to run until December 5, but it will now be staged until December 19. The play is organise...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/bir-ganesh-man-play-extended.html"
-    },
-    {
-      "id": "act-live-11",
-      "category": "Official & Diplomatic",
-      "time": "Dec 08, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Nepali man dies after being run over by his own delivery truck in Australia",
-      "summary": "Adelaide, December 8 A young Nepali man has died after being run over by his own delivery truck in Adelaide, South Australia. Pravas Basnet, 21, was killed in an accident on Monday afternoon while making a delivery in Hallett Cove, a coastal suburb near Adelai...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/nepali-man-dies-in-australia.html"
     }
   ],
   "protests": [
