@@ -3,20 +3,40 @@
   "bsDate": "७ मंसिर २०८३, सोमबार",
   "leadDispatch": {
     "kicker": "Lead Dispatch • OnlineKhabar",
-    "title": "24 Mugu women receive tourist guide training",
-    "summary": "Mugu, December 8 A total of 24 women from Chhayanath Rara Municipality in Mugu are participating in a seven-day tourist guide training programme aimed at increasing women’s participation in the tourism sector and creating employment opportunities. The training...",
+    "title": "Former chief secretary Ek Narayan Aryal hospitalised after arrest in Malaysia medical fee scam",
+    "summary": "Kathmandu, December 8 Former chief secretary Ek Narayan Aryal, who was arrested on allegations of allowing money collected through the fraudulent medical testing of Nepali workers heading to Malaysia to be transferred there, has been admitted to hospital. Arya...",
     "primaryLinkText": "Read on OnlineKhabar",
-    "primaryLinkUrl": "https://english.onlinekhabar.com/24-mugu-women-receive-tourist-guide-training.html"
+    "primaryLinkUrl": "https://english.onlinekhabar.com/ek-narayan-aryal-hospitalised.html"
   },
   "breakingTicker": [
+    "Former chief secretary Ek Narayan Aryal hospitalised after arrest in Malaysia medical fee scam",
+    "Oli moves to oust Koshi Chief Minister Hikmat Karki, triggering rift within UML",
     "24 Mugu women receive tourist guide training",
-    "National Youth Council to run free online classes for Section Officer exam",
-    "Deuba faction’s Central Working Committee to meet to pass general convention reports",
-    "Govt extends disaster-hit status of 16 local units in 5 districts by 3 months"
+    "National Youth Council to run free online classes for Section Officer exam"
   ],
   "activities": [
     {
       "id": "act-live-0",
+      "category": "Judiciary & Law",
+      "time": "Dec 08, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Former chief secretary Ek Narayan Aryal hospitalised after arrest in Malaysia medical fee scam",
+      "summary": "Kathmandu, December 8 Former chief secretary Ek Narayan Aryal, who was arrested on allegations of allowing money collected through the fraudulent medical testing of Nepali workers heading to Malaysia to be transferred there, has been admitted to hospital. Arya...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/ek-narayan-aryal-hospitalised.html"
+    },
+    {
+      "id": "act-live-1",
+      "category": "Domestic & Ministries",
+      "time": "Dec 08, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Oli moves to oust Koshi Chief Minister Hikmat Karki, triggering rift within UML",
+      "summary": "Kathmandu, December 8 A long-simmering dispute within the CPN-UML over the leadership of the Koshi provincial government erupted publicly at a Biratnagar Metropolitan City Committee meeting on Sunday. Less than 24 hours later, the party’s Koshi Provincial Comm...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/oli-moves-to-oust-koshi-chief-minister-hikmat-karki-triggering-rift-within-uml.html"
+    },
+    {
+      "id": "act-live-2",
       "category": "Domestic & Ministries",
       "time": "Dec 08, 2026",
       "agency": "OnlineKhabar",
@@ -26,7 +46,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/24-mugu-women-receive-tourist-guide-training.html"
     },
     {
-      "id": "act-live-1",
+      "id": "act-live-3",
       "category": "Official & Diplomatic",
       "time": "Dec 08, 2026",
       "agency": "OnlineKhabar",
@@ -36,7 +56,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/classes-for-section-officer-exam.html"
     },
     {
-      "id": "act-live-2",
+      "id": "act-live-4",
       "category": "Domestic & Ministries",
       "time": "Dec 08, 2026",
       "agency": "OnlineKhabar",
@@ -46,7 +66,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/deuba-factions-central-working.html"
     },
     {
-      "id": "act-live-3",
+      "id": "act-live-5",
       "category": "Domestic & Ministries",
       "time": "Dec 08, 2026",
       "agency": "OnlineKhabar",
@@ -56,7 +76,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/govt-extends-disaster-hit-status-of-16-local-units-in-5-districts-by-3-months.html"
     },
     {
-      "id": "act-live-4",
+      "id": "act-live-6",
       "category": "Domestic & Ministries",
       "time": "Dec 08, 2026",
       "agency": "OnlineKhabar",
@@ -66,7 +86,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/govt-reopens-applications-for-food-management-company-ceo.html"
     },
     {
-      "id": "act-live-5",
+      "id": "act-live-7",
       "category": "Media & Civic",
       "time": "Dec 08, 2026",
       "agency": "OnlineKhabar",
@@ -76,7 +96,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/president-clarification-land-ordinance.html"
     },
     {
-      "id": "act-live-6",
+      "id": "act-live-8",
       "category": "Domestic & Ministries",
       "time": "Dec 08, 2026",
       "agency": "OnlineKhabar",
@@ -86,7 +106,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/mcc-compact-one-year-extension.html"
     },
     {
-      "id": "act-live-7",
+      "id": "act-live-9",
       "category": "Judiciary & Law",
       "time": "Dec 08, 2026",
       "agency": "OnlineKhabar",
@@ -96,7 +116,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/violence-women-carry-for-life.html"
     },
     {
-      "id": "act-live-8",
+      "id": "act-live-10",
       "category": "Judiciary & Law",
       "time": "Dec 08, 2026",
       "agency": "OnlineKhabar",
@@ -106,7 +126,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/indonesian-ambassador-minister-sah.html"
     },
     {
-      "id": "act-live-9",
+      "id": "act-live-11",
       "category": "Domestic & Ministries",
       "time": "Dec 08, 2026",
       "agency": "OnlineKhabar",
@@ -114,26 +134,6 @@
       "summary": "Kathmandu, December 8 Rastriya Swatantra Party (RSP) chair Rabi Lamichhane has put forward three agendas at the meeting of the High-Level Political Mechanism. The meeting is underway at the RSP parliamentary party office at Singha Durbar. Rastriya Prajatantra ...",
       "sourceName": "OnlineKhabar",
       "sourceUrl": "https://english.onlinekhabar.com/lamichhane-proposes-e-voting.html"
-    },
-    {
-      "id": "act-live-10",
-      "category": "Domestic & Ministries",
-      "time": "Dec 08, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Kulman Ghising visits remote Nagu village in Darchula",
-      "summary": "Kathmandu, December 8 Ujyalo Nepal Party chair Kulman Ghising has visited Nagu, a remote settlement in Naugad Rural Municipality-1 of Darchula. He went to see the situation of the village, which lacks roads, health facilities and other basic infrastructure. Re...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/kulman-ghising-visits-remote-nagu.html"
-    },
-    {
-      "id": "act-live-11",
-      "category": "Media & Civic",
-      "time": "Dec 08, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Lamichhane briefs President on ordinances: Government and party on same page",
-      "summary": "Kathmandu, December 8 Rastriya Swatantra Party (RSP) chair Rabi Lamichhane has briefed President Ram Chandra Paudel on the ordinances recommended by the government. Lamichhane went to the President’s residence, Sheetal Niwas, on Tuesday morning with three mini...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/lamichhane-briefs-ordinances.html"
     }
   ],
   "protests": [
