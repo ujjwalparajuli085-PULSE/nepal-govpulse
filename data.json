@@ -3,20 +3,80 @@
   "bsDate": "७ मंसिर २०८३, सोमबार",
   "leadDispatch": {
     "kicker": "Lead Dispatch • OnlineKhabar",
-    "title": "Former chief secretary Ek Narayan Aryal hospitalised after arrest in Malaysia medical fee scam",
-    "summary": "Kathmandu, December 8 Former chief secretary Ek Narayan Aryal, who was arrested on allegations of allowing money collected through the fraudulent medical testing of Nepali workers heading to Malaysia to be transferred there, has been admitted to hospital. Arya...",
+    "title": "India’s Nitin Gadkari arrives in Kathmandu for Nepal Infrastructure Summit 2026",
+    "summary": "Kathmandu, December 8 Indian Minister for Road Transport and Highways Nitin Gadkari has arrived in Kathmandu to attend the Nepal Infrastructure Summit 2026, scheduled to begin on Wednesday. Gadkari will attend the summit as the keynote speaker at its opening c...",
     "primaryLinkText": "Read on OnlineKhabar",
-    "primaryLinkUrl": "https://english.onlinekhabar.com/ek-narayan-aryal-hospitalised.html"
+    "primaryLinkUrl": "https://english.onlinekhabar.com/nitin-gadkari-arrives-kathmandu.html"
   },
   "breakingTicker": [
-    "Former chief secretary Ek Narayan Aryal hospitalised after arrest in Malaysia medical fee scam",
-    "Oli moves to oust Koshi Chief Minister Hikmat Karki, triggering rift within UML",
-    "24 Mugu women receive tourist guide training",
-    "National Youth Council to run free online classes for Section Officer exam"
+    "India’s Nitin Gadkari arrives in Kathmandu for Nepal Infrastructure Summit 2026",
+    "Deuba faction drops proposal to make Sher Bahadur Deuba ‘supreme leader’",
+    "Deuba faction introduces ‘supreme leader’ provision in Nepali Congress statute",
+    "RSP proposes holding provincial and local elections in a single phase"
   ],
   "activities": [
     {
       "id": "act-live-0",
+      "category": "Official & Diplomatic",
+      "time": "Dec 08, 2026",
+      "agency": "OnlineKhabar",
+      "title": "India’s Nitin Gadkari arrives in Kathmandu for Nepal Infrastructure Summit 2026",
+      "summary": "Kathmandu, December 8 Indian Minister for Road Transport and Highways Nitin Gadkari has arrived in Kathmandu to attend the Nepal Infrastructure Summit 2026, scheduled to begin on Wednesday. Gadkari will attend the summit as the keynote speaker at its opening c...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/nitin-gadkari-arrives-kathmandu.html"
+    },
+    {
+      "id": "act-live-1",
+      "category": "Domestic & Ministries",
+      "time": "Dec 08, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Deuba faction drops proposal to make Sher Bahadur Deuba ‘supreme leader’",
+      "summary": "Kathmandu, December 8 The Sher Bahadur Deuba faction of the Nepali Congress has withdrawn a proposal to designate Deuba as the party’s ‘supreme leader’. Party leader Prakash Sharan Mahat said the proposal was dropped after Deuba himself said there was no need ...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/deuba-drops-supreme-leader-proposal.html"
+    },
+    {
+      "id": "act-live-2",
+      "category": "Domestic & Ministries",
+      "time": "Dec 08, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Deuba faction introduces ‘supreme leader’ provision in Nepali Congress statute",
+      "summary": "Kathmandu, December 8 The Sher Bahadur Deuba faction of the Nepali Congress has introduced a provision for a ‘supreme leader’ in the party statute, paving the way for former party president Sher Bahadur Deuba to hold the position. The provision was added by th...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/deuba-faction-supreme-leader-provision.html"
+    },
+    {
+      "id": "act-live-3",
+      "category": "Domestic & Ministries",
+      "time": "Dec 08, 2026",
+      "agency": "OnlineKhabar",
+      "title": "RSP proposes holding provincial and local elections in a single phase",
+      "summary": "Kathmandu, December 8 The Rastriya Swatantra Party (RSP) has proposed holding provincial and local-level elections in a single phase, saying the move would reduce election costs and prevent repeated enforcement of the election code of conduct from disrupting t...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/rsp-provincial-local-elections-same-time.html"
+    },
+    {
+      "id": "act-live-4",
+      "category": "Media & Civic",
+      "time": "Dec 08, 2026",
+      "agency": "OnlineKhabar",
+      "title": "What are the major legal reforms approved ahead of Nepal Infrastructure Summit 2026?",
+      "summary": "Kathmandu, December 8 The government has approved a series of ordinances to amend various laws ahead of the Nepal Infrastructure Summit 2026, sending them to the President’s Office for issuance. President Ram Chandra Paudel has already issued five of the ordin...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/legal-reforms-infrastructure-summit.html"
+    },
+    {
+      "id": "act-live-5",
+      "category": "Media & Civic",
+      "time": "Dec 08, 2026",
+      "agency": "OnlineKhabar",
+      "title": "President Paudel issues five ordinances on investment, infrastructure and other sectors",
+      "summary": "Kathmandu, December 8 President Ramchandra Paudel has issued five ordinances recommended by the government, including measures aimed at facilitating investment and infrastructure development. The ordinances include the Ordinance to Amend Certain Nepal Acts Rel...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/president-issues-five-ordinances.html"
+    },
+    {
+      "id": "act-live-7",
       "category": "Judiciary & Law",
       "time": "Dec 08, 2026",
       "agency": "OnlineKhabar",
@@ -26,7 +86,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/ek-narayan-aryal-hospitalised.html"
     },
     {
-      "id": "act-live-1",
+      "id": "act-live-8",
       "category": "Domestic & Ministries",
       "time": "Dec 08, 2026",
       "agency": "OnlineKhabar",
@@ -36,7 +96,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/oli-moves-to-oust-koshi-chief-minister-hikmat-karki-triggering-rift-within-uml.html"
     },
     {
-      "id": "act-live-2",
+      "id": "act-live-9",
       "category": "Domestic & Ministries",
       "time": "Dec 08, 2026",
       "agency": "OnlineKhabar",
@@ -46,7 +106,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/24-mugu-women-receive-tourist-guide-training.html"
     },
     {
-      "id": "act-live-3",
+      "id": "act-live-10",
       "category": "Official & Diplomatic",
       "time": "Dec 08, 2026",
       "agency": "OnlineKhabar",
@@ -56,7 +116,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/classes-for-section-officer-exam.html"
     },
     {
-      "id": "act-live-4",
+      "id": "act-live-11",
       "category": "Domestic & Ministries",
       "time": "Dec 08, 2026",
       "agency": "OnlineKhabar",
@@ -66,98 +126,27 @@
       "sourceUrl": "https://english.onlinekhabar.com/deuba-factions-central-working.html"
     },
     {
-      "id": "act-live-5",
+      "id": "act-live-12",
       "category": "Domestic & Ministries",
       "time": "Dec 08, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Govt extends disaster-hit status of 16 local units in 5 districts by 3 months",
-      "summary": "Kathmandu, December 8 The government has extended the designation of local units in five districts affected by the Rasuwa Bhotekoshi floods as disaster-hit areas for another three months. The extension was made in accordance with a Cabinet decision, extending ...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/govt-extends-disaster-hit-status-of-16-local-units-in-5-districts-by-3-months.html"
-    },
-    {
-      "id": "act-live-6",
-      "category": "Domestic & Ministries",
-      "time": "Dec 08, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Govt reopens applications for Food Management Company CEO",
-      "summary": "Kathmandu, December 8 The government has invited fresh applications for the vacant position of chief executive officer (CEO) of the state-owned Food Management and Trading Company Limited. The Ministry of Industry, Commerce and Supplies issued a new vacancy no...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/govt-reopens-applications-for-food-management-company-ceo.html"
-    },
-    {
-      "id": "act-live-7",
-      "category": "Media & Civic",
-      "time": "Dec 08, 2026",
-      "agency": "OnlineKhabar",
-      "title": "President Paudel seeks clarification on land-related ordinance",
-      "summary": "Kathmandu, December 8 President Ram Chandra Paudel has raised questions about the ordinance amending the Land Act recommended by the government, prompting ministers to brief him on its proposed provisions. On Tuesday morning, Rastriya Swatantra Party (RSP) cha...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/president-clarification-land-ordinance.html"
-    },
-    {
-      "id": "act-live-8",
-      "category": "Domestic & Ministries",
-      "time": "Dec 08, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Nepal’s MCC Compact gets one-year extension, deadline pushed to August 2029",
-      "summary": "Kathmandu, December 8 Millennium Challenge Corporation (MCC) Compact has been extended by one year after both the Nepali and US governments signed an amendment to the agreement, giving more time to complete projects funded under the American grant. Finance Min...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/mcc-compact-one-year-extension.html"
-    },
-    {
-      "id": "act-live-9",
-      "category": "Judiciary & Law",
-      "time": "Dec 08, 2026",
-      "agency": "OnlineKhabar",
-      "title": "The violence women carry from childhood to old age",
-      "summary": "Aradhya is forty-four. In court, she wears the black bands of an advocate, and the men who once talked over her now wait for her to finish. She built her firm from a single rented table and a borrowed filing cabinet. She has two children, a fifteen-year-old da...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/violence-women-carry-for-life.html"
-    },
-    {
-      "id": "act-live-10",
-      "category": "Judiciary & Law",
-      "time": "Dec 08, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Indonesian ambassador and Industry Minister Sah discuss expanding trade and investment cooperation",
-      "summary": "Kathmandu, December 8 Indonesia’s non-resident ambassador to Nepal, Listyowati, held a courtesy meeting with Minister for Industry, Commerce and Supplies Dipak Kumar Sah on Tuesday at the ministry in Singha Durbar. The two sides discussed expanding trade, inve...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/indonesian-ambassador-minister-sah.html"
-    },
-    {
-      "id": "act-live-11",
-      "category": "Domestic & Ministries",
-      "time": "Dec 08, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Lamichhane proposes e-voting at meeting of party leaders",
-      "summary": "Kathmandu, December 8 Rastriya Swatantra Party (RSP) chair Rabi Lamichhane has put forward three agendas at the meeting of the High-Level Political Mechanism. The meeting is underway at the RSP parliamentary party office at Singha Durbar. Rastriya Prajatantra ...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/lamichhane-proposes-e-voting.html"
+      "agency": "Nepal News",
+      "title": "NC Deuba faction’s closed-door session begins",
+      "summary": "KATHMANDU: The closed-door session of the 15th general convention of the Nepali Congress Sher Bahadur Deuba faction has started. The closed session began after the central committee meeting of the group held at Open Theater premises in Kathmandu passed the pro...",
+      "sourceName": "Nepal News",
+      "sourceUrl": "https://english.nepalnews.com/s/politics/nc-deuba-factions-closed-door-session-begins/"
     }
   ],
   "protests": [
     {
-      "id": "prot-live-8",
+      "id": "prot-live-6",
       "zone": "National / Kathmandu",
       "location": "Kathmandu / Nepal",
       "date": "Dec 08, 2026",
-      "group": "Dairy farmers across Nepal protest, demand Rs 10 per litre hike in milk price",
-      "demand": "Kathmandu, December 8 Dairy farmers across the country have launched protests demanding a Rs 10 per litre increase in the price of raw milk and government intervention to control rising costs of animal feed. The farmers staged two-hour sit-ins outside district...",
+      "group": "Deuba faction describes September 8-9 Gen Z protests as ‘violent demonstrations’",
+      "demand": "Kathmandu, December 8 The Sher Bahadur Deuba faction of the Nepali Congress has described the events of September 8 and 9 last year as “violent demonstrations carried out in the name of Gen Z”. The remarks are included in a political report prepared by Dr Shas...",
       "status": "Reported Today",
       "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/dairy-farmers-nepal-protest.html"
-    },
-    {
-      "id": "prot-live-10",
-      "zone": "National / Kathmandu",
-      "location": "Kathmandu / Nepal",
-      "date": "Dec 08, 2026",
-      "group": "Kavre dairy farmers demand increase in milk prices, stage protest",
-      "demand": "Kavrepalanchok, December 8 Dairy farmers in Kavrepalanchok staged a protest demanding a fair price for milk and an increase in the existing rate. The farmers gathered at Banepa Char Dobato and blocked traffic at the intersection for 10 minutes. Following the b...",
-      "status": "Reported Today",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/kavre-dairy-farmers-demand-increase-in-milk-prices-stage-protest.html"
+      "sourceUrl": "https://english.onlinekhabar.com/deuba-faction-describes-september-8-9-gen-z-protests-as-violent-demonstrations.html"
     }
   ],
   "rumors": [
