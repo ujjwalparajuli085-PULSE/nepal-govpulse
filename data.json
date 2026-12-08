@@ -3,20 +3,110 @@
   "bsDate": "७ मंसिर २०८३, सोमबार",
   "leadDispatch": {
     "kicker": "Lead Dispatch • OnlineKhabar",
-    "title": "Parliament should facilitate govt work, says RSP Lawmaker Darshana",
-    "summary": "Kathmandu, December 8 Ranju Darshana, a lawmaker from the ruling Rastriya Swatantra Party (RSP), has said that Parliament is a platform for making it easier for the government to carry out its work. She made the remarks amid ongoing debate over the government’...",
+    "title": "Syangja school teaches students the panchey baja to preserve folk culture",
+    "summary": "Syangja, December 8 As modern technology and Western cultural influence spread, the panchey baja, a traditional ensemble played at auspicious village occasions, faces a growing risk of disappearing. With young people showing less interest in traditional instru...",
     "primaryLinkText": "Read on OnlineKhabar",
-    "primaryLinkUrl": "https://english.onlinekhabar.com/parliament-should-facilitate-govt-work-says-rsp-lawmaker-darshana.html"
+    "primaryLinkUrl": "https://english.onlinekhabar.com/syangja-school-teaches-panchey-baja.html"
   },
   "breakingTicker": [
-    "Parliament should facilitate govt work, says RSP Lawmaker Darshana",
-    "Building inclusive communities begins with listening to people with disabilities",
-    "Orange-eating competition to be held in Palpa",
-    "Rain likely in parts of Nepal this weekend"
+    "Syangja school teaches students the panchey baja to preserve folk culture",
+    "High-level political mechanism meets at Singha Durbar",
+    "World Vision International Nepal marks 25 years of service to children",
+    "Tribhuvan Army Club beats Gandaki 8-0, reaches semifinals"
   ],
   "activities": [
     {
+      "id": "act-live-0",
+      "category": "Domestic & Ministries",
+      "time": "Dec 08, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Syangja school teaches students the panchey baja to preserve folk culture",
+      "summary": "Syangja, December 8 As modern technology and Western cultural influence spread, the panchey baja, a traditional ensemble played at auspicious village occasions, faces a growing risk of disappearing. With young people showing less interest in traditional instru...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/syangja-school-teaches-panchey-baja.html"
+    },
+    {
       "id": "act-live-1",
+      "category": "Official & Diplomatic",
+      "time": "Dec 08, 2026",
+      "agency": "OnlineKhabar",
+      "title": "High-level political mechanism meets at Singha Durbar",
+      "summary": "Kathmandu, December 8 The top-level meeting of the High-Level Political Mechanism has begun at Singha Durbar. The meeting is being held at the Rastriya Swatantra Party (RSP) parliamentary party office at Singha Durbar, at the call of RSP chair Rabi Lamichhane....",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/high-level-political-mechanism.html"
+    },
+    {
+      "id": "act-live-2",
+      "category": "Domestic & Ministries",
+      "time": "Dec 08, 2026",
+      "agency": "OnlineKhabar",
+      "title": "World Vision International Nepal marks 25 years of service to children",
+      "summary": "Kathmandu, December 8 World Vision International Nepal (WVI Nepal) is holding a national celebration today to mark 25 years of its work for the well-being of Nepal’s most vulnerable children. The event will take place this afternoon at German Homes, Bhaktapur....",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/world-vision-international-nepal.html"
+    },
+    {
+      "id": "act-live-3",
+      "category": "Domestic & Ministries",
+      "time": "Dec 08, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Tribhuvan Army Club beats Gandaki 8-0, reaches semifinals",
+      "summary": "Surkhet, December 8 Tribhuvan Army Club defeated Gandaki 8-0 in women’s football at the 10th National Games, with Deepa Shahi scoring a hat-trick. The win makes Army the Group A winner and sends it into the semifinals. In the match at the Rajdal Gan ground in ...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/tribhuvan-army-club-beats-gandaki.html"
+    },
+    {
+      "id": "act-live-4",
+      "category": "Domestic & Ministries",
+      "time": "Dec 08, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Sunita Dangol opposes five-star hotel plan at Bhrikutimandap, calls for exhibition centre",
+      "summary": "Kathmandu, December 8 Kathmandu Metropolitan City has opposed the government’s plan to construct a five-star hotel at Bhrikutimandap, arguing that the site should instead be developed into a modern exhibition centre. The government had announced plans to build...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/sunita-dangol-opposes-five-star-hotel-plan-at-bhrikutimandap-calls-for-exhibition-centre.html"
+    },
+    {
+      "id": "act-live-5",
+      "category": "Judiciary & Law",
+      "time": "Dec 08, 2026",
+      "agency": "OnlineKhabar",
+      "title": "62 arrested for pickpocketing at Pashupatinath Balachaturdashi Mela",
+      "summary": "Kathmandu, December 8 A total of 62 people have been arrested on charges of pickpocketing at the Balachaturdashi Mela. Police teams deployed for security by the Kathmandu District Police Range and its subordinate circles and units arrested the suspects. SP Dan...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/62-arrested-for-pickpocketing-at-pashupatinath-balachaturdashi-mela.html"
+    },
+    {
+      "id": "act-live-6",
+      "category": "Judiciary & Law",
+      "time": "Dec 08, 2026",
+      "agency": "OnlineKhabar",
+      "title": "101 arrested in Kathmandu police sweep operation within 24 hours",
+      "summary": "Kathmandu, December 8 Kathmandu District Police Range has arrested 101 people from various parts of the city in a sweep operation conducted over the past 24 hours. Police said the arrests were made under the Safe Kathmandu Campaign. Of those arrested, 91 are m...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/101-arrested-in-kathmandu-police-sweep-operation-within-24-hours.html"
+    },
+    {
+      "id": "act-live-7",
+      "category": "Domestic & Ministries",
+      "time": "Dec 08, 2026",
+      "agency": "OnlineKhabar",
+      "title": "60-year-old pedestrian killed in motorcycle accident in Kalanki",
+      "summary": "Kathmandu, December 8 A pedestrian was killed after being hit by a motorcycle near Kalankimai Temple in Kalanki, Kathmandu Metropolitan City-14. Shyam Sundar Shrestha, 60, a resident of Ravibhawan, died on Tuesday morning after being hit by a motorcycle bearin...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/60-year-old-pedestrian-killed-in-motorcycle-accident-in-kalanki.html"
+    },
+    {
+      "id": "act-live-9",
+      "category": "Media & Civic",
+      "time": "Dec 08, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Rabi Lamichhane, three ministers urge President to issue infrastructure summit ordinances",
+      "summary": "Kathmandu, December 8 Rastriya Swatantra Party (RSP) chair Rabi Lamichhane, accompanied by three ministers, met President Ram Chandra Paudel and urged him to immediately issue ordinances related to the investment and infrastructure summit that were sent to the...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/lamichhane-president-infrastructure-summit-ordinances.html"
+    },
+    {
+      "id": "act-live-11",
       "category": "Domestic & Ministries",
       "time": "Dec 08, 2026",
       "agency": "OnlineKhabar",
@@ -26,119 +116,40 @@
       "sourceUrl": "https://english.onlinekhabar.com/parliament-should-facilitate-govt-work-says-rsp-lawmaker-darshana.html"
     },
     {
-      "id": "act-live-2",
-      "category": "Domestic & Ministries",
-      "time": "Dec 08, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Building inclusive communities begins with listening to people with disabilities",
-      "summary": "Accessibility is an ongoing practice, not a one-time intervention, and it is a fundamental human right. A participatory accessibility audit provides an important opportunity to highlight the challenges that women and girls, including those with disabilities, a...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/building-inclusive-communities-begins-with-listening-to-people-with-disabilities.html"
-    },
-    {
-      "id": "act-live-3",
-      "category": "Domestic & Ministries",
-      "time": "Dec 08, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Orange-eating competition to be held in Palpa",
-      "summary": "Palpa, December 8 An orange-eating competition is set to be held in Ribdikot Rural Municipality of Palpa. The third edition of the competition will take place in Batase, Palung Mainadi, Ward No. 7, with the aim of promoting locally grown oranges and developing...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/orange-eating-competition-to-be-held-in-palpa.html"
-    },
-    {
-      "id": "act-live-4",
-      "category": "Domestic & Ministries",
-      "time": "Dec 08, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Rain likely in parts of Nepal this weekend",
-      "summary": "Kathmandu, December 8 Weather forecasting models have indicated the possibility of rainfall in some parts of Nepal this Saturday and Sunday (December 12 and 13). However, the Department of Hydrology and Meteorology has not yet issued an official forecast for t...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/rain-likely-in-parts-of-nepal-this-weekend.html"
-    },
-    {
-      "id": "act-live-5",
-      "category": "Domestic & Ministries",
-      "time": "Dec 08, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Rajbiraj to regain its identity as the ‘Pink City’",
-      "summary": "Saptari, December 8 Rajbiraj, a city in Saptari known as the ‘Pink City’, is set to regain its historical identity as the municipality has invited bids for various development projects aimed at preserving its heritage and enhancing its urban appeal. For the fi...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/rajbiraj-to-regain-its-identity-as-the-pink-city.html"
-    },
-    {
-      "id": "act-live-6",
-      "category": "Domestic & Ministries",
-      "time": "Dec 08, 2026",
-      "agency": "OnlineKhabar",
-      "title": "How Nepal Airlines’ Chinese aircraft purchase became a costly failure",
-      "summary": "Kathmandu, December 8 Nepal Airlines Corporation has incurred losses and additional expenses of Rs 4.65 billion from six Chinese aircraft purchased to expand its domestic flight operations, despite the planes failing to add a single flight to the airline’s net...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/nepal-airlines-chinese-aircraft-loss.html"
-    },
-    {
-      "id": "act-live-7",
-      "category": "Domestic & Ministries",
-      "time": "Dec 08, 2026",
-      "agency": "OnlineKhabar",
-      "title": "4 leaders vie for Nepali Congress Chairmanship in Dhankuta",
-      "summary": "Dhankuta, December 8 Activities related to the Nepali Congress’s 15th General Convention have intensified after the Election Commission updated the party’s convention schedule. The establishment faction led by party president Gagan Kumar Thapa has planned dist...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/4-leaders-vie-for-nepali-congress-chairmanship-in-dhankuta.html"
-    },
-    {
-      "id": "act-live-8",
-      "category": "Official & Diplomatic",
-      "time": "Dec 08, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Imports halted at Korala border point amid cold weather",
-      "summary": "Mustang, December 8 Imports through the Nepal-China northern Korala border point have nearly halted after Chinese customs officials stopped processing import documents, citing higher export taxes on goods from China. Ananta Timilsina, chief of the Mustang Cust...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/imports-halted-at-korala-border-point-amid-cold-weather.html"
-    },
-    {
-      "id": "act-live-9",
-      "category": "Domestic & Ministries",
-      "time": "Dec 08, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Gold prices rise, silver prices fall",
-      "summary": "Kathmandu, December 8 Gold prices increased slightly on Tuesday, while silver prices declined. According to the Federation of Nepal Gold and Silver Dealers’ Association, the price of gold increased by Rs 100 per tola. Gold, which was traded at Rs 254,500 per t...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/gold-prices-rise-silver-prices-fall.html"
-    },
-    {
-      "id": "act-live-10",
-      "category": "Media & Civic",
-      "time": "Dec 08, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Rabi Lamichhane, Swarnim Wagle to meet President over pending ordinances",
-      "summary": "Kathmandu, December 8 Rastriya Swatantra Party (RSP) chair Rabi Lamichhane and Finance Minister Dr Swarnim Wagle are scheduled to meet President Ramchandra Paudel on Tuesday to discuss ordinances recommended by the government. According to sources, the meeting...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/rabi-lamichhane-swarnim-wagle-to-meet-president-over-pending-ordinances.html"
-    },
-    {
-      "id": "act-live-11",
-      "category": "Domestic & Ministries",
-      "time": "Dec 08, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Tara Khaiju Suwal wins Nepal’s first gold at World Bodybuilding Championships",
-      "summary": "Kathmandu, Deccember 8 Tara Khaiju Suwal has won Nepal’s first-ever gold medal at the World Bodybuilding and Physique Sports Championships, marking a historic achievement for the country in international bodybuilding. The 42-year-old athlete from Bhaktapur cli...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/tara-khaiju-suwal-win-gold.html"
-    },
-    {
       "id": "act-live-12",
       "category": "Domestic & Ministries",
       "time": "Dec 08, 2026",
       "agency": "Nepal News",
-      "title": "High-level political mechanism meeting at 1:00 pm",
-      "summary": "KATHMANDU: A high-level political mechanism is scheduled for today at a call of Rastriya Swatantra Party (RSP) chair Rabi Lamichhane. RSP spokesperson Jagdish Kharel said the meeting takes place at 1:00 pm at the party’s parliamentary office in Singha Durbar. ...",
+      "title": "North Korea promotes mobile donations to warship fund",
+      "summary": "PYONGYANG: North Korea is encouraging citizens to contribute to a warship fund through a mobile payment app, according to footage broadcast by state television. The app reportedly offers donation options for national defense, education, railways, childcare, ru...",
       "sourceName": "Nepal News",
-      "sourceUrl": "https://english.nepalnews.com/s/politics/high-level-political-mechanism-meeting-at-100-pm/"
+      "sourceUrl": "https://english.nepalnews.com/s/international/north-korea-promotes-mobile-donations-to-warship-fund/"
+    },
+    {
+      "id": "act-live-13",
+      "category": "Domestic & Ministries",
+      "time": "Dec 08, 2026",
+      "agency": "Nepal News",
+      "title": "Government’s proposed telecom law could change Ncell’s post-2029 ownership obligations",
+      "summary": "KATHMANDU: The government has moved forward with the process of revising the legal framework for the telecommunications sector after nearly three decades. The Ministry of Information and Communications is preparing to send a draft to the Education, Health and ...",
+      "sourceName": "Nepal News",
+      "sourceUrl": "https://english.nepalnews.com/s/business/governments-proposed-telecom-law-could-change-ncells-post-2029-ownership-obligations/"
     }
   ],
   "protests": [
     {
-      "id": "prot-live-0",
+      "id": "prot-live-8",
+      "zone": "National / Kathmandu",
+      "location": "Kathmandu / Nepal",
+      "date": "Dec 08, 2026",
+      "group": "Dairy farmers across Nepal protest, demand Rs 10 per litre hike in milk price",
+      "demand": "Kathmandu, December 8 Dairy farmers across the country have launched protests demanding a Rs 10 per litre increase in the price of raw milk and government intervention to control rising costs of animal feed. The farmers staged two-hour sit-ins outside district...",
+      "status": "Reported Today",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/dairy-farmers-nepal-protest.html"
+    },
+    {
+      "id": "prot-live-10",
       "zone": "National / Kathmandu",
       "location": "Kathmandu / Nepal",
       "date": "Dec 08, 2026",
