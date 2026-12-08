@@ -3,20 +3,90 @@
   "bsDate": "७ मंसिर २०८३, सोमबार",
   "leadDispatch": {
     "kicker": "Lead Dispatch • OnlineKhabar",
-    "title": "Imports halted at Korala border point amid cold weather",
-    "summary": "Mustang, December 8 Imports through the Nepal-China northern Korala border point have nearly halted after Chinese customs officials stopped processing import documents, citing higher export taxes on goods from China. Ananta Timilsina, chief of the Mustang Cust...",
+    "title": "Parliament should facilitate govt work, says RSP Lawmaker Darshana",
+    "summary": "Kathmandu, December 8 Ranju Darshana, a lawmaker from the ruling Rastriya Swatantra Party (RSP), has said that Parliament is a platform for making it easier for the government to carry out its work. She made the remarks amid ongoing debate over the government’...",
     "primaryLinkText": "Read on OnlineKhabar",
-    "primaryLinkUrl": "https://english.onlinekhabar.com/imports-halted-at-korala-border-point-amid-cold-weather.html"
+    "primaryLinkUrl": "https://english.onlinekhabar.com/parliament-should-facilitate-govt-work-says-rsp-lawmaker-darshana.html"
   },
   "breakingTicker": [
-    "Imports halted at Korala border point amid cold weather",
-    "Gold prices rise, silver prices fall",
-    "Rabi Lamichhane, Swarnim Wagle to meet President over pending ordinances",
-    "Tara Khaiju Suwal wins Nepal’s first gold at World Bodybuilding Championships"
+    "Parliament should facilitate govt work, says RSP Lawmaker Darshana",
+    "Building inclusive communities begins with listening to people with disabilities",
+    "Orange-eating competition to be held in Palpa",
+    "Rain likely in parts of Nepal this weekend"
   ],
   "activities": [
     {
-      "id": "act-live-0",
+      "id": "act-live-1",
+      "category": "Domestic & Ministries",
+      "time": "Dec 08, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Parliament should facilitate govt work, says RSP Lawmaker Darshana",
+      "summary": "Kathmandu, December 8 Ranju Darshana, a lawmaker from the ruling Rastriya Swatantra Party (RSP), has said that Parliament is a platform for making it easier for the government to carry out its work. She made the remarks amid ongoing debate over the government’...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/parliament-should-facilitate-govt-work-says-rsp-lawmaker-darshana.html"
+    },
+    {
+      "id": "act-live-2",
+      "category": "Domestic & Ministries",
+      "time": "Dec 08, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Building inclusive communities begins with listening to people with disabilities",
+      "summary": "Accessibility is an ongoing practice, not a one-time intervention, and it is a fundamental human right. A participatory accessibility audit provides an important opportunity to highlight the challenges that women and girls, including those with disabilities, a...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/building-inclusive-communities-begins-with-listening-to-people-with-disabilities.html"
+    },
+    {
+      "id": "act-live-3",
+      "category": "Domestic & Ministries",
+      "time": "Dec 08, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Orange-eating competition to be held in Palpa",
+      "summary": "Palpa, December 8 An orange-eating competition is set to be held in Ribdikot Rural Municipality of Palpa. The third edition of the competition will take place in Batase, Palung Mainadi, Ward No. 7, with the aim of promoting locally grown oranges and developing...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/orange-eating-competition-to-be-held-in-palpa.html"
+    },
+    {
+      "id": "act-live-4",
+      "category": "Domestic & Ministries",
+      "time": "Dec 08, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Rain likely in parts of Nepal this weekend",
+      "summary": "Kathmandu, December 8 Weather forecasting models have indicated the possibility of rainfall in some parts of Nepal this Saturday and Sunday (December 12 and 13). However, the Department of Hydrology and Meteorology has not yet issued an official forecast for t...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/rain-likely-in-parts-of-nepal-this-weekend.html"
+    },
+    {
+      "id": "act-live-5",
+      "category": "Domestic & Ministries",
+      "time": "Dec 08, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Rajbiraj to regain its identity as the ‘Pink City’",
+      "summary": "Saptari, December 8 Rajbiraj, a city in Saptari known as the ‘Pink City’, is set to regain its historical identity as the municipality has invited bids for various development projects aimed at preserving its heritage and enhancing its urban appeal. For the fi...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/rajbiraj-to-regain-its-identity-as-the-pink-city.html"
+    },
+    {
+      "id": "act-live-6",
+      "category": "Domestic & Ministries",
+      "time": "Dec 08, 2026",
+      "agency": "OnlineKhabar",
+      "title": "How Nepal Airlines’ Chinese aircraft purchase became a costly failure",
+      "summary": "Kathmandu, December 8 Nepal Airlines Corporation has incurred losses and additional expenses of Rs 4.65 billion from six Chinese aircraft purchased to expand its domestic flight operations, despite the planes failing to add a single flight to the airline’s net...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/nepal-airlines-chinese-aircraft-loss.html"
+    },
+    {
+      "id": "act-live-7",
+      "category": "Domestic & Ministries",
+      "time": "Dec 08, 2026",
+      "agency": "OnlineKhabar",
+      "title": "4 leaders vie for Nepali Congress Chairmanship in Dhankuta",
+      "summary": "Dhankuta, December 8 Activities related to the Nepali Congress’s 15th General Convention have intensified after the Election Commission updated the party’s convention schedule. The establishment faction led by party president Gagan Kumar Thapa has planned dist...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/4-leaders-vie-for-nepali-congress-chairmanship-in-dhankuta.html"
+    },
+    {
+      "id": "act-live-8",
       "category": "Official & Diplomatic",
       "time": "Dec 08, 2026",
       "agency": "OnlineKhabar",
@@ -26,7 +96,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/imports-halted-at-korala-border-point-amid-cold-weather.html"
     },
     {
-      "id": "act-live-1",
+      "id": "act-live-9",
       "category": "Domestic & Ministries",
       "time": "Dec 08, 2026",
       "agency": "OnlineKhabar",
@@ -36,7 +106,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/gold-prices-rise-silver-prices-fall.html"
     },
     {
-      "id": "act-live-2",
+      "id": "act-live-10",
       "category": "Media & Civic",
       "time": "Dec 08, 2026",
       "agency": "OnlineKhabar",
@@ -46,7 +116,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/rabi-lamichhane-swarnim-wagle-to-meet-president-over-pending-ordinances.html"
     },
     {
-      "id": "act-live-3",
+      "id": "act-live-11",
       "category": "Domestic & Ministries",
       "time": "Dec 08, 2026",
       "agency": "OnlineKhabar",
@@ -56,97 +126,27 @@
       "sourceUrl": "https://english.onlinekhabar.com/tara-khaiju-suwal-win-gold.html"
     },
     {
-      "id": "act-live-4",
+      "id": "act-live-12",
       "category": "Domestic & Ministries",
       "time": "Dec 08, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Balen Shah says government committed to ending menstrual discrimination",
-      "summary": "Kathmandu, December 8 Prime Minister Balen Shah has said the government is committed to ending all forms of discrimination and harmful social beliefs associated with menstruation. In a message issued on Tuesday to mark the eighth International Menstrual Hygien...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/balen-shah-end-menstrual-discrimination.html"
-    },
-    {
-      "id": "act-live-5",
-      "category": "Domestic & Ministries",
-      "time": "Dec 08, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Oli’s presence at Deuba’s convention speaks louder than his words",
-      "summary": "Kathmandu, December 8 CPN-UML Chair KP Sharma Oli’s appearance at the 15th general convention organised by the faction led by former Nepali Congress president Sher Bahadur Deuba was more than a routine show of support. Oli personally attended Monday’s opening ...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/olis-deuba-general-convention.html"
-    },
-    {
-      "id": "act-live-6",
-      "category": "Official & Diplomatic",
-      "time": "Dec 08, 2026",
-      "agency": "OnlineKhabar",
-      "title": "The US‑China Moon race has reached a critical stage, as Beijing prepares to test its new rocket and ‘lunar ship’",
-      "summary": "Next year will be a defining one for US and Chinese lunar ambitions. In early 2027, China will launch its new Long March 10A rocket, carrying the Mengzhou capsule on a test flight to the Tiangong space station in low Earth orbit. Mengzhou is a new spacecraft d...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/us-china-moon-race.html"
-    },
-    {
-      "id": "act-live-7",
-      "category": "Domestic & Ministries",
-      "time": "Dec 08, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Shraddha Shrestha appointed Nepal Tourism Board CEO",
-      "summary": "Kathmandu, December 7 Shraddha Shrestha has been appointed chief executive officer (CEO) of the Nepal Tourism Board for a four-year term. A meeting of the board’s executive committee on Monday selected Shrestha from a shortlist of three candidates recommended ...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/shraddha-shrestha-ntb-ceo.html"
-    },
-    {
-      "id": "act-live-8",
-      "category": "Domestic & Ministries",
-      "time": "Dec 08, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Deuba hints at Shashanka Koirala as his preferred successor in party presidency",
-      "summary": "Kathmandu, December 7 Former Nepali Congress president Sher Bahadur Deuba has suggested that Shashanka Koirala would be a suitable candidate to lead the party under his faction, saying he would prefer the next president to be elected unopposed. Addressing the ...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/deuba-shashanka-koirala-presidency.html"
-    },
-    {
-      "id": "act-live-9",
-      "category": "Judiciary & Law",
-      "time": "Dec 08, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Oli turns Deuba arrest speculation into a warning to the government",
-      "summary": "Kathmandu, December 7 CPN-UML Chair KP Sharma Oli has strongly criticised public remarks suggesting that former prime minister Sher Bahadur Deuba could be arrested, calling them disrespectful and warning the government against targeting political leaders. Addr...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/oli-turns-deuba-arrest-speculation-into-a-warning-to-the-government.html"
-    },
-    {
-      "id": "act-live-10",
-      "category": "Domestic & Ministries",
-      "time": "Dec 08, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Oli expresses confidence Nepali Congress will get justice amid party dispute",
-      "summary": "Kathmandu, December 7 CPN-UML Chair KP Sharma Oli has expressed confidence that the Nepali Congress will receive justice, while criticising what he described as pressure on state institutions and the judiciary. Addressing the 15th general convention organised ...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/oli-nepali-congress-party-dispute.html"
-    },
-    {
-      "id": "act-live-11",
-      "category": "Domestic & Ministries",
-      "time": "Dec 08, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Prakash Sharan Mahat questions ‘new faces’ narrative after NC’s electoral defeat",
-      "summary": "Kathmandu, December 7 Nepali Congress leader Prakash Sharan Mahat has questioned whether the push to field new faces in the party after the Gen Z uprising delivered the promised electoral results, pointing to the party’s decline in seats in the recent House of...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/prakash-sharan-mahat-electoral-defeat.html"
+      "agency": "Nepal News",
+      "title": "High-level political mechanism meeting at 1:00 pm",
+      "summary": "KATHMANDU: A high-level political mechanism is scheduled for today at a call of Rastriya Swatantra Party (RSP) chair Rabi Lamichhane. RSP spokesperson Jagdish Kharel said the meeting takes place at 1:00 pm at the party’s parliamentary office in Singha Durbar. ...",
+      "sourceName": "Nepal News",
+      "sourceUrl": "https://english.nepalnews.com/s/politics/high-level-political-mechanism-meeting-at-100-pm/"
     }
   ],
   "protests": [
     {
-      "id": "prot-live-11",
+      "id": "prot-live-0",
       "zone": "National / Kathmandu",
       "location": "Kathmandu / Nepal",
-      "date": "Dec 07, 2026",
-      "group": "Farmers dump cow dung in front of Chitwan administration office, demanding higher milk prices",
-      "demand": "Kathmandu, December 7 Farmers in Chitwan have staged a protest by dumping cow dung in front of the District Administration Office, demanding a fair price for milk. The farmers have taken to the streets, saying the price they receive for milk has not risen even...",
+      "date": "Dec 08, 2026",
+      "group": "Kavre dairy farmers demand increase in milk prices, stage protest",
+      "demand": "Kavrepalanchok, December 8 Dairy farmers in Kavrepalanchok staged a protest demanding a fair price for milk and an increase in the existing rate. The farmers gathered at Banepa Char Dobato and blocked traffic at the intersection for 10 minutes. Following the b...",
       "status": "Reported Today",
       "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/demanding-higher-milk-prices.html"
+      "sourceUrl": "https://english.onlinekhabar.com/kavre-dairy-farmers-demand-increase-in-milk-prices-stage-protest.html"
     }
   ],
   "rumors": [
