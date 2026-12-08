@@ -3,20 +3,30 @@
   "bsDate": "७ मंसिर २०८३, सोमबार",
   "leadDispatch": {
     "kicker": "Lead Dispatch • OnlineKhabar",
-    "title": "Shraddha Shrestha appointed Nepal Tourism Board CEO",
-    "summary": "Kathmandu, December 7 Shraddha Shrestha has been appointed chief executive officer (CEO) of the Nepal Tourism Board for a four-year term. A meeting of the board’s executive committee on Monday selected Shrestha from a shortlist of three candidates recommended ...",
+    "title": "The US‑China Moon race has reached a critical stage, as Beijing prepares to test its new rocket and ‘lunar ship’",
+    "summary": "Next year will be a defining one for US and Chinese lunar ambitions. In early 2027, China will launch its new Long March 10A rocket, carrying the Mengzhou capsule on a test flight to the Tiangong space station in low Earth orbit. Mengzhou is a new spacecraft d...",
     "primaryLinkText": "Read on OnlineKhabar",
-    "primaryLinkUrl": "https://english.onlinekhabar.com/shraddha-shrestha-ntb-ceo.html"
+    "primaryLinkUrl": "https://english.onlinekhabar.com/us-china-moon-race.html"
   },
   "breakingTicker": [
+    "The US‑China Moon race has reached a critical stage, as Beijing prepares to test its new rocket and ‘lunar ship’",
     "Shraddha Shrestha appointed Nepal Tourism Board CEO",
     "Deuba hints at Shashanka Koirala as his preferred successor in party presidency",
-    "Oli turns Deuba arrest speculation into a warning to the government",
-    "Oli expresses confidence Nepali Congress will get justice amid party dispute"
+    "Oli turns Deuba arrest speculation into a warning to the government"
   ],
   "activities": [
     {
       "id": "act-live-0",
+      "category": "Official & Diplomatic",
+      "time": "Dec 08, 2026",
+      "agency": "OnlineKhabar",
+      "title": "The US‑China Moon race has reached a critical stage, as Beijing prepares to test its new rocket and ‘lunar ship’",
+      "summary": "Next year will be a defining one for US and Chinese lunar ambitions. In early 2027, China will launch its new Long March 10A rocket, carrying the Mengzhou capsule on a test flight to the Tiangong space station in low Earth orbit. Mengzhou is a new spacecraft d...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/us-china-moon-race.html"
+    },
+    {
+      "id": "act-live-1",
       "category": "Domestic & Ministries",
       "time": "Dec 08, 2026",
       "agency": "OnlineKhabar",
@@ -26,7 +36,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/shraddha-shrestha-ntb-ceo.html"
     },
     {
-      "id": "act-live-1",
+      "id": "act-live-2",
       "category": "Domestic & Ministries",
       "time": "Dec 08, 2026",
       "agency": "OnlineKhabar",
@@ -36,7 +46,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/deuba-shashanka-koirala-presidency.html"
     },
     {
-      "id": "act-live-2",
+      "id": "act-live-3",
       "category": "Judiciary & Law",
       "time": "Dec 08, 2026",
       "agency": "OnlineKhabar",
@@ -46,7 +56,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/oli-turns-deuba-arrest-speculation-into-a-warning-to-the-government.html"
     },
     {
-      "id": "act-live-3",
+      "id": "act-live-4",
       "category": "Domestic & Ministries",
       "time": "Dec 08, 2026",
       "agency": "OnlineKhabar",
@@ -56,7 +66,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/oli-nepali-congress-party-dispute.html"
     },
     {
-      "id": "act-live-4",
+      "id": "act-live-5",
       "category": "Domestic & Ministries",
       "time": "Dec 08, 2026",
       "agency": "OnlineKhabar",
@@ -66,7 +76,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/prakash-sharan-mahat-electoral-defeat.html"
     },
     {
-      "id": "act-live-5",
+      "id": "act-live-6",
       "category": "Domestic & Ministries",
       "time": "Dec 08, 2026",
       "agency": "OnlineKhabar",
@@ -76,7 +86,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/opposition-parties-special-parliament-session.html"
     },
     {
-      "id": "act-live-6",
+      "id": "act-live-7",
       "category": "Media & Civic",
       "time": "Dec 08, 2026",
       "agency": "OnlineKhabar",
@@ -86,7 +96,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/himalayan-bullion-accused-of-unauthorised-physical-and-virtual-silver-trading.html"
     },
     {
-      "id": "act-live-7",
+      "id": "act-live-8",
       "category": "Official & Diplomatic",
       "time": "Dec 08, 2026",
       "agency": "OnlineKhabar",
@@ -96,7 +106,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/yangesh-named-to-fipresci.html"
     },
     {
-      "id": "act-live-8",
+      "id": "act-live-9",
       "category": "Domestic & Ministries",
       "time": "Dec 08, 2026",
       "agency": "OnlineKhabar",
@@ -106,7 +116,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/robot-presents-garlands-to-deuba-and-shashank-at-nepali-congress-convention.html"
     },
     {
-      "id": "act-live-9",
+      "id": "act-live-10",
       "category": "Domestic & Ministries",
       "time": "Dec 08, 2026",
       "agency": "OnlineKhabar",
@@ -116,7 +126,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/land-acquisition-biggest-challenge-in-waste-management-says-minister-lamsal.html"
     },
     {
-      "id": "act-live-10",
+      "id": "act-live-11",
       "category": "Domestic & Ministries",
       "time": "Dec 08, 2026",
       "agency": "OnlineKhabar",
@@ -124,16 +134,6 @@
       "summary": "Kathmandu, December 7 The Nepal Stock Exchange (NEPSE) index fell below the 2,600-point mark on Monday, declining by 12.61 points from the previous session to close at 2,596 points. The index had also dropped by 16.16 points on Friday. Trading volume declined ...",
       "sourceName": "OnlineKhabar",
       "sourceUrl": "https://english.onlinekhabar.com/nepse-falls-below-2600-points-as-microfinance-stocks-rise.html"
-    },
-    {
-      "id": "act-live-11",
-      "category": "Domestic & Ministries",
-      "time": "Dec 08, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Nepali Congress asks Election Commission to stop alleged misuse of party name, flag and symbol",
-      "summary": "Kathmandu, December 7 The Nepali Congress has urged the Election Commission to take action against the unauthorised use of the party’s name, flag and election symbol, the tree. In a letter sent to the commission on December 3, acting chief secretary of the par...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/nepali-congress-deuba-convention-complain.html"
     }
   ],
   "protests": [
