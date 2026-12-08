@@ -3,20 +3,30 @@
   "bsDate": "७ मंसिर २०८३, सोमबार",
   "leadDispatch": {
     "kicker": "Lead Dispatch • OnlineKhabar",
-    "title": "India’s Nitin Gadkari arrives in Kathmandu for Nepal Infrastructure Summit 2026",
-    "summary": "Kathmandu, December 8 Indian Minister for Road Transport and Highways Nitin Gadkari has arrived in Kathmandu to attend the Nepal Infrastructure Summit 2026, scheduled to begin on Wednesday. Gadkari will attend the summit as the keynote speaker at its opening c...",
+    "title": "DDC employee arrested over alleged Rs 121 million embezzlement",
+    "summary": "Kathmandu, December 8 An employee of the Dairy Development Corporation (DDC) has been arrested on allegations of causing the state-owned institution losses of more than Rs 120 million while securing illegal financial benefits. The arrested employee has been id...",
     "primaryLinkText": "Read on OnlineKhabar",
-    "primaryLinkUrl": "https://english.onlinekhabar.com/nitin-gadkari-arrives-kathmandu.html"
+    "primaryLinkUrl": "https://english.onlinekhabar.com/ddc-employee-arrested.html"
   },
   "breakingTicker": [
+    "DDC employee arrested over alleged Rs 121 million embezzlement",
     "India’s Nitin Gadkari arrives in Kathmandu for Nepal Infrastructure Summit 2026",
     "Deuba faction drops proposal to make Sher Bahadur Deuba ‘supreme leader’",
-    "Deuba faction introduces ‘supreme leader’ provision in Nepali Congress statute",
-    "RSP proposes holding provincial and local elections in a single phase"
+    "Deuba faction introduces ‘supreme leader’ provision in Nepali Congress statute"
   ],
   "activities": [
     {
       "id": "act-live-0",
+      "category": "Judiciary & Law",
+      "time": "Dec 08, 2026",
+      "agency": "OnlineKhabar",
+      "title": "DDC employee arrested over alleged Rs 121 million embezzlement",
+      "summary": "Kathmandu, December 8 An employee of the Dairy Development Corporation (DDC) has been arrested on allegations of causing the state-owned institution losses of more than Rs 120 million while securing illegal financial benefits. The arrested employee has been id...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/ddc-employee-arrested.html"
+    },
+    {
+      "id": "act-live-1",
       "category": "Official & Diplomatic",
       "time": "Dec 08, 2026",
       "agency": "OnlineKhabar",
@@ -26,7 +36,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/nitin-gadkari-arrives-kathmandu.html"
     },
     {
-      "id": "act-live-1",
+      "id": "act-live-2",
       "category": "Domestic & Ministries",
       "time": "Dec 08, 2026",
       "agency": "OnlineKhabar",
@@ -36,7 +46,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/deuba-drops-supreme-leader-proposal.html"
     },
     {
-      "id": "act-live-2",
+      "id": "act-live-3",
       "category": "Domestic & Ministries",
       "time": "Dec 08, 2026",
       "agency": "OnlineKhabar",
@@ -46,7 +56,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/deuba-faction-supreme-leader-provision.html"
     },
     {
-      "id": "act-live-3",
+      "id": "act-live-4",
       "category": "Domestic & Ministries",
       "time": "Dec 08, 2026",
       "agency": "OnlineKhabar",
@@ -56,7 +66,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/rsp-provincial-local-elections-same-time.html"
     },
     {
-      "id": "act-live-4",
+      "id": "act-live-5",
       "category": "Media & Civic",
       "time": "Dec 08, 2026",
       "agency": "OnlineKhabar",
@@ -66,7 +76,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/legal-reforms-infrastructure-summit.html"
     },
     {
-      "id": "act-live-5",
+      "id": "act-live-6",
       "category": "Media & Civic",
       "time": "Dec 08, 2026",
       "agency": "OnlineKhabar",
@@ -76,7 +86,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/president-issues-five-ordinances.html"
     },
     {
-      "id": "act-live-7",
+      "id": "act-live-8",
       "category": "Judiciary & Law",
       "time": "Dec 08, 2026",
       "agency": "OnlineKhabar",
@@ -86,7 +96,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/ek-narayan-aryal-hospitalised.html"
     },
     {
-      "id": "act-live-8",
+      "id": "act-live-9",
       "category": "Domestic & Ministries",
       "time": "Dec 08, 2026",
       "agency": "OnlineKhabar",
@@ -96,7 +106,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/oli-moves-to-oust-koshi-chief-minister-hikmat-karki-triggering-rift-within-uml.html"
     },
     {
-      "id": "act-live-9",
+      "id": "act-live-10",
       "category": "Domestic & Ministries",
       "time": "Dec 08, 2026",
       "agency": "OnlineKhabar",
@@ -106,7 +116,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/24-mugu-women-receive-tourist-guide-training.html"
     },
     {
-      "id": "act-live-10",
+      "id": "act-live-11",
       "category": "Official & Diplomatic",
       "time": "Dec 08, 2026",
       "agency": "OnlineKhabar",
@@ -116,29 +126,19 @@
       "sourceUrl": "https://english.onlinekhabar.com/classes-for-section-officer-exam.html"
     },
     {
-      "id": "act-live-11",
-      "category": "Domestic & Ministries",
-      "time": "Dec 08, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Deuba faction’s Central Working Committee to meet to pass general convention reports",
-      "summary": "Kathmandu, December 8 The Central Working Committee of the Deuba faction of the Nepali Congress is set to hold a meeting to pass the reports to be presented at the closed session of its ongoing general convention. According to Deepak Kuinkel, coordinator of th...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/deuba-factions-central-working.html"
-    },
-    {
       "id": "act-live-12",
-      "category": "Domestic & Ministries",
+      "category": "Official & Diplomatic",
       "time": "Dec 08, 2026",
       "agency": "Nepal News",
-      "title": "NC Deuba faction’s closed-door session begins",
-      "summary": "KATHMANDU: The closed-door session of the 15th general convention of the Nepali Congress Sher Bahadur Deuba faction has started. The closed session began after the central committee meeting of the group held at Open Theater premises in Kathmandu passed the pro...",
+      "title": "Indian minister Nitin Gadkari arrives in Kathmandu for Nepal Infrastructure Summit",
+      "summary": "KATHMANDU: The India’s Minister of Road Transport and Highways Nitin Gadkari arrived in Kathmandu on Tuesday to attend the Nepal Infrastructure Summit 2026, which begins on Wednesday. Gadkari will attend the two-day summit as the Guest of Honour and deliver an...",
       "sourceName": "Nepal News",
-      "sourceUrl": "https://english.nepalnews.com/s/politics/nc-deuba-factions-closed-door-session-begins/"
+      "sourceUrl": "https://english.nepalnews.com/s/diplomacy/indian-minister-nitin-gadkari-arrives-in-kathmandu-for-nepal-infrastructure-summit/"
     }
   ],
   "protests": [
     {
-      "id": "prot-live-6",
+      "id": "prot-live-7",
       "zone": "National / Kathmandu",
       "location": "Kathmandu / Nepal",
       "date": "Dec 08, 2026",
