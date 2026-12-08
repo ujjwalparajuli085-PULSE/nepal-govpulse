@@ -3,20 +3,40 @@
   "bsDate": "७ मंसिर २०८३, सोमबार",
   "leadDispatch": {
     "kicker": "Lead Dispatch • OnlineKhabar",
-    "title": "Oli’s presence at Deuba’s convention speaks louder than his words",
-    "summary": "Kathmandu, December 8 CPN-UML Chair KP Sharma Oli’s appearance at the 15th general convention organised by the faction led by former Nepali Congress president Sher Bahadur Deuba was more than a routine show of support. Oli personally attended Monday’s opening ...",
+    "title": "Tara Khaiju Suwal wins Nepal’s first gold at World Bodybuilding Championships",
+    "summary": "Kathmandu, Deccember 8 Tara Khaiju Suwal has won Nepal’s first-ever gold medal at the World Bodybuilding and Physique Sports Championships, marking a historic achievement for the country in international bodybuilding. The 42-year-old athlete from Bhaktapur cli...",
     "primaryLinkText": "Read on OnlineKhabar",
-    "primaryLinkUrl": "https://english.onlinekhabar.com/olis-deuba-general-convention.html"
+    "primaryLinkUrl": "https://english.onlinekhabar.com/tara-khaiju-suwal-win-gold.html"
   },
   "breakingTicker": [
+    "Tara Khaiju Suwal wins Nepal’s first gold at World Bodybuilding Championships",
+    "Balen Shah says government committed to ending menstrual discrimination",
     "Oli’s presence at Deuba’s convention speaks louder than his words",
-    "The US‑China Moon race has reached a critical stage, as Beijing prepares to test its new rocket and ‘lunar ship’",
-    "Shraddha Shrestha appointed Nepal Tourism Board CEO",
-    "Deuba hints at Shashanka Koirala as his preferred successor in party presidency"
+    "The US‑China Moon race has reached a critical stage, as Beijing prepares to test its new rocket and ‘lunar ship’"
   ],
   "activities": [
     {
       "id": "act-live-0",
+      "category": "Domestic & Ministries",
+      "time": "Dec 08, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Tara Khaiju Suwal wins Nepal’s first gold at World Bodybuilding Championships",
+      "summary": "Kathmandu, Deccember 8 Tara Khaiju Suwal has won Nepal’s first-ever gold medal at the World Bodybuilding and Physique Sports Championships, marking a historic achievement for the country in international bodybuilding. The 42-year-old athlete from Bhaktapur cli...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/tara-khaiju-suwal-win-gold.html"
+    },
+    {
+      "id": "act-live-1",
+      "category": "Domestic & Ministries",
+      "time": "Dec 08, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Balen Shah says government committed to ending menstrual discrimination",
+      "summary": "Kathmandu, December 8 Prime Minister Balen Shah has said the government is committed to ending all forms of discrimination and harmful social beliefs associated with menstruation. In a message issued on Tuesday to mark the eighth International Menstrual Hygien...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/balen-shah-end-menstrual-discrimination.html"
+    },
+    {
+      "id": "act-live-2",
       "category": "Domestic & Ministries",
       "time": "Dec 08, 2026",
       "agency": "OnlineKhabar",
@@ -26,7 +46,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/olis-deuba-general-convention.html"
     },
     {
-      "id": "act-live-1",
+      "id": "act-live-3",
       "category": "Official & Diplomatic",
       "time": "Dec 08, 2026",
       "agency": "OnlineKhabar",
@@ -36,7 +56,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/us-china-moon-race.html"
     },
     {
-      "id": "act-live-2",
+      "id": "act-live-4",
       "category": "Domestic & Ministries",
       "time": "Dec 08, 2026",
       "agency": "OnlineKhabar",
@@ -46,7 +66,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/shraddha-shrestha-ntb-ceo.html"
     },
     {
-      "id": "act-live-3",
+      "id": "act-live-5",
       "category": "Domestic & Ministries",
       "time": "Dec 08, 2026",
       "agency": "OnlineKhabar",
@@ -56,7 +76,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/deuba-shashanka-koirala-presidency.html"
     },
     {
-      "id": "act-live-4",
+      "id": "act-live-6",
       "category": "Judiciary & Law",
       "time": "Dec 08, 2026",
       "agency": "OnlineKhabar",
@@ -66,7 +86,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/oli-turns-deuba-arrest-speculation-into-a-warning-to-the-government.html"
     },
     {
-      "id": "act-live-5",
+      "id": "act-live-7",
       "category": "Domestic & Ministries",
       "time": "Dec 08, 2026",
       "agency": "OnlineKhabar",
@@ -76,7 +96,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/oli-nepali-congress-party-dispute.html"
     },
     {
-      "id": "act-live-6",
+      "id": "act-live-8",
       "category": "Domestic & Ministries",
       "time": "Dec 08, 2026",
       "agency": "OnlineKhabar",
@@ -86,7 +106,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/prakash-sharan-mahat-electoral-defeat.html"
     },
     {
-      "id": "act-live-7",
+      "id": "act-live-9",
       "category": "Domestic & Ministries",
       "time": "Dec 08, 2026",
       "agency": "OnlineKhabar",
@@ -96,7 +116,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/opposition-parties-special-parliament-session.html"
     },
     {
-      "id": "act-live-8",
+      "id": "act-live-10",
       "category": "Media & Civic",
       "time": "Dec 08, 2026",
       "agency": "OnlineKhabar",
@@ -106,7 +126,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/himalayan-bullion-accused-of-unauthorised-physical-and-virtual-silver-trading.html"
     },
     {
-      "id": "act-live-9",
+      "id": "act-live-11",
       "category": "Official & Diplomatic",
       "time": "Dec 08, 2026",
       "agency": "OnlineKhabar",
@@ -114,26 +134,6 @@
       "summary": "Kathmandu, December 7 Writer, journalist and film critic Yangesh has been named a member of the FIPRESCI jury at the International Film Festival of Kerala (IFFK) in India. Organised by the Kerala State Chalachitra Academy, the festival will be held in Thiruvan...",
       "sourceName": "OnlineKhabar",
       "sourceUrl": "https://english.onlinekhabar.com/yangesh-named-to-fipresci.html"
-    },
-    {
-      "id": "act-live-10",
-      "category": "Domestic & Ministries",
-      "time": "Dec 08, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Robot presents garlands to Deuba and Shashank at Nepali Congress Convention",
-      "summary": "Kathmandu, December 7 The convention of the Sher Bahadur Deuba faction of the Nepali Congress began at Khulamanch in Kathmandu on Monday. CPN-UML Chair KP Sharma Oli and NCP co-coordinator Madhav Kumar Nepal, among others, attended the event. A robot was a not...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/robot-presents-garlands-to-deuba-and-shashank-at-nepali-congress-convention.html"
-    },
-    {
-      "id": "act-live-11",
-      "category": "Domestic & Ministries",
-      "time": "Dec 08, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Land acquisition biggest challenge in waste management, says Minister Lamsal",
-      "summary": "Kathmandu, December 7 Minister for Infrastructure Development Sunil Lamsal has said that land acquisition is currently the biggest challenge in waste management. Speaking during a preliminary discussion on the Waste Management Bill, 2083, at a meeting of the I...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/land-acquisition-biggest-challenge-in-waste-management-says-minister-lamsal.html"
     }
   ],
   "protests": [
