@@ -127,13 +127,13 @@
     },
     {
       "id": "act-live-12",
-      "category": "Official & Diplomatic",
+      "category": "Domestic & Ministries",
       "time": "Dec 08, 2026",
       "agency": "Nepal News",
-      "title": "Indian minister Nitin Gadkari arrives in Kathmandu for Nepal Infrastructure Summit",
-      "summary": "KATHMANDU: The India’s Minister of Road Transport and Highways Nitin Gadkari arrived in Kathmandu on Tuesday to attend the Nepal Infrastructure Summit 2026, which begins on Wednesday. Gadkari will attend the two-day summit as the Guest of Honour and deliver an...",
+      "title": "Shashank Koirala’s political proposal calls for party reforms and rejects Gagan-led special convention",
+      "summary": "KATHMANDU: The Nepali Congress is set to make the socialist democratic ideology embraced by its founding leader, BP Koirala, its political path. Presenting a political proposal on Tuesday during the closed session of the party’s 15th General Convention underwa...",
       "sourceName": "Nepal News",
-      "sourceUrl": "https://english.nepalnews.com/s/diplomacy/indian-minister-nitin-gadkari-arrives-in-kathmandu-for-nepal-infrastructure-summit/"
+      "sourceUrl": "https://english.nepalnews.com/s/politics/shashank-koiralas-political-proposal-calls-for-party-reforms-and-rejects-gagan-led-special-convention/"
     }
   ],
   "protests": [
@@ -147,6 +147,17 @@
       "status": "Reported Today",
       "sourceName": "OnlineKhabar",
       "sourceUrl": "https://english.onlinekhabar.com/deuba-faction-describes-september-8-9-gen-z-protests-as-violent-demonstrations.html"
+    },
+    {
+      "id": "prot-live-15",
+      "zone": "National / Kathmandu",
+      "location": "Kathmandu / Nepal",
+      "date": "Dec 08, 2026",
+      "group": "Follow-up: Pakistan parliament approves extension of governor’s rule in Khyber Pakhtunkhwa",
+      "demand": "ISLAMABAD: The Pakistan’s parliament on Tuesday approved a two-month extension of governor’s rule in Khyber Pakhtunkhwa, continuing federal control until February 11, 2027, despite opposition protests. The resolution was passed at a joint sitting of the Nation...",
+      "status": "Reported Today",
+      "sourceName": "Nepal News",
+      "sourceUrl": "https://english.nepalnews.com/s/south-asia/follow-up-pakistan-parliament-approves-extension-of-governors-rule-in-khyber-pakhtunkhwa/"
     }
   ],
   "rumors": [
