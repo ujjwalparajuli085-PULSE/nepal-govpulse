@@ -3,20 +3,40 @@
   "bsDate": "७ मंसिर २०८३, सोमबार",
   "leadDispatch": {
     "kicker": "Lead Dispatch • OnlineKhabar",
-    "title": "Thapa challenges RSP to act on its promise to restructure provincial governments",
-    "summary": "Kathmandu, December 8 The Rastriya Swatantra Party (RSP)’s proposal to hold provincial and local-level elections simultaneously has met resistance from the CPN-UML, the Nepali Communist Party (NCP) and the Janamat Party, exposing differences among political pa...",
+    "title": "Shashanka Koirala takes charge of Deuba faction as Nepali Congress faces challenge of division",
+    "summary": "Kathmandu, December 9 Nepali Congress founding leader BP Koirala had three sons: Prakash, Sriharsha and Shashanka. Prakash left the party nearly two decades ago, taking a pro-monarchy position and accusing it of abandoning BP’s political ideals. Sriharsha, mea...",
     "primaryLinkText": "Read on OnlineKhabar",
-    "primaryLinkUrl": "https://english.onlinekhabar.com/thapa-rsp-act-on-promise.html"
+    "primaryLinkUrl": "https://english.onlinekhabar.com/shashanka-takes-charge-deuba-faction.html"
   },
   "breakingTicker": [
+    "Shashanka Koirala takes charge of Deuba faction as Nepali Congress faces challenge of division",
+    "Nepal Infrastructure Summit 2026 kicks off with projects worth billions showcased to investors",
     "Thapa challenges RSP to act on its promise to restructure provincial governments",
-    "DDC employee arrested over alleged Rs 121 million embezzlement",
-    "India’s Nitin Gadkari arrives in Kathmandu for Nepal Infrastructure Summit 2026",
-    "Deuba faction drops proposal to make Sher Bahadur Deuba ‘supreme leader’"
+    "DDC employee arrested over alleged Rs 121 million embezzlement"
   ],
   "activities": [
     {
       "id": "act-live-0",
+      "category": "Domestic & Ministries",
+      "time": "Dec 09, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Shashanka Koirala takes charge of Deuba faction as Nepali Congress faces challenge of division",
+      "summary": "Kathmandu, December 9 Nepali Congress founding leader BP Koirala had three sons: Prakash, Sriharsha and Shashanka. Prakash left the party nearly two decades ago, taking a pro-monarchy position and accusing it of abandoning BP’s political ideals. Sriharsha, mea...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/shashanka-takes-charge-deuba-faction.html"
+    },
+    {
+      "id": "act-live-1",
+      "category": "Domestic & Ministries",
+      "time": "Dec 09, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Nepal Infrastructure Summit 2026 kicks off with projects worth billions showcased to investors",
+      "summary": "Kathmandu, December 9 The two-day Nepal Infrastructure Summit 2026 begins in Kathmandu today, bringing together investors, development partners, policymakers and infrastructure experts from 25 countries to explore investment opportunities in Nepal’s infrastruc...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/infrastructure-summit-kicks-off.html"
+    },
+    {
+      "id": "act-live-2",
       "category": "Domestic & Ministries",
       "time": "Dec 09, 2026",
       "agency": "OnlineKhabar",
@@ -26,7 +46,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/thapa-rsp-act-on-promise.html"
     },
     {
-      "id": "act-live-2",
+      "id": "act-live-4",
       "category": "Judiciary & Law",
       "time": "Dec 09, 2026",
       "agency": "OnlineKhabar",
@@ -36,7 +56,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/ddc-employee-arrested.html"
     },
     {
-      "id": "act-live-3",
+      "id": "act-live-5",
       "category": "Official & Diplomatic",
       "time": "Dec 09, 2026",
       "agency": "OnlineKhabar",
@@ -46,7 +66,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/nitin-gadkari-arrives-kathmandu.html"
     },
     {
-      "id": "act-live-4",
+      "id": "act-live-6",
       "category": "Domestic & Ministries",
       "time": "Dec 09, 2026",
       "agency": "OnlineKhabar",
@@ -56,7 +76,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/deuba-drops-supreme-leader-proposal.html"
     },
     {
-      "id": "act-live-5",
+      "id": "act-live-7",
       "category": "Domestic & Ministries",
       "time": "Dec 09, 2026",
       "agency": "OnlineKhabar",
@@ -66,7 +86,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/deuba-faction-supreme-leader-provision.html"
     },
     {
-      "id": "act-live-6",
+      "id": "act-live-8",
       "category": "Domestic & Ministries",
       "time": "Dec 09, 2026",
       "agency": "OnlineKhabar",
@@ -76,7 +96,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/rsp-provincial-local-elections-same-time.html"
     },
     {
-      "id": "act-live-7",
+      "id": "act-live-9",
       "category": "Media & Civic",
       "time": "Dec 09, 2026",
       "agency": "OnlineKhabar",
@@ -86,7 +106,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/legal-reforms-infrastructure-summit.html"
     },
     {
-      "id": "act-live-8",
+      "id": "act-live-10",
       "category": "Media & Civic",
       "time": "Dec 09, 2026",
       "agency": "OnlineKhabar",
@@ -96,49 +116,29 @@
       "sourceUrl": "https://english.onlinekhabar.com/president-issues-five-ordinances.html"
     },
     {
-      "id": "act-live-10",
-      "category": "Judiciary & Law",
-      "time": "Dec 09, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Former chief secretary Ek Narayan Aryal hospitalised after arrest in Malaysia medical fee scam",
-      "summary": "Kathmandu, December 8 Former chief secretary Ek Narayan Aryal, who was arrested on allegations of allowing money collected through the fraudulent medical testing of Nepali workers heading to Malaysia to be transferred there, has been admitted to hospital. Arya...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/ek-narayan-aryal-hospitalised.html"
-    },
-    {
-      "id": "act-live-11",
+      "id": "act-live-12",
       "category": "Domestic & Ministries",
       "time": "Dec 09, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Oli moves to oust Koshi Chief Minister Hikmat Karki, triggering rift within UML",
-      "summary": "Kathmandu, December 8 A long-simmering dispute within the CPN-UML over the leadership of the Koshi provincial government erupted publicly at a Biratnagar Metropolitan City Committee meeting on Sunday. Less than 24 hours later, the party’s Koshi Provincial Comm...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/oli-moves-to-oust-koshi-chief-minister-hikmat-karki-triggering-rift-within-uml.html"
-    },
-    {
-      "id": "act-live-12",
-      "category": "Judiciary & Law",
-      "time": "Dec 09, 2026",
       "agency": "Nepal News",
-      "title": "10th National Games: Buddhi Bahadur, Usha win gold medals in ITT",
-      "summary": "SURKHET: Buddhi Bahadur Tamang of Bagmati province and Usha Khanal of Armed Police Force won gold medals in men’s 36-kilometer individual time trial (ITT) under the 10th National Games. In the competition held under men’s category on Tuesday, Buddhi Bahadur wo...",
+      "title": "International Anti-Corruption Day being observed today",
+      "summary": "KATHMANDU: The International Anti- Corruption Day is being observed today in different countries of the world with various awareness programmes. The national and international collaboration is essential to control corruption as corruption enables organised cri...",
       "sourceName": "Nepal News",
-      "sourceUrl": "https://english.nepalnews.com/s/sports/10th-national-games-buddhi-bahadur-usha-win-gold-medals-in-itt/"
+      "sourceUrl": "https://english.nepalnews.com/s/nation/international-anti-corruption-day-being-observed-today/"
     },
     {
       "id": "act-live-13",
       "category": "Domestic & Ministries",
       "time": "Dec 09, 2026",
       "agency": "Nepal News",
-      "title": "Light rain, snowfall likely in Himalayan, hilly regions",
-      "summary": "KATHMANDU: Currently, there is a partial influence of westerly low pressure system in the country. According to the Department of Hydrology and Meteorology, partly cloudy skies are expected in the Himalayan and hilly regions and some areas in valley and Tarai ...",
+      "title": "Nepali envoys pledge to make export promotion as main agenda",
+      "summary": "KATHMANDU: Newly appointed 10 Nepali ambassadors to different countries have expressed tcommitment to make export promotion as the main agenda during their term. At an interaction with Federation of Export Entrepreneurs Nepal (FEEN), the ambassadors expressed ...",
       "sourceName": "Nepal News",
-      "sourceUrl": "https://english.nepalnews.com/s/weather/light-rain-snowfall-likely-in-himalayan-hilly-regions/"
+      "sourceUrl": "https://english.nepalnews.com/s/diplomacy/nepali-envoys-pledge-to-make-export-promotion-as-main-agenda/"
     }
   ],
   "protests": [
     {
-      "id": "prot-live-1",
+      "id": "prot-live-3",
       "zone": "National / Kathmandu",
       "location": "Kathmandu / Nepal",
       "date": "Dec 09, 2026",
@@ -149,7 +149,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/pm-balen-shahs-reform-agenda-faces-a-crisis-of-credibility.html"
     },
     {
-      "id": "prot-live-9",
+      "id": "prot-live-11",
       "zone": "National / Kathmandu",
       "location": "Kathmandu / Nepal",
       "date": "Dec 09, 2026",
@@ -160,7 +160,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/deuba-faction-describes-september-8-9-gen-z-protests-as-violent-demonstrations.html"
     },
     {
-      "id": "prot-live-19",
+      "id": "prot-live-21",
       "zone": "National / Kathmandu",
       "location": "Kathmandu / Nepal",
       "date": "Dec 09, 2026",
