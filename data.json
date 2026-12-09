@@ -3,20 +3,90 @@
   "bsDate": "७ मंसिर २०८३, सोमबार",
   "leadDispatch": {
     "kicker": "Lead Dispatch • OnlineKhabar",
-    "title": "Shashanka Koirala takes charge of Deuba faction as Nepali Congress faces challenge of division",
-    "summary": "Kathmandu, December 9 Nepali Congress founding leader BP Koirala had three sons: Prakash, Sriharsha and Shashanka. Prakash left the party nearly two decades ago, taking a pro-monarchy position and accusing it of abandoning BP’s political ideals. Sriharsha, mea...",
+    "title": "Govt removes hydropower projects of up to 200 MW from Investment Board’s approval jurisdiction",
+    "summary": "Kathmandu, December 9 The government has revised the jurisdiction of the Investment Board Nepal, allowing the concerned ministries and government agencies to approve investments in hydropower and other energy projects of up to 200 megawatts, regardless of thei...",
     "primaryLinkText": "Read on OnlineKhabar",
-    "primaryLinkUrl": "https://english.onlinekhabar.com/shashanka-takes-charge-deuba-faction.html"
+    "primaryLinkUrl": "https://english.onlinekhabar.com/govt-removes-hydropower-investment-board-approval-jurisdiction.html"
   },
   "breakingTicker": [
-    "Shashanka Koirala takes charge of Deuba faction as Nepali Congress faces challenge of division",
-    "Nepal Infrastructure Summit 2026 kicks off with projects worth billions showcased to investors",
-    "Thapa challenges RSP to act on its promise to restructure provincial governments",
-    "DDC employee arrested over alleged Rs 121 million embezzlement"
+    "Govt removes hydropower projects of up to 200 MW from Investment Board’s approval jurisdiction",
+    "Gold price rises by Rs 700 per tola, silver falls",
+    "Nepal can become a $100 billion economy by 2033 with reforms and investment, says CNI president",
+    "Twenty arrested with drugs from various parts of the country"
   ],
   "activities": [
     {
       "id": "act-live-0",
+      "category": "Domestic & Ministries",
+      "time": "Dec 09, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Govt removes hydropower projects of up to 200 MW from Investment Board’s approval jurisdiction",
+      "summary": "Kathmandu, December 9 The government has revised the jurisdiction of the Investment Board Nepal, allowing the concerned ministries and government agencies to approve investments in hydropower and other energy projects of up to 200 megawatts, regardless of thei...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/govt-removes-hydropower-investment-board-approval-jurisdiction.html"
+    },
+    {
+      "id": "act-live-1",
+      "category": "Domestic & Ministries",
+      "time": "Dec 09, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Gold price rises by Rs 700 per tola, silver falls",
+      "summary": "Kathmandu, December 9 The price of gold rose on Wednesday, while silver fell. According to the Federation of Nepal Gold and Silver Dealers’ Association, gold went up by Rs 700 per tola. Gold, which traded at Rs 254,600 per tola the previous day, is now priced ...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/gold-price-rises-by-rs-700.html"
+    },
+    {
+      "id": "act-live-2",
+      "category": "Domestic & Ministries",
+      "time": "Dec 09, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Nepal can become a $100 billion economy by 2033 with reforms and investment, says CNI president",
+      "summary": "Kathmandu, December 9 Nepal can grow into a $100 billion economy by 2033 if it undertakes appropriate policy reforms, attracts sufficient investment and increases productivity, Confederation of Nepalese Industries (CNI) President Birendra Raj Pandey has said. ...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/reforms-investment-cni-nepal-economy.html"
+    },
+    {
+      "id": "act-live-3",
+      "category": "Judiciary & Law",
+      "time": "Dec 09, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Twenty arrested with drugs from various parts of the country",
+      "summary": "Kathmandu, December 9 Police teams on routine patrol have arrested 20 people with drugs from various parts of the country. According to the Central Police Press Unit, the arrests were made in Chitwan, Rupandehi, Makwanpur, Sunsari, Dhankuta, Kailali, Morang, B...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/twenty-arrested-with-drugs.html"
+    },
+    {
+      "id": "act-live-4",
+      "category": "Domestic & Ministries",
+      "time": "Dec 09, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Rajan Rokaya wins 10,000m gold at 10th National Games",
+      "summary": "Kathmandu, December 9 Rajan Rokaya of Tribhuvan Army Club has won gold in the men’s 10,000 meters in athletics at the 10th National Games. Rajan completed the race in 29 minutes 56.33 seconds. The event was held on Wednesday morning at the Karnali Stadium in B...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/rajan-rokaya-wins-10000m-gold.html"
+    },
+    {
+      "id": "act-live-5",
+      "category": "Domestic & Ministries",
+      "time": "Dec 09, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Opposition parties to meet President Paudel today",
+      "summary": "Kathmandu, December 9 Leaders of the opposition parties are meeting President Ramchandra Paudel. The meeting with the president is scheduled for after 11 am. Before meeting the president, the opposition leaders went to Singha Durbar to see Speaker Dolprasad Ar...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/opposition-parties-to-meet-president.html"
+    },
+    {
+      "id": "act-live-6",
+      "category": "Domestic & Ministries",
+      "time": "Dec 09, 2026",
+      "agency": "OnlineKhabar",
+      "title": "In Dhrube’s forest, soldiers learn to live with the risks of sharing a habitat",
+      "summary": "Chitwan, December 9 “Don’t go any further. Dhrube has brought down a tree and blocked the path.” Soldiers on duty at the Sukhbhar post in Chitwan National Park stopped two army vehicles. “Dhrube is somewhere around here. You will have to wait for a while,” a s...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/dhrube-soldiers-risk-sharing-habitat.html"
+    },
+    {
+      "id": "act-live-7",
       "category": "Domestic & Ministries",
       "time": "Dec 09, 2026",
       "agency": "OnlineKhabar",
@@ -26,7 +96,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/shashanka-takes-charge-deuba-faction.html"
     },
     {
-      "id": "act-live-1",
+      "id": "act-live-8",
       "category": "Domestic & Ministries",
       "time": "Dec 09, 2026",
       "agency": "OnlineKhabar",
@@ -36,7 +106,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/infrastructure-summit-kicks-off.html"
     },
     {
-      "id": "act-live-2",
+      "id": "act-live-9",
       "category": "Domestic & Ministries",
       "time": "Dec 09, 2026",
       "agency": "OnlineKhabar",
@@ -46,7 +116,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/thapa-rsp-act-on-promise.html"
     },
     {
-      "id": "act-live-4",
+      "id": "act-live-11",
       "category": "Judiciary & Law",
       "time": "Dec 09, 2026",
       "agency": "OnlineKhabar",
@@ -56,89 +126,19 @@
       "sourceUrl": "https://english.onlinekhabar.com/ddc-employee-arrested.html"
     },
     {
-      "id": "act-live-5",
-      "category": "Official & Diplomatic",
-      "time": "Dec 09, 2026",
-      "agency": "OnlineKhabar",
-      "title": "India’s Nitin Gadkari arrives in Kathmandu for Nepal Infrastructure Summit 2026",
-      "summary": "Kathmandu, December 8 Indian Minister for Road Transport and Highways Nitin Gadkari has arrived in Kathmandu to attend the Nepal Infrastructure Summit 2026, scheduled to begin on Wednesday. Gadkari will attend the summit as the keynote speaker at its opening c...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/nitin-gadkari-arrives-kathmandu.html"
-    },
-    {
-      "id": "act-live-6",
-      "category": "Domestic & Ministries",
-      "time": "Dec 09, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Deuba faction drops proposal to make Sher Bahadur Deuba ‘supreme leader’",
-      "summary": "Kathmandu, December 8 The Sher Bahadur Deuba faction of the Nepali Congress has withdrawn a proposal to designate Deuba as the party’s ‘supreme leader’. Party leader Prakash Sharan Mahat said the proposal was dropped after Deuba himself said there was no need ...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/deuba-drops-supreme-leader-proposal.html"
-    },
-    {
-      "id": "act-live-7",
-      "category": "Domestic & Ministries",
-      "time": "Dec 09, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Deuba faction introduces ‘supreme leader’ provision in Nepali Congress statute",
-      "summary": "Kathmandu, December 8 The Sher Bahadur Deuba faction of the Nepali Congress has introduced a provision for a ‘supreme leader’ in the party statute, paving the way for former party president Sher Bahadur Deuba to hold the position. The provision was added by th...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/deuba-faction-supreme-leader-provision.html"
-    },
-    {
-      "id": "act-live-8",
-      "category": "Domestic & Ministries",
-      "time": "Dec 09, 2026",
-      "agency": "OnlineKhabar",
-      "title": "RSP proposes holding provincial and local elections in a single phase",
-      "summary": "Kathmandu, December 8 The Rastriya Swatantra Party (RSP) has proposed holding provincial and local-level elections in a single phase, saying the move would reduce election costs and prevent repeated enforcement of the election code of conduct from disrupting t...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/rsp-provincial-local-elections-same-time.html"
-    },
-    {
-      "id": "act-live-9",
-      "category": "Media & Civic",
-      "time": "Dec 09, 2026",
-      "agency": "OnlineKhabar",
-      "title": "What are the major legal reforms approved ahead of Nepal Infrastructure Summit 2026?",
-      "summary": "Kathmandu, December 8 The government has approved a series of ordinances to amend various laws ahead of the Nepal Infrastructure Summit 2026, sending them to the President’s Office for issuance. President Ram Chandra Paudel has already issued five of the ordin...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/legal-reforms-infrastructure-summit.html"
-    },
-    {
-      "id": "act-live-10",
-      "category": "Media & Civic",
-      "time": "Dec 09, 2026",
-      "agency": "OnlineKhabar",
-      "title": "President Paudel issues five ordinances on investment, infrastructure and other sectors",
-      "summary": "Kathmandu, December 8 President Ramchandra Paudel has issued five ordinances recommended by the government, including measures aimed at facilitating investment and infrastructure development. The ordinances include the Ordinance to Amend Certain Nepal Acts Rel...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/president-issues-five-ordinances.html"
-    },
-    {
       "id": "act-live-12",
       "category": "Domestic & Ministries",
       "time": "Dec 09, 2026",
       "agency": "Nepal News",
-      "title": "International Anti-Corruption Day being observed today",
-      "summary": "KATHMANDU: The International Anti- Corruption Day is being observed today in different countries of the world with various awareness programmes. The national and international collaboration is essential to control corruption as corruption enables organised cri...",
+      "title": "Gold Price Rises in Nepali Market, Silver Falls",
+      "summary": "KATHMANDU: Gold prices increased in the Nepali market on Wednesday, while silver prices declined. According to the Federation of Nepal Gold and Silver Dealers’ Association, the price of gold rose by Rs 700 per tola to Rs 255,300 on Wednesday. Gold was traded a...",
       "sourceName": "Nepal News",
-      "sourceUrl": "https://english.nepalnews.com/s/nation/international-anti-corruption-day-being-observed-today/"
-    },
-    {
-      "id": "act-live-13",
-      "category": "Domestic & Ministries",
-      "time": "Dec 09, 2026",
-      "agency": "Nepal News",
-      "title": "Nepali envoys pledge to make export promotion as main agenda",
-      "summary": "KATHMANDU: Newly appointed 10 Nepali ambassadors to different countries have expressed tcommitment to make export promotion as the main agenda during their term. At an interaction with Federation of Export Entrepreneurs Nepal (FEEN), the ambassadors expressed ...",
-      "sourceName": "Nepal News",
-      "sourceUrl": "https://english.nepalnews.com/s/diplomacy/nepali-envoys-pledge-to-make-export-promotion-as-main-agenda/"
+      "sourceUrl": "https://english.nepalnews.com/s/business/gold-price-rises-in-nepali-market-silver-falls/"
     }
   ],
   "protests": [
     {
-      "id": "prot-live-3",
+      "id": "prot-live-10",
       "zone": "National / Kathmandu",
       "location": "Kathmandu / Nepal",
       "date": "Dec 09, 2026",
@@ -149,18 +149,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/pm-balen-shahs-reform-agenda-faces-a-crisis-of-credibility.html"
     },
     {
-      "id": "prot-live-11",
-      "zone": "National / Kathmandu",
-      "location": "Kathmandu / Nepal",
-      "date": "Dec 09, 2026",
-      "group": "Deuba faction describes September 8-9 Gen Z protests as ‘violent demonstrations’",
-      "demand": "Kathmandu, December 8 The Sher Bahadur Deuba faction of the Nepali Congress has described the events of September 8 and 9 last year as “violent demonstrations carried out in the name of Gen Z”. The remarks are included in a political report prepared by Dr Shas...",
-      "status": "Reported Today",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/deuba-faction-describes-september-8-9-gen-z-protests-as-violent-demonstrations.html"
-    },
-    {
-      "id": "prot-live-21",
+      "id": "prot-live-23",
       "zone": "National / Kathmandu",
       "location": "Kathmandu / Nepal",
       "date": "Dec 09, 2026",
