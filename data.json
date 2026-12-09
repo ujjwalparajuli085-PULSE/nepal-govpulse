@@ -3,20 +3,120 @@
   "bsDate": "७ मंसिर २०८३, सोमबार",
   "leadDispatch": {
     "kicker": "Lead Dispatch • OnlineKhabar",
-    "title": "Environmental assessment waived for cutting and selling trees, timber and bamboo on private land",
-    "summary": "Kathmandu, December 9 The government has removed legal hurdles involved in cutting and selling trees, timber and bamboo commercially grown on private land. Under the new provision, environmental assessment reports (EIA/IEE) will no longer be required to cut, p...",
+    "title": "Nepali documentary ‘Road to Everest’ wins award at Mumbai film festival",
+    "summary": "Kathmandu, December 9 Nepali documentary Road to Everest has won the Best Documentary Feature International award at the 9th Moonlight Film Festival, held in Mumbai, India, on December 6. The award ceremony took place at Mukti Auditorium and was attended by Bo...",
     "primaryLinkText": "Read on OnlineKhabar",
-    "primaryLinkUrl": "https://english.onlinekhabar.com/environmental-assessment-waived-for-cutting-and-selling-trees-timber-and-bamboo-on-private-land.html"
+    "primaryLinkUrl": "https://english.onlinekhabar.com/road-to-everest-mumbai-film-festival.html"
   },
   "breakingTicker": [
-    "Environmental assessment waived for cutting and selling trees, timber and bamboo on private land",
-    "Govt plans to reduce minimum teacher transfer period from three years to one",
-    "Nepal needs $80 billion in infrastructure investment over next 5 years: Finance Minister Wagle",
-    "Group attempts to vandalise Nepali Congress leader Shekhar Koirala’s contact office"
+    "Nepali documentary ‘Road to Everest’ wins award at Mumbai film festival",
+    "Shashank Koirala files candidacy for Congress president",
+    "Hiramoti Tharu of Nepal Police wins women’s 49 kg weightlifting gold",
+    "President says he has advised RSP chair Lamichhane to call parliament session"
   ],
   "activities": [
     {
       "id": "act-live-0",
+      "category": "Official & Diplomatic",
+      "time": "Dec 09, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Nepali documentary ‘Road to Everest’ wins award at Mumbai film festival",
+      "summary": "Kathmandu, December 9 Nepali documentary Road to Everest has won the Best Documentary Feature International award at the 9th Moonlight Film Festival, held in Mumbai, India, on December 6. The award ceremony took place at Mukti Auditorium and was attended by Bo...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/road-to-everest-mumbai-film-festival.html"
+    },
+    {
+      "id": "act-live-1",
+      "category": "Domestic & Ministries",
+      "time": "Dec 09, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Shashank Koirala files candidacy for Congress president",
+      "summary": "Kathmandu, December 9 Dr Shashank Koirala has filed his nomination for the post of president at the Nepali Congress’s Deuba faction convention. As the nomination process for the 15th general convention of the Deuba camp continued on Wednesday, Dr Koirala went ...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/shashank-koirala-files-candidacy.html"
+    },
+    {
+      "id": "act-live-2",
+      "category": "Judiciary & Law",
+      "time": "Dec 09, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Hiramoti Tharu of Nepal Police wins women’s 49 kg weightlifting gold",
+      "summary": "Kathmandu, December 9 Nepal Police have won the first gold medal in weightlifting at the 10th National Games, in the women’s 49 kg category. The competition began on Wednesday at the hall of the District Coordination Committee in Surkhet. Nepal Police’s Hiramo...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/hiramoti-tharu-of-nepal-police.html"
+    },
+    {
+      "id": "act-live-3",
+      "category": "Domestic & Ministries",
+      "time": "Dec 09, 2026",
+      "agency": "OnlineKhabar",
+      "title": "President says he has advised RSP chair Lamichhane to call parliament session",
+      "summary": "Kathmandu, December 9 President Ramchandra Paudel has said he has advised Rastriya Swatantra Party (RSP) chair Rabi Lamichhane to call a parliament session. The RSP leads the ruling coalition. Nepali Congress whip Nishcal Rai said the president made the remark...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/lamichhane-to-call-parliament-session.html"
+    },
+    {
+      "id": "act-live-4",
+      "category": "Media & Civic",
+      "time": "Dec 09, 2026",
+      "agency": "OnlineKhabar",
+      "title": "President Paudel issues two more ordinances",
+      "summary": "Kathmandu, December 8 President Ramchandra Paudel on Wednesday issued two more ordinances recommended by the government. According to the President’s Office, the President issued the National Enterprise Facilitation Ordinance, 2083, and the Ordinance to Amend ...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/president-issues-two-ordinances.html"
+    },
+    {
+      "id": "act-live-6",
+      "category": "Domestic & Ministries",
+      "time": "Dec 09, 2026",
+      "agency": "OnlineKhabar",
+      "title": "FNCCI president Anjan Shrestha leaves infrastructure summit, says he had no role as co-organiser",
+      "summary": "Kathmandu, December 9 Anjan Shrestha, president of the Federation of Nepalese Chambers of Commerce and Industry (FNCCI), left the Nepal Infrastructure Summit on Wednesday, drawing attention to his absence from an event for which the federation is listed as a c...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/anjan-shrestha-infrastructure-summit.html"
+    },
+    {
+      "id": "act-live-7",
+      "category": "Domestic & Ministries",
+      "time": "Dec 09, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Arzu Rana Deuba files candidacy for female vice-president through proxy",
+      "summary": "Kathmandu, December 9 Dr Arzu Rana Deuba has registered her candidacy for the post of female vice-president from the Sher Bahadur Deuba faction of the Nepali Congress. Deuba’s faction is holding its 15th general convention, where Rana Deuba has filed her candi...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/arzu-rana-deuba-files-candidacy-for-female-vice-president-through-proxy.html"
+    },
+    {
+      "id": "act-live-8",
+      "category": "Domestic & Ministries",
+      "time": "Dec 09, 2026",
+      "agency": "OnlineKhabar",
+      "title": "NEPSE rises to 2,600 points as finance and non-life insurance stocks lead gains",
+      "summary": "Kathmandu, December 9 The share market rose by 2.84 points on Wednesday, taking the Nepal Stock Exchange (NEPSE) index to 2,600.93 points. The index had also gained 1.91 points on the previous trading day. The total transaction volume declined on Wednesday. Sh...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/nepse-rises-to-2600-points-as-finance-and-non-life-insurance-stocks-lead-gains.html"
+    },
+    {
+      "id": "act-live-9",
+      "category": "Domestic & Ministries",
+      "time": "Dec 09, 2026",
+      "agency": "OnlineKhabar",
+      "title": "2 killed, 44 injured in bus accident in Arghakhanchi",
+      "summary": "Kathmandu, December 9 Two people have died after a bus carrying students met with an accident in Shitganga Municipality-3 of Arghakhanchi district. The bus was carrying students from Kapilvastu to Arghakhanchi for a picnic when the accident occurred. Chief Dis...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/2-killed-44-injured-in-bus-accident-in-arghakhanchi.html"
+    },
+    {
+      "id": "act-live-10",
+      "category": "Official & Diplomatic",
+      "time": "Dec 09, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Bhupendra Jung Shahi files candidacy for general secretary from Deuba faction",
+      "summary": "Kathmandu, December 9 Bhupendra Jung Shahi has registered his candidacy for the post of general secretary at the convention of the Sher Bahadur Deuba faction of the Nepali Congress. Shahi filed his nomination today. Shashanka Koirala has already been unanimous...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/bhupendra-jung-shahi-files-candidacy-for-general-secretary-from-deuba-faction.html"
+    },
+    {
+      "id": "act-live-11",
       "category": "Domestic & Ministries",
       "time": "Dec 09, 2026",
       "agency": "OnlineKhabar",
@@ -26,114 +126,14 @@
       "sourceUrl": "https://english.onlinekhabar.com/environmental-assessment-waived-for-cutting-and-selling-trees-timber-and-bamboo-on-private-land.html"
     },
     {
-      "id": "act-live-1",
-      "category": "Domestic & Ministries",
-      "time": "Dec 09, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Govt plans to reduce minimum teacher transfer period from three years to one",
-      "summary": "Kathmandu, December 9 The government is preparing to amend the Education Regulations, 2002, to allow permanently appointed teachers to transfer to another school after completing one year of service, reducing the existing minimum period from three years. The M...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/govt-reduce-min-teacher-transfer-period.html"
-    },
-    {
-      "id": "act-live-2",
-      "category": "Domestic & Ministries",
-      "time": "Dec 09, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Nepal needs $80 billion in infrastructure investment over next 5 years: Finance Minister Wagle",
-      "summary": "Kathmandu, December 9 Finance Minister Dr Swarnim Wagle has said Nepal needs at least USD 80 billion in investment over the next five years to develop its infrastructure and achieve its economic growth targets. As it is not possible to mobilise such an investm...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/nepal-needs-80-billion-in-infrastructure-investment-over-next-5-years-finance-minister-wagle.html"
-    },
-    {
-      "id": "act-live-3",
+      "id": "act-live-12",
       "category": "Judiciary & Law",
       "time": "Dec 09, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Group attempts to vandalise Nepali Congress leader Shekhar Koirala’s contact office",
-      "summary": "Kathmandu, December 9 A group of people created a disturbance and attempted to vandalise the contact office of Nepali Congress leader Shekhar Koirala at his residence in Bishalnagar, Kathmandu. SSP Dilip Ghimire of the Kathmandu District Police Range said poli...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/group-attempts-to-vandalise-nepali-congress-leader-shekhar-koiralas-contact-office.html"
-    },
-    {
-      "id": "act-live-4",
-      "category": "Domestic & Ministries",
-      "time": "Dec 09, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Minimum wages, social security made mandatory for part-time and probationary workers",
-      "summary": "Kathmandu, December 9 The government has legally prohibited the practice of denying basic rights, including minimum wages and social security benefits, to workers employed on a part-time, casual, task-based or probationary basis. Workers can no longer be depri...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/minimum-wages-social-security-made-mandatory-for-part-time-and-probationary-workers.html"
-    },
-    {
-      "id": "act-live-6",
-      "category": "Official & Diplomatic",
-      "time": "Dec 09, 2026",
-      "agency": "OnlineKhabar",
-      "title": "PM Balen says Nepal is ready for a new era of economic and infrastructure reforms",
-      "summary": "Kathmandu, December 9 Prime Minister Balendra Shah has pledged sweeping legal and institutional reforms, saying his government aims to make Nepal the most private sector-friendly country in its history and create a stable environment for domestic and foreign i...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/nepal-economic-infrastructure-reforms.html"
-    },
-    {
-      "id": "act-live-7",
-      "category": "Domestic & Ministries",
-      "time": "Dec 09, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Govt introduces jail terms and fines for obstructing the supply of construction materials",
-      "summary": "Kathmandu, December 9 The government has introduced strict criminal penalties for individuals or groups that obstruct the extraction, processing, transportation or export of construction materials such as stone, gravel and sand for authorised development proje...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/punishment-obstruct-supply-construction-materials.html"
-    },
-    {
-      "id": "act-live-8",
-      "category": "Media & Civic",
-      "time": "Dec 09, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Govt gives unrenewed crusher industries one year to register under new ordinance",
-      "summary": "Kathmandu, December 9 The government has introduced legal provisions to regulate crusher industries that have remained unrenewed for years or have been operating in violation of prescribed standards. The Ordinance on the Management and Regulation of Constructi...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/govt-crusher-industries-one-year-renew.html"
-    },
-    {
-      "id": "act-live-9",
-      "category": "Domestic & Ministries",
-      "time": "Dec 09, 2026",
-      "agency": "OnlineKhabar",
-      "title": "PM Shah says government has carried out legal reforms to build new infrastructure",
-      "summary": "Kathmandu, December 9 Prime Minister Balendra Shah (Balen) has said the government has carried out legal reforms to build new infrastructure across Nepal. He made the remarks while addressing the Nepal Infrastructure Summit 2026, which began in Kathmandu today...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/pm-shah-says-legal-reforms.html"
-    },
-    {
-      "id": "act-live-10",
-      "category": "Domestic & Ministries",
-      "time": "Dec 09, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Govt expands scope of projects eligible for public-private partnerships",
-      "summary": "Kathmandu, December 9 The government has expanded the range of infrastructure projects that can be developed through public-private partnerships (PPP) and private investment, opening the way for projects such as metro and monorail systems, financial market inf...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/govt-expands-scope-of-projects-eligible-for-public-private-partnerships.html"
-    },
-    {
-      "id": "act-live-11",
-      "category": "Official & Diplomatic",
-      "time": "Dec 09, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Gadkari says India ready to transfer all technology to help Nepal become ‘super economic power’",
-      "summary": "Kathmandu, December 9 Indian Minister for Road Transport and Highways Nitin Gadkari has said India is ready to transfer all the technology needed for infrastructure construction to help make Nepal a “super economic power”. Addressing the sixth Nepal Infrastruc...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/gadkari-says-india-ready-to-transfer.html"
-    },
-    {
-      "id": "act-live-12",
-      "category": "Domestic & Ministries",
-      "time": "Dec 09, 2026",
       "agency": "Nepal News",
-      "title": "PM Shah pledges sweeping changes for infrastructure development, economic growth",
-      "summary": "KATHMANDU: Prime Minister Balendra Shah has pledged sweeping reforms in governance, laws and institutions to spur infrastructure development and economic prosperity. Addressing the two-day Nepal Infrastructure Summit-2026 that kicked off here today, PM Shah ar...",
+      "title": "Japanese ambassador calls on Education Minister Pokharel",
+      "summary": "KATHMANDU: Japanese ambassador to Nepal, Maeda Toru, paid a courtesy call on Minister for Education and Sports, Sasmit Pokharel, today. During the meeting at the Ministry, they discussed ways to strengthen the longstanding friendly relations. They also talked ...",
       "sourceName": "Nepal News",
-      "sourceUrl": "https://english.nepalnews.com/s/nation/pm-shah-pledges-sweeping-changes-for-infrastructure-development-economic-growth/"
+      "sourceUrl": "https://english.nepalnews.com/s/diplomacy/japanese-ambassador-calls-on-education-minister-pokharel/"
     }
   ],
   "protests": [
@@ -142,11 +142,11 @@
       "zone": "National / Kathmandu",
       "location": "Kathmandu / Nepal",
       "date": "Dec 09, 2026",
-      "group": "Dr Govinda KC warns of 26th hunger strike if government fails to honour agreements",
-      "demand": "Kathmandu, December 9 Dr Govinda KC, who has long campaigned for reforms in medical education and the health sector, has warned that he will launch another round of protests, including a 26th hunger strike, if the government fails to implement agreements reach...",
+      "group": "Dairy farmers suspend protest pending Cabinet decision on milk price hike",
+      "demand": "Kathmandu, December 9 Dairy farmers across the country, who had launched protests demanding a Rs 10 per litre increase in the price of raw milk, have temporarily suspended their protest programmes. The decision came after an agreement was reached during talks ...",
       "status": "Reported Today",
       "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/dr-govinda-kc-warns-hunger-strike.html"
+      "sourceUrl": "https://english.onlinekhabar.com/dairy-farmers-suspend-protest-pending-cabinet-decision-on-milk-price-hike.html"
     }
   ],
   "rumors": [
