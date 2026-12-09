@@ -16,7 +16,7 @@
   ],
   "activities": [
     {
-      "id": "act-live-0",
+      "id": "act-live-1",
       "category": "Judiciary & Law",
       "time": "Dec 09, 2026",
       "agency": "OnlineKhabar",
@@ -26,7 +26,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/ddc-employee-arrested.html"
     },
     {
-      "id": "act-live-1",
+      "id": "act-live-2",
       "category": "Official & Diplomatic",
       "time": "Dec 09, 2026",
       "agency": "OnlineKhabar",
@@ -36,7 +36,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/nitin-gadkari-arrives-kathmandu.html"
     },
     {
-      "id": "act-live-2",
+      "id": "act-live-3",
       "category": "Domestic & Ministries",
       "time": "Dec 09, 2026",
       "agency": "OnlineKhabar",
@@ -46,7 +46,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/deuba-drops-supreme-leader-proposal.html"
     },
     {
-      "id": "act-live-3",
+      "id": "act-live-4",
       "category": "Domestic & Ministries",
       "time": "Dec 09, 2026",
       "agency": "OnlineKhabar",
@@ -56,7 +56,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/deuba-faction-supreme-leader-provision.html"
     },
     {
-      "id": "act-live-4",
+      "id": "act-live-5",
       "category": "Domestic & Ministries",
       "time": "Dec 09, 2026",
       "agency": "OnlineKhabar",
@@ -66,7 +66,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/rsp-provincial-local-elections-same-time.html"
     },
     {
-      "id": "act-live-5",
+      "id": "act-live-6",
       "category": "Media & Civic",
       "time": "Dec 09, 2026",
       "agency": "OnlineKhabar",
@@ -76,7 +76,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/legal-reforms-infrastructure-summit.html"
     },
     {
-      "id": "act-live-6",
+      "id": "act-live-7",
       "category": "Media & Civic",
       "time": "Dec 09, 2026",
       "agency": "OnlineKhabar",
@@ -86,7 +86,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/president-issues-five-ordinances.html"
     },
     {
-      "id": "act-live-8",
+      "id": "act-live-9",
       "category": "Judiciary & Law",
       "time": "Dec 09, 2026",
       "agency": "OnlineKhabar",
@@ -96,7 +96,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/ek-narayan-aryal-hospitalised.html"
     },
     {
-      "id": "act-live-9",
+      "id": "act-live-10",
       "category": "Domestic & Ministries",
       "time": "Dec 09, 2026",
       "agency": "OnlineKhabar",
@@ -106,7 +106,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/oli-moves-to-oust-koshi-chief-minister-hikmat-karki-triggering-rift-within-uml.html"
     },
     {
-      "id": "act-live-10",
+      "id": "act-live-11",
       "category": "Domestic & Ministries",
       "time": "Dec 09, 2026",
       "agency": "OnlineKhabar",
@@ -114,16 +114,6 @@
       "summary": "Mugu, December 8 A total of 24 women from Chhayanath Rara Municipality in Mugu are participating in a seven-day tourist guide training programme aimed at increasing women’s participation in the tourism sector and creating employment opportunities. The training...",
       "sourceName": "OnlineKhabar",
       "sourceUrl": "https://english.onlinekhabar.com/24-mugu-women-receive-tourist-guide-training.html"
-    },
-    {
-      "id": "act-live-11",
-      "category": "Official & Diplomatic",
-      "time": "Dec 09, 2026",
-      "agency": "OnlineKhabar",
-      "title": "National Youth Council to run free online classes for Section Officer exam",
-      "summary": "Kathmandu, December 8 The National Youth Council will run a free online preparation class for the first paper of the Public Service Commission’s Section Officer exam. The class will begin this evening at 7 pm. Both young people who have applied earlier and any...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/classes-for-section-officer-exam.html"
     },
     {
       "id": "act-live-12",
@@ -134,11 +124,32 @@
       "summary": "KATHMANDU: Nepal ‘A’ lost to Bahrain by six runs in ongoing Gelephu Men’s T20 International cricket Series. In the match held on Tuesday, chasing the 147-run posted by Bahrain, Nepal was limited to 140 runs at the loss of nine wickets. For Nepal ‘A’, Bibek Yad...",
       "sourceName": "Nepal News",
       "sourceUrl": "https://english.nepalnews.com/s/sports/bahrain-defeats-nepal-a-by-six-runs/"
+    },
+    {
+      "id": "act-live-13",
+      "category": "Media & Civic",
+      "time": "Dec 09, 2026",
+      "agency": "Nepal News",
+      "title": "NC ready for constitutional amendments, calls for consensus before elections",
+      "summary": "KATHMANDU: Nepali Congress (NC) President Gagan Kumar Thapa has said that his party is ready for Constitutional amendments regarding the structures and rights of the three tiers of the government. Speaking to the media after the meeting of the Mechanism held o...",
+      "sourceName": "Nepal News",
+      "sourceUrl": "https://english.nepalnews.com/s/politics/nc-ready-for-constitutional-amendments-calls-for-consensus-before-elections/"
     }
   ],
   "protests": [
     {
-      "id": "prot-live-7",
+      "id": "prot-live-0",
+      "zone": "National / Kathmandu",
+      "location": "Kathmandu / Nepal",
+      "date": "Dec 09, 2026",
+      "group": "PM Balen Shah’s reform agenda faces a crisis of credibility",
+      "demand": "The government that emerged after the Gen Z protests of September 2025 is already facing a crisis of credibility. The youth-led uprising, which spread across Kathmandu and other cities, challenged years of corruption, political inaction and a culture of impuni...",
+      "status": "Reported Today",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/pm-balen-shahs-reform-agenda-faces-a-crisis-of-credibility.html"
+    },
+    {
+      "id": "prot-live-8",
       "zone": "National / Kathmandu",
       "location": "Kathmandu / Nepal",
       "date": "Dec 09, 2026",
