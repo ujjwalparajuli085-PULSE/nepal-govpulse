@@ -3,20 +3,50 @@
   "bsDate": "७ मंसिर २०८३, सोमबार",
   "leadDispatch": {
     "kicker": "Lead Dispatch • OnlineKhabar",
-    "title": "Groom and brother arrested over dowry dispute that led to wedding party returning home in Siraha",
-    "summary": "Kathmandu, December 9 Police have arrested a groom and his elder brother in Siraha over allegations that they demanded an expensive motorcycle as dowry, disrupted a wedding ceremony and returned home with the wedding party after the bride’s family failed to me...",
+    "title": "UML provincial chair asks Koshi Chief Minister Hikmat Karki to step down in written letter",
+    "summary": "Biratnagar, December 9 CPN-UML Koshi Province Chair Ghanshyam Khatiwada has sent a written letter asking Chief Minister Hikmat Kumar Karki to step down, escalating the party’s internal dispute over the leadership of the provincial government. In the letter, Kh...",
     "primaryLinkText": "Read on OnlineKhabar",
-    "primaryLinkUrl": "https://english.onlinekhabar.com/groom-and-brother-arrested-over-dowry-dispute-that-led-to-wedding-party-returning-home-in-siraha.html"
+    "primaryLinkUrl": "https://english.onlinekhabar.com/uml-koshi-chief-minister-resign.html"
   },
   "breakingTicker": [
-    "Groom and brother arrested over dowry dispute that led to wedding party returning home in Siraha",
-    "Harka Sampang says death threats go unpunished despite informing Home Minister",
-    "2 workers killed in earth collapse while building gabion wall Dolakha",
-    "Shashank sole candidate for Nepali Congress president, 1,010 file nominations"
+    "UML provincial chair asks Koshi Chief Minister Hikmat Karki to step down in written letter",
+    "ICC fines Aasif Sheikh and Nandan Yadav for breaching code of conduct",
+    "CIAA accused of delaying investigation into suspicious transactions involving former chief secretary Baikuntha Aryal",
+    "Groom and brother arrested over dowry dispute that led to wedding party returning home in Siraha"
   ],
   "activities": [
     {
       "id": "act-live-0",
+      "category": "Domestic & Ministries",
+      "time": "Dec 09, 2026",
+      "agency": "OnlineKhabar",
+      "title": "UML provincial chair asks Koshi Chief Minister Hikmat Karki to step down in written letter",
+      "summary": "Biratnagar, December 9 CPN-UML Koshi Province Chair Ghanshyam Khatiwada has sent a written letter asking Chief Minister Hikmat Kumar Karki to step down, escalating the party’s internal dispute over the leadership of the provincial government. In the letter, Kh...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/uml-koshi-chief-minister-resign.html"
+    },
+    {
+      "id": "act-live-1",
+      "category": "Domestic & Ministries",
+      "time": "Dec 09, 2026",
+      "agency": "OnlineKhabar",
+      "title": "ICC fines Aasif Sheikh and Nandan Yadav for breaching code of conduct",
+      "summary": "Kathmandu, December 9 The International Cricket Council (ICC) has fined Nepal cricketers Aasif Sheikh and Nandan Yadav for breaching its code of conduct during Sunday’s World Cup Qualifier Play-off match against Uganda in Kirtipur. The ICC fined Aasif 20 per c...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/icc-fines-aasif-sheikh-nandan-yadav.html"
+    },
+    {
+      "id": "act-live-2",
+      "category": "Judiciary & Law",
+      "time": "Dec 09, 2026",
+      "agency": "OnlineKhabar",
+      "title": "CIAA accused of delaying investigation into suspicious transactions involving former chief secretary Baikuntha Aryal",
+      "summary": "Kathmandu, December 9 The Commission for the Investigation of Abuse of Authority (CIAA) has yet to move forward with an investigation into suspicious financial transactions involving former Chief Secretary Baikuntha Aryal and Bikal Paudel, the former executive...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/ciaa-delay-investigation-baikuntha-aryal.html"
+    },
+    {
+      "id": "act-live-3",
       "category": "Judiciary & Law",
       "time": "Dec 09, 2026",
       "agency": "OnlineKhabar",
@@ -26,7 +56,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/groom-and-brother-arrested-over-dowry-dispute-that-led-to-wedding-party-returning-home-in-siraha.html"
     },
     {
-      "id": "act-live-1",
+      "id": "act-live-4",
       "category": "Domestic & Ministries",
       "time": "Dec 09, 2026",
       "agency": "OnlineKhabar",
@@ -36,7 +66,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/harka-sampang-says-death-threats-go-unpunished-despite-informing-home-minister.html"
     },
     {
-      "id": "act-live-2",
+      "id": "act-live-5",
       "category": "Domestic & Ministries",
       "time": "Dec 09, 2026",
       "agency": "OnlineKhabar",
@@ -46,7 +76,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/2-workers-killed-in-earth-collapse-while-building-gabion-wall-dolakha.html"
     },
     {
-      "id": "act-live-3",
+      "id": "act-live-6",
       "category": "Domestic & Ministries",
       "time": "Dec 09, 2026",
       "agency": "OnlineKhabar",
@@ -56,7 +86,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/shashank-sole-candidate-for-nepali-congress-president-1010-file-nominations.html"
     },
     {
-      "id": "act-live-4",
+      "id": "act-live-7",
       "category": "Judiciary & Law",
       "time": "Dec 09, 2026",
       "agency": "OnlineKhabar",
@@ -66,7 +96,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/17-year-old-arrested-for-raping-and-murdering-11-year-old-girl-in-mahottari.html"
     },
     {
-      "id": "act-live-5",
+      "id": "act-live-8",
       "category": "Domestic & Ministries",
       "time": "Dec 09, 2026",
       "agency": "OnlineKhabar",
@@ -76,7 +106,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/projects-hit-by-construction-material-shortages-may-be-declared-crisis-hit.html"
     },
     {
-      "id": "act-live-6",
+      "id": "act-live-9",
       "category": "Judiciary & Law",
       "time": "Dec 09, 2026",
       "agency": "OnlineKhabar",
@@ -86,7 +116,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/nepal-japan-discuss-cooperation-to-improve-public-education.html"
     },
     {
-      "id": "act-live-8",
+      "id": "act-live-11",
       "category": "Judiciary & Law",
       "time": "Dec 09, 2026",
       "agency": "OnlineKhabar",
@@ -96,49 +126,19 @@
       "sourceUrl": "https://english.onlinekhabar.com/janhvi-kapoors-mumbai-home-burgled-suspect-arrested.html"
     },
     {
-      "id": "act-live-9",
-      "category": "Domestic & Ministries",
-      "time": "Dec 09, 2026",
-      "agency": "OnlineKhabar",
-      "title": "‘Harry Potter’ returns as 8-episode series, trailer released",
-      "summary": "The magical world of mystery and adventure that captivated audiences during their childhood is set to return in a new form. HBO has released the trailer for its new television series, Harry Potter and the Philosopher’s Stone, based on the popular novel. The tr...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/harry-potter-returns-as-8-episode-series-trailer-released.html"
-    },
-    {
-      "id": "act-live-10",
-      "category": "Domestic & Ministries",
-      "time": "Dec 09, 2026",
-      "agency": "OnlineKhabar",
-      "title": "‘Sakkigoni–4’ set to return soon, production preparations underway",
-      "summary": "Kathmandu, December 9 When will the comedy television series Sakkigoni return? This is perhaps a question on the minds of many viewers, as the series, known for its humorous satire on contemporary issues, has a considerable fan following. The enthusiasm surrou...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/sakkigoni-4-set-to-return-soon-production-preparations-underway.html"
-    },
-    {
-      "id": "act-live-11",
-      "category": "Media & Civic",
-      "time": "Dec 09, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Govt services restricted for employers and workers not registered with Social Security Fund",
-      "summary": "Kathmandu, December 9 The government has introduced stricter administrative and regulatory measures to ensure the mandatory enrolment of employers and workers under the Social Security Fund. Under the Ordinance to Amend the Contribution-Based Social Security A...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/govt-services-restricted-for-employers-and-workers-not-registered-with-social-security-fund.html"
-    },
-    {
       "id": "act-live-12",
-      "category": "Official & Diplomatic",
+      "category": "Domestic & Ministries",
       "time": "Dec 09, 2026",
       "agency": "Nepal News",
-      "title": "Road to Everest wins best documentary feature international award In Mumbai",
-      "summary": "MUMBAI: Nepali documentary Road to Everest has won the Best Documentary Feature International award at the 9th Moonlight Film Festival, held on 6 December 2026 at Mukti Auditorium in Mumbai, India. The award ceremony brought together Bollywood actors, filmmake...",
+      "title": "Nepal aspires for becoming exporters of digital technology: Communication Minister",
+      "summary": "KATHMANDU: Minister for Information and Communications Dr. Bikram Timilsina said Nepal is working with a national aspiration not just to be a consumer of emerging technologies but to become a producer, innovator, and exporter of digital products and services. ...",
       "sourceName": "Nepal News",
-      "sourceUrl": "https://english.nepalnews.com/s/entertainment-lifestyle/road-to-everest-wins-best-documentary-feature-international-award-in-mumbai/"
+      "sourceUrl": "https://english.nepalnews.com/s/nation/nepal-aspires-for-becoming-exporters-of-digital-technology-communication-minister/"
     }
   ],
   "protests": [
     {
-      "id": "prot-live-7",
+      "id": "prot-live-10",
       "zone": "National / Kathmandu",
       "location": "Kathmandu / Nepal",
       "date": "Dec 09, 2026",
