@@ -3,20 +3,30 @@
   "bsDate": "७ मंसिर २०८३, सोमबार",
   "leadDispatch": {
     "kicker": "Lead Dispatch • OnlineKhabar",
-    "title": "DDC employee arrested over alleged Rs 121 million embezzlement",
-    "summary": "Kathmandu, December 8 An employee of the Dairy Development Corporation (DDC) has been arrested on allegations of causing the state-owned institution losses of more than Rs 120 million while securing illegal financial benefits. The arrested employee has been id...",
+    "title": "Thapa challenges RSP to act on its promise to restructure provincial governments",
+    "summary": "Kathmandu, December 8 The Rastriya Swatantra Party (RSP)’s proposal to hold provincial and local-level elections simultaneously has met resistance from the CPN-UML, the Nepali Communist Party (NCP) and the Janamat Party, exposing differences among political pa...",
     "primaryLinkText": "Read on OnlineKhabar",
-    "primaryLinkUrl": "https://english.onlinekhabar.com/ddc-employee-arrested.html"
+    "primaryLinkUrl": "https://english.onlinekhabar.com/thapa-rsp-act-on-promise.html"
   },
   "breakingTicker": [
+    "Thapa challenges RSP to act on its promise to restructure provincial governments",
     "DDC employee arrested over alleged Rs 121 million embezzlement",
     "India’s Nitin Gadkari arrives in Kathmandu for Nepal Infrastructure Summit 2026",
-    "Deuba faction drops proposal to make Sher Bahadur Deuba ‘supreme leader’",
-    "Deuba faction introduces ‘supreme leader’ provision in Nepali Congress statute"
+    "Deuba faction drops proposal to make Sher Bahadur Deuba ‘supreme leader’"
   ],
   "activities": [
     {
-      "id": "act-live-1",
+      "id": "act-live-0",
+      "category": "Domestic & Ministries",
+      "time": "Dec 09, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Thapa challenges RSP to act on its promise to restructure provincial governments",
+      "summary": "Kathmandu, December 8 The Rastriya Swatantra Party (RSP)’s proposal to hold provincial and local-level elections simultaneously has met resistance from the CPN-UML, the Nepali Communist Party (NCP) and the Janamat Party, exposing differences among political pa...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/thapa-rsp-act-on-promise.html"
+    },
+    {
+      "id": "act-live-2",
       "category": "Judiciary & Law",
       "time": "Dec 09, 2026",
       "agency": "OnlineKhabar",
@@ -26,7 +36,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/ddc-employee-arrested.html"
     },
     {
-      "id": "act-live-2",
+      "id": "act-live-3",
       "category": "Official & Diplomatic",
       "time": "Dec 09, 2026",
       "agency": "OnlineKhabar",
@@ -36,7 +46,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/nitin-gadkari-arrives-kathmandu.html"
     },
     {
-      "id": "act-live-3",
+      "id": "act-live-4",
       "category": "Domestic & Ministries",
       "time": "Dec 09, 2026",
       "agency": "OnlineKhabar",
@@ -46,7 +56,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/deuba-drops-supreme-leader-proposal.html"
     },
     {
-      "id": "act-live-4",
+      "id": "act-live-5",
       "category": "Domestic & Ministries",
       "time": "Dec 09, 2026",
       "agency": "OnlineKhabar",
@@ -56,7 +66,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/deuba-faction-supreme-leader-provision.html"
     },
     {
-      "id": "act-live-5",
+      "id": "act-live-6",
       "category": "Domestic & Ministries",
       "time": "Dec 09, 2026",
       "agency": "OnlineKhabar",
@@ -66,7 +76,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/rsp-provincial-local-elections-same-time.html"
     },
     {
-      "id": "act-live-6",
+      "id": "act-live-7",
       "category": "Media & Civic",
       "time": "Dec 09, 2026",
       "agency": "OnlineKhabar",
@@ -76,7 +86,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/legal-reforms-infrastructure-summit.html"
     },
     {
-      "id": "act-live-7",
+      "id": "act-live-8",
       "category": "Media & Civic",
       "time": "Dec 09, 2026",
       "agency": "OnlineKhabar",
@@ -86,7 +96,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/president-issues-five-ordinances.html"
     },
     {
-      "id": "act-live-9",
+      "id": "act-live-10",
       "category": "Judiciary & Law",
       "time": "Dec 09, 2026",
       "agency": "OnlineKhabar",
@@ -96,7 +106,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/ek-narayan-aryal-hospitalised.html"
     },
     {
-      "id": "act-live-10",
+      "id": "act-live-11",
       "category": "Domestic & Ministries",
       "time": "Dec 09, 2026",
       "agency": "OnlineKhabar",
@@ -106,39 +116,29 @@
       "sourceUrl": "https://english.onlinekhabar.com/oli-moves-to-oust-koshi-chief-minister-hikmat-karki-triggering-rift-within-uml.html"
     },
     {
-      "id": "act-live-11",
-      "category": "Domestic & Ministries",
-      "time": "Dec 09, 2026",
-      "agency": "OnlineKhabar",
-      "title": "24 Mugu women receive tourist guide training",
-      "summary": "Mugu, December 8 A total of 24 women from Chhayanath Rara Municipality in Mugu are participating in a seven-day tourist guide training programme aimed at increasing women’s participation in the tourism sector and creating employment opportunities. The training...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/24-mugu-women-receive-tourist-guide-training.html"
-    },
-    {
       "id": "act-live-12",
-      "category": "Official & Diplomatic",
+      "category": "Judiciary & Law",
       "time": "Dec 09, 2026",
       "agency": "Nepal News",
-      "title": "Bahrain defeats Nepal ‘A’ by six runs",
-      "summary": "KATHMANDU: Nepal ‘A’ lost to Bahrain by six runs in ongoing Gelephu Men’s T20 International cricket Series. In the match held on Tuesday, chasing the 147-run posted by Bahrain, Nepal was limited to 140 runs at the loss of nine wickets. For Nepal ‘A’, Bibek Yad...",
+      "title": "10th National Games: Buddhi Bahadur, Usha win gold medals in ITT",
+      "summary": "SURKHET: Buddhi Bahadur Tamang of Bagmati province and Usha Khanal of Armed Police Force won gold medals in men’s 36-kilometer individual time trial (ITT) under the 10th National Games. In the competition held under men’s category on Tuesday, Buddhi Bahadur wo...",
       "sourceName": "Nepal News",
-      "sourceUrl": "https://english.nepalnews.com/s/sports/bahrain-defeats-nepal-a-by-six-runs/"
+      "sourceUrl": "https://english.nepalnews.com/s/sports/10th-national-games-buddhi-bahadur-usha-win-gold-medals-in-itt/"
     },
     {
       "id": "act-live-13",
-      "category": "Media & Civic",
+      "category": "Domestic & Ministries",
       "time": "Dec 09, 2026",
       "agency": "Nepal News",
-      "title": "NC ready for constitutional amendments, calls for consensus before elections",
-      "summary": "KATHMANDU: Nepali Congress (NC) President Gagan Kumar Thapa has said that his party is ready for Constitutional amendments regarding the structures and rights of the three tiers of the government. Speaking to the media after the meeting of the Mechanism held o...",
+      "title": "Light rain, snowfall likely in Himalayan, hilly regions",
+      "summary": "KATHMANDU: Currently, there is a partial influence of westerly low pressure system in the country. According to the Department of Hydrology and Meteorology, partly cloudy skies are expected in the Himalayan and hilly regions and some areas in valley and Tarai ...",
       "sourceName": "Nepal News",
-      "sourceUrl": "https://english.nepalnews.com/s/politics/nc-ready-for-constitutional-amendments-calls-for-consensus-before-elections/"
+      "sourceUrl": "https://english.nepalnews.com/s/weather/light-rain-snowfall-likely-in-himalayan-hilly-regions/"
     }
   ],
   "protests": [
     {
-      "id": "prot-live-0",
+      "id": "prot-live-1",
       "zone": "National / Kathmandu",
       "location": "Kathmandu / Nepal",
       "date": "Dec 09, 2026",
@@ -149,7 +149,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/pm-balen-shahs-reform-agenda-faces-a-crisis-of-credibility.html"
     },
     {
-      "id": "prot-live-8",
+      "id": "prot-live-9",
       "zone": "National / Kathmandu",
       "location": "Kathmandu / Nepal",
       "date": "Dec 09, 2026",
@@ -160,7 +160,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/deuba-faction-describes-september-8-9-gen-z-protests-as-violent-demonstrations.html"
     },
     {
-      "id": "prot-live-17",
+      "id": "prot-live-19",
       "zone": "National / Kathmandu",
       "location": "Kathmandu / Nepal",
       "date": "Dec 09, 2026",
