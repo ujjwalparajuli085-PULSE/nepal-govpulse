@@ -3,20 +3,60 @@
   "bsDate": "७ मंसिर २०८३, सोमबार",
   "leadDispatch": {
     "kicker": "Lead Dispatch • OnlineKhabar",
-    "title": "5 companies show interest in investing in Bheri transmission line",
-    "summary": "Kathmandu, December 10 Five companies have expressed interest in investing in the construction of the Bheri HVAC transmission line, a project estimated to cost Rs 25 billion. According to the organisers, Balefi Hydropower, BG Group, Hulas Steel Industries, Kis...",
+    "title": "Speaker DP Aryal and Rabi Lamichhane skip infrastructure summit",
+    "summary": "Kathmandu, December 10 Speaker Dol Prasad Aryal and Rastriya Swatantra Party (RSP) chair Rabi Lamichhane have skipped the closing ceremony of the infrastructure summit, despite being invited as special and chief guests, respectively. Aryal was unable to attend...",
     "primaryLinkText": "Read on OnlineKhabar",
-    "primaryLinkUrl": "https://english.onlinekhabar.com/5-companies-show-interest-in-investing-in-bheri-transmission-line.html"
+    "primaryLinkUrl": "https://english.onlinekhabar.com/speaker-lamichhane-skip-infrastructure-summit.html"
   },
   "breakingTicker": [
-    "5 companies show interest in investing in Bheri transmission line",
-    "Shashank Koirala elected Nepali Congress president unopposed, Arzu Rana vice-president",
-    "Opposition parties to petition President if govt fails to call winter session",
-    "Five companies show interest in investing in Nijgadh Airport"
+    "Speaker DP Aryal and Rabi Lamichhane skip infrastructure summit",
+    "Bagmati Chief Minister Thapa presents govt’s achievements in first 100 days",
+    "TU to assess academic ranks of teachers at affiliated colleges",
+    "Indian company shows interest in Raxaul-Nijgadh-Kathmandu railway project"
   ],
   "activities": [
     {
       "id": "act-live-0",
+      "category": "Domestic & Ministries",
+      "time": "Dec 10, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Speaker DP Aryal and Rabi Lamichhane skip infrastructure summit",
+      "summary": "Kathmandu, December 10 Speaker Dol Prasad Aryal and Rastriya Swatantra Party (RSP) chair Rabi Lamichhane have skipped the closing ceremony of the infrastructure summit, despite being invited as special and chief guests, respectively. Aryal was unable to attend...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/speaker-lamichhane-skip-infrastructure-summit.html"
+    },
+    {
+      "id": "act-live-1",
+      "category": "Domestic & Ministries",
+      "time": "Dec 10, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Bagmati Chief Minister Thapa presents govt’s achievements in first 100 days",
+      "summary": "Hetauda, December 10 What has the Bagmati provincial government achieved in the 100 days since CPN-UML leader Kiran Thapa Magar became chief minister? Addressing the Provincial Assembly on Wednesday, Thapa presented a progress report on the government’s work w...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/bagmati-chief-minister-thapa-presents-govts-achievements-in-first-100-days.html"
+    },
+    {
+      "id": "act-live-2",
+      "category": "Domestic & Ministries",
+      "time": "Dec 10, 2026",
+      "agency": "OnlineKhabar",
+      "title": "TU to assess academic ranks of teachers at affiliated colleges",
+      "summary": "Kathmandu, December 10 Tribhuvan University (TU) has decided to assess the academic ranks of teachers working at its affiliated colleges. The university’s Executive Council has agreed in principle to form a high-level committee to evaluate teachers based on th...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/tu-to-assess-academic-ranks-of-teachers-at-affiliated-colleges.html"
+    },
+    {
+      "id": "act-live-3",
+      "category": "Official & Diplomatic",
+      "time": "Dec 10, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Indian company shows interest in Raxaul-Nijgadh-Kathmandu railway project",
+      "summary": "Kathmandu, December 10 Indian company IRCON has expressed interest in the proposed Raxaul-Nijgadh-Kathmandu railway project. The company showed interest in the project during the ongoing Nepal Infrastructure Summit in Kathmandu, according to the organisers. Me...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/india-interest-raxaul-ktm-railway-project.html"
+    },
+    {
+      "id": "act-live-4",
       "category": "Domestic & Ministries",
       "time": "Dec 10, 2026",
       "agency": "OnlineKhabar",
@@ -26,7 +66,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/5-companies-show-interest-in-investing-in-bheri-transmission-line.html"
     },
     {
-      "id": "act-live-1",
+      "id": "act-live-5",
       "category": "Domestic & Ministries",
       "time": "Dec 10, 2026",
       "agency": "OnlineKhabar",
@@ -36,7 +76,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/koirala-elected-nc-prez-arzu-rana-vice-prez.html"
     },
     {
-      "id": "act-live-2",
+      "id": "act-live-6",
       "category": "Judiciary & Law",
       "time": "Dec 10, 2026",
       "agency": "OnlineKhabar",
@@ -46,7 +86,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/opposition-parties-to-petition-president-if-govt-fails-to-call-winter-session.html"
     },
     {
-      "id": "act-live-3",
+      "id": "act-live-7",
       "category": "Domestic & Ministries",
       "time": "Dec 10, 2026",
       "agency": "OnlineKhabar",
@@ -56,7 +96,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/five-companies-nijgadh-airport.html"
     },
     {
-      "id": "act-live-4",
+      "id": "act-live-8",
       "category": "Domestic & Ministries",
       "time": "Dec 10, 2026",
       "agency": "OnlineKhabar",
@@ -66,7 +106,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/73-companies-show-interest.html"
     },
     {
-      "id": "act-live-5",
+      "id": "act-live-9",
       "category": "Official & Diplomatic",
       "time": "Dec 10, 2026",
       "agency": "OnlineKhabar",
@@ -76,7 +116,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/world-cup-qualifier-nepal-thrash-uae.html"
     },
     {
-      "id": "act-live-6",
+      "id": "act-live-10",
       "category": "Domestic & Ministries",
       "time": "Dec 10, 2026",
       "agency": "OnlineKhabar",
@@ -86,7 +126,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/nepali-congress-objects-to-bagmati-speaker-selection-delaying-assembly-meeting.html"
     },
     {
-      "id": "act-live-7",
+      "id": "act-live-11",
       "category": "Domestic & Ministries",
       "time": "Dec 10, 2026",
       "agency": "OnlineKhabar",
@@ -94,46 +134,6 @@
       "summary": "Chitwan, December 10 Bharatpur Metropolitan City in Chitwan is set to build five traditional phalchas (wayside rest shelters) in the city’s main areas. The phalchas will be built in front of the Birendra Campus gate, at Lions Chowk, at Jestha Nagariks’ Chowk i...",
       "sourceName": "OnlineKhabar",
       "sourceUrl": "https://english.onlinekhabar.com/bharatpur-build-traditional-phalchas.html"
-    },
-    {
-      "id": "act-live-8",
-      "category": "Domestic & Ministries",
-      "time": "Dec 10, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Insurance companies allowed to issue shares at premium, founder shareholding capped at 15 per cent",
-      "summary": "Kathmandu, December 10 The government has amended the Insurance Act, 2022, allowing insurance companies to issue shares at a premium and capping the combined shareholding of founders and related parties at 15 per cent. The changes were introduced through an or...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/insurance-companies-allowed-to-issue-shares-at-premium-founder-shareholding-capped-at-15-per-cent.html"
-    },
-    {
-      "id": "act-live-9",
-      "category": "Domestic & Ministries",
-      "time": "Dec 10, 2026",
-      "agency": "OnlineKhabar",
-      "title": "What brought a US military aircraft to Kathmandu?",
-      "summary": "Kathmandu, December 10 A United States military aircraft landed at Tribhuvan International Airport in Kathmandu on Tuesday evening and departed for Sri Lanka the following day, according to sources. The aircraft landed at 6:53 pm on December 8, arriving from K...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/us-military-aircraft-arrives-kathmandu.html"
-    },
-    {
-      "id": "act-live-10",
-      "category": "Domestic & Ministries",
-      "time": "Dec 10, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Schools refusing children with disabilities will face action, education ministry warns",
-      "summary": "Kathmandu, December 10 The Ministry of Education and Sports has warned of action against schools that refuse to admit children with disabilities. The warning follows complaints to the ministry that some schools have denied admission to children with disabiliti...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/schools-refusing-children.html"
-    },
-    {
-      "id": "act-live-11",
-      "category": "Domestic & Ministries",
-      "time": "Dec 10, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Lain Singh Bangdel’s painting sells for record $224,700 at Bonhams New York",
-      "summary": "Kathmandu, December 10 A painting by late Nepali artist Lain Singh Bangdel has sold for a record $224,700 at a New York auction. The painting, titled Old Man and the Stupa, was sold at Bonhams New York during its Modern and Contemporary South Asian Art exhibit...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/lain-singh-bangdel-painting-auction.html"
     }
   ],
   "protests": [
