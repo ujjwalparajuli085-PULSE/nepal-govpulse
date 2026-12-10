@@ -3,20 +3,70 @@
   "bsDate": "७ मंसिर २०८३, सोमबार",
   "leadDispatch": {
     "kicker": "Lead Dispatch • OnlineKhabar",
-    "title": "Speaker DP Aryal and Rabi Lamichhane skip infrastructure summit",
-    "summary": "Kathmandu, December 10 Speaker Dol Prasad Aryal and Rastriya Swatantra Party (RSP) chair Rabi Lamichhane have skipped the closing ceremony of the infrastructure summit, despite being invited as special and chief guests, respectively. Aryal was unable to attend...",
+    "title": "CIB recommends charges against 12, including former labour minister, in Malaysia worker medical scam",
+    "summary": "Kathmandu, December 10 The Central Investigation Bureau (CIB) has completed its investigation into alleged fraud involving the medical examinations of Nepali workers travelling to Malaysia and submitted its report to the District Government Attorney’s Office, ...",
     "primaryLinkText": "Read on OnlineKhabar",
-    "primaryLinkUrl": "https://english.onlinekhabar.com/speaker-lamichhane-skip-infrastructure-summit.html"
+    "primaryLinkUrl": "https://english.onlinekhabar.com/cib-charges-malaysia-worker-scam.html"
   },
   "breakingTicker": [
-    "Speaker DP Aryal and Rabi Lamichhane skip infrastructure summit",
-    "Bagmati Chief Minister Thapa presents govt’s achievements in first 100 days",
-    "TU to assess academic ranks of teachers at affiliated colleges",
-    "Indian company shows interest in Raxaul-Nijgadh-Kathmandu railway project"
+    "CIB recommends charges against 12, including former labour minister, in Malaysia worker medical scam",
+    "Govt warns ride-hailing firms against excessive fares and refusing essential trips",
+    "Public vehicles barred from waiting too long for passengers in Kathmandu, other urban areas",
+    "Public vehicles barred from playing music that inconveniences passengers in Kathmandu"
   ],
   "activities": [
     {
       "id": "act-live-0",
+      "category": "Judiciary & Law",
+      "time": "Dec 10, 2026",
+      "agency": "OnlineKhabar",
+      "title": "CIB recommends charges against 12, including former labour minister, in Malaysia worker medical scam",
+      "summary": "Kathmandu, December 10 The Central Investigation Bureau (CIB) has completed its investigation into alleged fraud involving the medical examinations of Nepali workers travelling to Malaysia and submitted its report to the District Government Attorney’s Office, ...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/cib-charges-malaysia-worker-scam.html"
+    },
+    {
+      "id": "act-live-1",
+      "category": "Domestic & Ministries",
+      "time": "Dec 10, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Govt warns ride-hailing firms against excessive fares and refusing essential trips",
+      "summary": "Kathmandu, December 10 The Department of Commerce, Supplies and Consumer Protection has directed ride-hailing companies not to refuse trips to essential destinations such as hospitals and airports or impose unreasonable surge fares. In a four-point directive i...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/govt-warns-ride-hailing-excess-fare.html"
+    },
+    {
+      "id": "act-live-2",
+      "category": "Domestic & Ministries",
+      "time": "Dec 10, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Public vehicles barred from waiting too long for passengers in Kathmandu, other urban areas",
+      "summary": "Kathmandu, December 10 Public vehicles operating in Kathmandu Valley and other urban areas will no longer be allowed to wait at a single location for extended periods while trying to pick up more passengers. A meeting between the Department of Transport Manage...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/public-vehicles-barred-wait-too-long.html"
+    },
+    {
+      "id": "act-live-3",
+      "category": "Domestic & Ministries",
+      "time": "Dec 10, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Public vehicles barred from playing music that inconveniences passengers in Kathmandu",
+      "summary": "Kathmandu, December 10 Public vehicles operating within Kathmandu Valley have been barred from playing songs and music in a way that causes inconvenience to passengers. The Department of Transport Management announced the decision following a meeting with stak...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/public-vehicles-barred-playing-music.html"
+    },
+    {
+      "id": "act-live-4",
+      "category": "Domestic & Ministries",
+      "time": "Dec 10, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Infrastructure summit exposes growing rift between RSP and Balen Shah-led government",
+      "summary": "Kathmandu, December 10 The growing distance between the Rastriya Swatantra Party (RSP) and the government led by Prime Minister Balendra Shah was already apparent to party leaders. But the Nepal Infrastructure Summit has brought the extent of the rift into sha...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/infrastructure-summit-exposes-rift.html"
+    },
+    {
+      "id": "act-live-6",
       "category": "Domestic & Ministries",
       "time": "Dec 10, 2026",
       "agency": "OnlineKhabar",
@@ -26,7 +76,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/speaker-lamichhane-skip-infrastructure-summit.html"
     },
     {
-      "id": "act-live-1",
+      "id": "act-live-7",
       "category": "Domestic & Ministries",
       "time": "Dec 10, 2026",
       "agency": "OnlineKhabar",
@@ -36,7 +86,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/bagmati-chief-minister-thapa-presents-govts-achievements-in-first-100-days.html"
     },
     {
-      "id": "act-live-2",
+      "id": "act-live-8",
       "category": "Domestic & Ministries",
       "time": "Dec 10, 2026",
       "agency": "OnlineKhabar",
@@ -46,7 +96,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/tu-to-assess-academic-ranks-of-teachers-at-affiliated-colleges.html"
     },
     {
-      "id": "act-live-3",
+      "id": "act-live-9",
       "category": "Official & Diplomatic",
       "time": "Dec 10, 2026",
       "agency": "OnlineKhabar",
@@ -56,7 +106,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/india-interest-raxaul-ktm-railway-project.html"
     },
     {
-      "id": "act-live-4",
+      "id": "act-live-10",
       "category": "Domestic & Ministries",
       "time": "Dec 10, 2026",
       "agency": "OnlineKhabar",
@@ -66,7 +116,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/5-companies-show-interest-in-investing-in-bheri-transmission-line.html"
     },
     {
-      "id": "act-live-5",
+      "id": "act-live-11",
       "category": "Domestic & Ministries",
       "time": "Dec 10, 2026",
       "agency": "OnlineKhabar",
@@ -76,77 +126,27 @@
       "sourceUrl": "https://english.onlinekhabar.com/koirala-elected-nc-prez-arzu-rana-vice-prez.html"
     },
     {
-      "id": "act-live-6",
-      "category": "Judiciary & Law",
-      "time": "Dec 10, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Opposition parties to petition President if govt fails to call winter session",
-      "summary": "Kathmandu, December 10 Opposition parties have decided to submit a petition to the President, seeking the summoning of a parliamentary session if the government fails to call the winter session of Parliament. Speaking to journalists after a meeting of oppositi...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/opposition-parties-to-petition-president-if-govt-fails-to-call-winter-session.html"
-    },
-    {
-      "id": "act-live-7",
-      "category": "Domestic & Ministries",
-      "time": "Dec 10, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Five companies show interest in investing in Nijgadh Airport",
-      "summary": "Kathmandu, December 10 s Five companies have shown interest in investing in the Nijgadh International Airport, one of Nepal’s projects considered a game changer for infrastructure. The companies expressed their interest in investing in the airport during the o...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/five-companies-nijgadh-airport.html"
-    },
-    {
-      "id": "act-live-8",
-      "category": "Domestic & Ministries",
-      "time": "Dec 10, 2026",
-      "agency": "OnlineKhabar",
-      "title": "73 companies show interest in 24 projects at infrastructure summit",
-      "summary": "Kathmandu, December 10 Investors have shown interest in a total of 24 projects at the Nepal Infrastructure Summit happening in Kathmandu. Investment agreements are also being signed today. According to the Confederation of Nepalese Industries, companies have e...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/73-companies-show-interest.html"
-    },
-    {
-      "id": "act-live-9",
+      "id": "act-live-12",
       "category": "Official & Diplomatic",
       "time": "Dec 10, 2026",
-      "agency": "OnlineKhabar",
-      "title": "ICC Cricket World Cup Qualifier Play-off: Nepal thrash UAE by 64 runs",
-      "summary": "Kathmandu, December 10 Nepal registered a convincing 64-run victory over the United Arab Emirates (UAE) in the ICC Cricket World Cup Qualifier Play-off after bowling them out for just 77 runs while defending a target of 142. After being asked to bat first, Nep...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/world-cup-qualifier-nepal-thrash-uae.html"
-    },
-    {
-      "id": "act-live-10",
-      "category": "Domestic & Ministries",
-      "time": "Dec 10, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Nepali Congress objects to Bagmati Speaker selection, delaying Assembly meeting",
-      "summary": "Hetauda, December 10 The Nepali Congress, the main opposition party in the Bagmati Provincial Assembly, has objected to the process of selecting a new Speaker, a post that has remained vacant for a year. At a meeting of the Provincial Assembly’s Business Advis...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/nepali-congress-objects-to-bagmati-speaker-selection-delaying-assembly-meeting.html"
-    },
-    {
-      "id": "act-live-11",
-      "category": "Domestic & Ministries",
-      "time": "Dec 10, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Bharatpur to build five traditional phalchas at key city locations",
-      "summary": "Chitwan, December 10 Bharatpur Metropolitan City in Chitwan is set to build five traditional phalchas (wayside rest shelters) in the city’s main areas. The phalchas will be built in front of the Birendra Campus gate, at Lions Chowk, at Jestha Nagariks’ Chowk i...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/bharatpur-build-traditional-phalchas.html"
+      "agency": "Nepal News",
+      "title": "Infrastructure Summit: 73 companies show interest in 24 projects",
+      "summary": "KATHMANDU: A total of 73 domestic and foreign investor companies have expressed interest in 24 of the infrastructure projects proposed for investment during the Nepal Infrastructure Summit. According to the Confederation of Nepalese Industries (CNI), Expressio...",
+      "sourceName": "Nepal News",
+      "sourceUrl": "https://english.nepalnews.com/s/nation/infrastructure-summit-73-companies-show-interest-in-24-projects/"
     }
   ],
   "protests": [
     {
-      "id": "prot-live-7",
+      "id": "prot-live-5",
       "zone": "National / Kathmandu",
       "location": "Kathmandu / Nepal",
       "date": "Dec 10, 2026",
-      "group": "Families of Rasuwagadhi Hydropower employees stage protest demanding insurance and compensation",
-      "demand": "Kathmandu, December 10 Families of workers and employees of the Rasuwagadhi Hydropower Project who died or went missing in the Bhotekoshi flood have launched a protest demanding compensation and insurance benefits. Family members and relatives of the deceased ...",
+      "group": "Gen Z Front questions government over ‘zero progress’ in delivering justice a year after 10-point deal",
+      "demand": "Kathmandu, December 10 The Nepal Gen Z Front has criticised the government for making no progress in delivering justice to victims of the Gen Z movement, marking one year since the state and protest representatives signed a 10-point agreement. The front expres...",
       "status": "Reported Today",
       "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/families-of-rasuwagadhi-hydropower-employees-stage-protest-demanding-insurance-and-compensation.html"
+      "sourceUrl": "https://english.onlinekhabar.com/gen-z-front-questions-govt.html"
     }
   ],
   "rumors": [
