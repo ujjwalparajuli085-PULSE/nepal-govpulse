@@ -3,20 +3,50 @@
   "bsDate": "७ मंसिर २०८३, सोमबार",
   "leadDispatch": {
     "kicker": "Lead Dispatch • OnlineKhabar",
-    "title": "Phewa dam’s safety comes under scrutiny as technical assessment begins",
-    "summary": "Kathmandu, December 10 The devastating flood in the Bhote Koshi River in Rasuwa on August 26 caused extensive loss of life and property, prompting fresh questions about the safety of glacial lakes, glaciers, reservoirs and dams at risk of flooding. In Pokhara,...",
+    "title": "Santoshi wins second gold at 10th National Games",
+    "summary": "Kathmandu, December 10 Santoshi Shrestha of Bagmati Province has won her second athletics gold at the 10th National Games 2083. She took gold in the women’s 5,000 meters on Thursday at Karnali Stadium in Birendranagar, Surkhet. Earlier, she had won gold in the...",
     "primaryLinkText": "Read on OnlineKhabar",
-    "primaryLinkUrl": "https://english.onlinekhabar.com/phewa-dams-safety-comes-under-scrutiny-as-technical-assessment-begins.html"
+    "primaryLinkUrl": "https://english.onlinekhabar.com/santoshi-wins-second-gold.html"
   },
   "breakingTicker": [
-    "Phewa dam’s safety comes under scrutiny as technical assessment begins",
-    "Balen government under scrutiny over decision to allocate 50 MBBS seats to underprepared Geta college",
-    "Why are government-backed hydropower projects still searching for investors?",
-    "NRNs allowed to invest and trade in Nepal’s stock market"
+    "Santoshi wins second gold at 10th National Games",
+    "Nepal Airlines yet to recover millions owed by government for royal trips, rescue flights and relief operations",
+    "Tribhuvan University announces graduation ceremony schedule across all seven provinces",
+    "Phewa dam’s safety comes under scrutiny as technical assessment begins"
   ],
   "activities": [
     {
       "id": "act-live-0",
+      "category": "Domestic & Ministries",
+      "time": "Dec 10, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Santoshi wins second gold at 10th National Games",
+      "summary": "Kathmandu, December 10 Santoshi Shrestha of Bagmati Province has won her second athletics gold at the 10th National Games 2083. She took gold in the women’s 5,000 meters on Thursday at Karnali Stadium in Birendranagar, Surkhet. Earlier, she had won gold in the...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/santoshi-wins-second-gold.html"
+    },
+    {
+      "id": "act-live-1",
+      "category": "Official & Diplomatic",
+      "time": "Dec 10, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Nepal Airlines yet to recover millions owed by government for royal trips, rescue flights and relief operations",
+      "summary": "Kathmandu, December 10 In the third week of November 2005, passengers were waiting in Osaka, Shanghai, Hong Kong, Bangkok and Kuala Lumpur, as well as Delhi, Mumbai and Bangalore. Some were Nepalis, others foreign nationals. Some had booked their tickets to Ne...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/nepal-airlines-not-recover-millions.html"
+    },
+    {
+      "id": "act-live-2",
+      "category": "Domestic & Ministries",
+      "time": "Dec 10, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Tribhuvan University announces graduation ceremony schedule across all seven provinces",
+      "summary": "Kathmandu, December 10 Tribhuvan University (TU) has announced the schedule for its graduation ceremonies to be held across all seven provinces. According to the schedule released by the university on Wednesday, the ceremony for Bagmati Province will take plac...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/tu-graduation-ceremony-schedule.html"
+    },
+    {
+      "id": "act-live-3",
       "category": "Domestic & Ministries",
       "time": "Dec 10, 2026",
       "agency": "OnlineKhabar",
@@ -26,7 +56,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/phewa-dams-safety-comes-under-scrutiny-as-technical-assessment-begins.html"
     },
     {
-      "id": "act-live-2",
+      "id": "act-live-5",
       "category": "Domestic & Ministries",
       "time": "Dec 10, 2026",
       "agency": "OnlineKhabar",
@@ -36,7 +66,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/balen-scrutiny-mbbs-geta-college.html"
     },
     {
-      "id": "act-live-3",
+      "id": "act-live-6",
       "category": "Domestic & Ministries",
       "time": "Dec 10, 2026",
       "agency": "OnlineKhabar",
@@ -46,7 +76,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/govt-backed-hydropower-project-invest.html"
     },
     {
-      "id": "act-live-4",
+      "id": "act-live-7",
       "category": "Media & Civic",
       "time": "Dec 10, 2026",
       "agency": "OnlineKhabar",
@@ -56,7 +86,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/nrns-allow-invest-trade-nepse.html"
     },
     {
-      "id": "act-live-5",
+      "id": "act-live-8",
       "category": "Domestic & Ministries",
       "time": "Dec 10, 2026",
       "agency": "OnlineKhabar",
@@ -66,7 +96,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/uml-koshi-chief-minister-resign.html"
     },
     {
-      "id": "act-live-6",
+      "id": "act-live-9",
       "category": "Domestic & Ministries",
       "time": "Dec 10, 2026",
       "agency": "OnlineKhabar",
@@ -76,7 +106,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/icc-fines-aasif-sheikh-nandan-yadav.html"
     },
     {
-      "id": "act-live-7",
+      "id": "act-live-10",
       "category": "Judiciary & Law",
       "time": "Dec 10, 2026",
       "agency": "OnlineKhabar",
@@ -86,7 +116,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/ciaa-delay-investigation-baikuntha-aryal.html"
     },
     {
-      "id": "act-live-8",
+      "id": "act-live-11",
       "category": "Judiciary & Law",
       "time": "Dec 10, 2026",
       "agency": "OnlineKhabar",
@@ -96,49 +126,19 @@
       "sourceUrl": "https://english.onlinekhabar.com/groom-and-brother-arrested-over-dowry-dispute-that-led-to-wedding-party-returning-home-in-siraha.html"
     },
     {
-      "id": "act-live-9",
-      "category": "Domestic & Ministries",
-      "time": "Dec 10, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Harka Sampang says death threats go unpunished despite informing Home Minister",
-      "summary": "Biratnagar, December 9 Shram Sanskriti Party Chairperson Harka Sampang has expressed dissatisfaction with the working style of the government led by Balendra Shah. Addressing a party induction and solidarity programme in Biratnagar, Sampang said the current go...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/harka-sampang-says-death-threats-go-unpunished-despite-informing-home-minister.html"
-    },
-    {
-      "id": "act-live-10",
-      "category": "Domestic & Ministries",
-      "time": "Dec 10, 2026",
-      "agency": "OnlineKhabar",
-      "title": "2 workers killed in earth collapse while building gabion wall Dolakha",
-      "summary": "Kavrepalanchok, December 9 Two workers died after being buried by a landslide while working in Shailung Rural Municipality of Dolakha district. The deceased have been identified as 50-year-old Krishna Khadka and 42-year-old Furte Shrestha, both residents of Ba...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/2-workers-killed-in-earth-collapse-while-building-gabion-wall-dolakha.html"
-    },
-    {
-      "id": "act-live-11",
-      "category": "Domestic & Ministries",
-      "time": "Dec 10, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Shashank sole candidate for Nepali Congress president, 1,010 file nominations",
-      "summary": "Kathmandu, December 9 Dr Shashank Koirala is the only candidate for the post of president at the 15th General Convention of the Nepali Congress’s Deuba faction. Advocate Ek Raj Pokharel, coordinator of the election committee, said Koirala was the sole candidat...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/shashank-sole-candidate-for-nepali-congress-president-1010-file-nominations.html"
-    },
-    {
       "id": "act-live-12",
       "category": "Domestic & Ministries",
       "time": "Dec 10, 2026",
       "agency": "Nepal News",
-      "title": "Nepal to bat first against UAE",
-      "summary": "KATHMANDU: Nepal will bat first against the United Arab Emirates (UAE) after losing the toss in the ICC Men’s Cricket World Cup Qualifier Playoff. At the toss a short while ago at the Tribhuvan University International Cricket Ground in Kirtipur, UAE captain R...",
+      "title": "Chief Minister Acharya urges an end to violence against women and children",
+      "summary": "GHORAHI: Lumbini Province Chief Minister Chet Narayana Acharya has said that violence at home is also a violation of human rights. With incidents of violence against women and children on the rise, he said both the state and citizens have a responsibility to p...",
       "sourceName": "Nepal News",
-      "sourceUrl": "https://english.nepalnews.com/s/sports/nepal-to-bat-first-against-uae/"
+      "sourceUrl": "https://english.nepalnews.com/s/nation/chief-minister-acharya-urges-an-end-to-violence-against-women-and-children/"
     }
   ],
   "protests": [
     {
-      "id": "prot-live-1",
+      "id": "prot-live-4",
       "zone": "National / Kathmandu",
       "location": "Kathmandu / Nepal",
       "date": "Dec 10, 2026",
