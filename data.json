@@ -3,20 +3,60 @@
   "bsDate": "७ मंसिर २०८३, सोमबार",
   "leadDispatch": {
     "kicker": "Lead Dispatch • OnlineKhabar",
-    "title": "UML provincial chair asks Koshi Chief Minister Hikmat Karki to step down in written letter",
-    "summary": "Biratnagar, December 9 CPN-UML Koshi Province Chair Ghanshyam Khatiwada has sent a written letter asking Chief Minister Hikmat Kumar Karki to step down, escalating the party’s internal dispute over the leadership of the provincial government. In the letter, Kh...",
+    "title": "Phewa dam’s safety comes under scrutiny as technical assessment begins",
+    "summary": "Kathmandu, December 10 The devastating flood in the Bhote Koshi River in Rasuwa on August 26 caused extensive loss of life and property, prompting fresh questions about the safety of glacial lakes, glaciers, reservoirs and dams at risk of flooding. In Pokhara,...",
     "primaryLinkText": "Read on OnlineKhabar",
-    "primaryLinkUrl": "https://english.onlinekhabar.com/uml-koshi-chief-minister-resign.html"
+    "primaryLinkUrl": "https://english.onlinekhabar.com/phewa-dams-safety-comes-under-scrutiny-as-technical-assessment-begins.html"
   },
   "breakingTicker": [
-    "UML provincial chair asks Koshi Chief Minister Hikmat Karki to step down in written letter",
-    "ICC fines Aasif Sheikh and Nandan Yadav for breaching code of conduct",
-    "CIAA accused of delaying investigation into suspicious transactions involving former chief secretary Baikuntha Aryal",
-    "Groom and brother arrested over dowry dispute that led to wedding party returning home in Siraha"
+    "Phewa dam’s safety comes under scrutiny as technical assessment begins",
+    "Balen government under scrutiny over decision to allocate 50 MBBS seats to underprepared Geta college",
+    "Why are government-backed hydropower projects still searching for investors?",
+    "NRNs allowed to invest and trade in Nepal’s stock market"
   ],
   "activities": [
     {
       "id": "act-live-0",
+      "category": "Domestic & Ministries",
+      "time": "Dec 10, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Phewa dam’s safety comes under scrutiny as technical assessment begins",
+      "summary": "Kathmandu, December 10 The devastating flood in the Bhote Koshi River in Rasuwa on August 26 caused extensive loss of life and property, prompting fresh questions about the safety of glacial lakes, glaciers, reservoirs and dams at risk of flooding. In Pokhara,...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/phewa-dams-safety-comes-under-scrutiny-as-technical-assessment-begins.html"
+    },
+    {
+      "id": "act-live-2",
+      "category": "Domestic & Ministries",
+      "time": "Dec 10, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Balen government under scrutiny over decision to allocate 50 MBBS seats to underprepared Geta college",
+      "summary": "Kathmandu, December 10 An investigation has found that Medical Education Commission Vice-chairperson Prof Dr Devendra Bahadur Khatri was appointed on the condition that he facilitate the launch of an MBBS programme at Geta Medical College, raising questions ab...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/balen-scrutiny-mbbs-geta-college.html"
+    },
+    {
+      "id": "act-live-3",
+      "category": "Domestic & Ministries",
+      "time": "Dec 10, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Why are government-backed hydropower projects still searching for investors?",
+      "summary": "Kathmandu, December 10 Forty-five projects have been included in the infrastructure summit scheduled to take place in Kathmandu on Wednesday and Thursday, offering domestic and international investors an opportunity to propose investments. Among the projects s...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/govt-backed-hydropower-project-invest.html"
+    },
+    {
+      "id": "act-live-4",
+      "category": "Media & Civic",
+      "time": "Dec 10, 2026",
+      "agency": "OnlineKhabar",
+      "title": "NRNs allowed to invest and trade in Nepal’s stock market",
+      "summary": "Kathmandu, December 10 Non-resident Nepalis (NRNs) will be allowed to invest and trade in Nepal’s stock market under amendments introduced through an ordinance on financial laws. The Ordinance to Amend Some Nepal Acts Relating to Finance amends the Securities ...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/nrns-allow-invest-trade-nepse.html"
+    },
+    {
+      "id": "act-live-5",
       "category": "Domestic & Ministries",
       "time": "Dec 10, 2026",
       "agency": "OnlineKhabar",
@@ -26,7 +66,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/uml-koshi-chief-minister-resign.html"
     },
     {
-      "id": "act-live-1",
+      "id": "act-live-6",
       "category": "Domestic & Ministries",
       "time": "Dec 10, 2026",
       "agency": "OnlineKhabar",
@@ -36,7 +76,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/icc-fines-aasif-sheikh-nandan-yadav.html"
     },
     {
-      "id": "act-live-2",
+      "id": "act-live-7",
       "category": "Judiciary & Law",
       "time": "Dec 10, 2026",
       "agency": "OnlineKhabar",
@@ -46,7 +86,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/ciaa-delay-investigation-baikuntha-aryal.html"
     },
     {
-      "id": "act-live-3",
+      "id": "act-live-8",
       "category": "Judiciary & Law",
       "time": "Dec 10, 2026",
       "agency": "OnlineKhabar",
@@ -56,7 +96,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/groom-and-brother-arrested-over-dowry-dispute-that-led-to-wedding-party-returning-home-in-siraha.html"
     },
     {
-      "id": "act-live-4",
+      "id": "act-live-9",
       "category": "Domestic & Ministries",
       "time": "Dec 10, 2026",
       "agency": "OnlineKhabar",
@@ -66,7 +106,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/harka-sampang-says-death-threats-go-unpunished-despite-informing-home-minister.html"
     },
     {
-      "id": "act-live-5",
+      "id": "act-live-10",
       "category": "Domestic & Ministries",
       "time": "Dec 10, 2026",
       "agency": "OnlineKhabar",
@@ -76,7 +116,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/2-workers-killed-in-earth-collapse-while-building-gabion-wall-dolakha.html"
     },
     {
-      "id": "act-live-6",
+      "id": "act-live-11",
       "category": "Domestic & Ministries",
       "time": "Dec 10, 2026",
       "agency": "OnlineKhabar",
@@ -86,67 +126,27 @@
       "sourceUrl": "https://english.onlinekhabar.com/shashank-sole-candidate-for-nepali-congress-president-1010-file-nominations.html"
     },
     {
-      "id": "act-live-7",
-      "category": "Judiciary & Law",
-      "time": "Dec 10, 2026",
-      "agency": "OnlineKhabar",
-      "title": "17-year-old arrested for raping and murdering 11-year-old girl in Mahottari",
-      "summary": "Janakpurdham, December 9 Police have arrested a 17-year-old boy on suspicion of raping and murdering an 11-year-old girl in Madhawa Tole of Manarashiswa Municipality-10, Mahottari. The District Police Office, Mahottari, made the arrest public, stating that pre...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/17-year-old-arrested-for-raping-and-murdering-11-year-old-girl-in-mahottari.html"
-    },
-    {
-      "id": "act-live-8",
-      "category": "Domestic & Ministries",
-      "time": "Dec 10, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Projects hit by construction material shortages may be declared crisis-hit",
-      "summary": "Kathmandu, December 9 The government has introduced a legal provision allowing development projects stalled by shortages of construction materials such as stones, gravel and sand to be declared crisis-hit projects and receive special facilities to resume work....",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/projects-hit-by-construction-material-shortages-may-be-declared-crisis-hit.html"
-    },
-    {
-      "id": "act-live-9",
-      "category": "Judiciary & Law",
-      "time": "Dec 10, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Nepal, Japan discuss cooperation to improve public education",
-      "summary": "Kathmandu, December 9 Minister for Education and Sports Sasmit Pokharel has identified several areas in which Nepal could collaborate with the Japanese government to improve the country’s public education system. During a courtesy meeting with Japanese Ambassa...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/nepal-japan-discuss-cooperation-to-improve-public-education.html"
-    },
-    {
-      "id": "act-live-11",
-      "category": "Judiciary & Law",
-      "time": "Dec 10, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Janhvi Kapoor’s Mumbai home burgled, suspect arrested",
-      "summary": "An incident involving theft and alleged misconduct at Bollywood actress Janhvi Kapoor’s residence in Mumbai has raised questions about her home’s security arrangements. An unidentified man, claiming to be a story writer, reportedly entered her house in Bandra....",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/janhvi-kapoors-mumbai-home-burgled-suspect-arrested.html"
-    },
-    {
       "id": "act-live-12",
       "category": "Domestic & Ministries",
       "time": "Dec 10, 2026",
       "agency": "Nepal News",
-      "title": "President Paudel calls for collective efforts to protect and promote human rights",
-      "summary": "KATHMANDU: President Ramchandra Paudel has called for collective efforts and cooperation among state agencies, civil society, human rights defenders and the general public to ensure the protection, promotion and effective implementation of human rights. In a m...",
+      "title": "Nepal to bat first against UAE",
+      "summary": "KATHMANDU: Nepal will bat first against the United Arab Emirates (UAE) after losing the toss in the ICC Men’s Cricket World Cup Qualifier Playoff. At the toss a short while ago at the Tribhuvan University International Cricket Ground in Kirtipur, UAE captain R...",
       "sourceName": "Nepal News",
-      "sourceUrl": "https://english.nepalnews.com/s/nation/president-paudel-calls-for-collective-efforts-to-protect-and-promote-human-rights/"
+      "sourceUrl": "https://english.nepalnews.com/s/sports/nepal-to-bat-first-against-uae/"
     }
   ],
   "protests": [
     {
-      "id": "prot-live-10",
+      "id": "prot-live-1",
       "zone": "National / Kathmandu",
       "location": "Kathmandu / Nepal",
       "date": "Dec 10, 2026",
-      "group": "Gagan Thapa says political leaders must acknowledge failures that led to Gen Z protests",
-      "demand": "Kathmandu, December 9 Nepali Congress President Gagan Kumar Thapa has commented on the dance shared by CPN-UML Chair KP Sharma Oli and former Nepali Congress president Sher Bahadur Deuba at a party convention event, saying it reflected a political tendency tha...",
+      "group": "Market regulation proposal remains stuck as farmers protest low prices and consumers face inflation",
+      "demand": "Kathmandu, December 10 Eight years after the Consumer Protection Act, 2018 came into force, the government has yet to determine how many layers of intermediaries should be allowed between producers and consumers. As a result, farmers are struggling to receive ...",
       "status": "Reported Today",
       "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/gagan-thapa-criticises-oli-and-deubas-dance-says-it-reflects-a-political-tendency-that-denies-past-failures.html"
+      "sourceUrl": "https://english.onlinekhabar.com/no-market-regulation-farmers-protest.html"
     }
   ],
   "rumors": [
