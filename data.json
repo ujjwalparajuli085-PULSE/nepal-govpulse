@@ -3,20 +3,50 @@
   "bsDate": "७ मंसिर २०८३, सोमबार",
   "leadDispatch": {
     "kicker": "Lead Dispatch • OnlineKhabar",
-    "title": "Power supply to be disrupted in parts of Kathmandu and Lalitpur on Saturday",
-    "summary": "Kathmandu, December 11 The Nepal Electricity Authority (NEA) has begun maintenance and upgrading work on transmission and distribution infrastructure to manage rising electricity demand during the winter season in the Kathmandu Valley. The authority is upgradi...",
+    "title": "PM Balendra Shah discusses election preparations with Election Commission officials",
+    "summary": "Kathmandu, December 11 Prime Minister Balendra Shah and officials of the Election Commission have held discussions on preparations for upcoming elections, with the prime minister and his advisory team seeking updates on the commission’s work and electoral arra...",
     "primaryLinkText": "Read on OnlineKhabar",
-    "primaryLinkUrl": "https://english.onlinekhabar.com/power-supply-to-be-disrupted-in-parts-of-kathmandu-and-lalitpur-on-saturday.html"
+    "primaryLinkUrl": "https://english.onlinekhabar.com/pm-discuss-election-prep-election-commission.html"
   },
   "breakingTicker": [
-    "Power supply to be disrupted in parts of Kathmandu and Lalitpur on Saturday",
-    "Police arrest 10 middlemen from Department of Passports",
-    "IGP Manoj KC assures Aakriti Shah’s family of thorough investigation",
-    "Angelina Jolie visits Varanasi, offers prayers at Kaal Bhairav Temple"
+    "PM Balendra Shah discusses election preparations with Election Commission officials",
+    "Department asks passengers to report ride-hailing and public transport complaints through hotline 1137",
+    "Two Kathmandu University professors recommend Gen Z movement document for 2027 Nobel Peace Prize",
+    "Power supply to be disrupted in parts of Kathmandu and Lalitpur on Saturday"
   ],
   "activities": [
     {
       "id": "act-live-0",
+      "category": "Domestic & Ministries",
+      "time": "Dec 11, 2026",
+      "agency": "OnlineKhabar",
+      "title": "PM Balendra Shah discusses election preparations with Election Commission officials",
+      "summary": "Kathmandu, December 11 Prime Minister Balendra Shah and officials of the Election Commission have held discussions on preparations for upcoming elections, with the prime minister and his advisory team seeking updates on the commission’s work and electoral arra...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/pm-discuss-election-prep-election-commission.html"
+    },
+    {
+      "id": "act-live-1",
+      "category": "Domestic & Ministries",
+      "time": "Dec 11, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Department asks passengers to report ride-hailing and public transport complaints through hotline 1137",
+      "summary": "Kathmandu, December 11 The Department of Commerce, Supplies and Consumer Protection has urged passengers to report complaints concerning public transport and ride-hailing services through its hotline number 1137. In a notice, the department said the hotline op...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/report-ride-hailing-public-transport-complaint.html"
+    },
+    {
+      "id": "act-live-2",
+      "category": "Domestic & Ministries",
+      "time": "Dec 11, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Two Kathmandu University professors recommend Gen Z movement document for 2027 Nobel Peace Prize",
+      "summary": "Kathmandu, December 11 Two professors at Kathmandu University have recommended a document on the Gen Z movement for the 2027 Nobel Peace Prize, arguing that the movement deserves international recognition regardless of whether it ultimately receives the award....",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/ku-gen-z-protest-nobel-peace-prize.html"
+    },
+    {
+      "id": "act-live-3",
       "category": "Official & Diplomatic",
       "time": "Dec 11, 2026",
       "agency": "OnlineKhabar",
@@ -26,7 +56,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/power-supply-to-be-disrupted-in-parts-of-kathmandu-and-lalitpur-on-saturday.html"
     },
     {
-      "id": "act-live-2",
+      "id": "act-live-5",
       "category": "Judiciary & Law",
       "time": "Dec 11, 2026",
       "agency": "OnlineKhabar",
@@ -36,7 +66,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/police-arrest-10-middlemen-from-department-of-passports.html"
     },
     {
-      "id": "act-live-3",
+      "id": "act-live-6",
       "category": "Judiciary & Law",
       "time": "Dec 11, 2026",
       "agency": "OnlineKhabar",
@@ -46,7 +76,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/igp-aakriti-shah-family-investigation.html"
     },
     {
-      "id": "act-live-4",
+      "id": "act-live-7",
       "category": "Official & Diplomatic",
       "time": "Dec 11, 2026",
       "agency": "OnlineKhabar",
@@ -56,7 +86,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/angelina-jolie-visits-varanasi-offers-prayers-at-kaal-bhairav-temple.html"
     },
     {
-      "id": "act-live-5",
+      "id": "act-live-8",
       "category": "Domestic & Ministries",
       "time": "Dec 11, 2026",
       "agency": "OnlineKhabar",
@@ -66,7 +96,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/maldives-declares-national-disaster-as-rare-twin-cyclones-cause-widespread-damage.html"
     },
     {
-      "id": "act-live-7",
+      "id": "act-live-10",
       "category": "Media & Civic",
       "time": "Dec 11, 2026",
       "agency": "OnlineKhabar",
@@ -76,7 +106,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/president-paudel-issues-ordinance-to-amend-electricity-related-laws.html"
     },
     {
-      "id": "act-live-8",
+      "id": "act-live-11",
       "category": "Domestic & Ministries",
       "time": "Dec 11, 2026",
       "agency": "OnlineKhabar",
@@ -86,59 +116,29 @@
       "sourceUrl": "https://english.onlinekhabar.com/parliamentary-committee-concludes-clause-by-clause-discussion-on-human-trafficking-control-bill.html"
     },
     {
-      "id": "act-live-9",
-      "category": "Domestic & Ministries",
-      "time": "Dec 11, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Female community health volunteers have played key role in expanding healthcare services: Health Minister",
-      "summary": "Kathmandu, December 11 Minister for Health and Food Hygiene Nisha Mehta has described female community health volunteers as the backbone of Nepal’s health system. She made the remarks while speaking at a programme organised in Kathmandu on Friday to mark the 2...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/female-community-health-volunteers-have-played-key-role-in-expanding-healthcare-services-health-minister.html"
-    },
-    {
-      "id": "act-live-10",
-      "category": "Official & Diplomatic",
-      "time": "Dec 11, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Tourism in Nepal cannot thrive without mountains: Minister Paudel",
-      "summary": "Kathmandu, December 11 Minister for Culture, Tourism and Civil Aviation Khadka Raj Paudel has said that tourism in Nepal cannot be imagined without mountains. Inaugurating the 11th Mountain Festival in Kathmandu on Friday, Minister Paudel stressed the need to ...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/tourism-in-nepal-cannot-thrive-without-mountains-minister-paudel.html"
-    },
-    {
-      "id": "act-live-11",
-      "category": "Domestic & Ministries",
-      "time": "Dec 11, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Panel Bridge opens over Trishuli River, restoring connectivity after August floods",
-      "summary": "Nuwakot, December 11 A bridge has been constructed and brought into operation over the Trishuli River for the first time since the devastating Bhotekoshi-Trishuli floods of August 26. A modular panel bridge began operating on Friday, restoring the first road c...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/panel-bridge-opens-over-trishuli-river-restoring-connectivity-after-august-floods.html"
-    },
-    {
       "id": "act-live-12",
       "category": "Domestic & Ministries",
       "time": "Dec 11, 2026",
       "agency": "Nepal News",
-      "title": "NEPSE falls on final trading day of the week",
-      "summary": "KATHMANDU: The Nepal stock exchange (NEPSE) index declined on the final trading day of the week, ending a brief period of minor gains. The benchmark index fell by 9.84 points to close at 2591.50 points on Friday. Trading volume also saw a decline compared to t...",
+      "title": "Finance Minister urges EPF to invest in productive sectors",
+      "summary": "KASKI: Finance Minister Dr Swarnim Wagle has urged the Employees Provident Fund (EPF) to mobilize its capital in the productive sector. He stated that the EPF should identify new investment areas with the potential to make significant contributions to the coun...",
       "sourceName": "Nepal News",
-      "sourceUrl": "https://english.nepalnews.com/s/business/nepse-falls-on-final-trading-day-of-the-week/"
+      "sourceUrl": "https://english.nepalnews.com/s/business/finance-minister-urges-epf-to-invest-in-productive-sectors/"
     },
     {
       "id": "act-live-13",
-      "category": "Media & Civic",
+      "category": "Judiciary & Law",
       "time": "Dec 11, 2026",
       "agency": "Nepal News",
-      "title": "President Paudel authenticates Ordinance to amend some Nepal Acts Related to Electricity",
-      "summary": "KATHMANDU: President Ramchandra Paudel has authenticated the ‘Ordinance designed to amend some Nepal Acts related to Electricity, 2083’. The Ordinance has been introduced with the objective of facilitating investment and promoting infrastructure development in...",
+      "title": "IGP pledges impartial investigation into the death of Aakriti Shah",
+      "summary": "KATHMANDU: Inspector General of Police (IGP) of Nepal Police, Dr Manoj Kumar KC, has pledged to conduct an investigation into the death of Akriti Shah in a manner that ensures the bereaved family feels justice has been served. During a meeting with the family ...",
       "sourceName": "Nepal News",
-      "sourceUrl": "https://english.nepalnews.com/s/politics/president-paudel-authenticates-ordinance-to-amend-some-nepal-acts-related-to-electricity/"
+      "sourceUrl": "https://english.nepalnews.com/s/security/igp-pledges-impartial-investigation-into-the-death-of-aakriti-shah/"
     }
   ],
   "protests": [
     {
-      "id": "prot-live-1",
+      "id": "prot-live-4",
       "zone": "National / Kathmandu",
       "location": "Kathmandu / Nepal",
       "date": "Dec 11, 2026",
@@ -151,7 +151,7 @@
   ],
   "rumors": [
     {
-      "id": "rum-live-6",
+      "id": "rum-live-9",
       "status": "Active Controversy",
       "title": "CIAA files corruption case against Nepal Oil Corporation employee over fake academic certificate",
       "circulatingOn": "OnlineKhabar (Dec 11, 2026)",
