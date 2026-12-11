@@ -3,20 +3,80 @@
   "bsDate": "७ मंसिर २०८३, सोमबार",
   "leadDispatch": {
     "kicker": "Lead Dispatch • OnlineKhabar",
-    "title": "Bharatpur seeks Rs 889.9 million from federal government for Gautam Buddha Cricket Stadium",
-    "summary": "Chitwan, December 11 Bharatpur Metropolitan City has sought Rs 889.9 million from the federal government to build additional infrastructure at the under-construction Gautam Buddha International Cricket Stadium in Chitwan. The funding is intended for facilities...",
+    "title": "Education stakeholders call for closer government, civil society and youth collaboration to make policies work in classrooms",
+    "summary": "Kathmandu, December 11 Government officials, civil society groups, development partners and youth representatives gathered in Kathmandu on Wednesday to discuss how education policies can deliver real results in classrooms. Karkhana Samuha organized the confere...",
     "primaryLinkText": "Read on OnlineKhabar",
-    "primaryLinkUrl": "https://english.onlinekhabar.com/bharatpur-money-govt-gautam-buddha-cricket-stadium.html"
+    "primaryLinkUrl": "https://english.onlinekhabar.com/make-policies-work-in-classrooms.html"
   },
   "breakingTicker": [
-    "Bharatpur seeks Rs 889.9 million from federal government for Gautam Buddha Cricket Stadium",
-    "Cold intensifies in Kathmandu as western low-pressure system brings rain and snowfall",
-    "10 flashpoints that have exposed the growing rift between Rabi Lamichhane and Balendra Shah",
-    "Government recommends land and industrial law amendment ordinance to ease investment"
+    "Education stakeholders call for closer government, civil society and youth collaboration to make policies work in classrooms",
+    "How Nepal Airlines turned a one-of-a-kind Boeing into a costly liability",
+    "PM Balendra Shah to meet Election Commission officials over local elections",
+    "A tribute to Suresh Raj Sharma, the man who built Kathmandu University"
   ],
   "activities": [
     {
       "id": "act-live-0",
+      "category": "Domestic & Ministries",
+      "time": "Dec 11, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Education stakeholders call for closer government, civil society and youth collaboration to make policies work in classrooms",
+      "summary": "Kathmandu, December 11 Government officials, civil society groups, development partners and youth representatives gathered in Kathmandu on Wednesday to discuss how education policies can deliver real results in classrooms. Karkhana Samuha organized the confere...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/make-policies-work-in-classrooms.html"
+    },
+    {
+      "id": "act-live-1",
+      "category": "Domestic & Ministries",
+      "time": "Dec 11, 2026",
+      "agency": "OnlineKhabar",
+      "title": "How Nepal Airlines turned a one-of-a-kind Boeing into a costly liability",
+      "summary": "On September 15, 1988, Boeing, the world’s largest aircraft manufacturer, handed over a rare aircraft to Nepal Airlines. It was the only aircraft of its kind ever produced by the company. Built at the request of the then Royal Nepal Airlines Corporation, the a...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/nepal-airlines-turn-boeing-into-liability.html"
+    },
+    {
+      "id": "act-live-2",
+      "category": "Domestic & Ministries",
+      "time": "Dec 11, 2026",
+      "agency": "OnlineKhabar",
+      "title": "PM Balendra Shah to meet Election Commission officials over local elections",
+      "summary": "Kathmandu, December 11 Prime Minister Balendra Shah is scheduled to hold discussions with the chief election commissioner and other commissioners as the government begins preparations for the upcoming local-level elections. The meeting is set to take place at ...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/pm-meet-election-commission-official.html"
+    },
+    {
+      "id": "act-live-3",
+      "category": "Domestic & Ministries",
+      "time": "Dec 11, 2026",
+      "agency": "OnlineKhabar",
+      "title": "A tribute to Suresh Raj Sharma, the man who built Kathmandu University",
+      "summary": "Prof. Dr Suresh Raj Sharma passed away on September 23 this year, at the age of 86. Today, Kathmandu University marks its 35th University Day without him. Four days later, on December 15, it will hold the first phase of its 32nd convocation, also for the first...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/tribute-to-suresh-raj-sharma.html"
+    },
+    {
+      "id": "act-live-4",
+      "category": "Domestic & Ministries",
+      "time": "Dec 11, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Gold price drops by Rs 7,300 per tola",
+      "summary": "Kathmandu, December 11 Gold and silver prices fell sharply on Friday, with gold declining by Rs 7,300 per tola in a single day, according to the Federation of Nepal Gold and Silver Dealers’ Association. Gold, which was traded at Rs 255,700 per tola on Thursday...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/gold-price-drops-by-rs-7300-per-tola.html"
+    },
+    {
+      "id": "act-live-5",
+      "category": "Domestic & Ministries",
+      "time": "Dec 11, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Balendra Shah’s climate rhetoric faces its biggest test in Nijgadh",
+      "summary": "There are two versions of Balendra Shah in Nepal today. One stands before the United Nations General Assembly (UNGA) and appeals to the international community: Nepal did not cause climate change, yet it is suffering its consequences. Give us climate finance. ...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/balen-climate-rhetoric-test-nijgadh.html"
+    },
+    {
+      "id": "act-live-6",
       "category": "Domestic & Ministries",
       "time": "Dec 11, 2026",
       "agency": "OnlineKhabar",
@@ -26,7 +86,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/bharatpur-money-govt-gautam-buddha-cricket-stadium.html"
     },
     {
-      "id": "act-live-1",
+      "id": "act-live-7",
       "category": "Domestic & Ministries",
       "time": "Dec 11, 2026",
       "agency": "OnlineKhabar",
@@ -36,7 +96,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/cold-intensifies-in-kathmandu.html"
     },
     {
-      "id": "act-live-2",
+      "id": "act-live-8",
       "category": "Domestic & Ministries",
       "time": "Dec 11, 2026",
       "agency": "OnlineKhabar",
@@ -46,7 +106,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/rift-between-rabi-balen-rsp.html"
     },
     {
-      "id": "act-live-3",
+      "id": "act-live-9",
       "category": "Media & Civic",
       "time": "Dec 11, 2026",
       "agency": "OnlineKhabar",
@@ -56,7 +116,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/government-recommends-land-and-industrial-law-amendment-ordinance-to-ease-investment.html"
     },
     {
-      "id": "act-live-4",
+      "id": "act-live-10",
       "category": "Judiciary & Law",
       "time": "Dec 11, 2026",
       "agency": "OnlineKhabar",
@@ -66,7 +126,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/cib-charges-malaysia-worker-scam.html"
     },
     {
-      "id": "act-live-5",
+      "id": "act-live-11",
       "category": "Domestic & Ministries",
       "time": "Dec 11, 2026",
       "agency": "OnlineKhabar",
@@ -74,66 +134,6 @@
       "summary": "Kathmandu, December 10 The Department of Commerce, Supplies and Consumer Protection has directed ride-hailing companies not to refuse trips to essential destinations such as hospitals and airports or impose unreasonable surge fares. In a four-point directive i...",
       "sourceName": "OnlineKhabar",
       "sourceUrl": "https://english.onlinekhabar.com/govt-warns-ride-hailing-excess-fare.html"
-    },
-    {
-      "id": "act-live-6",
-      "category": "Domestic & Ministries",
-      "time": "Dec 11, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Public vehicles barred from waiting too long for passengers in Kathmandu, other urban areas",
-      "summary": "Kathmandu, December 10 Public vehicles operating in Kathmandu Valley and other urban areas will no longer be allowed to wait at a single location for extended periods while trying to pick up more passengers. A meeting between the Department of Transport Manage...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/public-vehicles-barred-wait-too-long.html"
-    },
-    {
-      "id": "act-live-7",
-      "category": "Domestic & Ministries",
-      "time": "Dec 11, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Public vehicles barred from playing music that inconveniences passengers in Kathmandu",
-      "summary": "Kathmandu, December 10 Public vehicles operating within Kathmandu Valley have been barred from playing songs and music in a way that causes inconvenience to passengers. The Department of Transport Management announced the decision following a meeting with stak...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/public-vehicles-barred-playing-music.html"
-    },
-    {
-      "id": "act-live-8",
-      "category": "Domestic & Ministries",
-      "time": "Dec 11, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Infrastructure summit exposes growing rift between RSP and Balen Shah-led government",
-      "summary": "Kathmandu, December 10 The growing distance between the Rastriya Swatantra Party (RSP) and the government led by Prime Minister Balendra Shah was already apparent to party leaders. But the Nepal Infrastructure Summit has brought the extent of the rift into sha...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/infrastructure-summit-exposes-rift.html"
-    },
-    {
-      "id": "act-live-10",
-      "category": "Domestic & Ministries",
-      "time": "Dec 11, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Speaker DP Aryal and Rabi Lamichhane skip infrastructure summit",
-      "summary": "Kathmandu, December 10 Speaker Dol Prasad Aryal and Rastriya Swatantra Party (RSP) chair Rabi Lamichhane have skipped the closing ceremony of the infrastructure summit, despite being invited as special and chief guests, respectively. Aryal was unable to attend...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/speaker-lamichhane-skip-infrastructure-summit.html"
-    },
-    {
-      "id": "act-live-11",
-      "category": "Domestic & Ministries",
-      "time": "Dec 11, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Bagmati Chief Minister Thapa presents govt’s achievements in first 100 days",
-      "summary": "Hetauda, December 10 What has the Bagmati provincial government achieved in the 100 days since CPN-UML leader Kiran Thapa Magar became chief minister? Addressing the Provincial Assembly on Wednesday, Thapa presented a progress report on the government’s work w...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/bagmati-chief-minister-thapa-presents-govts-achievements-in-first-100-days.html"
-    },
-    {
-      "id": "act-live-12",
-      "category": "Official & Diplomatic",
-      "time": "Dec 11, 2026",
-      "agency": "Nepal News",
-      "title": "Israel Embassy in Nepal explores shared values of Judaism and Buddhism at Hanukkah Celebration",
-      "summary": "KATHMANDU: The Embassy of Israel in Nepal organised an exhibition exploring the philosophical and spiritual connections between Judaism and Buddhism, alongside a Hanukkah candle-lighting ceremony, bringing together two ancient religious traditions through a me...",
-      "sourceName": "Nepal News",
-      "sourceUrl": "https://english.nepalnews.com/s/diplomacy/israel-embassy-in-nepal-explores-shared-values-of-judaism-and-buddhism-at-hanukkah-celebration/"
     }
   ],
   "protests": [
