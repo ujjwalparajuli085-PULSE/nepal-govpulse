@@ -3,20 +3,50 @@
   "bsDate": "७ मंसिर २०८३, सोमबार",
   "leadDispatch": {
     "kicker": "Lead Dispatch • OnlineKhabar",
-    "title": "Government recommends land and industrial law amendment ordinance to ease investment",
-    "summary": "Kathmandu, December 10 The government has recommended an ordinance to President Ram Chandra Paudel proposing amendments to existing laws governing land management and land use, with the stated aim of creating a more investment-friendly environment. According t...",
+    "title": "Bharatpur seeks Rs 889.9 million from federal government for Gautam Buddha Cricket Stadium",
+    "summary": "Chitwan, December 11 Bharatpur Metropolitan City has sought Rs 889.9 million from the federal government to build additional infrastructure at the under-construction Gautam Buddha International Cricket Stadium in Chitwan. The funding is intended for facilities...",
     "primaryLinkText": "Read on OnlineKhabar",
-    "primaryLinkUrl": "https://english.onlinekhabar.com/government-recommends-land-and-industrial-law-amendment-ordinance-to-ease-investment.html"
+    "primaryLinkUrl": "https://english.onlinekhabar.com/bharatpur-money-govt-gautam-buddha-cricket-stadium.html"
   },
   "breakingTicker": [
-    "Government recommends land and industrial law amendment ordinance to ease investment",
-    "CIB recommends charges against 12, including former labour minister, in Malaysia worker medical scam",
-    "Govt warns ride-hailing firms against excessive fares and refusing essential trips",
-    "Public vehicles barred from waiting too long for passengers in Kathmandu, other urban areas"
+    "Bharatpur seeks Rs 889.9 million from federal government for Gautam Buddha Cricket Stadium",
+    "Cold intensifies in Kathmandu as western low-pressure system brings rain and snowfall",
+    "10 flashpoints that have exposed the growing rift between Rabi Lamichhane and Balendra Shah",
+    "Government recommends land and industrial law amendment ordinance to ease investment"
   ],
   "activities": [
     {
       "id": "act-live-0",
+      "category": "Domestic & Ministries",
+      "time": "Dec 11, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Bharatpur seeks Rs 889.9 million from federal government for Gautam Buddha Cricket Stadium",
+      "summary": "Chitwan, December 11 Bharatpur Metropolitan City has sought Rs 889.9 million from the federal government to build additional infrastructure at the under-construction Gautam Buddha International Cricket Stadium in Chitwan. The funding is intended for facilities...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/bharatpur-money-govt-gautam-buddha-cricket-stadium.html"
+    },
+    {
+      "id": "act-live-1",
+      "category": "Domestic & Ministries",
+      "time": "Dec 11, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Cold intensifies in Kathmandu as western low-pressure system brings rain and snowfall",
+      "summary": "Kathmandu, December 11 Cold weather has intensified across the Kathmandu Valley under the influence of a low-pressure system, with the capital experiencing particularly chilly conditions on Friday morning. The drop in minimum temperature compared with Thursday...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/cold-intensifies-in-kathmandu.html"
+    },
+    {
+      "id": "act-live-2",
+      "category": "Domestic & Ministries",
+      "time": "Dec 11, 2026",
+      "agency": "OnlineKhabar",
+      "title": "10 flashpoints that have exposed the growing rift between Rabi Lamichhane and Balendra Shah",
+      "summary": "Kathmandu, December 11 Speaker DP Aryal is increasingly caught in an uncomfortable position. When Rastriya Swatantra Party (RSP) chair Rabi Lamichhane was in jail, Aryal, then the party’s vice-chair, did everything he could to keep the party together. Today, t...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/rift-between-rabi-balen-rsp.html"
+    },
+    {
+      "id": "act-live-3",
       "category": "Media & Civic",
       "time": "Dec 11, 2026",
       "agency": "OnlineKhabar",
@@ -26,7 +56,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/government-recommends-land-and-industrial-law-amendment-ordinance-to-ease-investment.html"
     },
     {
-      "id": "act-live-1",
+      "id": "act-live-4",
       "category": "Judiciary & Law",
       "time": "Dec 11, 2026",
       "agency": "OnlineKhabar",
@@ -36,7 +66,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/cib-charges-malaysia-worker-scam.html"
     },
     {
-      "id": "act-live-2",
+      "id": "act-live-5",
       "category": "Domestic & Ministries",
       "time": "Dec 11, 2026",
       "agency": "OnlineKhabar",
@@ -46,7 +76,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/govt-warns-ride-hailing-excess-fare.html"
     },
     {
-      "id": "act-live-3",
+      "id": "act-live-6",
       "category": "Domestic & Ministries",
       "time": "Dec 11, 2026",
       "agency": "OnlineKhabar",
@@ -56,7 +86,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/public-vehicles-barred-wait-too-long.html"
     },
     {
-      "id": "act-live-4",
+      "id": "act-live-7",
       "category": "Domestic & Ministries",
       "time": "Dec 11, 2026",
       "agency": "OnlineKhabar",
@@ -66,7 +96,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/public-vehicles-barred-playing-music.html"
     },
     {
-      "id": "act-live-5",
+      "id": "act-live-8",
       "category": "Domestic & Ministries",
       "time": "Dec 11, 2026",
       "agency": "OnlineKhabar",
@@ -76,7 +106,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/infrastructure-summit-exposes-rift.html"
     },
     {
-      "id": "act-live-7",
+      "id": "act-live-10",
       "category": "Domestic & Ministries",
       "time": "Dec 11, 2026",
       "agency": "OnlineKhabar",
@@ -86,7 +116,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/speaker-lamichhane-skip-infrastructure-summit.html"
     },
     {
-      "id": "act-live-8",
+      "id": "act-live-11",
       "category": "Domestic & Ministries",
       "time": "Dec 11, 2026",
       "agency": "OnlineKhabar",
@@ -96,49 +126,19 @@
       "sourceUrl": "https://english.onlinekhabar.com/bagmati-chief-minister-thapa-presents-govts-achievements-in-first-100-days.html"
     },
     {
-      "id": "act-live-9",
-      "category": "Domestic & Ministries",
-      "time": "Dec 11, 2026",
-      "agency": "OnlineKhabar",
-      "title": "TU to assess academic ranks of teachers at affiliated colleges",
-      "summary": "Kathmandu, December 10 Tribhuvan University (TU) has decided to assess the academic ranks of teachers working at its affiliated colleges. The university’s Executive Council has agreed in principle to form a high-level committee to evaluate teachers based on th...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/tu-to-assess-academic-ranks-of-teachers-at-affiliated-colleges.html"
-    },
-    {
-      "id": "act-live-10",
+      "id": "act-live-12",
       "category": "Official & Diplomatic",
       "time": "Dec 11, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Indian company shows interest in Raxaul-Nijgadh-Kathmandu railway project",
-      "summary": "Kathmandu, December 10 Indian company IRCON has expressed interest in the proposed Raxaul-Nijgadh-Kathmandu railway project. The company showed interest in the project during the ongoing Nepal Infrastructure Summit in Kathmandu, according to the organisers. Me...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/india-interest-raxaul-ktm-railway-project.html"
-    },
-    {
-      "id": "act-live-11",
-      "category": "Domestic & Ministries",
-      "time": "Dec 11, 2026",
-      "agency": "OnlineKhabar",
-      "title": "5 companies show interest in investing in Bheri transmission line",
-      "summary": "Kathmandu, December 10 Five companies have expressed interest in investing in the construction of the Bheri HVAC transmission line, a project estimated to cost Rs 25 billion. According to the organisers, Balefi Hydropower, BG Group, Hulas Steel Industries, Kis...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/5-companies-show-interest-in-investing-in-bheri-transmission-line.html"
-    },
-    {
-      "id": "act-live-12",
-      "category": "Judiciary & Law",
-      "time": "Dec 11, 2026",
       "agency": "Nepal News",
-      "title": "10th National Games: Nepal Police Club bags four gold medals in table tennis",
-      "summary": "SURKHET: Nepal Police Club has claimed four gold medals in table tennis at the ongoing 10th National Games, while Tribhuvan Army Club has secured one gold. In the men’s doubles final, the Police Club duo of Sanyog Kapali and Shyantu Shrestha defeated their clu...",
+      "title": "Israel Embassy in Nepal explores shared values of Judaism and Buddhism at Hanukkah Celebration",
+      "summary": "KATHMANDU: The Embassy of Israel in Nepal organised an exhibition exploring the philosophical and spiritual connections between Judaism and Buddhism, alongside a Hanukkah candle-lighting ceremony, bringing together two ancient religious traditions through a me...",
       "sourceName": "Nepal News",
-      "sourceUrl": "https://english.nepalnews.com/s/sports/10th-national-games-nepal-police-club-bags-four-gold-medals-in-table-tennis/"
+      "sourceUrl": "https://english.nepalnews.com/s/diplomacy/israel-embassy-in-nepal-explores-shared-values-of-judaism-and-buddhism-at-hanukkah-celebration/"
     }
   ],
   "protests": [
     {
-      "id": "prot-live-6",
+      "id": "prot-live-9",
       "zone": "National / Kathmandu",
       "location": "Kathmandu / Nepal",
       "date": "Dec 11, 2026",
