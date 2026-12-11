@@ -3,20 +3,90 @@
   "bsDate": "७ मंसिर २०८३, सोमबार",
   "leadDispatch": {
     "kicker": "Lead Dispatch • OnlineKhabar",
-    "title": "PM Balendra Shah says local election date to be announced soon",
-    "summary": "Kathmandu, December 11 Prime Minister Balendra Shah has said the government will announce the date for the upcoming local-level elections soon. Shah made the statement during a meeting with Election Commission officials on Friday to discuss preparations for th...",
+    "title": "Video circulating as Karnali flood footage actually shows Budhi Gandaki flood",
+    "summary": "Kathmandu, December 11 Photos and videos claiming that the flow of the Karnali River had been temporarily blocked have been circulating on social media. Dr Dipendra Rokaya, a former member of the Karnali Province Planning Commission, also posted a photo of the...",
     "primaryLinkText": "Read on OnlineKhabar",
-    "primaryLinkUrl": "https://english.onlinekhabar.com/pm-says-local-election-announce-soon.html"
+    "primaryLinkUrl": "https://english.onlinekhabar.com/video-circulating-as-karnali-flood-footage-actually-shows-budhi-gandaki-flood.html"
   },
   "breakingTicker": [
-    "PM Balendra Shah says local election date to be announced soon",
-    "Shahi announces bid for RPP chair, Lingden urges him to be patient",
-    "RPP passes political and statute amendment proposals for its general convention",
-    "UN expert alarmed by reports of reproductive exploitation of adolescent girls in Nepal"
+    "Video circulating as Karnali flood footage actually shows Budhi Gandaki flood",
+    "277,898 duplicate student records found in schools, causing annual loss of Rs 800 million",
+    "Education Minister’s Adviser threatens probe committee members; govt disowns report",
+    "Farmers in six wards of Kalyanpur deprived of subsidised wheat seeds"
   ],
   "activities": [
     {
       "id": "act-live-0",
+      "category": "Media & Civic",
+      "time": "Dec 11, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Video circulating as Karnali flood footage actually shows Budhi Gandaki flood",
+      "summary": "Kathmandu, December 11 Photos and videos claiming that the flow of the Karnali River had been temporarily blocked have been circulating on social media. Dr Dipendra Rokaya, a former member of the Karnali Province Planning Commission, also posted a photo of the...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/video-circulating-as-karnali-flood-footage-actually-shows-budhi-gandaki-flood.html"
+    },
+    {
+      "id": "act-live-1",
+      "category": "Domestic & Ministries",
+      "time": "Dec 11, 2026",
+      "agency": "OnlineKhabar",
+      "title": "277,898 duplicate student records found in schools, causing annual loss of Rs 800 million",
+      "summary": "Kathmandu, December 11 A total of 277,898 students have been found to have duplicate records in schools, according to an investigation conducted by the Ministry of Education and Sports. The investigation found that student details had been entered more than on...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/277898-duplicate-student-records-found-in-schools-causing-annual-loss-of-rs-800-million.html"
+    },
+    {
+      "id": "act-live-2",
+      "category": "Domestic & Ministries",
+      "time": "Dec 11, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Education Minister’s Adviser threatens probe committee members; govt disowns report",
+      "summary": "Kathmandu, December 11 An audio recording has emerged in which Shailendra Jha, adviser to Education Minister Sasmit Pokharel, uses threatening language towards members of an investigation committee formed under an agreement with Dr Govinda KC, warning that the...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/education-ministers-adviser-threatens-probe-committee-members-govt-disowns-report.html"
+    },
+    {
+      "id": "act-live-3",
+      "category": "Domestic & Ministries",
+      "time": "Dec 11, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Farmers in six wards of Kalyanpur deprived of subsidised wheat seeds",
+      "summary": "Siraha, December 11 Farmers in six wards of Kalyanpur Municipality in Siraha district have been deprived of subsidised wheat seeds even as the main wheat sowing season is already underway. Farmers have expressed anger over the municipality’s failure to procure...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/farmers-in-six-wards-of-kalyanpur-deprived-of-subsidised-wheat-seeds.html"
+    },
+    {
+      "id": "act-live-4",
+      "category": "Judiciary & Law",
+      "time": "Dec 11, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Australian ambassador meets Foreign Minister Shishir Khanal",
+      "summary": "Kathmandu, December 11 Australian Ambassador to Nepal Simon Ernst paid a courtesy call on Foreign Minister Shishir Khanal at the Ministry of Foreign Affairs on Friday. According to the ministry, the meeting covered various aspects of Nepal-Australia relations,...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/australian-ambassador-foreign-minister.html"
+    },
+    {
+      "id": "act-live-5",
+      "category": "Domestic & Ministries",
+      "time": "Dec 11, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Australian researchers develop font designed to frustrate AI bots",
+      "summary": "Melbourne, December 11 Researchers at an Australian university have developed a new font designed to make published text readable to humans but difficult for artificial intelligence systems to scrape. The typeface, called Sans AI, was developed by Melbourne-ba...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/researchers-font-frustrate-ai-bots.html"
+    },
+    {
+      "id": "act-live-6",
+      "category": "Domestic & Ministries",
+      "time": "Dec 11, 2026",
+      "agency": "OnlineKhabar",
+      "title": "PETA renews call to shut down Chitwan Elephant Festival over alleged abuse",
+      "summary": "Chitwan, December 11 Newly released footage from the 2025 Chitwan Elephant Festival appears to show elephants being repeatedly stabbed with bullhooks and struck by handlers, contradicting organisers’ claims that the event is elephant friendly, according to ani...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/peta-chitwan-elephant-festival-abuse.html"
+    },
+    {
+      "id": "act-live-7",
       "category": "Domestic & Ministries",
       "time": "Dec 11, 2026",
       "agency": "OnlineKhabar",
@@ -26,7 +96,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/pm-says-local-election-announce-soon.html"
     },
     {
-      "id": "act-live-1",
+      "id": "act-live-8",
       "category": "Domestic & Ministries",
       "time": "Dec 11, 2026",
       "agency": "OnlineKhabar",
@@ -36,7 +106,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/shahi-bid-rpp-chair-lingden.html"
     },
     {
-      "id": "act-live-2",
+      "id": "act-live-9",
       "category": "Domestic & Ministries",
       "time": "Dec 11, 2026",
       "agency": "OnlineKhabar",
@@ -46,7 +116,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/rpp-passes-political-and-statute-amendment-proposals-for-its-general-convention.html"
     },
     {
-      "id": "act-live-3",
+      "id": "act-live-10",
       "category": "Official & Diplomatic",
       "time": "Dec 11, 2026",
       "agency": "OnlineKhabar",
@@ -56,7 +126,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/un-expert-alarmed.html"
     },
     {
-      "id": "act-live-4",
+      "id": "act-live-11",
       "category": "Domestic & Ministries",
       "time": "Dec 11, 2026",
       "agency": "OnlineKhabar",
@@ -64,76 +134,6 @@
       "summary": "Kathmandu, December 11 The Public Procurement Monitoring Office has blacklisted five construction entrepreneurs. Acting on requests from various public bodies, the office has barred the five contractors and suppliers for periods ranging from one to two years. ...",
       "sourceName": "OnlineKhabar",
       "sourceUrl": "https://english.onlinekhabar.com/five-construction-firms-blacklisted.html"
-    },
-    {
-      "id": "act-live-5",
-      "category": "Domestic & Ministries",
-      "time": "Dec 11, 2026",
-      "agency": "OnlineKhabar",
-      "title": "‘Danny Dangerous’ secures Rs 10 million investment from all 5 Sharks on Shark Tank Nepal",
-      "summary": "Kathmandu, December 11 For the first time in the history of the business reality show Shark Tank Nepal, a film project has secured investment on the programme. Danny Dangerous, an upcoming film to be produced by Black Horse Pictures Pvt Ltd, has secured a join...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/danny-dangerous-secures-rs-10-million-investment-from-all-5-sharks-on-shark-tank-nepal.html"
-    },
-    {
-      "id": "act-live-6",
-      "category": "Domestic & Ministries",
-      "time": "Dec 11, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Budhi Aama Organic Agro secures Rs 6 million investment from Shark Tank Nepal",
-      "summary": "Kathmandu, December 11 Budhi Aama Organic Agro, Tourism and Research Pvt Ltd, an organic agricultural producer, has secured Rs 6 million in investment from the second season of Shark Tank Nepal. During Thursday’s episode, the company’s founders, brothers Rames...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/budhi-aama-organic-agro-secures-rs-6-million-investment-from-shark-tank-nepal.html"
-    },
-    {
-      "id": "act-live-7",
-      "category": "Domestic & Ministries",
-      "time": "Dec 11, 2026",
-      "agency": "OnlineKhabar",
-      "title": "5 delicious dishes you can make with avocado",
-      "summary": "Avocado is a fruit rich in nutrients and is widely used in various dishes in Western countries. Avocado toast and guacamole, a Mexican dip made by mashing avocado flesh, are among its most popular preparations. Although its use is still relatively limited in N...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/5-delicious-dishes-you-can-make-with-avocado.html"
-    },
-    {
-      "id": "act-live-8",
-      "category": "Domestic & Ministries",
-      "time": "Dec 11, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Mukesh, Som and Nisha win second individual golds at 10th National Games",
-      "summary": "Surkhet, December 11 Nepal Army’s Mukesh Bahadur Pal and Som Bahadur Kumal, along with Lumbini Province’s Nisha Chaudhary, have won their second individual gold medals at the 10th National Games 2026. In the men’s 5,000m race held at Karnali Stadium in Birendr...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/golds-at-10th-national-games.html"
-    },
-    {
-      "id": "act-live-9",
-      "category": "Judiciary & Law",
-      "time": "Dec 11, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Illegal Indian liquor worth over Rs 4.7 million seized in Panchthar, 4 arrested",
-      "summary": "Panchthar, December 11 Police have seized three vehicles carrying liquor illegally brought from India in Panchthar district. According to police, the three vehicles carrying Indian liquor were intercepted while travelling from Phalelung Rural Municipality towa...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/illegal-indian-liquor-worth-over-rs-4-7-million-seized-in-panchthar-4-arrested.html"
-    },
-    {
-      "id": "act-live-10",
-      "category": "Official & Diplomatic",
-      "time": "Dec 11, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Orange farming boosts income and employment in Myagdi village",
-      "summary": "Myagdi, December 11 Commercial orange farming has emerged as a major source of income and local employment in Pyala village of Baranja, Mangala Rural Municipality-3, Myagdi, improving farmers’ livelihoods and reducing their dependence on foreign employment. Da...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/orange-farming-boosts-income-and-employment-in-myagdi-village.html"
-    },
-    {
-      "id": "act-live-11",
-      "category": "Domestic & Ministries",
-      "time": "Dec 11, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Kathmandu administration warns of intervention over special convention activity at Nepal Red Cross",
-      "summary": "Kathmandu, December 11 The District Administration Office, Kathmandu, has said it will intervene if any activity is carried out in Nepal Red Cross Society for a special convention. In a notice issued by Chief District Officer of Kathmandu Ishwor Raj Poudel, th...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/convention-activity-nepal-red-cross.html"
     }
   ],
   "protests": [
