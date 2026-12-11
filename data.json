@@ -3,20 +3,30 @@
   "bsDate": "७ मंसिर २०८३, सोमबार",
   "leadDispatch": {
     "kicker": "Lead Dispatch • OnlineKhabar",
-    "title": "PM Balendra Shah discusses election preparations with Election Commission officials",
-    "summary": "Kathmandu, December 11 Prime Minister Balendra Shah and officials of the Election Commission have held discussions on preparations for upcoming elections, with the prime minister and his advisory team seeking updates on the commission’s work and electoral arra...",
+    "title": "Nepali Army cadet Suman Thapa wins two top awards at UK’s Sandhurst military academy",
+    "summary": "London, December 11 Nepali Army Officer Cadet Suman Thapa has won both the International Sword and the International Award at the 211th Sovereign’s Parade of the Royal Military Academy Sandhurst (RMAS) in the United Kingdom. Thapa received the honours today at...",
     "primaryLinkText": "Read on OnlineKhabar",
-    "primaryLinkUrl": "https://english.onlinekhabar.com/pm-discuss-election-prep-election-commission.html"
+    "primaryLinkUrl": "https://english.onlinekhabar.com/suman-thapa-win-award-sandhurst-academy.html"
   },
   "breakingTicker": [
+    "Nepali Army cadet Suman Thapa wins two top awards at UK’s Sandhurst military academy",
     "PM Balendra Shah discusses election preparations with Election Commission officials",
     "Department asks passengers to report ride-hailing and public transport complaints through hotline 1137",
-    "Two Kathmandu University professors recommend Gen Z movement document for 2027 Nobel Peace Prize",
-    "Power supply to be disrupted in parts of Kathmandu and Lalitpur on Saturday"
+    "Two Kathmandu University professors recommend Gen Z movement document for 2027 Nobel Peace Prize"
   ],
   "activities": [
     {
       "id": "act-live-0",
+      "category": "Domestic & Ministries",
+      "time": "Dec 11, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Nepali Army cadet Suman Thapa wins two top awards at UK’s Sandhurst military academy",
+      "summary": "London, December 11 Nepali Army Officer Cadet Suman Thapa has won both the International Sword and the International Award at the 211th Sovereign’s Parade of the Royal Military Academy Sandhurst (RMAS) in the United Kingdom. Thapa received the honours today at...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/suman-thapa-win-award-sandhurst-academy.html"
+    },
+    {
+      "id": "act-live-1",
       "category": "Domestic & Ministries",
       "time": "Dec 11, 2026",
       "agency": "OnlineKhabar",
@@ -26,7 +36,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/pm-discuss-election-prep-election-commission.html"
     },
     {
-      "id": "act-live-1",
+      "id": "act-live-2",
       "category": "Domestic & Ministries",
       "time": "Dec 11, 2026",
       "agency": "OnlineKhabar",
@@ -36,7 +46,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/report-ride-hailing-public-transport-complaint.html"
     },
     {
-      "id": "act-live-2",
+      "id": "act-live-3",
       "category": "Domestic & Ministries",
       "time": "Dec 11, 2026",
       "agency": "OnlineKhabar",
@@ -46,7 +56,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/ku-gen-z-protest-nobel-peace-prize.html"
     },
     {
-      "id": "act-live-3",
+      "id": "act-live-4",
       "category": "Official & Diplomatic",
       "time": "Dec 11, 2026",
       "agency": "OnlineKhabar",
@@ -56,7 +66,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/power-supply-to-be-disrupted-in-parts-of-kathmandu-and-lalitpur-on-saturday.html"
     },
     {
-      "id": "act-live-5",
+      "id": "act-live-6",
       "category": "Judiciary & Law",
       "time": "Dec 11, 2026",
       "agency": "OnlineKhabar",
@@ -66,7 +76,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/police-arrest-10-middlemen-from-department-of-passports.html"
     },
     {
-      "id": "act-live-6",
+      "id": "act-live-7",
       "category": "Judiciary & Law",
       "time": "Dec 11, 2026",
       "agency": "OnlineKhabar",
@@ -76,7 +86,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/igp-aakriti-shah-family-investigation.html"
     },
     {
-      "id": "act-live-7",
+      "id": "act-live-8",
       "category": "Official & Diplomatic",
       "time": "Dec 11, 2026",
       "agency": "OnlineKhabar",
@@ -86,7 +96,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/angelina-jolie-visits-varanasi-offers-prayers-at-kaal-bhairav-temple.html"
     },
     {
-      "id": "act-live-8",
+      "id": "act-live-9",
       "category": "Domestic & Ministries",
       "time": "Dec 11, 2026",
       "agency": "OnlineKhabar",
@@ -96,7 +106,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/maldives-declares-national-disaster-as-rare-twin-cyclones-cause-widespread-damage.html"
     },
     {
-      "id": "act-live-10",
+      "id": "act-live-11",
       "category": "Media & Civic",
       "time": "Dec 11, 2026",
       "agency": "OnlineKhabar",
@@ -106,39 +116,29 @@
       "sourceUrl": "https://english.onlinekhabar.com/president-paudel-issues-ordinance-to-amend-electricity-related-laws.html"
     },
     {
-      "id": "act-live-11",
-      "category": "Domestic & Ministries",
-      "time": "Dec 11, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Parliamentary Committee concludes clause-by-clause discussion on Human Trafficking Control Bill",
-      "summary": "Kathmandu, December 11 The clause-by-clause discussion on the bill to amend the Human Trafficking and Transportation (Control) Act has concluded at the House of Representatives’ Women and Social Affairs Committee. The committee completed its discussion on the ...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/parliamentary-committee-concludes-clause-by-clause-discussion-on-human-trafficking-control-bill.html"
-    },
-    {
       "id": "act-live-12",
       "category": "Domestic & Ministries",
       "time": "Dec 11, 2026",
       "agency": "Nepal News",
-      "title": "Finance Minister urges EPF to invest in productive sectors",
-      "summary": "KASKI: Finance Minister Dr Swarnim Wagle has urged the Employees Provident Fund (EPF) to mobilize its capital in the productive sector. He stated that the EPF should identify new investment areas with the potential to make significant contributions to the coun...",
+      "title": "Eight injured in auto rickshaw accident in Baitadi",
+      "summary": "KATHMANDU: Eight people, including the driver, were injured in an auto rickshaw accident in Melouli Municipality-2, Karpat, on Friday. The vehicle was traveling from Salena to Patan along the Pancheshwar-Patan road section when it lost control and fell 30 to 4...",
       "sourceName": "Nepal News",
-      "sourceUrl": "https://english.nepalnews.com/s/business/finance-minister-urges-epf-to-invest-in-productive-sectors/"
+      "sourceUrl": "https://english.nepalnews.com/s/society/eight-injured-in-auto-rickshaw-accident-in-baitadi/"
     },
     {
       "id": "act-live-13",
-      "category": "Judiciary & Law",
+      "category": "Domestic & Ministries",
       "time": "Dec 11, 2026",
       "agency": "Nepal News",
-      "title": "IGP pledges impartial investigation into the death of Aakriti Shah",
-      "summary": "KATHMANDU: Inspector General of Police (IGP) of Nepal Police, Dr Manoj Kumar KC, has pledged to conduct an investigation into the death of Akriti Shah in a manner that ensures the bereaved family feels justice has been served. During a meeting with the family ...",
+      "title": "Prime Minister’s Office announces 13 key achievements for the week",
+      "summary": "KATHMANDU: The Office of the Prime Minister and Council of Ministers has announced 13 key achievements from this week, covering areas such as improvements in governance, investment promotion, infrastructure development, austerity in public expenditure, corrupt...",
       "sourceName": "Nepal News",
-      "sourceUrl": "https://english.nepalnews.com/s/security/igp-pledges-impartial-investigation-into-the-death-of-aakriti-shah/"
+      "sourceUrl": "https://english.nepalnews.com/s/nation/prime-ministers-office-announces-13-key-achievements-for-the-week/"
     }
   ],
   "protests": [
     {
-      "id": "prot-live-4",
+      "id": "prot-live-5",
       "zone": "National / Kathmandu",
       "location": "Kathmandu / Nepal",
       "date": "Dec 11, 2026",
@@ -151,7 +151,7 @@
   ],
   "rumors": [
     {
-      "id": "rum-live-9",
+      "id": "rum-live-10",
       "status": "Active Controversy",
       "title": "CIAA files corruption case against Nepal Oil Corporation employee over fake academic certificate",
       "circulatingOn": "OnlineKhabar (Dec 11, 2026)",
