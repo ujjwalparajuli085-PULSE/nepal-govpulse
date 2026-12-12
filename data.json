@@ -3,30 +3,20 @@
   "bsDate": "७ मंसिर २०८३, सोमबार",
   "leadDispatch": {
     "kicker": "Lead Dispatch • OnlineKhabar",
-    "title": "The Nepali immigrant who found a political home in Switzerland",
-    "summary": "Growing up in a farming family in Bara, Nepal, Ram Kumar Das never imagined that one day he would become a member of the parliament in Switzerland. His childhood was spent in Kalaiya-Pipra, where he attended a local school. Like most children in his village, h...",
+    "title": "Learning to use AI is not the same as learning to control it",
+    "summary": "In July 2026, an AI agent broke into Hugging Face, a platform widely used to share AI models, during a security test. I read the first account on the day it was published. I work in cybersecurity, and the fuller report that followed was difficult to set aside....",
     "primaryLinkText": "Read on OnlineKhabar",
-    "primaryLinkUrl": "https://english.onlinekhabar.com/ram-kumar-das-politics-switzerland.html"
+    "primaryLinkUrl": "https://english.onlinekhabar.com/hard-to-control-ai-use.html"
   },
   "breakingTicker": [
-    "The Nepali immigrant who found a political home in Switzerland",
     "Learning to use AI is not the same as learning to control it",
     "As tiger attacks claim lives, Madi residents pay the price of park negligence",
-    "Nepali Army cadet Suman Thapa wins two top awards at UK’s Sandhurst military academy"
+    "Nepali Army cadet Suman Thapa wins two top awards at UK’s Sandhurst military academy",
+    "PM Balendra Shah discusses election preparations with Election Commission officials"
   ],
   "activities": [
     {
       "id": "act-live-0",
-      "category": "Domestic & Ministries",
-      "time": "Dec 12, 2026",
-      "agency": "OnlineKhabar",
-      "title": "The Nepali immigrant who found a political home in Switzerland",
-      "summary": "Growing up in a farming family in Bara, Nepal, Ram Kumar Das never imagined that one day he would become a member of the parliament in Switzerland. His childhood was spent in Kalaiya-Pipra, where he attended a local school. Like most children in his village, h...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/ram-kumar-das-politics-switzerland.html"
-    },
-    {
-      "id": "act-live-1",
       "category": "Domestic & Ministries",
       "time": "Dec 12, 2026",
       "agency": "OnlineKhabar",
@@ -36,7 +26,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/hard-to-control-ai-use.html"
     },
     {
-      "id": "act-live-2",
+      "id": "act-live-1",
       "category": "Domestic & Ministries",
       "time": "Dec 12, 2026",
       "agency": "OnlineKhabar",
@@ -46,7 +36,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/tiger-attack-madi-park-negligence.html"
     },
     {
-      "id": "act-live-3",
+      "id": "act-live-2",
       "category": "Domestic & Ministries",
       "time": "Dec 12, 2026",
       "agency": "OnlineKhabar",
@@ -56,7 +46,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/suman-thapa-win-award-sandhurst-academy.html"
     },
     {
-      "id": "act-live-4",
+      "id": "act-live-3",
       "category": "Domestic & Ministries",
       "time": "Dec 12, 2026",
       "agency": "OnlineKhabar",
@@ -66,7 +56,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/pm-discuss-election-prep-election-commission.html"
     },
     {
-      "id": "act-live-5",
+      "id": "act-live-4",
       "category": "Domestic & Ministries",
       "time": "Dec 12, 2026",
       "agency": "OnlineKhabar",
@@ -76,7 +66,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/report-ride-hailing-public-transport-complaint.html"
     },
     {
-      "id": "act-live-6",
+      "id": "act-live-5",
       "category": "Domestic & Ministries",
       "time": "Dec 12, 2026",
       "agency": "OnlineKhabar",
@@ -86,7 +76,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/ku-gen-z-protest-nobel-peace-prize.html"
     },
     {
-      "id": "act-live-7",
+      "id": "act-live-6",
       "category": "Official & Diplomatic",
       "time": "Dec 12, 2026",
       "agency": "OnlineKhabar",
@@ -96,7 +86,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/power-supply-to-be-disrupted-in-parts-of-kathmandu-and-lalitpur-on-saturday.html"
     },
     {
-      "id": "act-live-9",
+      "id": "act-live-8",
       "category": "Judiciary & Law",
       "time": "Dec 12, 2026",
       "agency": "OnlineKhabar",
@@ -106,7 +96,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/police-arrest-10-middlemen-from-department-of-passports.html"
     },
     {
-      "id": "act-live-10",
+      "id": "act-live-9",
       "category": "Judiciary & Law",
       "time": "Dec 12, 2026",
       "agency": "OnlineKhabar",
@@ -116,7 +106,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/igp-aakriti-shah-family-investigation.html"
     },
     {
-      "id": "act-live-11",
+      "id": "act-live-10",
       "category": "Official & Diplomatic",
       "time": "Dec 12, 2026",
       "agency": "OnlineKhabar",
@@ -124,6 +114,16 @@
       "summary": "Hollywood actress Angelina Jolie is currently in Varanasi, India. Usually seen in modern outfits, she appeared this time in a kurta and a yellow shawl. Videos of her exploring the city’s narrow lanes, visiting temples and enjoying the Ganga Aarti have gone vir...",
       "sourceName": "OnlineKhabar",
       "sourceUrl": "https://english.onlinekhabar.com/angelina-jolie-visits-varanasi-offers-prayers-at-kaal-bhairav-temple.html"
+    },
+    {
+      "id": "act-live-11",
+      "category": "Domestic & Ministries",
+      "time": "Dec 12, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Maldives declares national disaster as rare twin cyclones cause widespread damage",
+      "summary": "Photo: AI generated Kathmandu, December 11 The Maldives has suffered widespread damage due to a powerful cyclone. President Mohamed Muizzu declared a national disaster on Friday following the destruction caused by the storm. Named ‘Kani’, the cyclone had wind ...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/maldives-declares-national-disaster-as-rare-twin-cyclones-cause-widespread-damage.html"
     },
     {
       "id": "act-live-12",
@@ -138,7 +138,7 @@
   ],
   "protests": [
     {
-      "id": "prot-live-8",
+      "id": "prot-live-7",
       "zone": "National / Kathmandu",
       "location": "Kathmandu / Nepal",
       "date": "Dec 12, 2026",
