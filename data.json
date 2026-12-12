@@ -3,20 +3,30 @@
   "bsDate": "७ मंसिर २०८३, सोमबार",
   "leadDispatch": {
     "kicker": "Lead Dispatch • OnlineKhabar",
-    "title": "As tiger attacks claim lives, Madi residents pay the price of park negligence",
-    "summary": "The death of 36-year-old Krishna Prasad Devkota in a tiger attack while cutting grass in Madi, Chitwan, has once again plunged the community into grief and outrage. This is not merely an isolated tragedy; it reflects deeper failures in wildlife management and ...",
+    "title": "Learning to use AI is not the same as learning to control it",
+    "summary": "In July 2026, an AI agent broke into Hugging Face, a platform widely used to share AI models, during a security test. I read the first account on the day it was published. I work in cybersecurity, and the fuller report that followed was difficult to set aside....",
     "primaryLinkText": "Read on OnlineKhabar",
-    "primaryLinkUrl": "https://english.onlinekhabar.com/tiger-attack-madi-park-negligence.html"
+    "primaryLinkUrl": "https://english.onlinekhabar.com/hard-to-control-ai-use.html"
   },
   "breakingTicker": [
+    "Learning to use AI is not the same as learning to control it",
     "As tiger attacks claim lives, Madi residents pay the price of park negligence",
     "Nepali Army cadet Suman Thapa wins two top awards at UK’s Sandhurst military academy",
-    "PM Balendra Shah discusses election preparations with Election Commission officials",
-    "Department asks passengers to report ride-hailing and public transport complaints through hotline 1137"
+    "PM Balendra Shah discusses election preparations with Election Commission officials"
   ],
   "activities": [
     {
       "id": "act-live-0",
+      "category": "Domestic & Ministries",
+      "time": "Dec 12, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Learning to use AI is not the same as learning to control it",
+      "summary": "In July 2026, an AI agent broke into Hugging Face, a platform widely used to share AI models, during a security test. I read the first account on the day it was published. I work in cybersecurity, and the fuller report that followed was difficult to set aside....",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/hard-to-control-ai-use.html"
+    },
+    {
+      "id": "act-live-1",
       "category": "Domestic & Ministries",
       "time": "Dec 12, 2026",
       "agency": "OnlineKhabar",
@@ -26,7 +36,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/tiger-attack-madi-park-negligence.html"
     },
     {
-      "id": "act-live-1",
+      "id": "act-live-2",
       "category": "Domestic & Ministries",
       "time": "Dec 12, 2026",
       "agency": "OnlineKhabar",
@@ -36,7 +46,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/suman-thapa-win-award-sandhurst-academy.html"
     },
     {
-      "id": "act-live-2",
+      "id": "act-live-3",
       "category": "Domestic & Ministries",
       "time": "Dec 12, 2026",
       "agency": "OnlineKhabar",
@@ -46,7 +56,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/pm-discuss-election-prep-election-commission.html"
     },
     {
-      "id": "act-live-3",
+      "id": "act-live-4",
       "category": "Domestic & Ministries",
       "time": "Dec 12, 2026",
       "agency": "OnlineKhabar",
@@ -56,7 +66,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/report-ride-hailing-public-transport-complaint.html"
     },
     {
-      "id": "act-live-4",
+      "id": "act-live-5",
       "category": "Domestic & Ministries",
       "time": "Dec 12, 2026",
       "agency": "OnlineKhabar",
@@ -66,7 +76,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/ku-gen-z-protest-nobel-peace-prize.html"
     },
     {
-      "id": "act-live-5",
+      "id": "act-live-6",
       "category": "Official & Diplomatic",
       "time": "Dec 12, 2026",
       "agency": "OnlineKhabar",
@@ -76,7 +86,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/power-supply-to-be-disrupted-in-parts-of-kathmandu-and-lalitpur-on-saturday.html"
     },
     {
-      "id": "act-live-7",
+      "id": "act-live-8",
       "category": "Judiciary & Law",
       "time": "Dec 12, 2026",
       "agency": "OnlineKhabar",
@@ -86,7 +96,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/police-arrest-10-middlemen-from-department-of-passports.html"
     },
     {
-      "id": "act-live-8",
+      "id": "act-live-9",
       "category": "Judiciary & Law",
       "time": "Dec 12, 2026",
       "agency": "OnlineKhabar",
@@ -96,7 +106,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/igp-aakriti-shah-family-investigation.html"
     },
     {
-      "id": "act-live-9",
+      "id": "act-live-10",
       "category": "Official & Diplomatic",
       "time": "Dec 12, 2026",
       "agency": "OnlineKhabar",
@@ -106,7 +116,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/angelina-jolie-visits-varanasi-offers-prayers-at-kaal-bhairav-temple.html"
     },
     {
-      "id": "act-live-10",
+      "id": "act-live-11",
       "category": "Domestic & Ministries",
       "time": "Dec 12, 2026",
       "agency": "OnlineKhabar",
@@ -120,25 +130,15 @@
       "category": "Domestic & Ministries",
       "time": "Dec 12, 2026",
       "agency": "Nepal News",
-      "title": "CPN-UML Holds Conventions in 6,743 Wards Across Nepal Today",
-      "summary": "Central members have been assigned as incharges in most of the local units. Dr. Adhikari stated that instructions have been issued to ensure leadership is selected through open discussion and democratic methods, as ward committees form the foundation of the pa...",
+      "title": "Govt. addressing legitimate demands of private sector: Communications Minister Dr. Timilsina",
+      "summary": "KATHMANDU: Minister for Information and Communications Dr Bikram Timilsina said the government was progressing alongside the private sector by addressing their legitimate demands through necessary policy and legal reforms. Speaking at the 17th Annual General M...",
       "sourceName": "Nepal News",
-      "sourceUrl": "https://english.nepalnews.com/s/politics/cpn-uml-holds-conventions-in-6743-wards-across-nepal-today/"
-    },
-    {
-      "id": "act-live-13",
-      "category": "Domestic & Ministries",
-      "time": "Dec 12, 2026",
-      "agency": "Nepal News",
-      "title": "20th elephant and tourism festival to kick off on December 26",
-      "summary": "CHITWAN: In a bid to promote tourism in Chitwan and impart the message of wildlife conservation, the ’20th Chitwan Elephant and Tourism Festival–2083′ is to be hosted in Sauraha during December 26-28. The festival is hosted by the Regional Hotel Association of...",
-      "sourceName": "Nepal News",
-      "sourceUrl": "https://english.nepalnews.com/s/tourism/20th-elephant-and-tourism-festival-to-kick-off-on-december-26/"
+      "sourceUrl": "https://english.nepalnews.com/s/nation/govt-addressing-legitimate-demands-of-private-sector-communications-minister-dr-timilsina/"
     }
   ],
   "protests": [
     {
-      "id": "prot-live-6",
+      "id": "prot-live-7",
       "zone": "National / Kathmandu",
       "location": "Kathmandu / Nepal",
       "date": "Dec 12, 2026",
