@@ -3,20 +3,110 @@
   "bsDate": "७ मंसिर २०८३, सोमबार",
   "leadDispatch": {
     "kicker": "Lead Dispatch • OnlineKhabar",
-    "title": "Police seize mobile phones of nearly two dozen Singha Durbar employees",
-    "summary": "Kathmandu, December 13 Police have seized the mobile phones of nearly two dozen employees working inside Singha Durbar. On Saturday evening, police seized phones from employees of the Ministry of Physical Infrastructure and Transport and other offices. A senio...",
+    "title": "13 injured in bus accident in Nuwakot",
+    "summary": "Kathmandu, December 13 Thirteen people were injured when a passenger bus met with an accident near Borekhola in Shivapuri Rural Municipality-8, Nuwakot. The bus (Ba 4 Kha 8434) was travelling from Kathmandu to Kuri in Dhading. It lost control at around 7:55 am...",
     "primaryLinkText": "Read on OnlineKhabar",
-    "primaryLinkUrl": "https://english.onlinekhabar.com/police-seize-mobile-phones.html"
+    "primaryLinkUrl": "https://english.onlinekhabar.com/13-injured-in-bus-accident-in-nuwakot.html"
   },
   "breakingTicker": [
-    "Police seize mobile phones of nearly two dozen Singha Durbar employees",
-    "The Nepali immigrant who found a political home in Switzerland",
-    "Learning to use AI is not the same as learning to control it",
-    "As tiger attacks claim lives, Madi residents pay the price of park negligence"
+    "13 injured in bus accident in Nuwakot",
+    "Airlines responsible for managing passengers if flights are cancelled or diverted",
+    "Phones of ministry staff seized on Minister Lamsal’s instruction, source says",
+    "Tiger that killed man in Chitwan’s Madi dies during treatment"
   ],
   "activities": [
     {
       "id": "act-live-0",
+      "category": "Domestic & Ministries",
+      "time": "Dec 13, 2026",
+      "agency": "OnlineKhabar",
+      "title": "13 injured in bus accident in Nuwakot",
+      "summary": "Kathmandu, December 13 Thirteen people were injured when a passenger bus met with an accident near Borekhola in Shivapuri Rural Municipality-8, Nuwakot. The bus (Ba 4 Kha 8434) was travelling from Kathmandu to Kuri in Dhading. It lost control at around 7:55 am...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/13-injured-in-bus-accident-in-nuwakot.html"
+    },
+    {
+      "id": "act-live-1",
+      "category": "Domestic & Ministries",
+      "time": "Dec 13, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Airlines responsible for managing passengers if flights are cancelled or diverted",
+      "summary": "Kathmandu, December 13 Airlines must now take responsibility for passengers’ rights in cases of flight cancellations, denied boarding, and diversions. The Civil Aviation Authority of Nepal (CAAN) issued a notice directing airlines to do so. Under the rules of ...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/airlines-responsible-for-managing.html"
+    },
+    {
+      "id": "act-live-2",
+      "category": "Judiciary & Law",
+      "time": "Dec 13, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Phones of ministry staff seized on Minister Lamsal’s instruction, source says",
+      "summary": "Kathmandu, December 13 A team of Nepal Police has taken control of the mobile phones of more than two dozen employees of the Ministry of Physical Infrastructure Development and its subordinate offices. However, the police have not given a clear reason or basis...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/phones-of-ministry-staff-seized.html"
+    },
+    {
+      "id": "act-live-3",
+      "category": "Domestic & Ministries",
+      "time": "Dec 13, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Tiger that killed man in Chitwan’s Madi dies during treatment",
+      "summary": "Kathmandu, December 13 A tiger that attacked and killed a man in Madi, Chitwan, has died. The tigress attacked Krishna Prasad Devkota in Krishnanagar, Madi Municipality-9, on December 2. According to Ganesh Prasad Tiwari, information officer at Chitwan Nationa...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/tiger-madi-dies-treatment.html"
+    },
+    {
+      "id": "act-live-4",
+      "category": "Media & Civic",
+      "time": "Dec 13, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Govt amends two major electricity laws to facilitate investment and infrastructure development",
+      "summary": "Kathmandu, December 13 The government has amended two major laws governing the electricity sector, citing the need to facilitate investment and accelerate infrastructure development. Through the Ordinance to Amend Certain Nepal Acts Relating to Electricity for...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/govt-amends-electricity-laws.html"
+    },
+    {
+      "id": "act-live-5",
+      "category": "Domestic & Ministries",
+      "time": "Dec 13, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Khusbu Oli announces candidacy for RPP general secretary",
+      "summary": "Kathmandu, December 13 Khusbu Oli has announced her candidacy for general secretary of the Rastriya Prajatantra Party (RPP). The party’s eighth general convention began on Saturday. About 4,200 delegates from across the country are attending at Khulamanch in K...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/khusbu-oli-announces-candidacy.html"
+    },
+    {
+      "id": "act-live-6",
+      "category": "Judiciary & Law",
+      "time": "Dec 13, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Police beat Army to claim men’s volleyball gold at National Games",
+      "summary": "Surkhet, December 13 Nepal Police Club has won the men’s volleyball gold medal at the 10th National Games 2083. Police became champions by beating Tribhuvan Army Club 3-1 in the departmental derby final. The match ended on Sunday morning at the main covered ha...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/police-beat-army-volleyball.html"
+    },
+    {
+      "id": "act-live-7",
+      "category": "Judiciary & Law",
+      "time": "Dec 13, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Opposition parties begin collecting signatures to summon Parliament’s winter session",
+      "summary": "Kathmandu, December 13 Opposition parties have begun collecting signatures from lawmakers to petition the President to summon Parliament’s winter session, accusing the government of ignoring repeated demands to convene the House. The parties are preparing to i...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/opposition-parties-signatures-parliament.html"
+    },
+    {
+      "id": "act-live-8",
+      "category": "Judiciary & Law",
+      "time": "Dec 13, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Mahabir Pun’s ministry struggles to take off as minister courts controversy",
+      "summary": "Kathmandu, December 13 Mahabir Pun is perhaps one of the most unconventional ministers in Nepal’s government. He cooks, eats and sleeps at his office in Singha Durbar, often arriving before official working hours. He is also easily accessible, at least when it...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/mahabir-puns-ministry-struggles.html"
+    },
+    {
+      "id": "act-live-9",
       "category": "Judiciary & Law",
       "time": "Dec 13, 2026",
       "agency": "OnlineKhabar",
@@ -26,7 +116,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/police-seize-mobile-phones.html"
     },
     {
-      "id": "act-live-1",
+      "id": "act-live-10",
       "category": "Domestic & Ministries",
       "time": "Dec 13, 2026",
       "agency": "OnlineKhabar",
@@ -36,7 +126,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/ram-kumar-das-politics-switzerland.html"
     },
     {
-      "id": "act-live-2",
+      "id": "act-live-11",
       "category": "Domestic & Ministries",
       "time": "Dec 13, 2026",
       "agency": "OnlineKhabar",
@@ -44,96 +134,6 @@
       "summary": "In July 2026, an AI agent broke into Hugging Face, a platform widely used to share AI models, during a security test. I read the first account on the day it was published. I work in cybersecurity, and the fuller report that followed was difficult to set aside....",
       "sourceName": "OnlineKhabar",
       "sourceUrl": "https://english.onlinekhabar.com/hard-to-control-ai-use.html"
-    },
-    {
-      "id": "act-live-3",
-      "category": "Domestic & Ministries",
-      "time": "Dec 13, 2026",
-      "agency": "OnlineKhabar",
-      "title": "As tiger attacks claim lives, Madi residents pay the price of park negligence",
-      "summary": "The death of 36-year-old Krishna Prasad Devkota in a tiger attack while cutting grass in Madi, Chitwan, has once again plunged the community into grief and outrage. This is not merely an isolated tragedy; it reflects deeper failures in wildlife management and ...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/tiger-attack-madi-park-negligence.html"
-    },
-    {
-      "id": "act-live-4",
-      "category": "Domestic & Ministries",
-      "time": "Dec 13, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Nepali Army cadet Suman Thapa wins two top awards at UK’s Sandhurst military academy",
-      "summary": "London, December 11 Nepali Army Officer Cadet Suman Thapa has won both the International Sword and the International Award at the 211th Sovereign’s Parade of the Royal Military Academy Sandhurst (RMAS) in the United Kingdom. Thapa received the honours today at...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/suman-thapa-win-award-sandhurst-academy.html"
-    },
-    {
-      "id": "act-live-5",
-      "category": "Domestic & Ministries",
-      "time": "Dec 13, 2026",
-      "agency": "OnlineKhabar",
-      "title": "PM Balendra Shah discusses election preparations with Election Commission officials",
-      "summary": "Kathmandu, December 11 Prime Minister Balendra Shah and officials of the Election Commission have held discussions on preparations for upcoming elections, with the prime minister and his advisory team seeking updates on the commission’s work and electoral arra...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/pm-discuss-election-prep-election-commission.html"
-    },
-    {
-      "id": "act-live-6",
-      "category": "Domestic & Ministries",
-      "time": "Dec 13, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Department asks passengers to report ride-hailing and public transport complaints through hotline 1137",
-      "summary": "Kathmandu, December 11 The Department of Commerce, Supplies and Consumer Protection has urged passengers to report complaints concerning public transport and ride-hailing services through its hotline number 1137. In a notice, the department said the hotline op...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/report-ride-hailing-public-transport-complaint.html"
-    },
-    {
-      "id": "act-live-7",
-      "category": "Domestic & Ministries",
-      "time": "Dec 13, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Two Kathmandu University professors recommend Gen Z movement document for 2027 Nobel Peace Prize",
-      "summary": "Kathmandu, December 11 Two professors at Kathmandu University have recommended a document on the Gen Z movement for the 2027 Nobel Peace Prize, arguing that the movement deserves international recognition regardless of whether it ultimately receives the award....",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/ku-gen-z-protest-nobel-peace-prize.html"
-    },
-    {
-      "id": "act-live-8",
-      "category": "Official & Diplomatic",
-      "time": "Dec 13, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Power supply to be disrupted in parts of Kathmandu and Lalitpur on Saturday",
-      "summary": "Kathmandu, December 11 The Nepal Electricity Authority (NEA) has begun maintenance and upgrading work on transmission and distribution infrastructure to manage rising electricity demand during the winter season in the Kathmandu Valley. The authority is upgradi...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/power-supply-to-be-disrupted-in-parts-of-kathmandu-and-lalitpur-on-saturday.html"
-    },
-    {
-      "id": "act-live-10",
-      "category": "Judiciary & Law",
-      "time": "Dec 13, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Police arrest 10 middlemen from Department of Passports",
-      "summary": "Kathmandu, December 11 Police have arrested 10 middlemen from the Department of Passports in Tripureshwor, Kathmandu. A team from the Kathmandu District Police Range arrested and made the 10 suspects public. According to SP and spokesperson Dan Bahadur Thapa o...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/police-arrest-10-middlemen-from-department-of-passports.html"
-    },
-    {
-      "id": "act-live-11",
-      "category": "Judiciary & Law",
-      "time": "Dec 13, 2026",
-      "agency": "OnlineKhabar",
-      "title": "IGP Manoj KC assures Aakriti Shah’s family of thorough investigation",
-      "summary": "Kathmandu, December 11 Inspector General of Police (IGP) Manoj Kumar KC has met the family of deceased Aakriti Shah and assured them that the investigation into her death would be conducted thoroughly, without any shortcomings. During the meeting, KC said the ...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/igp-aakriti-shah-family-investigation.html"
-    },
-    {
-      "id": "act-live-12",
-      "category": "Domestic & Ministries",
-      "time": "Dec 13, 2026",
-      "agency": "Nepal News",
-      "title": "Army tops athletics with 50 medals at 10th National Games",
-      "summary": "SURKHET: The Tribhuvan Army Club has topped the athletics competition at the 10th National Games–2083, winning a total of 50 medals. In the athletics events, which concluded on Saturday at the Karnali Provincial Stadium, the Army Club secured 21 gold, 16 silve...",
-      "sourceName": "Nepal News",
-      "sourceUrl": "https://english.nepalnews.com/s/nation/army-tops-athletics-with-50-medals-at-10th-national-games/"
     }
   ],
   "protests": [
