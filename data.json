@@ -3,20 +3,50 @@
   "bsDate": "७ मंसिर २०८३, सोमबार",
   "leadDispatch": {
     "kicker": "Lead Dispatch • OnlineKhabar",
-    "title": "Shambhu Thapa says seizure of employees’ phones is undemocratic",
-    "summary": "Kathmandu, December 13 Senior Advocate Shambhu Thapa has said that a democratic government cannot seize employees’ mobile phones in the manner recently witnessed. Speaking to Onlinekhabar, Thapa said the matter would be debated in court. “This is not something...",
+    "title": "Deuba says voters ‘rejected’ those who threatened to oust him",
+    "summary": "Kathmandu, December 13 Former Nepali Congress president Sher Bahadur Deuba has said that voters threw out those who had threatened to “throw him out” of the party. Addressing a certificate distribution ceremony for the executive committee elected from the 15th...",
     "primaryLinkText": "Read on OnlineKhabar",
-    "primaryLinkUrl": "https://english.onlinekhabar.com/shambhu-thapa-says-seizure-of-employees-phones-is-undemocratic.html"
+    "primaryLinkUrl": "https://english.onlinekhabar.com/deuba-voters-rejected-threat-oust-him.html"
   },
   "breakingTicker": [
-    "Shambhu Thapa says seizure of employees’ phones is undemocratic",
-    "Govt plans to mobilise 3 years’ budget at once for infrastructure development: Finance Minister",
-    "Nepal Infrastructure Summit must deliver more than promises",
-    "6 arrested in drug bust involving more than 11 kgs of illegal substances"
+    "Deuba says voters ‘rejected’ those who threatened to oust him",
+    "Nepali Congress accuses government of arbitrary rule over police seizure of civil servants’ phones",
+    "Home Minister Sudan Gurung locks hospital cleaning supervisor inside toilet for half an hour",
+    "Shambhu Thapa says seizure of employees’ phones is undemocratic"
   ],
   "activities": [
     {
       "id": "act-live-0",
+      "category": "Domestic & Ministries",
+      "time": "Dec 13, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Deuba says voters ‘rejected’ those who threatened to oust him",
+      "summary": "Kathmandu, December 13 Former Nepali Congress president Sher Bahadur Deuba has said that voters threw out those who had threatened to “throw him out” of the party. Addressing a certificate distribution ceremony for the executive committee elected from the 15th...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/deuba-voters-rejected-threat-oust-him.html"
+    },
+    {
+      "id": "act-live-1",
+      "category": "Judiciary & Law",
+      "time": "Dec 13, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Nepali Congress accuses government of arbitrary rule over police seizure of civil servants’ phones",
+      "summary": "Kathmandu, December 13 The Nepali Congress, the main opposition party, has described the police seizure of government employees’ mobile phones as an example of arbitrary rule. Congress whip Nishkal Rai said the government, despite repeatedly invoking the rule ...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/nc-govt-arbitrary-rule-phones.html"
+    },
+    {
+      "id": "act-live-2",
+      "category": "Domestic & Ministries",
+      "time": "Dec 13, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Home Minister Sudan Gurung locks hospital cleaning supervisor inside toilet for half an hour",
+      "summary": "Kathmandu, December 13 Home Minister Sudan Gurung, who is receiving treatment at Bir Hospital, reportedly ordered a supervisor from the company responsible for the hospital’s cleaning to be locked inside a toilet for 30 minutes over poor sanitation. According ...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/sudan-gurung-lock-hospital-cleaning-supervisor.html"
+    },
+    {
+      "id": "act-live-3",
       "category": "Judiciary & Law",
       "time": "Dec 13, 2026",
       "agency": "OnlineKhabar",
@@ -26,7 +56,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/shambhu-thapa-says-seizure-of-employees-phones-is-undemocratic.html"
     },
     {
-      "id": "act-live-1",
+      "id": "act-live-4",
       "category": "Domestic & Ministries",
       "time": "Dec 13, 2026",
       "agency": "OnlineKhabar",
@@ -36,7 +66,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/govt-plans-to-mobilise-3-years-budget-at-once-for-infrastructure-development-finance-minister.html"
     },
     {
-      "id": "act-live-2",
+      "id": "act-live-5",
       "category": "Domestic & Ministries",
       "time": "Dec 13, 2026",
       "agency": "OnlineKhabar",
@@ -46,7 +76,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/summit-must-deliver-promises.html"
     },
     {
-      "id": "act-live-3",
+      "id": "act-live-6",
       "category": "Judiciary & Law",
       "time": "Dec 13, 2026",
       "agency": "OnlineKhabar",
@@ -56,7 +86,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/6-arrested-in-drug-bust-involving-more-than-11-kgs-of-illegal-substances.html"
     },
     {
-      "id": "act-live-4",
+      "id": "act-live-7",
       "category": "Domestic & Ministries",
       "time": "Dec 13, 2026",
       "agency": "OnlineKhabar",
@@ -66,7 +96,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/cyberattack-on-3-european-airlines-exposes-data-of-575000-passengers.html"
     },
     {
-      "id": "act-live-5",
+      "id": "act-live-8",
       "category": "Domestic & Ministries",
       "time": "Dec 13, 2026",
       "agency": "OnlineKhabar",
@@ -76,7 +106,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/trump-g20-global-politics.html"
     },
     {
-      "id": "act-live-6",
+      "id": "act-live-9",
       "category": "Domestic & Ministries",
       "time": "Dec 13, 2026",
       "agency": "OnlineKhabar",
@@ -86,7 +116,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/pashupati-ceramics-to-raise-tile.html"
     },
     {
-      "id": "act-live-7",
+      "id": "act-live-10",
       "category": "Domestic & Ministries",
       "time": "Dec 13, 2026",
       "agency": "OnlineKhabar",
@@ -96,7 +126,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/opposition-parties-finalise-agenda-for-petition-seeking-special-parliamentary-session.html"
     },
     {
-      "id": "act-live-8",
+      "id": "act-live-11",
       "category": "Domestic & Ministries",
       "time": "Dec 13, 2026",
       "agency": "OnlineKhabar",
@@ -104,36 +134,6 @@
       "summary": "Kathmandu, December 13 Rastriya Swatantra Party (RSP) lawmaker Mohan Lal Acharya has said the government can take control of employees’ mobile phones if it considers a matter sensitive. Acharya, a lawmaker with a legal background, said that although individual...",
       "sourceName": "OnlineKhabar",
       "sourceUrl": "https://english.onlinekhabar.com/rsp-lawmaker-says-govt-can-seize-phones-over-sensitive-matters.html"
-    },
-    {
-      "id": "act-live-9",
-      "category": "Official & Diplomatic",
-      "time": "Dec 13, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Sudurpaschim’s hill villages turn deserted as youths migrate to India for work",
-      "summary": "Bajura, December 13 Once bustling with people engaged in farming, household chores and other daily activities from early morning, villages in the hill districts of Sudurpaschim Province are increasingly becoming deserted. Most houses in these villages remain l...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/sudurpaschims-hill-villages-turn-deserted-as-youths-migrate-to-india-for-work.html"
-    },
-    {
-      "id": "act-live-10",
-      "category": "Domestic & Ministries",
-      "time": "Dec 13, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Theatre Mall to hold 15-day acting workshop in Bhaktapur",
-      "summary": "Kathmandu, December 13 Theatre Mall, Kathmandu, is organising a 15-day acting workshop in Bhaktapur, in association with Mandala Theatre Nepal. Titled “The Basics by Byanju,” the workshop is an initiative of “A Kalakaar” and will be conducted by Manish Byanju....",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/theatre-mall-workshop-in-bhaktapur.html"
-    },
-    {
-      "id": "act-live-11",
-      "category": "Domestic & Ministries",
-      "time": "Dec 13, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Millet cultivation declines in Palpa villages as urban demand rises",
-      "summary": "Palpa, December 13 Millet cultivation, once widespread across villages in Palpa, has declined significantly in recent years, even as demand for millet-based dishes continues to grow in urban areas. Farmers have increasingly abandoned millet farming due to the ...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/millet-cultivation-declines-in-palpa-villages-as-urban-demand-rises.html"
     }
   ],
   "protests": [
