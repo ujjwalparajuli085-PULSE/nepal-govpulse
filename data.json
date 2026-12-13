@@ -188,50 +188,50 @@
     {
       "currency": "EUR (European Euro)",
       "unit": "1",
-      "buy": "160.00",
-      "sell": "160.65"
+      "buy": "159.14",
+      "sell": "159.79"
     },
     {
       "currency": "GBP (UK Pound Sterling)",
       "unit": "1",
-      "buy": "191.37",
-      "sell": "192.15"
+      "buy": "190.71",
+      "sell": "191.49"
     },
     {
       "currency": "AUD (Australian Dollar)",
       "unit": "1",
-      "buy": "96.46",
-      "sell": "96.85"
+      "buy": "96.28",
+      "sell": "96.67"
     },
     {
       "currency": "JPY (Japanese Yen)",
       "unit": "10",
-      "buy": "9.15",
-      "sell": "9.19"
+      "buy": "9.14",
+      "sell": "9.18"
     },
     {
       "currency": "CNY (Chinese Yuan)",
       "unit": "1",
-      "buy": "22.10",
-      "sell": "22.19"
+      "buy": "22.09",
+      "sell": "22.18"
     },
     {
       "currency": "SAR (Saudi Arabian Riyal)",
       "unit": "1",
-      "buy": "39.31",
-      "sell": "39.47"
+      "buy": "39.32",
+      "sell": "39.48"
     },
     {
       "currency": "QAR (Qatari Riyal)",
       "unit": "1",
-      "buy": "40.49",
-      "sell": "40.66"
+      "buy": "40.48",
+      "sell": "40.64"
     },
     {
       "currency": "AED (UAE Dirham)",
       "unit": "1",
       "buy": "40.18",
-      "sell": "40.35"
+      "sell": "40.34"
     }
   ]
 }
