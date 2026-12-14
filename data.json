@@ -3,20 +3,60 @@
   "bsDate": "७ मंसिर २०८३, सोमबार",
   "leadDispatch": {
     "kicker": "Lead Dispatch • OnlineKhabar",
-    "title": "Meta platforms face outage as users report problems with Facebook, Instagram and WhatsApp",
-    "summary": "Kathmandu, December 14 Users of Meta platforms Facebook, Instagram and WhatsApp are reporting technical issues, with problems ranging from publishing posts to sending media through messages. On Facebook and Instagram, users are encountering error messages such...",
+    "title": "Gold price drops by Rs 1,800 per tola, silver falls by Rs 35",
+    "summary": "Kathmandu, December 14 The price of gold and silver declined in the domestic market on Monday, according to the Federation of Nepal Gold and Silver Dealers’ Associations. The price of gold fell by Rs 1,800 per tola to Rs 250,900. Gold was traded at Rs 252,700 ...",
     "primaryLinkText": "Read on OnlineKhabar",
-    "primaryLinkUrl": "https://english.onlinekhabar.com/meta-platforms-face-outage.html"
+    "primaryLinkUrl": "https://english.onlinekhabar.com/gold-price-drops-6.html"
   },
   "breakingTicker": [
-    "Meta platforms face outage as users report problems with Facebook, Instagram and WhatsApp",
-    "Will opposition parties make history through a special parliamentary session?",
-    "Vigilance Centre tried to rule by force, says constitutional law expert Bipin Adhikari",
-    "German envoy raises unpaid passport bill with foreign minister"
+    "Gold price drops by Rs 1,800 per tola, silver falls by Rs 35",
+    "Govt preparing to call Parliament session within a week, says PM’s adviser",
+    "Govt officials’ phones seized without clear explanation, raising legal concerns",
+    "Govt enters gravel and stone trade through new authority"
   ],
   "activities": [
     {
       "id": "act-live-0",
+      "category": "Domestic & Ministries",
+      "time": "Dec 14, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Gold price drops by Rs 1,800 per tola, silver falls by Rs 35",
+      "summary": "Kathmandu, December 14 The price of gold and silver declined in the domestic market on Monday, according to the Federation of Nepal Gold and Silver Dealers’ Associations. The price of gold fell by Rs 1,800 per tola to Rs 250,900. Gold was traded at Rs 252,700 ...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/gold-price-drops-6.html"
+    },
+    {
+      "id": "act-live-1",
+      "category": "Domestic & Ministries",
+      "time": "Dec 14, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Govt preparing to call Parliament session within a week, says PM’s adviser",
+      "summary": "Kathmandu, December 14 Prime Minister Balendra Shah’s political adviser Asim Shah has said the government is preparing to call the winter session of the Federal Parliament within a week. Shah made the announcement through a Facebook post as opposition parties ...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/govt-call-parliament-session.html"
+    },
+    {
+      "id": "act-live-2",
+      "category": "Judiciary & Law",
+      "time": "Dec 14, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Govt officials’ phones seized without clear explanation, raising legal concerns",
+      "summary": "Kathmandu, December 14 Police have seized the mobile phones of more than 60 senior technical officials and begun an investigation following correspondence from the National Vigilance Centre, which operates directly under the Prime Minister. The centre wrote to...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/phones-seized-no-explanation.html"
+    },
+    {
+      "id": "act-live-3",
+      "category": "Media & Civic",
+      "time": "Dec 14, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Govt enters gravel and stone trade through new authority",
+      "summary": "Kathmandu, December 14 The government has stepped into the business of trading natural resources such as gravel, stones and sand by introducing a legal framework to establish a Construction Materials Management Authority through an ordinance. The ordinance on ...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/govt-gravel-stone-trade-new-authority.html"
+    },
+    {
+      "id": "act-live-4",
       "category": "Media & Civic",
       "time": "Dec 14, 2026",
       "agency": "OnlineKhabar",
@@ -26,7 +66,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/meta-platforms-face-outage.html"
     },
     {
-      "id": "act-live-1",
+      "id": "act-live-5",
       "category": "Domestic & Ministries",
       "time": "Dec 14, 2026",
       "agency": "OnlineKhabar",
@@ -36,7 +76,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/opposition-parties-special-parliament.html"
     },
     {
-      "id": "act-live-2",
+      "id": "act-live-6",
       "category": "Domestic & Ministries",
       "time": "Dec 14, 2026",
       "agency": "OnlineKhabar",
@@ -46,7 +86,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/vigilance-centre-rule-by-force.html"
     },
     {
-      "id": "act-live-3",
+      "id": "act-live-7",
       "category": "Official & Diplomatic",
       "time": "Dec 14, 2026",
       "agency": "OnlineKhabar",
@@ -56,7 +96,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/german-envoy-unpaid-passport-bill.html"
     },
     {
-      "id": "act-live-4",
+      "id": "act-live-8",
       "category": "Media & Civic",
       "time": "Dec 14, 2026",
       "agency": "OnlineKhabar",
@@ -66,7 +106,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/new-vat-rule-supplier-buyer.html"
     },
     {
-      "id": "act-live-5",
+      "id": "act-live-9",
       "category": "Judiciary & Law",
       "time": "Dec 14, 2026",
       "agency": "OnlineKhabar",
@@ -76,7 +116,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/police-seize-phones-accountants.html"
     },
     {
-      "id": "act-live-6",
+      "id": "act-live-10",
       "category": "Domestic & Ministries",
       "time": "Dec 14, 2026",
       "agency": "OnlineKhabar",
@@ -86,7 +126,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/9-killed-7-injured-in-attack-on-buses-in-pakistans-balochistan.html"
     },
     {
-      "id": "act-live-7",
+      "id": "act-live-11",
       "category": "Domestic & Ministries",
       "time": "Dec 14, 2026",
       "agency": "OnlineKhabar",
@@ -94,46 +134,6 @@
       "summary": "Kathmandu, December 13 The bodies of people who died or went missing in the floods that struck the Bhotekoshi area of Rasuwa on August 26 have been handed over to their families after being recovered from various locations. So far, the identities of 30 bodies ...",
       "sourceName": "OnlineKhabar",
       "sourceUrl": "https://english.onlinekhabar.com/dna-tests-identify-30-bhotekoshi-flood-victims-as-bodies-are-handed-over-to-families.html"
-    },
-    {
-      "id": "act-live-8",
-      "category": "Domestic & Ministries",
-      "time": "Dec 14, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Nepal A beat Bahrain to win Gelephu T20 series title",
-      "summary": "Kathmandu, December 13 Nepal A have won the Gelephu T20 series title in Bhutan. In the final on Sunday, they beat Bahrain by 27 runs. Chasing Nepal A’s target of 119, Bahrain were bowled out for 91 with nine balls to spare. Nepali spinner Dipesh Kandel took fo...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/nepal-a-beat-bahrain.html"
-    },
-    {
-      "id": "act-live-9",
-      "category": "Domestic & Ministries",
-      "time": "Dec 14, 2026",
-      "agency": "OnlineKhabar",
-      "title": "RSP whip warns against excessive use of power, urges govt to respect limits of authority",
-      "summary": "Kathmandu, December 13 Rastriya Swatantra Party (RSP) parliamentary party whip Kranti Shikha Dhital has urged those in power to understand the limits of authority and power. She made the remarks in a symbolic comment posted on Facebook on Sunday, referring to ...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/rsp-whip-warns-against-excessive-use-of-power-urges-govt-to-respect-limits-of-authority.html"
-    },
-    {
-      "id": "act-live-10",
-      "category": "Judiciary & Law",
-      "time": "Dec 14, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Police seize mobile phones of 13 employees working in Karnali Province",
-      "summary": "Surkhet, December 13 Police have seized the mobile phones of 13 government employees in Karnali Province. The phones were taken in the course of an investigation into contract irregularities, from employees working in six districts of the province. The Provinc...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/police-seize-mobile-phones-of-13.html"
-    },
-    {
-      "id": "act-live-11",
-      "category": "Domestic & Ministries",
-      "time": "Dec 14, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Army stuns APF to win women’s football gold",
-      "summary": "Kathmandu, December 13 Tribhuvan Army Club stunned APF in the departmental derby final to win the women’s football gold at the 10th National Games 2083. In the final at Karnali Stadium in Birendranagar on Sunday, Army reversed a one-goal deficit to beat APF 2-...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/army-stuns-apf-to-win-football-gold.html"
     }
   ],
   "protests": [
