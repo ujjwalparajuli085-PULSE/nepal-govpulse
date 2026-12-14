@@ -3,20 +3,50 @@
   "bsDate": "७ मंसिर २०८३, सोमबार",
   "leadDispatch": {
     "kicker": "Lead Dispatch • OnlineKhabar",
-    "title": "President Paudel issues ordinance to amend forest and environment laws",
-    "summary": "Kathmandu, December 14 President Ram Chandra Paudel has issued another ordinance, the President’s Office said on Monday. According to President’s Office spokesperson Madan Koirala, Paudel issued the Ordinance to Amend Some Nepal Acts Related to Forests and the...",
+    "title": "76 opposition lawmakers petition President to summon Parliament",
+    "summary": "Kathmandu, December 14 Opposition parties have submitted a formal petition to President Ram Chandra Paudel, demanding that the Federal Parliament be summoned. A total of 76 lawmakers signed the petition seeking a parliamentary session. Bhishmaraj Angdembe, lea...",
     "primaryLinkText": "Read on OnlineKhabar",
-    "primaryLinkUrl": "https://english.onlinekhabar.com/president-ordinance-forest-environment.html"
+    "primaryLinkUrl": "https://english.onlinekhabar.com/opposition-petition-president-parliament.html"
   },
   "breakingTicker": [
-    "President Paudel issues ordinance to amend forest and environment laws",
-    "Trees harvested in Godawari for 12-year Rato Machhindranath Festival",
-    "Election Commission did not register Deuba faction’s petition today",
-    "Police send 25 phones seized from government employees in Kathmandu for forensic examination"
+    "76 opposition lawmakers petition President to summon Parliament",
+    "28 charged in Rs 2.17 billion Malaysia medical check-up fraud case",
+    "Sita-Ram Swayamvar held in Janakpurdham as Bibaha Panchami festival celebrations continue",
+    "President Paudel issues ordinance to amend forest and environment laws"
   ],
   "activities": [
     {
       "id": "act-live-0",
+      "category": "Judiciary & Law",
+      "time": "Dec 14, 2026",
+      "agency": "OnlineKhabar",
+      "title": "76 opposition lawmakers petition President to summon Parliament",
+      "summary": "Kathmandu, December 14 Opposition parties have submitted a formal petition to President Ram Chandra Paudel, demanding that the Federal Parliament be summoned. A total of 76 lawmakers signed the petition seeking a parliamentary session. Bhishmaraj Angdembe, lea...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/opposition-petition-president-parliament.html"
+    },
+    {
+      "id": "act-live-1",
+      "category": "Judiciary & Law",
+      "time": "Dec 14, 2026",
+      "agency": "OnlineKhabar",
+      "title": "28 charged in Rs 2.17 billion Malaysia medical check-up fraud case",
+      "summary": "Kathmandu, December 14 The Kathmandu District Government Attorney’s Office has filed a case against 28 people over alleged fraud in the medical examination process for Nepali workers travelling to Malaysia. The case was filed at the Kathmandu District Court on...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/malaysia-medical-check-up-fraud-case.html"
+    },
+    {
+      "id": "act-live-2",
+      "category": "Domestic & Ministries",
+      "time": "Dec 14, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Sita-Ram Swayamvar held in Janakpurdham as Bibaha Panchami festival celebrations continue",
+      "summary": "Janakpurdham, December 14 The symbolic wedding ceremony of Sita and Ram was held in Janakpurdham as part of the Bibaha Panchami festival. The palanquin carrying Sita, which departed from Janaki Temple, and the palanquin carrying Lord Ram, which departed from R...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/sita-ram-swayamvar-held-in-janakpurdham-as-bibaha-panchami-festival-celebrations-continue.html"
+    },
+    {
+      "id": "act-live-3",
       "category": "Media & Civic",
       "time": "Dec 14, 2026",
       "agency": "OnlineKhabar",
@@ -26,7 +56,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/president-ordinance-forest-environment.html"
     },
     {
-      "id": "act-live-1",
+      "id": "act-live-4",
       "category": "Domestic & Ministries",
       "time": "Dec 14, 2026",
       "agency": "OnlineKhabar",
@@ -36,7 +66,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/trees-harvested-in-godawari-for-12-year-rato-machhindranath-festival.html"
     },
     {
-      "id": "act-live-2",
+      "id": "act-live-5",
       "category": "Domestic & Ministries",
       "time": "Dec 14, 2026",
       "agency": "OnlineKhabar",
@@ -46,7 +76,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/did-not-register-deuba-factions.html"
     },
     {
-      "id": "act-live-3",
+      "id": "act-live-6",
       "category": "Judiciary & Law",
       "time": "Dec 14, 2026",
       "agency": "OnlineKhabar",
@@ -56,7 +86,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/phones-seized-forensic-exam.html"
     },
     {
-      "id": "act-live-4",
+      "id": "act-live-7",
       "category": "Official & Diplomatic",
       "time": "Dec 14, 2026",
       "agency": "OnlineKhabar",
@@ -66,7 +96,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/china-economy-nepal-world-impact.html"
     },
     {
-      "id": "act-live-5",
+      "id": "act-live-8",
       "category": "Judiciary & Law",
       "time": "Dec 14, 2026",
       "agency": "OnlineKhabar",
@@ -76,7 +106,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/malaysia-fraud-case-filed.html"
     },
     {
-      "id": "act-live-6",
+      "id": "act-live-9",
       "category": "Official & Diplomatic",
       "time": "Dec 14, 2026",
       "agency": "OnlineKhabar",
@@ -86,7 +116,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/severe-cold-disrupts-daily-life-in-upper-mustang.html"
     },
     {
-      "id": "act-live-7",
+      "id": "act-live-10",
       "category": "Domestic & Ministries",
       "time": "Dec 14, 2026",
       "agency": "OnlineKhabar",
@@ -96,7 +126,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/deuba-faction-challenges-thapa.html"
     },
     {
-      "id": "act-live-8",
+      "id": "act-live-11",
       "category": "Official & Diplomatic",
       "time": "Dec 14, 2026",
       "agency": "OnlineKhabar",
@@ -104,36 +134,6 @@
       "summary": "Kathmandu, December 14 Foreign Minister Shishir Khanal has claimed that Nepal’s mountain agenda received historic recognition at the United Nations Climate Change Conference (COP31), held in Antalya, Türkiye. Speaking at a programme in Lalitpur on Monday, Khan...",
       "sourceName": "OnlineKhabar",
       "sourceUrl": "https://english.onlinekhabar.com/nepals-mountain-agenda-secures-historic-recognition-at-cop31-says-foreign-minister.html"
-    },
-    {
-      "id": "act-live-9",
-      "category": "Domestic & Ministries",
-      "time": "Dec 14, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Butwal Trade Fair targets Rs 500 million in business turnover",
-      "summary": "Butwal, December 14 The fifth National Industrial and Trade Fair, along with an agriculture and tourism festival, will be held in Butwal from December 18 under the theme “National Industrialisation and Trade Diversification for an Independent Economy”. Organis...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/butwal-trade-fair-targets-rs-500-million-in-business-turnover.html"
-    },
-    {
-      "id": "act-live-10",
-      "category": "Domestic & Ministries",
-      "time": "Dec 14, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Tribhuvan University seeks 4 students for Internship under Earn-and-Learn Programme",
-      "summary": "Kathmandu, December 14 Tribhuvan University (TU) has invited applications from four students for internships under its Earn-and-Learn Programme. According to the university’s internship guidelines, the Office of the Vice-Chancellor has called on eligible and i...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/tribhuvan-university-seeks-4-students-for-internship-under-earn-and-learn-programme.html"
-    },
-    {
-      "id": "act-live-11",
-      "category": "Domestic & Ministries",
-      "time": "Dec 14, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Expelled RPP leader Uddhav Thapa contests for General Secretary",
-      "summary": "Kathmandu, December 14 Uddhav Thapa, the former leader of the Rastriya Prajatantra Party (RPP) parliamentary party in Bagmati Province, who was expelled from the party for supporting the provincial government against its decision, has filed his candidacy for t...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/expelled-rpp-leader-uddhav-thapa-contests-for-general-secretary.html"
     }
   ],
   "protests": [
