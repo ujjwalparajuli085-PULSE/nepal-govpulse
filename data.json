@@ -16,7 +16,7 @@
   ],
   "activities": [
     {
-      "id": "act-live-0",
+      "id": "act-live-1",
       "category": "Judiciary & Law",
       "time": "Dec 14, 2026",
       "agency": "OnlineKhabar",
@@ -26,7 +26,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/opposition-petition-president-parliament.html"
     },
     {
-      "id": "act-live-1",
+      "id": "act-live-2",
       "category": "Judiciary & Law",
       "time": "Dec 14, 2026",
       "agency": "OnlineKhabar",
@@ -36,7 +36,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/malaysia-medical-check-up-fraud-case.html"
     },
     {
-      "id": "act-live-2",
+      "id": "act-live-3",
       "category": "Domestic & Ministries",
       "time": "Dec 14, 2026",
       "agency": "OnlineKhabar",
@@ -46,7 +46,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/sita-ram-swayamvar-held-in-janakpurdham-as-bibaha-panchami-festival-celebrations-continue.html"
     },
     {
-      "id": "act-live-3",
+      "id": "act-live-4",
       "category": "Media & Civic",
       "time": "Dec 14, 2026",
       "agency": "OnlineKhabar",
@@ -56,7 +56,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/president-ordinance-forest-environment.html"
     },
     {
-      "id": "act-live-4",
+      "id": "act-live-5",
       "category": "Domestic & Ministries",
       "time": "Dec 14, 2026",
       "agency": "OnlineKhabar",
@@ -66,7 +66,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/trees-harvested-in-godawari-for-12-year-rato-machhindranath-festival.html"
     },
     {
-      "id": "act-live-5",
+      "id": "act-live-6",
       "category": "Domestic & Ministries",
       "time": "Dec 14, 2026",
       "agency": "OnlineKhabar",
@@ -76,7 +76,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/did-not-register-deuba-factions.html"
     },
     {
-      "id": "act-live-6",
+      "id": "act-live-7",
       "category": "Judiciary & Law",
       "time": "Dec 14, 2026",
       "agency": "OnlineKhabar",
@@ -86,7 +86,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/phones-seized-forensic-exam.html"
     },
     {
-      "id": "act-live-7",
+      "id": "act-live-8",
       "category": "Official & Diplomatic",
       "time": "Dec 14, 2026",
       "agency": "OnlineKhabar",
@@ -96,7 +96,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/china-economy-nepal-world-impact.html"
     },
     {
-      "id": "act-live-8",
+      "id": "act-live-9",
       "category": "Judiciary & Law",
       "time": "Dec 14, 2026",
       "agency": "OnlineKhabar",
@@ -106,7 +106,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/malaysia-fraud-case-filed.html"
     },
     {
-      "id": "act-live-9",
+      "id": "act-live-10",
       "category": "Official & Diplomatic",
       "time": "Dec 14, 2026",
       "agency": "OnlineKhabar",
@@ -116,7 +116,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/severe-cold-disrupts-daily-life-in-upper-mustang.html"
     },
     {
-      "id": "act-live-10",
+      "id": "act-live-11",
       "category": "Domestic & Ministries",
       "time": "Dec 14, 2026",
       "agency": "OnlineKhabar",
@@ -126,38 +126,27 @@
       "sourceUrl": "https://english.onlinekhabar.com/deuba-faction-challenges-thapa.html"
     },
     {
-      "id": "act-live-11",
-      "category": "Official & Diplomatic",
+      "id": "act-live-12",
+      "category": "Domestic & Ministries",
       "time": "Dec 14, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Nepal’s mountain agenda secures historic recognition at COP31, says Foreign Minister",
-      "summary": "Kathmandu, December 14 Foreign Minister Shishir Khanal has claimed that Nepal’s mountain agenda received historic recognition at the United Nations Climate Change Conference (COP31), held in Antalya, Türkiye. Speaking at a programme in Lalitpur on Monday, Khan...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/nepals-mountain-agenda-secures-historic-recognition-at-cop31-says-foreign-minister.html"
+      "agency": "Nepal News",
+      "title": "At least 519 families in Saptari receive land ownership certificates",
+      "summary": "SAPTARI: A total of 519 families in Surunga Municipality, Saptari, have received land ownership certificates after completing the required legal procedures, ending their long wait for formal ownership of the land they have been occupying. According to the Surv...",
+      "sourceName": "Nepal News",
+      "sourceUrl": "https://english.nepalnews.com/s/nation/at-least-519-families-in-saptari-receive-land-ownership-certificates/"
     }
   ],
   "protests": [
     {
-      "id": "prot-live-9",
+      "id": "prot-live-0",
       "zone": "National / Kathmandu",
       "location": "Kathmandu / Nepal",
-      "date": "Dec 13, 2026",
-      "group": "Govt urges Dr Govinda KC not to stage another hunger strike",
-      "demand": "Kathmandu, December 11 The Ministry of Education and Sports has urged Dr Govinda KC not to stage another hunger strike under the influence of interest groups. At a press conference held at Singha Durbar on Friday, the ministry claimed that most of the issues r...",
+      "date": "Dec 14, 2026",
+      "group": "Dr Govinda KC’s health deteriorates as four-day hunger strike continues",
+      "demand": "Kathmandu, December 14 The health condition of Dr Govinda KC has become increasingly concerning, according to Bardibas Hospital. KC has been on a hunger strike for four days, demanding the operation of a medical college in Bardibas. On Monday evening, Dr Sudhi...",
       "status": "Reported Today",
       "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/govt-urges-dr-govinda-kc-not-to-stage-another-hunger-strike.html"
-    },
-    {
-      "id": "prot-live-18",
-      "zone": "National / Kathmandu",
-      "location": "Kathmandu / Nepal",
-      "date": "Dec 13, 2026",
-      "group": "Education Minister urges Dr K.C. to end hunger strike",
-      "demand": "SUDURPASCHIM: Education and Sports Minister Sasmit Pokharel has called on Dr Govinda K.C. to end his hunger strike in Bardibas, where he is protesting for medical education reform, and to pursue dialogue and cooperation instead. The minister made the appeal af...",
-      "status": "Reported Today",
-      "sourceName": "Nepal News",
-      "sourceUrl": "https://english.nepalnews.com/s/nation/education-minister-urges-dr-k-c-to-end-hunger-strike/"
+      "sourceUrl": "https://english.onlinekhabar.com/govinda-kcs-health-deteriorates.html"
     }
   ],
   "rumors": [
