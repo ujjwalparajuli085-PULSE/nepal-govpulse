@@ -3,20 +3,40 @@
   "bsDate": "७ मंसिर २०८३, सोमबार",
   "leadDispatch": {
     "kicker": "Lead Dispatch • OnlineKhabar",
-    "title": "Vigilance Centre tried to rule by force, says constitutional law expert Bipin Adhikari",
-    "summary": "Kathmandu, December 14 Senior advocate and constitutional law expert Dr Bipin Adhikari has accused the National Vigilance Centre of attempting to exercise authority through force, saying there is no clear legal basis for the state to seize individuals’ private...",
+    "title": "Meta platforms face outage as users report problems with Facebook, Instagram and WhatsApp",
+    "summary": "Kathmandu, December 14 Users of Meta platforms Facebook, Instagram and WhatsApp are reporting technical issues, with problems ranging from publishing posts to sending media through messages. On Facebook and Instagram, users are encountering error messages such...",
     "primaryLinkText": "Read on OnlineKhabar",
-    "primaryLinkUrl": "https://english.onlinekhabar.com/vigilance-centre-rule-by-force.html"
+    "primaryLinkUrl": "https://english.onlinekhabar.com/meta-platforms-face-outage.html"
   },
   "breakingTicker": [
+    "Meta platforms face outage as users report problems with Facebook, Instagram and WhatsApp",
+    "Will opposition parties make history through a special parliamentary session?",
     "Vigilance Centre tried to rule by force, says constitutional law expert Bipin Adhikari",
-    "German envoy raises unpaid passport bill with foreign minister",
-    "VAT claim to be denied if buyers fail to pay suppliers within 180 days",
-    "Police seize phones of 19 accountants in Lumbini Province"
+    "German envoy raises unpaid passport bill with foreign minister"
   ],
   "activities": [
     {
       "id": "act-live-0",
+      "category": "Media & Civic",
+      "time": "Dec 14, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Meta platforms face outage as users report problems with Facebook, Instagram and WhatsApp",
+      "summary": "Kathmandu, December 14 Users of Meta platforms Facebook, Instagram and WhatsApp are reporting technical issues, with problems ranging from publishing posts to sending media through messages. On Facebook and Instagram, users are encountering error messages such...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/meta-platforms-face-outage.html"
+    },
+    {
+      "id": "act-live-1",
+      "category": "Domestic & Ministries",
+      "time": "Dec 14, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Will opposition parties make history through a special parliamentary session?",
+      "summary": "Kathmandu, December 14 For the past month and a half, opposition parties have been demanding that the government convene a regular session of Parliament. The government, however, has shown little willingness to do so. The opposition is now preparing to use its...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/opposition-parties-special-parliament.html"
+    },
+    {
+      "id": "act-live-2",
       "category": "Domestic & Ministries",
       "time": "Dec 14, 2026",
       "agency": "OnlineKhabar",
@@ -26,7 +46,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/vigilance-centre-rule-by-force.html"
     },
     {
-      "id": "act-live-1",
+      "id": "act-live-3",
       "category": "Official & Diplomatic",
       "time": "Dec 14, 2026",
       "agency": "OnlineKhabar",
@@ -36,7 +56,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/german-envoy-unpaid-passport-bill.html"
     },
     {
-      "id": "act-live-2",
+      "id": "act-live-4",
       "category": "Media & Civic",
       "time": "Dec 14, 2026",
       "agency": "OnlineKhabar",
@@ -46,7 +66,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/new-vat-rule-supplier-buyer.html"
     },
     {
-      "id": "act-live-3",
+      "id": "act-live-5",
       "category": "Judiciary & Law",
       "time": "Dec 14, 2026",
       "agency": "OnlineKhabar",
@@ -56,7 +76,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/police-seize-phones-accountants.html"
     },
     {
-      "id": "act-live-4",
+      "id": "act-live-6",
       "category": "Domestic & Ministries",
       "time": "Dec 14, 2026",
       "agency": "OnlineKhabar",
@@ -66,7 +86,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/9-killed-7-injured-in-attack-on-buses-in-pakistans-balochistan.html"
     },
     {
-      "id": "act-live-5",
+      "id": "act-live-7",
       "category": "Domestic & Ministries",
       "time": "Dec 14, 2026",
       "agency": "OnlineKhabar",
@@ -76,7 +96,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/dna-tests-identify-30-bhotekoshi-flood-victims-as-bodies-are-handed-over-to-families.html"
     },
     {
-      "id": "act-live-6",
+      "id": "act-live-8",
       "category": "Domestic & Ministries",
       "time": "Dec 14, 2026",
       "agency": "OnlineKhabar",
@@ -86,7 +106,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/nepal-a-beat-bahrain.html"
     },
     {
-      "id": "act-live-7",
+      "id": "act-live-9",
       "category": "Domestic & Ministries",
       "time": "Dec 14, 2026",
       "agency": "OnlineKhabar",
@@ -96,7 +116,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/rsp-whip-warns-against-excessive-use-of-power-urges-govt-to-respect-limits-of-authority.html"
     },
     {
-      "id": "act-live-8",
+      "id": "act-live-10",
       "category": "Judiciary & Law",
       "time": "Dec 14, 2026",
       "agency": "OnlineKhabar",
@@ -106,7 +126,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/police-seize-mobile-phones-of-13.html"
     },
     {
-      "id": "act-live-9",
+      "id": "act-live-11",
       "category": "Domestic & Ministries",
       "time": "Dec 14, 2026",
       "agency": "OnlineKhabar",
@@ -114,26 +134,6 @@
       "summary": "Kathmandu, December 13 Tribhuvan Army Club stunned APF in the departmental derby final to win the women’s football gold at the 10th National Games 2083. In the final at Karnali Stadium in Birendranagar on Sunday, Army reversed a one-goal deficit to beat APF 2-...",
       "sourceName": "OnlineKhabar",
       "sourceUrl": "https://english.onlinekhabar.com/army-stuns-apf-to-win-football-gold.html"
-    },
-    {
-      "id": "act-live-10",
-      "category": "Domestic & Ministries",
-      "time": "Dec 14, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Kathmandu Metropolitan City Ward 31 inaugurates new administrative building with free water ATM",
-      "summary": "Kathmandu, December 13 The administrative building of Kathmandu Metropolitan City Ward 31 was formally inaugurated on Sunday. Services had been provided from the building even while it was under construction. After the interior structural work was completed, K...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/kathmandu-metropolitan-city-ward-31-inaugurates-new-administrative-building-with-free-water-atm.html"
-    },
-    {
-      "id": "act-live-11",
-      "category": "Domestic & Ministries",
-      "time": "Dec 14, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Probe committee recommends reassessment of seat allocation at Geta health sciences university",
-      "summary": "Kathmandu, December 13 A probe committee has recommended a reassessment of the seat allocation process at Shaheed Dasharath Chand University of Health Sciences (Geta), citing errors in the process for determining seats for MBBS and other academic programmes. T...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/probe-committee-seat-allocation-geta.html"
     }
   ],
   "protests": [
