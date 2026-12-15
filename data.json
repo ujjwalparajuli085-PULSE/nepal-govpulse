@@ -3,20 +3,50 @@
   "bsDate": "७ मंसिर २०८३, सोमबार",
   "leadDispatch": {
     "kicker": "Lead Dispatch • OnlineKhabar",
-    "title": "Opposition leaders urge President to summon special session of Parliament",
-    "summary": "Kathmandu, December 15 President Ramchandra Paudel has held discussions with opposition leaders who submitted a formal petition demanding the convening of a special session of Parliament. On Monday, 76 lawmakers from opposition parties submitted the petition, ...",
+    "title": "Inflation rises to 6.08 percent as imports, remittances and foreign reserves increase",
+    "summary": "Kathmandu, December 15 Consumer price inflation in Nepal rose to 6.08 percent in mid-November 2026, up from 1.11 percent in the same period last year, according to the latest macroeconomic report released by Nepal Rastra Bank (NRB). The average inflation durin...",
     "primaryLinkText": "Read on OnlineKhabar",
-    "primaryLinkUrl": "https://english.onlinekhabar.com/opposition-president-summon-session-of-parliament.html"
+    "primaryLinkUrl": "https://english.onlinekhabar.com/inflation-imports-remittances-up.html"
   },
   "breakingTicker": [
-    "Opposition leaders urge President to summon special session of Parliament",
-    "US, India sign trade deal on sidelines of G20 summit",
-    "Speaker questions staff discipline as Parliament general secretary cautions against political interference",
-    "NHRC summons Inam Sapkota’s wife"
+    "Inflation rises to 6.08 percent as imports, remittances and foreign reserves increase",
+    "Supreme Court orders government to submit documents on Ani Choying Drolma’s appointment",
+    "President Paudel summons House of Representatives session for December 23",
+    "Opposition leaders urge President to summon special session of Parliament"
   ],
   "activities": [
     {
       "id": "act-live-0",
+      "category": "Official & Diplomatic",
+      "time": "Dec 15, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Inflation rises to 6.08 percent as imports, remittances and foreign reserves increase",
+      "summary": "Kathmandu, December 15 Consumer price inflation in Nepal rose to 6.08 percent in mid-November 2026, up from 1.11 percent in the same period last year, according to the latest macroeconomic report released by Nepal Rastra Bank (NRB). The average inflation durin...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/inflation-imports-remittances-up.html"
+    },
+    {
+      "id": "act-live-1",
+      "category": "Judiciary & Law",
+      "time": "Dec 15, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Supreme Court orders government to submit documents on Ani Choying Drolma’s appointment",
+      "summary": "Kathmandu, December 15 The Supreme Court has ordered the government to submit documents related to the Cabinet decision appointing Ani Choying Drolma as vice-chairperson of the Lumbini Development Trust. A bench of Justices Balkrishna Dhakal and Janak Pandey i...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/supreme-court-orders-government-to-submit-documents-on-ani-choying-drolmas-appointment.html"
+    },
+    {
+      "id": "act-live-2",
+      "category": "Judiciary & Law",
+      "time": "Dec 15, 2026",
+      "agency": "OnlineKhabar",
+      "title": "President Paudel summons House of Representatives session for December 23",
+      "summary": "Kathmandu, December 15 President Ram Chandra Paudel has summoned a session of the House of Representatives for Wednesday, December 23, following a petition submitted by opposition parties. The meeting has been scheduled for 2pm on December 23, according to the...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/president-summon-house-of-representatives.html"
+    },
+    {
+      "id": "act-live-3",
       "category": "Judiciary & Law",
       "time": "Dec 15, 2026",
       "agency": "OnlineKhabar",
@@ -26,7 +56,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/opposition-president-summon-session-of-parliament.html"
     },
     {
-      "id": "act-live-1",
+      "id": "act-live-4",
       "category": "Official & Diplomatic",
       "time": "Dec 15, 2026",
       "agency": "OnlineKhabar",
@@ -36,7 +66,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/us-india-trade-deal-g20-summit.html"
     },
     {
-      "id": "act-live-2",
+      "id": "act-live-5",
       "category": "Domestic & Ministries",
       "time": "Dec 15, 2026",
       "agency": "OnlineKhabar",
@@ -46,7 +76,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/speaker-staff-discipline-parliament-general-secretary.html"
     },
     {
-      "id": "act-live-3",
+      "id": "act-live-6",
       "category": "Judiciary & Law",
       "time": "Dec 15, 2026",
       "agency": "OnlineKhabar",
@@ -56,7 +86,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/nhrc-summons-inam-sapkotas-wife.html"
     },
     {
-      "id": "act-live-4",
+      "id": "act-live-7",
       "category": "Domestic & Ministries",
       "time": "Dec 15, 2026",
       "agency": "OnlineKhabar",
@@ -66,7 +96,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/10-marquee-players-of-the-10-teams.html"
     },
     {
-      "id": "act-live-5",
+      "id": "act-live-8",
       "category": "Domestic & Ministries",
       "time": "Dec 15, 2026",
       "agency": "OnlineKhabar",
@@ -76,7 +106,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/gurkhas-waiti-for-equality-promised.html"
     },
     {
-      "id": "act-live-6",
+      "id": "act-live-9",
       "category": "Domestic & Ministries",
       "time": "Dec 15, 2026",
       "agency": "OnlineKhabar",
@@ -86,7 +116,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/investors-oppose-licence-restrictions-electricity-law.html"
     },
     {
-      "id": "act-live-7",
+      "id": "act-live-10",
       "category": "Domestic & Ministries",
       "time": "Dec 15, 2026",
       "agency": "OnlineKhabar",
@@ -96,7 +126,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/2603-students-graduate-at-ku.html"
     },
     {
-      "id": "act-live-8",
+      "id": "act-live-11",
       "category": "Domestic & Ministries",
       "time": "Dec 15, 2026",
       "agency": "OnlineKhabar",
@@ -104,36 +134,6 @@
       "summary": "Kathmandu, December 15 With Poush approaching and the sugar mills’ operating schedule drawing near, the government has still not fixed the minimum support price for sugarcane. Even by Tuesday, the final day of Mangsir, the government had offered nothing beyond...",
       "sourceName": "OnlineKhabar",
       "sourceUrl": "https://english.onlinekhabar.com/govt-yet-to-fix-sugarcane-price-as-farmers-grow-frustrated.html"
-    },
-    {
-      "id": "act-live-9",
-      "category": "Domestic & Ministries",
-      "time": "Dec 15, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Mosquitoes more attracted to people who drink beer and share beds, study finds",
-      "summary": "A new study suggests that mosquitoes may be more attracted to people who drink beer and share a bed with someone else at night. The findings indicate that such individuals may be more likely to be bitten by mosquitoes than others. The research was conducted by...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/mosquitoes-more-attracted-to-people-who-drink-beer-and-share-beds-study-finds.html"
-    },
-    {
-      "id": "act-live-10",
-      "category": "Domestic & Ministries",
-      "time": "Dec 15, 2026",
-      "agency": "OnlineKhabar",
-      "title": "MP Acharya urges government to finalise new Rasuwagadhi border crossing and highway alignment",
-      "summary": "Kathmandu, December 15 Rasuwa lawmaker Mohan Acharya has drawn the government’s attention to delays in the reconstruction and rehabilitation of areas affected by the August 26 Bhotekoshi-Trishuli floods, which caused extensive damage to lives, infrastructure a...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/mp-acharya-urges-government-to-finalise-new-rasuwagadhi-border-crossing-and-highway-alignment.html"
-    },
-    {
-      "id": "act-live-11",
-      "category": "Domestic & Ministries",
-      "time": "Dec 15, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Beni Bazaar Protection Project moves forward after flood damage",
-      "summary": "Myagdi, December 15 A project to protect Beni Bazaar, the district headquarters of Myagdi, from river erosion has moved forward following damage caused by flooding in the Kaligandaki River last October. The floods damaged a riverbank protection wall and a sect...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/beni-bazaar-protection-project-moves-forward-after-flood-damage.html"
     }
   ],
   "protests": [
