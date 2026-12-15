@@ -3,20 +3,60 @@
   "bsDate": "७ मंसिर २०८३, सोमबार",
   "leadDispatch": {
     "kicker": "Lead Dispatch • OnlineKhabar",
-    "title": "RSP whip Dhital questions focus on control over safe spaces for young people",
-    "summary": "Kathmandu, December 15 Rastriya Swatantra Party (RSP) Whip Krantishikha Dhital has questioned the government’s rule requiring two or more people staying together at a hotel or guesthouse to sign a consent form. Referring to the death of 17-year-old Aakriti, wh...",
+    "title": "Tikendra Thapa joins Dhangadhi FC as City Star",
+    "summary": "Kathmandu, December 15 Dhangadhi FC has signed goalkeeper Tikendra Singh Thapa as its ‘City Star’ for the first edition of the Nepal Football League (NFL). The club announced on Monday that Tikendra had joined the team in that category. For the NFL, Dhangadhi ...",
     "primaryLinkText": "Read on OnlineKhabar",
-    "primaryLinkUrl": "https://english.onlinekhabar.com/dhital-questions-control-over-safe-spaces.html"
+    "primaryLinkUrl": "https://english.onlinekhabar.com/tikendra-thapa-joins-dhangadhi.html"
   },
   "breakingTicker": [
-    "RSP whip Dhital questions focus on control over safe spaces for young people",
-    "How officials and businesspeople allegedly enabled Rs 2.17 billion Malaysia medical fraud",
-    "President Paudel calls opposition leaders for talks on special parliamentary session",
-    "76 opposition lawmakers petition President to summon Parliament"
+    "Tikendra Thapa joins Dhangadhi FC as City Star",
+    "Opposition invokes constitutional provision to demand special parliamentary session",
+    "Gold price falls by Rs 1,600 per tola, silver drops by Rs 70",
+    "Bestinet’s migrant worker recruitment network links alleged fraud in Bangladesh and Nepal"
   ],
   "activities": [
     {
       "id": "act-live-0",
+      "category": "Domestic & Ministries",
+      "time": "Dec 15, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Tikendra Thapa joins Dhangadhi FC as City Star",
+      "summary": "Kathmandu, December 15 Dhangadhi FC has signed goalkeeper Tikendra Singh Thapa as its ‘City Star’ for the first edition of the Nepal Football League (NFL). The club announced on Monday that Tikendra had joined the team in that category. For the NFL, Dhangadhi ...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/tikendra-thapa-joins-dhangadhi.html"
+    },
+    {
+      "id": "act-live-2",
+      "category": "Judiciary & Law",
+      "time": "Dec 15, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Opposition invokes constitutional provision to demand special parliamentary session",
+      "summary": "Kathmandu, December 15 Seventy-six members of the House of Representatives have submitted a formal petition to President Ram Chandra Paudel, demanding that he summon a session of the Federal Parliament. Lawmakers from five opposition parties—the Nepali Congres...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/opposition-constitution-special-session.html"
+    },
+    {
+      "id": "act-live-3",
+      "category": "Domestic & Ministries",
+      "time": "Dec 15, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Gold price falls by Rs 1,600 per tola, silver drops by Rs 70",
+      "summary": "Kathmandu, December 15 Gold and silver prices declined again on Tuesday, according to the Federation of Nepal Gold and Silver Dealers’ Association. The price of gold fell by Rs 1,600 per tola to Rs 249,300, down from Rs 250,900 on the previous day. Gold had re...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/gold-price-falls-4.html"
+    },
+    {
+      "id": "act-live-4",
+      "category": "Domestic & Ministries",
+      "time": "Dec 15, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Bestinet’s migrant worker recruitment network links alleged fraud in Bangladesh and Nepal",
+      "summary": "Kathmandu, December 15 On January 22, 2026, Bloomberg published an investigative report titled ‘Everyone Gets a Cut, and Migrant Workers Pay the Price’. The report examined corruption, financial dealings, middlemen and exploitation in the recruitment system fo...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/bestinets-migrant-recruitment-fraud.html"
+    },
+    {
+      "id": "act-live-5",
       "category": "Domestic & Ministries",
       "time": "Dec 15, 2026",
       "agency": "OnlineKhabar",
@@ -26,7 +66,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/dhital-questions-control-over-safe-spaces.html"
     },
     {
-      "id": "act-live-1",
+      "id": "act-live-6",
       "category": "Judiciary & Law",
       "time": "Dec 15, 2026",
       "agency": "OnlineKhabar",
@@ -36,7 +76,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/how-malaysia-fraud-happened.html"
     },
     {
-      "id": "act-live-2",
+      "id": "act-live-7",
       "category": "Domestic & Ministries",
       "time": "Dec 15, 2026",
       "agency": "OnlineKhabar",
@@ -46,7 +86,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/president-calls-opposition-leaders.html"
     },
     {
-      "id": "act-live-4",
+      "id": "act-live-9",
       "category": "Judiciary & Law",
       "time": "Dec 15, 2026",
       "agency": "OnlineKhabar",
@@ -56,7 +96,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/opposition-petition-president-parliament.html"
     },
     {
-      "id": "act-live-5",
+      "id": "act-live-10",
       "category": "Judiciary & Law",
       "time": "Dec 15, 2026",
       "agency": "OnlineKhabar",
@@ -66,7 +106,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/malaysia-medical-check-up-fraud-case.html"
     },
     {
-      "id": "act-live-6",
+      "id": "act-live-11",
       "category": "Domestic & Ministries",
       "time": "Dec 15, 2026",
       "agency": "OnlineKhabar",
@@ -76,69 +116,40 @@
       "sourceUrl": "https://english.onlinekhabar.com/sita-ram-swayamvar-held-in-janakpurdham-as-bibaha-panchami-festival-celebrations-continue.html"
     },
     {
-      "id": "act-live-7",
-      "category": "Media & Civic",
-      "time": "Dec 15, 2026",
-      "agency": "OnlineKhabar",
-      "title": "President Paudel issues ordinance to amend forest and environment laws",
-      "summary": "Kathmandu, December 14 President Ram Chandra Paudel has issued another ordinance, the President’s Office said on Monday. According to President’s Office spokesperson Madan Koirala, Paudel issued the Ordinance to Amend Some Nepal Acts Related to Forests and the...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/president-ordinance-forest-environment.html"
-    },
-    {
-      "id": "act-live-8",
-      "category": "Domestic & Ministries",
-      "time": "Dec 15, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Trees harvested in Godawari for 12-year Rato Machhindranath Festival",
-      "summary": "Kathmandu, December 14 Trees have been felled in the Godawari-Phulchoki Forest Conservation Area for preparations for the 12-year Rato Machhindranath festival. Hariram Subedi, chief of the Lalitpur office of the Guthi Corporation, said it was customary to brin...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/trees-harvested-in-godawari-for-12-year-rato-machhindranath-festival.html"
-    },
-    {
-      "id": "act-live-9",
-      "category": "Domestic & Ministries",
-      "time": "Dec 15, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Election Commission did not register Deuba faction’s petition today",
-      "summary": "Kathmandu, December 14 The Election Commission did not register a petition submitted by Sher Bahadur Deuba’s faction of the Nepali Congress on Monday. The petition sought to update the party’s working committee elected at the faction’s general convention. Lead...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/did-not-register-deuba-factions.html"
-    },
-    {
-      "id": "act-live-10",
-      "category": "Judiciary & Law",
-      "time": "Dec 15, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Police send 25 phones seized from government employees in Kathmandu for forensic examination",
-      "summary": "Kathmandu, December 14 Police have sent 25 mobile phones seized from government employees in Kathmandu to the Digital Forensic Lab (DFL) for examination. A police source said the phones, seized by a team from the Kathmandu Valley Crime Investigation Office, ha...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/phones-seized-forensic-exam.html"
-    },
-    {
-      "id": "act-live-11",
-      "category": "Official & Diplomatic",
-      "time": "Dec 15, 2026",
-      "agency": "OnlineKhabar",
-      "title": "If China’s economy slows down, Nepal and the world will feel the impact",
-      "summary": "China’s economic performance is no longer merely a national concern; it has become an important determinant of global economic stability, with significant implications for Nepal and the wider South Asian region. As world leaders gather for the G20 Summit, inte...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/china-economy-nepal-world-impact.html"
-    },
-    {
       "id": "act-live-12",
-      "category": "Official & Diplomatic",
+      "category": "Domestic & Ministries",
       "time": "Dec 15, 2026",
       "agency": "Nepal News",
-      "title": "Guterres leaves UN with warning over global crises and growing divisions",
-      "summary": "MANHATTAN: The outgoing UN Secretary-General António Guterres said Monday he was leaving office with a heavy heart, citing deepening geopolitical divisions, expanding conflicts and mounting threats from climate change and artificial intelligence. Addressing th...",
+      "title": "Gold, silver prices decline",
+      "summary": "KATHMANDU: Gold and silver prices declined in the domestic market on Tuesday. According to the Federation of Nepal Gold and Silver Dealers’ Association, the price of gold dropped by Rs 1,600 per tola. The price of fine gold is now set at Rs 249,300 per tola. O...",
       "sourceName": "Nepal News",
-      "sourceUrl": "https://english.nepalnews.com/s/international/guterres-leaves-un-with-warning-over-global-crises-and-growing-divisions/"
+      "sourceUrl": "https://english.nepalnews.com/s/business/gold-silver-prices-decline-6/"
+    },
+    {
+      "id": "act-live-13",
+      "category": "Domestic & Ministries",
+      "time": "Dec 15, 2026",
+      "agency": "Nepal News",
+      "title": "Mangsebung forwards preparation to set up Mundum School",
+      "summary": "ILAM: Mangsebung Rural Municipality in the district has forwarded preparations to set up a ‘Mundum Pathshala’ in a bid to preserve indigenous civilization, culture and language, and transfer Mundum, the traditional indigenous knowledge system of Kirat Rai comm...",
+      "sourceName": "Nepal News",
+      "sourceUrl": "https://english.nepalnews.com/s/travel-tourism/mangsebung-forwards-preparation-to-set-up-mundum-school/"
     }
   ],
   "protests": [
     {
-      "id": "prot-live-3",
+      "id": "prot-live-1",
+      "zone": "National / Kathmandu",
+      "location": "Kathmandu / Nepal",
+      "date": "Dec 15, 2026",
+      "group": "Doctors warn of metabolic and cardiac risks as Govinda KC’s condition worsens",
+      "demand": "Kathmandu, December 15 Doctors have said the health condition of fasting protester Dr Govinda KC, who has been on a hunger strike in Bardibas for four days, is becoming critical. According to a press statement issued by Bardibas Hospital, KC’s blood sugar leve...",
+      "status": "Reported Today",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/govinda-kcs-condition-worsens.html"
+    },
+    {
+      "id": "prot-live-8",
       "zone": "National / Kathmandu",
       "location": "Kathmandu / Nepal",
       "date": "Dec 15, 2026",
