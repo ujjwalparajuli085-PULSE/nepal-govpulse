@@ -3,20 +3,80 @@
   "bsDate": "७ मंसिर २०८३, सोमबार",
   "leadDispatch": {
     "kicker": "Lead Dispatch • OnlineKhabar",
-    "title": "Govt yet to fix sugarcane price as farmers grow frustrated",
-    "summary": "Kathmandu, December 15 With Poush approaching and the sugar mills’ operating schedule drawing near, the government has still not fixed the minimum support price for sugarcane. Even by Tuesday, the final day of Mangsir, the government had offered nothing beyond...",
+    "title": "Speaker questions staff discipline as Parliament general secretary cautions against political interference",
+    "summary": "Kathmandu, December 15 The relationship between the Speaker, who leads the Federal Parliament politically, and the general secretary, who heads its administration, can significantly influence the functioning and progress of the legislature. At the 20th Federal...",
     "primaryLinkText": "Read on OnlineKhabar",
-    "primaryLinkUrl": "https://english.onlinekhabar.com/govt-yet-to-fix-sugarcane-price-as-farmers-grow-frustrated.html"
+    "primaryLinkUrl": "https://english.onlinekhabar.com/speaker-staff-discipline-parliament-general-secretary.html"
   },
   "breakingTicker": [
-    "Govt yet to fix sugarcane price as farmers grow frustrated",
-    "Mosquitoes more attracted to people who drink beer and share beds, study finds",
-    "MP Acharya urges government to finalise new Rasuwagadhi border crossing and highway alignment",
-    "Beni Bazaar Protection Project moves forward after flood damage"
+    "Speaker questions staff discipline as Parliament general secretary cautions against political interference",
+    "NHRC summons Inam Sapkota’s wife",
+    "Nepal Football League: These are the 10 marquee players of the 10 teams",
+    "Gurkhas still waiting for the equality they were promised"
   ],
   "activities": [
     {
       "id": "act-live-0",
+      "category": "Domestic & Ministries",
+      "time": "Dec 15, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Speaker questions staff discipline as Parliament general secretary cautions against political interference",
+      "summary": "Kathmandu, December 15 The relationship between the Speaker, who leads the Federal Parliament politically, and the general secretary, who heads its administration, can significantly influence the functioning and progress of the legislature. At the 20th Federal...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/speaker-staff-discipline-parliament-general-secretary.html"
+    },
+    {
+      "id": "act-live-1",
+      "category": "Judiciary & Law",
+      "time": "Dec 15, 2026",
+      "agency": "OnlineKhabar",
+      "title": "NHRC summons Inam Sapkota’s wife",
+      "summary": "Kathmandu, December 15 The National Human Rights Commission (NHRC) has summoned Kavita Pandey, the wife of Inam Sapkota, who is currently in police custody. Pandey has been asked to appear at the commission’s office at 11 am on Wednesday, according to a source...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/nhrc-summons-inam-sapkotas-wife.html"
+    },
+    {
+      "id": "act-live-2",
+      "category": "Domestic & Ministries",
+      "time": "Dec 15, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Nepal Football League: These are the 10 marquee players of the 10 teams",
+      "summary": "Kathmandu, December 15 The teams taking part in the first edition of the Nepal Football League (NFL) are continuing to sign players, from marquee players to City Stars. Ten teams have been confirmed for the NFL, which is being prepared to begin on February 13....",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/10-marquee-players-of-the-10-teams.html"
+    },
+    {
+      "id": "act-live-3",
+      "category": "Domestic & Ministries",
+      "time": "Dec 15, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Gurkhas still waiting for the equality they were promised",
+      "summary": "When British Ambassador to Nepal Rob Fenn stated that it “could be a tragedy if this dispute poisoned a beautiful history”, he expressed a sentiment shared by many on both sides. Few would dispute that the bond between Britain and Nepal, forged over more than ...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/gurkhas-waiti-for-equality-promised.html"
+    },
+    {
+      "id": "act-live-4",
+      "category": "Domestic & Ministries",
+      "time": "Dec 15, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Energy investors oppose new licence restrictions under electricity law amendments",
+      "summary": "Kathmandu, December 15 The government’s decision to open the door for private sector participation in electricity trading through amendments to the Nepal Electricity Authority Act, 1984, and the Electricity Act, 1992, has drawn criticism from energy investors,...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/investors-oppose-licence-restrictions-electricity-law.html"
+    },
+    {
+      "id": "act-live-5",
+      "category": "Domestic & Ministries",
+      "time": "Dec 15, 2026",
+      "agency": "OnlineKhabar",
+      "title": "2,603 students graduate at KU’s 32nd convocation",
+      "summary": "Kavrepalanchowk, December 15 In the first phase of Kathmandu University’s (KU) 32nd convocation, 2,603 students have graduated. At the convocation held at the university on Tuesday, 1,134 men (43.57 percent) and 1,469 women (56.43 percent) received their degre...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/2603-students-graduate-at-ku.html"
+    },
+    {
+      "id": "act-live-6",
       "category": "Domestic & Ministries",
       "time": "Dec 15, 2026",
       "agency": "OnlineKhabar",
@@ -26,7 +86,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/govt-yet-to-fix-sugarcane-price-as-farmers-grow-frustrated.html"
     },
     {
-      "id": "act-live-1",
+      "id": "act-live-7",
       "category": "Domestic & Ministries",
       "time": "Dec 15, 2026",
       "agency": "OnlineKhabar",
@@ -36,7 +96,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/mosquitoes-more-attracted-to-people-who-drink-beer-and-share-beds-study-finds.html"
     },
     {
-      "id": "act-live-2",
+      "id": "act-live-8",
       "category": "Domestic & Ministries",
       "time": "Dec 15, 2026",
       "agency": "OnlineKhabar",
@@ -46,7 +106,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/mp-acharya-urges-government-to-finalise-new-rasuwagadhi-border-crossing-and-highway-alignment.html"
     },
     {
-      "id": "act-live-3",
+      "id": "act-live-9",
       "category": "Domestic & Ministries",
       "time": "Dec 15, 2026",
       "agency": "OnlineKhabar",
@@ -56,7 +116,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/beni-bazaar-protection-project-moves-forward-after-flood-damage.html"
     },
     {
-      "id": "act-live-4",
+      "id": "act-live-10",
       "category": "Domestic & Ministries",
       "time": "Dec 15, 2026",
       "agency": "OnlineKhabar",
@@ -66,79 +126,19 @@
       "sourceUrl": "https://english.onlinekhabar.com/arya-avalokiteshvara-idol-reinstalled-at-its-original-shrine.html"
     },
     {
-      "id": "act-live-6",
-      "category": "Judiciary & Law",
-      "time": "Dec 15, 2026",
-      "agency": "OnlineKhabar",
-      "title": "31 sacks of Shaligram stones seized in Mustang",
-      "summary": "Mustang, December 15 Nepal Police have seized 31 sacks of Shaligram stones that were being transported concealed in a jeep from Lete in Thasang Rural Municipality-3. The District Police Office, Mustang, said the stones were seized on Monday during a routine in...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/31-sacks-of-shaligram-stones-seized-in-mustang.html"
-    },
-    {
-      "id": "act-live-7",
-      "category": "Judiciary & Law",
-      "time": "Dec 15, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Two arrested with pangolin scales",
-      "summary": "Kathmandu, December 15 Two people have been arrested with pangolin scales. The arrested individuals have been identified as 33-year-old Nil Bahadur Adhikari and 34-year-old Dhan Bahadur Khadka, both from Fasku in Shailung Rural Municipality-7 of Dolakha distri...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/two-arrested-with-pangolin-scales.html"
-    },
-    {
-      "id": "act-live-8",
-      "category": "Domestic & Ministries",
-      "time": "Dec 15, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Timure Health Post resumes services",
-      "summary": "Rasuwa, December 15 The Timure Health Post, which was damaged by the Bhotekoshi floods on August 26, has resumed services through a temporary arrangement. The health post has been relocated to Khaidi in Gosaikunda Rural Municipality-2. According to Bimal Ghimi...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/timure-health-post-resumes-services.html"
-    },
-    {
-      "id": "act-live-9",
-      "category": "Official & Diplomatic",
-      "time": "Dec 15, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Extreme heat and toxic gases slow rescue efforts after India coal mine blast",
-      "summary": "Kathmandu, December 15 Rescue operations at a coal mine in India’s West Bengal state have been hampered by toxic gases and extreme heat following a deadly explosion, with 57 workers feared trapped underground. Rescuers have managed to reach only about halfway ...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/slow-rescue-india-coal-mine-blast.html"
-    },
-    {
-      "id": "act-live-10",
-      "category": "Domestic & Ministries",
-      "time": "Dec 15, 2026",
-      "agency": "OnlineKhabar",
-      "title": "How to make a natural household cleaner using lemon peels",
-      "summary": "Lemons are a staple in our kitchens. We regularly use them in pickles, vegetable dishes and tea, or add their juice to warm water. However, after squeezing out the juice, we often discard the peels as useless. In fact, lemon peels can be quite useful for house...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/how-to-make-a-natural-household-cleaner-using-lemon-peels.html"
-    },
-    {
-      "id": "act-live-11",
-      "category": "Domestic & Ministries",
-      "time": "Dec 15, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Banks continue to cut fixed deposit interest rates in Poush",
-      "summary": "Kathmandu, December 15 The downward trend in interest rates offered by banks on fixed deposits has continued into Poush. According to the interest rate schedules published by banks for the month, the average maximum interest rate on individual fixed deposits h...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/banks-continue-to-cut-fixed-deposit-interest-rates-in-poush.html"
-    },
-    {
       "id": "act-live-12",
-      "category": "Domestic & Ministries",
+      "category": "Judiciary & Law",
       "time": "Dec 15, 2026",
       "agency": "Nepal News",
-      "title": "Xtreme’s extreme corporate cash silences public conscience in Nepal",
-      "summary": "KATHMANDU: When you walk down Balkhu to Tribhuvan University or through any bustling chowk from Birtamod to Dhangadhi, you will find that one hoarding board dominates the streets. Yes, no matter where you travel across Nepal, the bright, metallic cans and over...",
+      "title": "Pakistan ambassador, Lumbini chief minister discuss expanding bilateral cooperation",
+      "summary": "BUTWAL: The Pakistan’s Ambassador to Nepal Mohammad Aamir Khan paid a courtesy call on Lumbini Province Chief Minister Chet Narayan Acharya on Tuesday, with discussions focusing on strengthening relations between the two countries. During the meeting, the two ...",
       "sourceName": "Nepal News",
-      "sourceUrl": "https://english.nepalnews.com/s/business/xtremes-extreme-corporate-cash-silences-public-conscience-in-nepal/"
+      "sourceUrl": "https://english.nepalnews.com/s/diplomacy/pakistan-ambassador-lumbini-chief-minister-discuss-expanding-bilateral-cooperation/"
     }
   ],
   "protests": [
     {
-      "id": "prot-live-5",
+      "id": "prot-live-11",
       "zone": "National / Kathmandu",
       "location": "Kathmandu / Nepal",
       "date": "Dec 15, 2026",
@@ -147,17 +147,6 @@
       "status": "Reported Today",
       "sourceName": "OnlineKhabar",
       "sourceUrl": "https://english.onlinekhabar.com/legacy-of-lain-singh-bangdel.html"
-    },
-    {
-      "id": "prot-live-17",
-      "zone": "National / Kathmandu",
-      "location": "Kathmandu / Nepal",
-      "date": "Dec 15, 2026",
-      "group": "Dr Govinda KC’s health deteriorates on fourth day of hunger strike",
-      "demand": "BARDIBAS: The health of Dr. Govinda KC, who has been on a hunger strike in Bardibas for four days, is becoming critical, doctors have warned. According to a statement issued by Bardibas Hospital, KC’s blood sugar and blood pressure levels are falling, urine ou...",
-      "status": "Reported Today",
-      "sourceName": "Nepal News",
-      "sourceUrl": "https://english.nepalnews.com/s/nation/dr-govinda-kcs-health-deteriorates-on-fourth-day-of-hunger-strike/"
     }
   ],
   "rumors": [
