@@ -3,20 +3,50 @@
   "bsDate": "७ मंसिर २०८३, सोमबार",
   "leadDispatch": {
     "kicker": "Lead Dispatch • OnlineKhabar",
-    "title": "76 opposition lawmakers petition President to summon Parliament",
-    "summary": "Kathmandu, December 14 Opposition parties have submitted a formal petition to President Ram Chandra Paudel, demanding that the Federal Parliament be summoned. A total of 76 lawmakers signed the petition seeking a parliamentary session. Bhishmaraj Angdembe, lea...",
+    "title": "RSP whip Dhital questions focus on control over safe spaces for young people",
+    "summary": "Kathmandu, December 15 Rastriya Swatantra Party (RSP) Whip Krantishikha Dhital has questioned the government’s rule requiring two or more people staying together at a hotel or guesthouse to sign a consent form. Referring to the death of 17-year-old Aakriti, wh...",
     "primaryLinkText": "Read on OnlineKhabar",
-    "primaryLinkUrl": "https://english.onlinekhabar.com/opposition-petition-president-parliament.html"
+    "primaryLinkUrl": "https://english.onlinekhabar.com/dhital-questions-control-over-safe-spaces.html"
   },
   "breakingTicker": [
-    "76 opposition lawmakers petition President to summon Parliament",
-    "28 charged in Rs 2.17 billion Malaysia medical check-up fraud case",
-    "Sita-Ram Swayamvar held in Janakpurdham as Bibaha Panchami festival celebrations continue",
-    "President Paudel issues ordinance to amend forest and environment laws"
+    "RSP whip Dhital questions focus on control over safe spaces for young people",
+    "How officials and businesspeople allegedly enabled Rs 2.17 billion Malaysia medical fraud",
+    "President Paudel calls opposition leaders for talks on special parliamentary session",
+    "76 opposition lawmakers petition President to summon Parliament"
   ],
   "activities": [
     {
+      "id": "act-live-0",
+      "category": "Domestic & Ministries",
+      "time": "Dec 15, 2026",
+      "agency": "OnlineKhabar",
+      "title": "RSP whip Dhital questions focus on control over safe spaces for young people",
+      "summary": "Kathmandu, December 15 Rastriya Swatantra Party (RSP) Whip Krantishikha Dhital has questioned the government’s rule requiring two or more people staying together at a hotel or guesthouse to sign a consent form. Referring to the death of 17-year-old Aakriti, wh...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/dhital-questions-control-over-safe-spaces.html"
+    },
+    {
       "id": "act-live-1",
+      "category": "Judiciary & Law",
+      "time": "Dec 15, 2026",
+      "agency": "OnlineKhabar",
+      "title": "How officials and businesspeople allegedly enabled Rs 2.17 billion Malaysia medical fraud",
+      "summary": "Kathmandu, December 15 The Central Investigation Bureau (CIB) of Nepal Police has filed fraud and organised crime charges against 28 people at the Kathmandu District Court for allegedly collecting money illegally from Nepali workers travelling to Malaysia. The...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/how-malaysia-fraud-happened.html"
+    },
+    {
+      "id": "act-live-2",
+      "category": "Domestic & Ministries",
+      "time": "Dec 15, 2026",
+      "agency": "OnlineKhabar",
+      "title": "President Paudel calls opposition leaders for talks on special parliamentary session",
+      "summary": "Kathmandu, December 15 President Ramchandra Paudel has invited opposition party leaders who petitioned for a special session of Parliament for discussions at the President’s Office on Tuesday. On Monday, 76 lawmakers submitted a formal petition demanding that ...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/president-calls-opposition-leaders.html"
+    },
+    {
+      "id": "act-live-4",
       "category": "Judiciary & Law",
       "time": "Dec 15, 2026",
       "agency": "OnlineKhabar",
@@ -26,7 +56,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/opposition-petition-president-parliament.html"
     },
     {
-      "id": "act-live-2",
+      "id": "act-live-5",
       "category": "Judiciary & Law",
       "time": "Dec 15, 2026",
       "agency": "OnlineKhabar",
@@ -36,7 +66,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/malaysia-medical-check-up-fraud-case.html"
     },
     {
-      "id": "act-live-3",
+      "id": "act-live-6",
       "category": "Domestic & Ministries",
       "time": "Dec 15, 2026",
       "agency": "OnlineKhabar",
@@ -46,7 +76,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/sita-ram-swayamvar-held-in-janakpurdham-as-bibaha-panchami-festival-celebrations-continue.html"
     },
     {
-      "id": "act-live-4",
+      "id": "act-live-7",
       "category": "Media & Civic",
       "time": "Dec 15, 2026",
       "agency": "OnlineKhabar",
@@ -56,7 +86,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/president-ordinance-forest-environment.html"
     },
     {
-      "id": "act-live-5",
+      "id": "act-live-8",
       "category": "Domestic & Ministries",
       "time": "Dec 15, 2026",
       "agency": "OnlineKhabar",
@@ -66,7 +96,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/trees-harvested-in-godawari-for-12-year-rato-machhindranath-festival.html"
     },
     {
-      "id": "act-live-6",
+      "id": "act-live-9",
       "category": "Domestic & Ministries",
       "time": "Dec 15, 2026",
       "agency": "OnlineKhabar",
@@ -76,7 +106,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/did-not-register-deuba-factions.html"
     },
     {
-      "id": "act-live-7",
+      "id": "act-live-10",
       "category": "Judiciary & Law",
       "time": "Dec 15, 2026",
       "agency": "OnlineKhabar",
@@ -86,7 +116,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/phones-seized-forensic-exam.html"
     },
     {
-      "id": "act-live-8",
+      "id": "act-live-11",
       "category": "Official & Diplomatic",
       "time": "Dec 15, 2026",
       "agency": "OnlineKhabar",
@@ -96,49 +126,19 @@
       "sourceUrl": "https://english.onlinekhabar.com/china-economy-nepal-world-impact.html"
     },
     {
-      "id": "act-live-9",
-      "category": "Judiciary & Law",
-      "time": "Dec 15, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Malaysia fraud case filed against 28 people, Rs 2.17 billion claimed",
-      "summary": "Kathmandu, December 14 A case has been filed over the fraud involving health checkups for Nepali workers bound for Malaysia. The Kathmandu District Government Attorney’s Office filed the case at the Kathmandu District Court on Monday. It did so after a two-mon...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/malaysia-fraud-case-filed.html"
-    },
-    {
-      "id": "act-live-10",
+      "id": "act-live-12",
       "category": "Official & Diplomatic",
       "time": "Dec 15, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Severe cold disrupts daily life in Upper Mustang",
-      "summary": "Mustang, December 14 Temperatures have plunged in Mustang following snowfall in the high-altitude areas, making daily life difficult for residents and disrupting their routine activities. Light snowfall was recorded on Friday at the Nepal-China Korala border p...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/severe-cold-disrupts-daily-life-in-upper-mustang.html"
-    },
-    {
-      "id": "act-live-11",
-      "category": "Domestic & Ministries",
-      "time": "Dec 15, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Deuba faction challenges recognition of Gagan Thapa-led Nepali Congress at Election Commission",
-      "summary": "Kathmandu, December 14 Leaders of the Sher Bahadur Deuba faction of the Nepali Congress have reached the Election Commission and urged it to update the details of their faction’s central working committee. The leaders met Chief Election Commissioner Man Bahadu...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/deuba-faction-challenges-thapa.html"
-    },
-    {
-      "id": "act-live-12",
-      "category": "Domestic & Ministries",
-      "time": "Dec 15, 2026",
       "agency": "Nepal News",
-      "title": "President Paudel to Hold Talks with Opposition Leaders Today",
-      "summary": "On Monday, opposition parties submitted a petition to the presiadent's office demanding the commencement of a parliamentary session, backed by the signatures of 76 lawmakers.",
+      "title": "Guterres leaves UN with warning over global crises and growing divisions",
+      "summary": "MANHATTAN: The outgoing UN Secretary-General António Guterres said Monday he was leaving office with a heavy heart, citing deepening geopolitical divisions, expanding conflicts and mounting threats from climate change and artificial intelligence. Addressing th...",
       "sourceName": "Nepal News",
-      "sourceUrl": "https://english.nepalnews.com/s/politics/president-paudel-to-hold-talks-with-opposition-leaders-today/"
+      "sourceUrl": "https://english.nepalnews.com/s/international/guterres-leaves-un-with-warning-over-global-crises-and-growing-divisions/"
     }
   ],
   "protests": [
     {
-      "id": "prot-live-0",
+      "id": "prot-live-3",
       "zone": "National / Kathmandu",
       "location": "Kathmandu / Nepal",
       "date": "Dec 15, 2026",
