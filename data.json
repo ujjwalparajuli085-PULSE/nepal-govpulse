@@ -3,20 +3,30 @@
   "bsDate": "७ मंसिर २०८३, सोमबार",
   "leadDispatch": {
     "kicker": "Lead Dispatch • OnlineKhabar",
-    "title": "Tatopani border point to reopen temporarily from today",
-    "summary": "Kathmandu, December 16 The Tatopani border point between Nepal and China will temporarily reopen from Wednesday, according to the Ministry of Foreign Affairs. The ministry said it received the information from the Chinese Embassy in Kathmandu. According to the...",
+    "title": "When the state reaches into your phone, where does the law draw the line?",
+    "summary": "Kathmandu, December 16 Last Saturday, a female non-gazetted officer at a land revenue office in the Kathmandu Valley was spending her day off at home when her phone rang. The caller introduced himself as a police officer from the Kathmandu Valley Crime Investi...",
     "primaryLinkText": "Read on OnlineKhabar",
-    "primaryLinkUrl": "https://english.onlinekhabar.com/tatopani-border-reopen-temporarily.html"
+    "primaryLinkUrl": "https://english.onlinekhabar.com/phone-seize-against-law.html"
   },
   "breakingTicker": [
+    "When the state reaches into your phone, where does the law draw the line?",
     "Tatopani border point to reopen temporarily from today",
     "Parliament will convene for at least a day on the basis of lawmakers’ petition, says RSP whip",
-    "Doctors’ revised OPD consultation fees come into effect today",
-    "Hot wires in our cold mountains"
+    "Doctors’ revised OPD consultation fees come into effect today"
   ],
   "activities": [
     {
       "id": "act-live-0",
+      "category": "Judiciary & Law",
+      "time": "Dec 16, 2026",
+      "agency": "OnlineKhabar",
+      "title": "When the state reaches into your phone, where does the law draw the line?",
+      "summary": "Kathmandu, December 16 Last Saturday, a female non-gazetted officer at a land revenue office in the Kathmandu Valley was spending her day off at home when her phone rang. The caller introduced himself as a police officer from the Kathmandu Valley Crime Investi...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/phone-seize-against-law.html"
+    },
+    {
+      "id": "act-live-1",
       "category": "Official & Diplomatic",
       "time": "Dec 16, 2026",
       "agency": "OnlineKhabar",
@@ -26,7 +36,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/tatopani-border-reopen-temporarily.html"
     },
     {
-      "id": "act-live-1",
+      "id": "act-live-2",
       "category": "Domestic & Ministries",
       "time": "Dec 16, 2026",
       "agency": "OnlineKhabar",
@@ -36,7 +46,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/parliament-convene-lawmakers-petition.html"
     },
     {
-      "id": "act-live-3",
+      "id": "act-live-4",
       "category": "Domestic & Ministries",
       "time": "Dec 16, 2026",
       "agency": "OnlineKhabar",
@@ -46,7 +56,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/revised-opd-consultation-fees.html"
     },
     {
-      "id": "act-live-4",
+      "id": "act-live-5",
       "category": "Official & Diplomatic",
       "time": "Dec 16, 2026",
       "agency": "OnlineKhabar",
@@ -56,7 +66,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/data-centre-and-climate-change.html"
     },
     {
-      "id": "act-live-5",
+      "id": "act-live-6",
       "category": "Judiciary & Law",
       "time": "Dec 16, 2026",
       "agency": "OnlineKhabar",
@@ -66,7 +76,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/kc-education-minister-geta-rushed.html"
     },
     {
-      "id": "act-live-6",
+      "id": "act-live-7",
       "category": "Domestic & Ministries",
       "time": "Dec 16, 2026",
       "agency": "OnlineKhabar",
@@ -76,7 +86,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/slaughterhouse-shut-no-inspection-rule.html"
     },
     {
-      "id": "act-live-7",
+      "id": "act-live-8",
       "category": "Official & Diplomatic",
       "time": "Dec 16, 2026",
       "agency": "OnlineKhabar",
@@ -86,7 +96,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/inflation-imports-remittances-up.html"
     },
     {
-      "id": "act-live-8",
+      "id": "act-live-9",
       "category": "Judiciary & Law",
       "time": "Dec 16, 2026",
       "agency": "OnlineKhabar",
@@ -96,7 +106,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/supreme-court-orders-government-to-submit-documents-on-ani-choying-drolmas-appointment.html"
     },
     {
-      "id": "act-live-9",
+      "id": "act-live-10",
       "category": "Judiciary & Law",
       "time": "Dec 16, 2026",
       "agency": "OnlineKhabar",
@@ -106,7 +116,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/president-summon-house-of-representatives.html"
     },
     {
-      "id": "act-live-10",
+      "id": "act-live-11",
       "category": "Judiciary & Law",
       "time": "Dec 16, 2026",
       "agency": "OnlineKhabar",
@@ -116,29 +126,19 @@
       "sourceUrl": "https://english.onlinekhabar.com/opposition-president-summon-session-of-parliament.html"
     },
     {
-      "id": "act-live-11",
-      "category": "Official & Diplomatic",
-      "time": "Dec 16, 2026",
-      "agency": "OnlineKhabar",
-      "title": "US, India sign trade deal on sidelines of G20 summit",
-      "summary": "Miami, December 15 The United States and India signed a trade agreement on Monday on the sidelines of the G20 summit in Miami, with US President Donald Trump describing it as “one of the biggest” deals ever, although the final tariff rates on Indian goods rema...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/us-india-trade-deal-g20-summit.html"
-    },
-    {
       "id": "act-live-12",
       "category": "Domestic & Ministries",
       "time": "Dec 16, 2026",
       "agency": "Nepal News",
-      "title": "22nd Lekhnath Festival to kick off in Pokhara from Thursday",
-      "summary": "GANDAKI: Pokhara is gearing up to host the 22nd edition of the Lekhnath Festival from Thursday, with preparations at Dandako Nak, Talchowk, in Pokhara Metropolitan City-27, Kaski, almost over. Organized by the Lekhnath Chamber of Commerce and Industry, the 13-...",
+      "title": "UML Parliamentary Party Meeting Begins in Koshi Amid Leadership Dispute",
+      "summary": "The session is currently underway at the Provincial Assembly building in Biratnagar, chaired by parliamentary party leader and Chief Minister Hikmat Kumar Karki. Provincial Committee Chairman Ghanshyam Khatiwada and Secretary Rajkumar Bhandari are also in atte...",
       "sourceName": "Nepal News",
-      "sourceUrl": "https://english.nepalnews.com/s/travel-tourism/22nd-lekhnath-festival-to-kick-off-in-pokhara-from-thursday/"
+      "sourceUrl": "https://english.nepalnews.com/s/politics/uml-parliamentary-party-meeting-begins-in-koshi-amid-leadership-dispute/"
     }
   ],
   "protests": [
     {
-      "id": "prot-live-2",
+      "id": "prot-live-3",
       "zone": "National / Kathmandu",
       "location": "Kathmandu / Nepal",
       "date": "Dec 16, 2026",
