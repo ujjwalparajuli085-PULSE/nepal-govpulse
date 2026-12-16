@@ -3,20 +3,90 @@
   "bsDate": "७ मंसिर २०८३, सोमबार",
   "leadDispatch": {
     "kicker": "Lead Dispatch • OnlineKhabar",
-    "title": "IPPAN welcomes government decision to extend RCOD for under-construction projects",
-    "summary": "Kathmandu, December 16 The Independent Power Producers’ Association, Nepal (IPPAN) has welcomed the government’s decision to extend the Required Commercial Operation Date (RCOD) for under-construction hydropower projects. IPPAN President Mohan Kumar Dangi said...",
+    "title": "Cold wave disrupts daily life in the Tarai",
+    "summary": "Saptari, December 16 Daily life across Madhes, including Saptari, has been severely affected by falling temperatures and intensifying cold conditions over the past three days. Thick fog, cold winds and rainfall on Saturday and Sunday have further lowered tempe...",
     "primaryLinkText": "Read on OnlineKhabar",
-    "primaryLinkUrl": "https://english.onlinekhabar.com/ippan-welcomes-government-decision-to-extend-rcod-for-under-construction-projects.html"
+    "primaryLinkUrl": "https://english.onlinekhabar.com/cold-wave-disrupts-daily-life-in-the-tarai.html"
   },
   "breakingTicker": [
-    "IPPAN welcomes government decision to extend RCOD for under-construction projects",
-    "Nepal’s ‘Elephants in the Fog’ misses Oscar shortlist",
-    "Morang groom turns wedding into campaign against child marriage",
-    "Nepali Congress forms new committee in Panchthar under Rupnarayan Jabegu’s leadership"
+    "Cold wave disrupts daily life in the Tarai",
+    "Revenue collection exceeds monthly target in Mangsir, reaches 94.4% of 5-month target",
+    "AI is advancing faster than its regulators can keep up",
+    "Big cats, bigger fears as human-wildlife conflict intensifies"
   ],
   "activities": [
     {
       "id": "act-live-0",
+      "category": "Domestic & Ministries",
+      "time": "Dec 16, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Cold wave disrupts daily life in the Tarai",
+      "summary": "Saptari, December 16 Daily life across Madhes, including Saptari, has been severely affected by falling temperatures and intensifying cold conditions over the past three days. Thick fog, cold winds and rainfall on Saturday and Sunday have further lowered tempe...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/cold-wave-disrupts-daily-life-in-the-tarai.html"
+    },
+    {
+      "id": "act-live-1",
+      "category": "Domestic & Ministries",
+      "time": "Dec 16, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Revenue collection exceeds monthly target in Mangsir, reaches 94.4% of 5-month target",
+      "summary": "Kathmandu, December 16 The government collected more revenue than its target in Mangsir 2083, recording encouraging progress towards its overall revenue target for the first five months of the current fiscal year. According to the Ministry of Finance, the impr...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/revenue-collection-exceeds-monthly-target-in-mangsir-reaches-94-4-of-5-month-target.html"
+    },
+    {
+      "id": "act-live-2",
+      "category": "Domestic & Ministries",
+      "time": "Dec 16, 2026",
+      "agency": "OnlineKhabar",
+      "title": "AI is advancing faster than its regulators can keep up",
+      "summary": "The divergence between the rhetoric and reality of artificial intelligence governance became unmistakable on September 29, 2026, with the signing of the “White House Accord on Super Intelligence.” Bringing together executives from Google, Anthropic, Meta, Open...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/ai-faster-than-regulators.html"
+    },
+    {
+      "id": "act-live-3",
+      "category": "Domestic & Ministries",
+      "time": "Dec 16, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Big cats, bigger fears as human-wildlife conflict intensifies",
+      "summary": "Nawalpur (Nawalparasi), December 16 As Nepal celebrates its success in tiger conservation, residents living around Chitwan National Park (CNP) in Chitwan and neighbouring districts are increasingly facing attacks on people and livestock, turning everyday activ...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/big-cats-bigger-fears-as-human-wildlife-conflict-intensifies.html"
+    },
+    {
+      "id": "act-live-4",
+      "category": "Official & Diplomatic",
+      "time": "Dec 16, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Gunfire outside Ekta Kapoor’s office raises security concerns in Bollywood",
+      "summary": "The Federation of Western India Cine Employees (FWICE), an organisation representing film industry workers, has expressed concern over the shooting incident outside Balaji Telefilms’ office in Andheri, Mumbai. The organisation has urged the Maharashtra governm...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/gunfire-outside-ekta-kapoors-office-raises-security-concerns-in-bollywood.html"
+    },
+    {
+      "id": "act-live-5",
+      "category": "Domestic & Ministries",
+      "time": "Dec 16, 2026",
+      "agency": "OnlineKhabar",
+      "title": "RPP will be a strong opposition from the streets to the House: Lingden",
+      "summary": "Kathmandu, December 16 Newly elected Rastriya Prajatantra Party (RPP) Chairman Rajendra Lingden has said that his priority will be to unite the party and establish its agenda. Speaking while assuming office at the party headquarters in Dhumbarahi on Wednesday,...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/rpp-will-be-a-strong.html"
+    },
+    {
+      "id": "act-live-6",
+      "category": "Official & Diplomatic",
+      "time": "Dec 16, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Pokhara to host Dragon Boat Race, International Mountain Running Competition on December 19-20",
+      "summary": "Kaski, December 16 Pokhara is set to host the third Nepal-China Friendship Dragon Boat Race and the Pokhara International Mountain Running Competition on December 19 and 20, with the aim of strengthening bilateral ties through sports and tourism. The events ar...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/pokhara-to-host-dragon-boat-race-international-mountain-running-competition-on-december-19-20.html"
+    },
+    {
+      "id": "act-live-7",
       "category": "Domestic & Ministries",
       "time": "Dec 16, 2026",
       "agency": "OnlineKhabar",
@@ -26,7 +96,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/ippan-welcomes-government-decision-to-extend-rcod-for-under-construction-projects.html"
     },
     {
-      "id": "act-live-1",
+      "id": "act-live-8",
       "category": "Domestic & Ministries",
       "time": "Dec 16, 2026",
       "agency": "OnlineKhabar",
@@ -36,7 +106,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/elephants-in-the-fog-misses-oscar.html"
     },
     {
-      "id": "act-live-2",
+      "id": "act-live-9",
       "category": "Domestic & Ministries",
       "time": "Dec 16, 2026",
       "agency": "OnlineKhabar",
@@ -46,7 +116,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/wedding-into-campaign-child-marriage.html"
     },
     {
-      "id": "act-live-3",
+      "id": "act-live-10",
       "category": "Domestic & Ministries",
       "time": "Dec 16, 2026",
       "agency": "OnlineKhabar",
@@ -56,7 +126,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/nepali-congress-forms-new-committee-in-panchthar-under-rupnarayan-jabegus-leadership.html"
     },
     {
-      "id": "act-live-4",
+      "id": "act-live-11",
       "category": "Domestic & Ministries",
       "time": "Dec 16, 2026",
       "agency": "OnlineKhabar",
@@ -64,76 +134,6 @@
       "summary": "Chitwan, December 16 Govinda Prasad Thanait, a nature guide (naturalist) at Barahi Jungle Lodge in Chitwan, has won the ‘Lodge Naturalist of the Year’ award under the 2026 TOFT Wildlife and Nature Tourism Awards. The award recognises individuals, organisations...",
       "sourceName": "OnlineKhabar",
       "sourceUrl": "https://english.onlinekhabar.com/nepals-govinda-prasad-thanait-wins-international-lodge-naturalist-of-the-year-award.html"
-    },
-    {
-      "id": "act-live-5",
-      "category": "Domestic & Ministries",
-      "time": "Dec 16, 2026",
-      "agency": "OnlineKhabar",
-      "title": "UML Koshi parliamentary party amends statute to allow leader’s replacement by majority vote",
-      "summary": "Biratnagar, December 16 The CPN-UML Koshi Province Parliamentary Party has amended its statute to allow a change in the parliamentary party leader through a majority vote. Previously, the party’s statute required a two-thirds majority to remove or replace the ...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/uml-koshi-parliamentary-party-amends-statute-to-allow-leaders-replacement-by-majority-vote.html"
-    },
-    {
-      "id": "act-live-7",
-      "category": "Domestic & Ministries",
-      "time": "Dec 16, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Running medical courses without meeting standards puts patients at risk: Toshima Karki",
-      "summary": "Kathmandu, December 16 Rastriya Swatantra Party (RSP) lawmaker Dr Toshima Karki has said that starting medical courses at a hospital without meeting the required standards would endanger the health of both students and patients. Commenting on preparations to r...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/medical-courses-without-standards.html"
-    },
-    {
-      "id": "act-live-8",
-      "category": "Domestic & Ministries",
-      "time": "Dec 16, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Anoushka Shankar urges Nepal to end elephant exploitation ahead of Chitwan festival",
-      "summary": "Kathmandu, December 16 Internationally acclaimed sitarist and composer Anoushka Shankar has urged Nepal to end the exploitation of captive elephants in the country’s tourism industry, including at the Chitwan Elephant Festival. In a letter sent to Tourism Mini...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/anoushka-shankar-end-elephant-abuse.html"
-    },
-    {
-      "id": "act-live-9",
-      "category": "Domestic & Ministries",
-      "time": "Dec 16, 2026",
-      "agency": "OnlineKhabar",
-      "title": "National ID now mandatory for health insurance services",
-      "summary": "Kathmandu, December 16 The National Identity Card (NID) has been made mandatory for availing health insurance services from today. The Health Insurance Board introduced the requirement. Board Information Officer Bikesh Malla said the provision is also included...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/national-id-health-insurance-services.html"
-    },
-    {
-      "id": "act-live-10",
-      "category": "Domestic & Ministries",
-      "time": "Dec 16, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Opposition chief whips to discuss agenda for House meeting",
-      "summary": "Kathmandu, December 16 The chief whips of the opposition parties are scheduled to hold a joint meeting today. The meeting will take place at 1 pm at the office of the CPN-UML parliamentary party in Singha Durbar. The chief whips are meeting after President Ram...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/opposition-chief-whips-to-discuss.html"
-    },
-    {
-      "id": "act-live-11",
-      "category": "Domestic & Ministries",
-      "time": "Dec 16, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Film Lab 101 hosts pre-event session with UK film curator Melanie Iredale",
-      "summary": "Kathmandu, December 16 Film Lab 101 held a pre-event for its film production workshop featuring a conversation between writer, producer, and educator Abhimanyu Dixit and Melanie Iredale, a film curator, cine-activist, and director of Reclaim The Frame, a UK-ba...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/film-lab-101-hosts-pre-event.html"
-    },
-    {
-      "id": "act-live-12",
-      "category": "Domestic & Ministries",
-      "time": "Dec 16, 2026",
-      "agency": "Nepal News",
-      "title": "Nepali CNP security personnel face challenges in wildlife protection",
-      "summary": "CHITWAN: Nepali Army personnel deployed to protect Chitwan National Park (CNP), the country’s first national park, are facing a shortage of basic facilities, including communication networks, electricity, drinking water and emergency rescue services. Of the 49...",
-      "sourceName": "Nepal News",
-      "sourceUrl": "https://english.nepalnews.com/s/security/nepali-cnp-security-personnel-face-challenges-in-wildlife-protection/"
     }
   ],
   "protests": [
