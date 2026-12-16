@@ -3,20 +3,60 @@
   "bsDate": "७ मंसिर २०८३, सोमबार",
   "leadDispatch": {
     "kicker": "Lead Dispatch • OnlineKhabar",
-    "title": "Cold wave disrupts daily life in the Tarai",
-    "summary": "Saptari, December 16 Daily life across Madhes, including Saptari, has been severely affected by falling temperatures and intensifying cold conditions over the past three days. Thick fog, cold winds and rainfall on Saturday and Sunday have further lowered tempe...",
+    "title": "Government recommends nine ambassadors for diplomatic postings",
+    "summary": "Kathmandu, December 16 The government has recommended nine ambassadors for diplomatic postings in different countries. The Ministry of Foreign Affairs confirmed the decision, which was made at a Cabinet meeting on Wednesday, according to the secretariat of For...",
     "primaryLinkText": "Read on OnlineKhabar",
-    "primaryLinkUrl": "https://english.onlinekhabar.com/cold-wave-disrupts-daily-life-in-the-tarai.html"
+    "primaryLinkUrl": "https://english.onlinekhabar.com/government-recommends-nine-ambassadors-for-diplomatic-postings.html"
   },
   "breakingTicker": [
-    "Cold wave disrupts daily life in the Tarai",
-    "Revenue collection exceeds monthly target in Mangsir, reaches 94.4% of 5-month target",
-    "AI is advancing faster than its regulators can keep up",
-    "Big cats, bigger fears as human-wildlife conflict intensifies"
+    "Government recommends nine ambassadors for diplomatic postings",
+    "Govt approves two bills for submission to Federal Parliament",
+    "Govt raises minimum prices of sugarcane and raw milk",
+    "UML Koshi to hold leadership election after Hikmat Karki refuses to resign"
   ],
   "activities": [
     {
       "id": "act-live-0",
+      "category": "Official & Diplomatic",
+      "time": "Dec 16, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Government recommends nine ambassadors for diplomatic postings",
+      "summary": "Kathmandu, December 16 The government has recommended nine ambassadors for diplomatic postings in different countries. The Ministry of Foreign Affairs confirmed the decision, which was made at a Cabinet meeting on Wednesday, according to the secretariat of For...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/government-recommends-nine-ambassadors-for-diplomatic-postings.html"
+    },
+    {
+      "id": "act-live-1",
+      "category": "Domestic & Ministries",
+      "time": "Dec 16, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Govt approves two bills for submission to Federal Parliament",
+      "summary": "Kathmandu, December 16 The government has approved the submission of two amendment bills to the Federal Parliament. Government spokesperson Sasmit Pokhrel said the decision was made at a Cabinet meeting on Wednesday. The Cabinet approved the submission of the ...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/govt-bills-submission-parliament.html"
+    },
+    {
+      "id": "act-live-2",
+      "category": "Domestic & Ministries",
+      "time": "Dec 16, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Govt raises minimum prices of sugarcane and raw milk",
+      "summary": "Kathmandu, December 16 The government has increased the minimum prices of sugarcane and raw milk for the current fiscal year 2083/84. Government Spokesperson Sasmit Pokhrel said the Cabinet meeting held on Wednesday decided to set the minimum price of sugarcan...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/govt-raises-minimum-prices-of-sugarcane-and-raw-milk.html"
+    },
+    {
+      "id": "act-live-3",
+      "category": "Domestic & Ministries",
+      "time": "Dec 16, 2026",
+      "agency": "OnlineKhabar",
+      "title": "UML Koshi to hold leadership election after Hikmat Karki refuses to resign",
+      "summary": "Biratnagar, December 16 CPN-UML Koshi Province Parliamentary Party leader and Chief Minister Hikmat Kumar Karki has refused to resign from his position, prompting the party to hold an election to choose its parliamentary party leader. At a meeting held on Wedn...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/uml-koshi-to-hold-leadership-election-after-hikmat-karki-refuses-to-resign.html"
+    },
+    {
+      "id": "act-live-4",
       "category": "Domestic & Ministries",
       "time": "Dec 16, 2026",
       "agency": "OnlineKhabar",
@@ -26,7 +66,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/cold-wave-disrupts-daily-life-in-the-tarai.html"
     },
     {
-      "id": "act-live-1",
+      "id": "act-live-5",
       "category": "Domestic & Ministries",
       "time": "Dec 16, 2026",
       "agency": "OnlineKhabar",
@@ -36,7 +76,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/revenue-collection-exceeds-monthly-target-in-mangsir-reaches-94-4-of-5-month-target.html"
     },
     {
-      "id": "act-live-2",
+      "id": "act-live-6",
       "category": "Domestic & Ministries",
       "time": "Dec 16, 2026",
       "agency": "OnlineKhabar",
@@ -46,7 +86,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/ai-faster-than-regulators.html"
     },
     {
-      "id": "act-live-3",
+      "id": "act-live-7",
       "category": "Domestic & Ministries",
       "time": "Dec 16, 2026",
       "agency": "OnlineKhabar",
@@ -56,7 +96,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/big-cats-bigger-fears-as-human-wildlife-conflict-intensifies.html"
     },
     {
-      "id": "act-live-4",
+      "id": "act-live-8",
       "category": "Official & Diplomatic",
       "time": "Dec 16, 2026",
       "agency": "OnlineKhabar",
@@ -66,7 +106,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/gunfire-outside-ekta-kapoors-office-raises-security-concerns-in-bollywood.html"
     },
     {
-      "id": "act-live-5",
+      "id": "act-live-9",
       "category": "Domestic & Ministries",
       "time": "Dec 16, 2026",
       "agency": "OnlineKhabar",
@@ -76,7 +116,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/rpp-will-be-a-strong.html"
     },
     {
-      "id": "act-live-6",
+      "id": "act-live-10",
       "category": "Official & Diplomatic",
       "time": "Dec 16, 2026",
       "agency": "OnlineKhabar",
@@ -86,7 +126,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/pokhara-to-host-dragon-boat-race-international-mountain-running-competition-on-december-19-20.html"
     },
     {
-      "id": "act-live-7",
+      "id": "act-live-11",
       "category": "Domestic & Ministries",
       "time": "Dec 16, 2026",
       "agency": "OnlineKhabar",
@@ -94,46 +134,6 @@
       "summary": "Kathmandu, December 16 The Independent Power Producers’ Association, Nepal (IPPAN) has welcomed the government’s decision to extend the Required Commercial Operation Date (RCOD) for under-construction hydropower projects. IPPAN President Mohan Kumar Dangi said...",
       "sourceName": "OnlineKhabar",
       "sourceUrl": "https://english.onlinekhabar.com/ippan-welcomes-government-decision-to-extend-rcod-for-under-construction-projects.html"
-    },
-    {
-      "id": "act-live-8",
-      "category": "Domestic & Ministries",
-      "time": "Dec 16, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Nepal’s ‘Elephants in the Fog’ misses Oscar shortlist",
-      "summary": "Kathmandu, December 16 Elephants in the Fog (Tinihru), Nepal’s entry for the Best International Feature Film category at the 99th Academy Awards, has failed to make the shortlist. The Academy of Motion Picture Arts and Sciences released the shortlists for 12 c...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/elephants-in-the-fog-misses-oscar.html"
-    },
-    {
-      "id": "act-live-9",
-      "category": "Domestic & Ministries",
-      "time": "Dec 16, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Morang groom turns wedding into campaign against child marriage",
-      "summary": "Kathmandu, December 16 A 31-year-old man in Morang used his wedding as an opportunity to raise awareness against child marriage. Rajesh Kumar Ray of Katahari Rural Municipality-5 contacted a campaign team and asked it to organise an awareness programme in his ...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/wedding-into-campaign-child-marriage.html"
-    },
-    {
-      "id": "act-live-10",
-      "category": "Domestic & Ministries",
-      "time": "Dec 16, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Nepali Congress forms new committee in Panchthar under Rupnarayan Jabegu’s leadership",
-      "summary": "Kathmandu, December 16 The Nepali Congress has formed a new district committee in Panchthar under the leadership of Rupnarayan Jabegu following the district convention. Jabegu defeated his rival candidate, Dekendra Chemjong, to win the party’s district preside...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/nepali-congress-forms-new-committee-in-panchthar-under-rupnarayan-jabegus-leadership.html"
-    },
-    {
-      "id": "act-live-11",
-      "category": "Domestic & Ministries",
-      "time": "Dec 16, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Nepal’s Govinda Prasad Thanait wins international ‘Lodge Naturalist of the Year’ award",
-      "summary": "Chitwan, December 16 Govinda Prasad Thanait, a nature guide (naturalist) at Barahi Jungle Lodge in Chitwan, has won the ‘Lodge Naturalist of the Year’ award under the 2026 TOFT Wildlife and Nature Tourism Awards. The award recognises individuals, organisations...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/nepals-govinda-prasad-thanait-wins-international-lodge-naturalist-of-the-year-award.html"
     }
   ],
   "protests": [
