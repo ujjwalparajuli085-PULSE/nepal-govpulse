@@ -3,20 +3,30 @@
   "bsDate": "७ मंसिर २०८३, सोमबार",
   "leadDispatch": {
     "kicker": "Lead Dispatch • OnlineKhabar",
-    "title": "Govt waives VAT on monthly household electricity consumption up to 150 units",
-    "summary": "Kathmandu, December 16 The government has decided to waive value-added tax (VAT) on household electricity consumption of up to 150 units per month, aiming to provide relief to domestic consumers. A Cabinet meeting on Wednesday decided to implement the VAT exem...",
+    "title": "NEPSE gains 3.91 points after 3 consecutive sessions of decline",
+    "summary": "Kathmandu, December 16 Nepal’s stock market rose on Wednesday after declining for three consecutive trading days. The benchmark Nepal Stock Exchange (NEPSE) index gained 3.91 points to close at 2,578 points. Previously, the index had fallen by 9.85 points on F...",
     "primaryLinkText": "Read on OnlineKhabar",
-    "primaryLinkUrl": "https://english.onlinekhabar.com/govt-waives-vat-electricity-150-units.html"
+    "primaryLinkUrl": "https://english.onlinekhabar.com/nepse-gains-3-91-points-after-3-consecutive-sessions-of-decline.html"
   },
   "breakingTicker": [
+    "NEPSE gains 3.91 points after 3 consecutive sessions of decline",
     "Govt waives VAT on monthly household electricity consumption up to 150 units",
     "Govt says winter session preparations were underway before President’s summons",
-    "Government recommends nine ambassadors for diplomatic postings",
-    "Govt approves two bills for submission to Federal Parliament"
+    "Government recommends nine ambassadors for diplomatic postings"
   ],
   "activities": [
     {
       "id": "act-live-0",
+      "category": "Domestic & Ministries",
+      "time": "Dec 16, 2026",
+      "agency": "OnlineKhabar",
+      "title": "NEPSE gains 3.91 points after 3 consecutive sessions of decline",
+      "summary": "Kathmandu, December 16 Nepal’s stock market rose on Wednesday after declining for three consecutive trading days. The benchmark Nepal Stock Exchange (NEPSE) index gained 3.91 points to close at 2,578 points. Previously, the index had fallen by 9.85 points on F...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/nepse-gains-3-91-points-after-3-consecutive-sessions-of-decline.html"
+    },
+    {
+      "id": "act-live-1",
       "category": "Domestic & Ministries",
       "time": "Dec 16, 2026",
       "agency": "OnlineKhabar",
@@ -26,7 +36,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/govt-waives-vat-electricity-150-units.html"
     },
     {
-      "id": "act-live-1",
+      "id": "act-live-2",
       "category": "Judiciary & Law",
       "time": "Dec 16, 2026",
       "agency": "OnlineKhabar",
@@ -36,7 +46,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/winter-session-prep-underway-president.html"
     },
     {
-      "id": "act-live-2",
+      "id": "act-live-3",
       "category": "Official & Diplomatic",
       "time": "Dec 16, 2026",
       "agency": "OnlineKhabar",
@@ -46,7 +56,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/government-recommends-nine-ambassadors-for-diplomatic-postings.html"
     },
     {
-      "id": "act-live-3",
+      "id": "act-live-4",
       "category": "Domestic & Ministries",
       "time": "Dec 16, 2026",
       "agency": "OnlineKhabar",
@@ -56,7 +66,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/govt-bills-submission-parliament.html"
     },
     {
-      "id": "act-live-4",
+      "id": "act-live-5",
       "category": "Domestic & Ministries",
       "time": "Dec 16, 2026",
       "agency": "OnlineKhabar",
@@ -66,7 +76,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/govt-raises-minimum-prices-of-sugarcane-and-raw-milk.html"
     },
     {
-      "id": "act-live-5",
+      "id": "act-live-6",
       "category": "Domestic & Ministries",
       "time": "Dec 16, 2026",
       "agency": "OnlineKhabar",
@@ -76,7 +86,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/uml-koshi-to-hold-leadership-election-after-hikmat-karki-refuses-to-resign.html"
     },
     {
-      "id": "act-live-6",
+      "id": "act-live-7",
       "category": "Domestic & Ministries",
       "time": "Dec 16, 2026",
       "agency": "OnlineKhabar",
@@ -86,7 +96,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/cold-wave-disrupts-daily-life-in-the-tarai.html"
     },
     {
-      "id": "act-live-7",
+      "id": "act-live-8",
       "category": "Domestic & Ministries",
       "time": "Dec 16, 2026",
       "agency": "OnlineKhabar",
@@ -96,7 +106,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/revenue-collection-exceeds-monthly-target-in-mangsir-reaches-94-4-of-5-month-target.html"
     },
     {
-      "id": "act-live-8",
+      "id": "act-live-9",
       "category": "Domestic & Ministries",
       "time": "Dec 16, 2026",
       "agency": "OnlineKhabar",
@@ -106,7 +116,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/ai-faster-than-regulators.html"
     },
     {
-      "id": "act-live-9",
+      "id": "act-live-10",
       "category": "Domestic & Ministries",
       "time": "Dec 16, 2026",
       "agency": "OnlineKhabar",
@@ -116,7 +126,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/big-cats-bigger-fears-as-human-wildlife-conflict-intensifies.html"
     },
     {
-      "id": "act-live-10",
+      "id": "act-live-11",
       "category": "Official & Diplomatic",
       "time": "Dec 16, 2026",
       "agency": "OnlineKhabar",
@@ -124,29 +134,19 @@
       "summary": "The Federation of Western India Cine Employees (FWICE), an organisation representing film industry workers, has expressed concern over the shooting incident outside Balaji Telefilms’ office in Andheri, Mumbai. The organisation has urged the Maharashtra governm...",
       "sourceName": "OnlineKhabar",
       "sourceUrl": "https://english.onlinekhabar.com/gunfire-outside-ekta-kapoors-office-raises-security-concerns-in-bollywood.html"
-    },
-    {
-      "id": "act-live-11",
-      "category": "Domestic & Ministries",
-      "time": "Dec 16, 2026",
-      "agency": "OnlineKhabar",
-      "title": "RPP will be a strong opposition from the streets to the House: Lingden",
-      "summary": "Kathmandu, December 16 Newly elected Rastriya Prajatantra Party (RPP) Chairman Rajendra Lingden has said that his priority will be to unite the party and establish its agenda. Speaking while assuming office at the party headquarters in Dhumbarahi on Wednesday,...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/rpp-will-be-a-strong.html"
     }
   ],
   "protests": [
     {
-      "id": "prot-live-6",
-      "zone": "Maitighar Mandala",
-      "location": "Maitighar Mandala",
+      "id": "prot-live-13",
+      "zone": "National / Kathmandu",
+      "location": "Kathmandu / Nepal",
       "date": "Dec 16, 2026",
-      "group": "Intern doctors stage protest demanding fair remuneration and better working conditions",
-      "demand": "Kathmandu, December 16 The Joint Intern Doctors’ Struggle Committee staged another protest at Maitighar Mandala on Wednesday. The interns staged the protest demanding that their remuneration be fixed at 50 per cent of the salary of eighth-level government empl...",
+      "group": "Doctors urge ICU transfer for Dr Govinda KC after serious deteriorating health condition",
+      "demand": "BARDIBAS: Doctors treating medical education reform activist Dr. Govinda KC, who has been on a hunger strike for six days, have recommended his immediate transfer to a hospital with intensive care facilities as his health deteriorates. His blood glucose level ...",
       "status": "Reported Today",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/intern-doctors-stage-protest-demanding-fair-remuneration-and-better-working-conditions.html"
+      "sourceName": "Nepal News",
+      "sourceUrl": "https://english.nepalnews.com/s/health/doctors-urge-icu-transfer-for-dr-govinda-kc-after-serious-deteriorating-health-condition/"
     }
   ],
   "rumors": [
