@@ -3,20 +3,30 @@
   "bsDate": "७ मंसिर २०८३, सोमबार",
   "leadDispatch": {
     "kicker": "Lead Dispatch • OnlineKhabar",
-    "title": "NEPSE gains 3.91 points after 3 consecutive sessions of decline",
-    "summary": "Kathmandu, December 16 Nepal’s stock market rose on Wednesday after declining for three consecutive trading days. The benchmark Nepal Stock Exchange (NEPSE) index gained 3.91 points to close at 2,578 points. Previously, the index had fallen by 9.85 points on F...",
+    "title": "Hikmat Kumar Karki retains leadership of UML Koshi parliamentary party in election",
+    "summary": "Biratnagar, December 16 Koshi Province Chief Minister Hikmat Kumar Karki has been elected leader of the CPN-UML Koshi Province Parliamentary Party. Karki defeated his rival, Til Kumar Menyangbo, by six votes in the election held on Wednesday. A total of 39 vot...",
     "primaryLinkText": "Read on OnlineKhabar",
-    "primaryLinkUrl": "https://english.onlinekhabar.com/nepse-gains-3-91-points-after-3-consecutive-sessions-of-decline.html"
+    "primaryLinkUrl": "https://english.onlinekhabar.com/hikmat-kumar-karki-retains-leadership-of-uml-koshi-parliamentary-party-in-election.html"
   },
   "breakingTicker": [
+    "Hikmat Kumar Karki retains leadership of UML Koshi parliamentary party in election",
     "NEPSE gains 3.91 points after 3 consecutive sessions of decline",
     "Govt waives VAT on monthly household electricity consumption up to 150 units",
-    "Govt says winter session preparations were underway before President’s summons",
-    "Government recommends nine ambassadors for diplomatic postings"
+    "Govt says winter session preparations were underway before President’s summons"
   ],
   "activities": [
     {
       "id": "act-live-0",
+      "category": "Domestic & Ministries",
+      "time": "Dec 16, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Hikmat Kumar Karki retains leadership of UML Koshi parliamentary party in election",
+      "summary": "Biratnagar, December 16 Koshi Province Chief Minister Hikmat Kumar Karki has been elected leader of the CPN-UML Koshi Province Parliamentary Party. Karki defeated his rival, Til Kumar Menyangbo, by six votes in the election held on Wednesday. A total of 39 vot...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/hikmat-kumar-karki-retains-leadership-of-uml-koshi-parliamentary-party-in-election.html"
+    },
+    {
+      "id": "act-live-2",
       "category": "Domestic & Ministries",
       "time": "Dec 16, 2026",
       "agency": "OnlineKhabar",
@@ -26,7 +36,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/nepse-gains-3-91-points-after-3-consecutive-sessions-of-decline.html"
     },
     {
-      "id": "act-live-1",
+      "id": "act-live-3",
       "category": "Domestic & Ministries",
       "time": "Dec 16, 2026",
       "agency": "OnlineKhabar",
@@ -36,7 +46,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/govt-waives-vat-electricity-150-units.html"
     },
     {
-      "id": "act-live-2",
+      "id": "act-live-4",
       "category": "Judiciary & Law",
       "time": "Dec 16, 2026",
       "agency": "OnlineKhabar",
@@ -46,7 +56,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/winter-session-prep-underway-president.html"
     },
     {
-      "id": "act-live-3",
+      "id": "act-live-5",
       "category": "Official & Diplomatic",
       "time": "Dec 16, 2026",
       "agency": "OnlineKhabar",
@@ -56,7 +66,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/government-recommends-nine-ambassadors-for-diplomatic-postings.html"
     },
     {
-      "id": "act-live-4",
+      "id": "act-live-6",
       "category": "Domestic & Ministries",
       "time": "Dec 16, 2026",
       "agency": "OnlineKhabar",
@@ -66,7 +76,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/govt-bills-submission-parliament.html"
     },
     {
-      "id": "act-live-5",
+      "id": "act-live-7",
       "category": "Domestic & Ministries",
       "time": "Dec 16, 2026",
       "agency": "OnlineKhabar",
@@ -76,7 +86,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/govt-raises-minimum-prices-of-sugarcane-and-raw-milk.html"
     },
     {
-      "id": "act-live-6",
+      "id": "act-live-8",
       "category": "Domestic & Ministries",
       "time": "Dec 16, 2026",
       "agency": "OnlineKhabar",
@@ -86,7 +96,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/uml-koshi-to-hold-leadership-election-after-hikmat-karki-refuses-to-resign.html"
     },
     {
-      "id": "act-live-7",
+      "id": "act-live-9",
       "category": "Domestic & Ministries",
       "time": "Dec 16, 2026",
       "agency": "OnlineKhabar",
@@ -96,7 +106,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/cold-wave-disrupts-daily-life-in-the-tarai.html"
     },
     {
-      "id": "act-live-8",
+      "id": "act-live-10",
       "category": "Domestic & Ministries",
       "time": "Dec 16, 2026",
       "agency": "OnlineKhabar",
@@ -106,7 +116,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/revenue-collection-exceeds-monthly-target-in-mangsir-reaches-94-4-of-5-month-target.html"
     },
     {
-      "id": "act-live-9",
+      "id": "act-live-11",
       "category": "Domestic & Ministries",
       "time": "Dec 16, 2026",
       "agency": "OnlineKhabar",
@@ -116,29 +126,30 @@
       "sourceUrl": "https://english.onlinekhabar.com/ai-faster-than-regulators.html"
     },
     {
-      "id": "act-live-10",
-      "category": "Domestic & Ministries",
+      "id": "act-live-12",
+      "category": "Judiciary & Law",
       "time": "Dec 16, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Big cats, bigger fears as human-wildlife conflict intensifies",
-      "summary": "Nawalpur (Nawalparasi), December 16 As Nepal celebrates its success in tiger conservation, residents living around Chitwan National Park (CNP) in Chitwan and neighbouring districts are increasingly facing attacks on people and livestock, turning everyday activ...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/big-cats-bigger-fears-as-human-wildlife-conflict-intensifies.html"
-    },
-    {
-      "id": "act-live-11",
-      "category": "Official & Diplomatic",
-      "time": "Dec 16, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Gunfire outside Ekta Kapoor’s office raises security concerns in Bollywood",
-      "summary": "The Federation of Western India Cine Employees (FWICE), an organisation representing film industry workers, has expressed concern over the shooting incident outside Balaji Telefilms’ office in Andheri, Mumbai. The organisation has urged the Maharashtra governm...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/gunfire-outside-ekta-kapoors-office-raises-security-concerns-in-bollywood.html"
+      "agency": "Nepal News",
+      "title": "Thirteen arrested with illegal drugs across Nepal",
+      "summary": "KATHMANDU: Police have arrested 13 individuals from various locations across the country for possession of illegal drugs during routine patrols. According to the Central Police News Room, two people were arrested from Chandragiri Municipality, four from Kathma...",
+      "sourceName": "Nepal News",
+      "sourceUrl": "https://english.nepalnews.com/s/crime-news/thirteen-arrested-with-illegal-drugs-across-nepal/"
     }
   ],
   "protests": [
     {
-      "id": "prot-live-13",
+      "id": "prot-live-1",
+      "zone": "National / Kathmandu",
+      "location": "Kathmandu / Nepal",
+      "date": "Dec 16, 2026",
+      "group": "Dr Govinda KC’s health deteriorates as hospital recommends immediate ICU transfer",
+      "demand": "Kathmandu, December 13 The health of Dr Govinda KC, who is on a hunger strike unto death, has become critical, with doctors at Bardibas Hospital recommending that he be transferred immediately to a hospital with intensive care facilities. On the sixth day of h...",
+      "status": "Reported Today",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/govinda-kc-health-bad-icu-needed.html"
+    },
+    {
+      "id": "prot-live-15",
       "zone": "National / Kathmandu",
       "location": "Kathmandu / Nepal",
       "date": "Dec 16, 2026",
