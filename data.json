@@ -3,20 +3,40 @@
   "bsDate": "७ मंसिर २०८३, सोमबार",
   "leadDispatch": {
     "kicker": "Lead Dispatch • OnlineKhabar",
-    "title": "Hikmat Karki defeats Oli-backed challenger, secures position as Koshi chief minister",
-    "summary": "Biratnagar, December 16 An attempt to replace Koshi Province Chief Minister Hikmat Kumar Karki through an internal power struggle in the CPN-UML has failed, with Karki defeating his challenger Til Kumar Menyangbo in a parliamentary party leadership election on...",
+    "title": "Six days on, search continues for seven-year-old boy missing from school in Dhankuta",
+    "summary": "Kathmandu, December 16 For six consecutive days, police and Armed Police Force personnel in Dhankuta have been searching the same stretch of land, moving through streams, gullies, bushes, thickets and forest patches in the hope of finding a missing seven-year-...",
     "primaryLinkText": "Read on OnlineKhabar",
-    "primaryLinkUrl": "https://english.onlinekhabar.com/karki-defeats-oli-challenge-koshi.html"
+    "primaryLinkUrl": "https://english.onlinekhabar.com/riyansh-dhakal-missing.html"
   },
   "breakingTicker": [
+    "Six days on, search continues for seven-year-old boy missing from school in Dhankuta",
+    "Congress leader Ramhari Khatiwada arrested over alleged Rs 30 million fraud",
     "Hikmat Karki defeats Oli-backed challenger, secures position as Koshi chief minister",
-    "Election Commission unlikely to recognise Deuba faction’s newly elected Congress committee",
-    "Hikmat Kumar Karki retains leadership of UML Koshi parliamentary party in election",
-    "NEPSE gains 3.91 points after 3 consecutive sessions of decline"
+    "Election Commission unlikely to recognise Deuba faction’s newly elected Congress committee"
   ],
   "activities": [
     {
       "id": "act-live-0",
+      "category": "Judiciary & Law",
+      "time": "Dec 16, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Six days on, search continues for seven-year-old boy missing from school in Dhankuta",
+      "summary": "Kathmandu, December 16 For six consecutive days, police and Armed Police Force personnel in Dhankuta have been searching the same stretch of land, moving through streams, gullies, bushes, thickets and forest patches in the hope of finding a missing seven-year-...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/riyansh-dhakal-missing.html"
+    },
+    {
+      "id": "act-live-1",
+      "category": "Judiciary & Law",
+      "time": "Dec 16, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Congress leader Ramhari Khatiwada arrested over alleged Rs 30 million fraud",
+      "summary": "Kathmandu, December 16 Nepali Congress central committee member and joint general secretary Ramhari Khatiwada was arrested from Ghattekulo, Kathmandu, on Wednesday evening over allegations of fraud and criminal breach of trust. Bhaktapur Police arrested Khatiw...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/ramhari-khatiwada-arrested.html"
+    },
+    {
+      "id": "act-live-2",
       "category": "Domestic & Ministries",
       "time": "Dec 16, 2026",
       "agency": "OnlineKhabar",
@@ -26,7 +46,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/karki-defeats-oli-challenge-koshi.html"
     },
     {
-      "id": "act-live-1",
+      "id": "act-live-3",
       "category": "Domestic & Ministries",
       "time": "Dec 16, 2026",
       "agency": "OnlineKhabar",
@@ -36,7 +56,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/ec-unlikely-recognise-deuba-faction.html"
     },
     {
-      "id": "act-live-2",
+      "id": "act-live-4",
       "category": "Domestic & Ministries",
       "time": "Dec 16, 2026",
       "agency": "OnlineKhabar",
@@ -46,7 +66,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/hikmat-kumar-karki-retains-leadership-of-uml-koshi-parliamentary-party-in-election.html"
     },
     {
-      "id": "act-live-4",
+      "id": "act-live-6",
       "category": "Domestic & Ministries",
       "time": "Dec 16, 2026",
       "agency": "OnlineKhabar",
@@ -56,7 +76,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/nepse-gains-3-91-points-after-3-consecutive-sessions-of-decline.html"
     },
     {
-      "id": "act-live-5",
+      "id": "act-live-7",
       "category": "Domestic & Ministries",
       "time": "Dec 16, 2026",
       "agency": "OnlineKhabar",
@@ -66,7 +86,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/govt-waives-vat-electricity-150-units.html"
     },
     {
-      "id": "act-live-6",
+      "id": "act-live-8",
       "category": "Judiciary & Law",
       "time": "Dec 16, 2026",
       "agency": "OnlineKhabar",
@@ -76,7 +96,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/winter-session-prep-underway-president.html"
     },
     {
-      "id": "act-live-7",
+      "id": "act-live-9",
       "category": "Official & Diplomatic",
       "time": "Dec 16, 2026",
       "agency": "OnlineKhabar",
@@ -86,7 +106,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/government-recommends-nine-ambassadors-for-diplomatic-postings.html"
     },
     {
-      "id": "act-live-8",
+      "id": "act-live-10",
       "category": "Domestic & Ministries",
       "time": "Dec 16, 2026",
       "agency": "OnlineKhabar",
@@ -96,7 +116,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/govt-bills-submission-parliament.html"
     },
     {
-      "id": "act-live-9",
+      "id": "act-live-11",
       "category": "Domestic & Ministries",
       "time": "Dec 16, 2026",
       "agency": "OnlineKhabar",
@@ -106,39 +126,19 @@
       "sourceUrl": "https://english.onlinekhabar.com/govt-raises-minimum-prices-of-sugarcane-and-raw-milk.html"
     },
     {
-      "id": "act-live-10",
-      "category": "Domestic & Ministries",
-      "time": "Dec 16, 2026",
-      "agency": "OnlineKhabar",
-      "title": "UML Koshi to hold leadership election after Hikmat Karki refuses to resign",
-      "summary": "Biratnagar, December 16 CPN-UML Koshi Province Parliamentary Party leader and Chief Minister Hikmat Kumar Karki has refused to resign from his position, prompting the party to hold an election to choose its parliamentary party leader. At a meeting held on Wedn...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/uml-koshi-to-hold-leadership-election-after-hikmat-karki-refuses-to-resign.html"
-    },
-    {
-      "id": "act-live-11",
-      "category": "Domestic & Ministries",
-      "time": "Dec 16, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Cold wave disrupts daily life in the Tarai",
-      "summary": "Saptari, December 16 Daily life across Madhes, including Saptari, has been severely affected by falling temperatures and intensifying cold conditions over the past three days. Thick fog, cold winds and rainfall on Saturday and Sunday have further lowered tempe...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/cold-wave-disrupts-daily-life-in-the-tarai.html"
-    },
-    {
       "id": "act-live-12",
       "category": "Domestic & Ministries",
       "time": "Dec 16, 2026",
       "agency": "Nepal News",
-      "title": "Prime Minister Shah appeals to register public grievances though Hello Sarkar",
-      "summary": "grievances-hearing mechanism of the government, to register their concerns and grievances or feedback in regard with public service delivery. He said the government is ever ready to increasing the effectiveness of the public service deliveries. The Prime Minis...",
+      "title": "Tatopani border point to resume operations from Thursday",
+      "summary": "KATHMANDU: The Tatopani border crossing is set to resume operations from Thursday. Although the border was scheduled to open from Dec. 16 to 20, no vehicles were cleared through customs on Wednesday. Officials at the Tatopani Customs Office stated they were pr...",
       "sourceName": "Nepal News",
-      "sourceUrl": "https://english.nepalnews.com/s/nation/prime-minister-shah-appeals-to-register-public-grievances-though-hello-sarkar/"
+      "sourceUrl": "https://english.nepalnews.com/s/nation/tatopani-border-point-to-resume-operations-from-thursday/"
     }
   ],
   "protests": [
     {
-      "id": "prot-live-3",
+      "id": "prot-live-5",
       "zone": "National / Kathmandu",
       "location": "Kathmandu / Nepal",
       "date": "Dec 16, 2026",
@@ -149,7 +149,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/govinda-kc-health-bad-icu-needed.html"
     },
     {
-      "id": "prot-live-18",
+      "id": "prot-live-20",
       "zone": "National / Kathmandu",
       "location": "Kathmandu / Nepal",
       "date": "Dec 16, 2026",
