@@ -3,20 +3,100 @@
   "bsDate": "७ मंसिर २०८३, सोमबार",
   "leadDispatch": {
     "kicker": "Lead Dispatch • OnlineKhabar",
-    "title": "When the state reaches into your phone, where does the law draw the line?",
-    "summary": "Kathmandu, December 16 Last Saturday, a female non-gazetted officer at a land revenue office in the Kathmandu Valley was spending her day off at home when her phone rang. The caller introduced himself as a police officer from the Kathmandu Valley Crime Investi...",
+    "title": "IGP KC briefs Human Rights Commission on Inam Sapkota’s detention",
+    "summary": "Kathmandu, December 16 The National Human Rights Commission (NHRC) has summoned Inspector General of Police (IGP) Manoj KC to its office to seek information about the condition of Inam Sapkota, who is in police custody. KC is currently at the commission’s offi...",
     "primaryLinkText": "Read on OnlineKhabar",
-    "primaryLinkUrl": "https://english.onlinekhabar.com/phone-seize-against-law.html"
+    "primaryLinkUrl": "https://english.onlinekhabar.com/igp-kc-briefs-human-rights-commission.html"
   },
   "breakingTicker": [
-    "When the state reaches into your phone, where does the law draw the line?",
-    "Tatopani border point to reopen temporarily from today",
-    "Parliament will convene for at least a day on the basis of lawmakers’ petition, says RSP whip",
-    "Doctors’ revised OPD consultation fees come into effect today"
+    "IGP KC briefs Human Rights Commission on Inam Sapkota’s detention",
+    "Three microfinance institutions announce dividends",
+    "Nepali-origin student who failed English two years ago tops subject in Australian exam",
+    "Nepali leftist leaders urge Chinese investors to invest in Nepal"
   ],
   "activities": [
     {
       "id": "act-live-0",
+      "category": "Judiciary & Law",
+      "time": "Dec 16, 2026",
+      "agency": "OnlineKhabar",
+      "title": "IGP KC briefs Human Rights Commission on Inam Sapkota’s detention",
+      "summary": "Kathmandu, December 16 The National Human Rights Commission (NHRC) has summoned Inspector General of Police (IGP) Manoj KC to its office to seek information about the condition of Inam Sapkota, who is in police custody. KC is currently at the commission’s offi...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/igp-kc-briefs-human-rights-commission.html"
+    },
+    {
+      "id": "act-live-1",
+      "category": "Domestic & Ministries",
+      "time": "Dec 16, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Three microfinance institutions announce dividends",
+      "summary": "Kathmandu, December 16 Three microfinance institutions have announced dividends for their shareholders. Nirdhan Utthan Laghubitta has decided to distribute a cash dividend of 3.15 percent, inclusive of tax. Similarly, Aasha Laghubitta will pay a total dividend...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/three-microfinance-announce-dividends.html"
+    },
+    {
+      "id": "act-live-2",
+      "category": "Official & Diplomatic",
+      "time": "Dec 16, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Nepali-origin student who failed English two years ago tops subject in Australian exam",
+      "summary": "Sydney, December 16 Adarsh Timilsina, a student of Nepali origin who failed English two years ago, has now topped English in New South Wales (NSW). Timilsina, a student at Mount Carmel Catholic College in Varroville, Sydney, secured first place in English acro...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/who-failed-english-tops-subject.html"
+    },
+    {
+      "id": "act-live-3",
+      "category": "Official & Diplomatic",
+      "time": "Dec 16, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Nepali leftist leaders urge Chinese investors to invest in Nepal",
+      "summary": "Kathmandu, December 16 Nepali leftist leaders currently visiting China have urged Chinese investors to invest in Nepal. They appealed to a welcome programme organised by the Yunnan Provincial Committee of the Communist Party of China (CPC) in Kunming, the prov...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/nepali-leftist-leaders-urge-chinese.html"
+    },
+    {
+      "id": "act-live-4",
+      "category": "Domestic & Ministries",
+      "time": "Dec 16, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Two UML ministers in Koshi announce resignations at parliamentary party meeting",
+      "summary": "Biratnagar, December 16 Two ministers in the Koshi Province government have announced their resignations at a meeting of the CPN-UML’s provincial parliamentary party. Minister for Drinking Water, Irrigation and Energy Tilchan Pathak and Health Minister Indrama...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/uml-ministers-in-koshi-resignations.html"
+    },
+    {
+      "id": "act-live-5",
+      "category": "Judiciary & Law",
+      "time": "Dec 16, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Opposition-triggered parliamentary session. What happens next?",
+      "summary": "Kathmandu, December 16 President Ram Chandra Paudel has summoned a meeting of the House of Representatives for December 23, following a formal request from 76 opposition lawmakers. But the decision has raised several questions: Is this a regular or special ses...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/opposition-parliamentary-session-what-next.html"
+    },
+    {
+      "id": "act-live-6",
+      "category": "Domestic & Ministries",
+      "time": "Dec 16, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Gold and silver prices rise on Wednesday",
+      "summary": "Kathmandu, December 16 Gold and silver prices edged up on Wednesday, with gold rising by Rs 600 per tola and silver by Rs 25, according to the Federation of Nepal Gold and Silver Dealers’ Association. Gold is being traded at Rs 249,900 per tola, up from Rs 249...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/gold-and-silver-prices-rise-on-wednesday.html"
+    },
+    {
+      "id": "act-live-7",
+      "category": "Judiciary & Law",
+      "time": "Dec 16, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Four Chinese women arrested with 7.66kg of gold at Pokhara airport",
+      "summary": "Kathmandu, December 16 Four Chinese women arriving from Dubai have been arrested at Pokhara International Airport with approximately 7.66 kilograms of gold. The women had arrived in Pokhara on Flydubai flight FZ 1241 when police arrested them with the gold, wh...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/chinese-women-arrest-of-gold-pokhara.html"
+    },
+    {
+      "id": "act-live-8",
       "category": "Judiciary & Law",
       "time": "Dec 16, 2026",
       "agency": "OnlineKhabar",
@@ -26,7 +106,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/phone-seize-against-law.html"
     },
     {
-      "id": "act-live-1",
+      "id": "act-live-9",
       "category": "Official & Diplomatic",
       "time": "Dec 16, 2026",
       "agency": "OnlineKhabar",
@@ -36,7 +116,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/tatopani-border-reopen-temporarily.html"
     },
     {
-      "id": "act-live-2",
+      "id": "act-live-10",
       "category": "Domestic & Ministries",
       "time": "Dec 16, 2026",
       "agency": "OnlineKhabar",
@@ -46,99 +126,19 @@
       "sourceUrl": "https://english.onlinekhabar.com/parliament-convene-lawmakers-petition.html"
     },
     {
-      "id": "act-live-4",
-      "category": "Domestic & Ministries",
-      "time": "Dec 16, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Doctors’ revised OPD consultation fees come into effect today",
-      "summary": "Kathmandu, December 16 The revised outpatient department (OPD) consultation fees charged by doctors came into effect on Wednesday. The Nepal Medical Association (NMA) and the Association of Private Health Institutions of Nepal (APHIN) had increased consultatio...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/revised-opd-consultation-fees.html"
-    },
-    {
-      "id": "act-live-5",
-      "category": "Official & Diplomatic",
-      "time": "Dec 16, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Hot wires in our cold mountains",
-      "summary": "The cloud sounds weightless. Its infrastructure is not. Artificial intelligence runs on buildings packed with servers, cooling systems, fibre-optic cables and power lines. The digital economy may move at extraordinary speed, but its machinery has to stand some...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/data-centre-and-climate-change.html"
-    },
-    {
-      "id": "act-live-6",
-      "category": "Judiciary & Law",
-      "time": "Dec 16, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Once a supporter of Dr KC, Education Minister Pokharel now defends Geta’s rushed launch",
-      "summary": "Kathmandu, December 16 Education Minister Sasmit Pokharel, who now presents himself in the media in a restrained and courteous manner, has a very different public image from the one seen in a video that has recently gone viral on social media. In the video, Po...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/kc-education-minister-geta-rushed.html"
-    },
-    {
-      "id": "act-live-7",
-      "category": "Domestic & Ministries",
-      "time": "Dec 16, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Slaughterhouse law remains largely on paper as Nepal struggles to enforce meat inspection rules",
-      "summary": "Kathmandu, December 16 Nearly a month after Nepal began enforcing a law requiring livestock and poultry to be slaughtered at designated facilities and meat to be inspected before being stamped as fit for consumption, implementation remains limited, particularl...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/slaughterhouse-shut-no-inspection-rule.html"
-    },
-    {
-      "id": "act-live-8",
-      "category": "Official & Diplomatic",
-      "time": "Dec 16, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Inflation rises to 6.08 percent as imports, remittances and foreign reserves increase",
-      "summary": "Kathmandu, December 15 Consumer price inflation in Nepal rose to 6.08 percent in mid-November 2026, up from 1.11 percent in the same period last year, according to the latest macroeconomic report released by Nepal Rastra Bank (NRB). The average inflation durin...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/inflation-imports-remittances-up.html"
-    },
-    {
-      "id": "act-live-9",
-      "category": "Judiciary & Law",
-      "time": "Dec 16, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Supreme Court orders government to submit documents on Ani Choying Drolma’s appointment",
-      "summary": "Kathmandu, December 15 The Supreme Court has ordered the government to submit documents related to the Cabinet decision appointing Ani Choying Drolma as vice-chairperson of the Lumbini Development Trust. A bench of Justices Balkrishna Dhakal and Janak Pandey i...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/supreme-court-orders-government-to-submit-documents-on-ani-choying-drolmas-appointment.html"
-    },
-    {
-      "id": "act-live-10",
-      "category": "Judiciary & Law",
-      "time": "Dec 16, 2026",
-      "agency": "OnlineKhabar",
-      "title": "President Paudel summons House of Representatives session for December 23",
-      "summary": "Kathmandu, December 15 President Ram Chandra Paudel has summoned a session of the House of Representatives for Wednesday, December 23, following a petition submitted by opposition parties. The meeting has been scheduled for 2pm on December 23, according to the...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/president-summon-house-of-representatives.html"
-    },
-    {
-      "id": "act-live-11",
-      "category": "Judiciary & Law",
-      "time": "Dec 16, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Opposition leaders urge President to summon special session of Parliament",
-      "summary": "Kathmandu, December 15 President Ramchandra Paudel has held discussions with opposition leaders who submitted a formal petition demanding the convening of a special session of Parliament. On Monday, 76 lawmakers from opposition parties submitted the petition, ...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/opposition-president-summon-session-of-parliament.html"
-    },
-    {
       "id": "act-live-12",
       "category": "Domestic & Ministries",
       "time": "Dec 16, 2026",
       "agency": "Nepal News",
-      "title": "UML Parliamentary Party Meeting Begins in Koshi Amid Leadership Dispute",
-      "summary": "The session is currently underway at the Provincial Assembly building in Biratnagar, chaired by parliamentary party leader and Chief Minister Hikmat Kumar Karki. Provincial Committee Chairman Ghanshyam Khatiwada and Secretary Rajkumar Bhandari are also in atte...",
+      "title": "NEA extends commercial operation deadlines for all under-construction hydropower projects",
+      "summary": "The decision was taken at a NEA Board of Directors meeting on Tuesday, following requests from hydropower developers for more time to begin commercial production. Previously, the authority had considered extensions only for projects placed in specific categori...",
       "sourceName": "Nepal News",
-      "sourceUrl": "https://english.nepalnews.com/s/politics/uml-parliamentary-party-meeting-begins-in-koshi-amid-leadership-dispute/"
+      "sourceUrl": "https://english.nepalnews.com/s/business/nea-extends-commercial-operation-deadlines-for-all-under-construction-hydropower-projects/"
     }
   ],
   "protests": [
     {
-      "id": "prot-live-3",
+      "id": "prot-live-11",
       "zone": "National / Kathmandu",
       "location": "Kathmandu / Nepal",
       "date": "Dec 16, 2026",
