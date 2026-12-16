@@ -3,20 +3,40 @@
   "bsDate": "७ मंसिर २०८३, सोमबार",
   "leadDispatch": {
     "kicker": "Lead Dispatch • OnlineKhabar",
-    "title": "Government recommends nine ambassadors for diplomatic postings",
-    "summary": "Kathmandu, December 16 The government has recommended nine ambassadors for diplomatic postings in different countries. The Ministry of Foreign Affairs confirmed the decision, which was made at a Cabinet meeting on Wednesday, according to the secretariat of For...",
+    "title": "Govt waives VAT on monthly household electricity consumption up to 150 units",
+    "summary": "Kathmandu, December 16 The government has decided to waive value-added tax (VAT) on household electricity consumption of up to 150 units per month, aiming to provide relief to domestic consumers. A Cabinet meeting on Wednesday decided to implement the VAT exem...",
     "primaryLinkText": "Read on OnlineKhabar",
-    "primaryLinkUrl": "https://english.onlinekhabar.com/government-recommends-nine-ambassadors-for-diplomatic-postings.html"
+    "primaryLinkUrl": "https://english.onlinekhabar.com/govt-waives-vat-electricity-150-units.html"
   },
   "breakingTicker": [
+    "Govt waives VAT on monthly household electricity consumption up to 150 units",
+    "Govt says winter session preparations were underway before President’s summons",
     "Government recommends nine ambassadors for diplomatic postings",
-    "Govt approves two bills for submission to Federal Parliament",
-    "Govt raises minimum prices of sugarcane and raw milk",
-    "UML Koshi to hold leadership election after Hikmat Karki refuses to resign"
+    "Govt approves two bills for submission to Federal Parliament"
   ],
   "activities": [
     {
       "id": "act-live-0",
+      "category": "Domestic & Ministries",
+      "time": "Dec 16, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Govt waives VAT on monthly household electricity consumption up to 150 units",
+      "summary": "Kathmandu, December 16 The government has decided to waive value-added tax (VAT) on household electricity consumption of up to 150 units per month, aiming to provide relief to domestic consumers. A Cabinet meeting on Wednesday decided to implement the VAT exem...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/govt-waives-vat-electricity-150-units.html"
+    },
+    {
+      "id": "act-live-1",
+      "category": "Judiciary & Law",
+      "time": "Dec 16, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Govt says winter session preparations were underway before President’s summons",
+      "summary": "Kathmandu, December 16 Government spokesperson Sasmit Pokharel has said preparations were underway to summon Parliament for its winter session when President Ram Chandra Paudel called a session following a petition by opposition parties. Speaking after Wednesd...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/winter-session-prep-underway-president.html"
+    },
+    {
+      "id": "act-live-2",
       "category": "Official & Diplomatic",
       "time": "Dec 16, 2026",
       "agency": "OnlineKhabar",
@@ -26,7 +46,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/government-recommends-nine-ambassadors-for-diplomatic-postings.html"
     },
     {
-      "id": "act-live-1",
+      "id": "act-live-3",
       "category": "Domestic & Ministries",
       "time": "Dec 16, 2026",
       "agency": "OnlineKhabar",
@@ -36,7 +56,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/govt-bills-submission-parliament.html"
     },
     {
-      "id": "act-live-2",
+      "id": "act-live-4",
       "category": "Domestic & Ministries",
       "time": "Dec 16, 2026",
       "agency": "OnlineKhabar",
@@ -46,7 +66,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/govt-raises-minimum-prices-of-sugarcane-and-raw-milk.html"
     },
     {
-      "id": "act-live-3",
+      "id": "act-live-5",
       "category": "Domestic & Ministries",
       "time": "Dec 16, 2026",
       "agency": "OnlineKhabar",
@@ -56,7 +76,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/uml-koshi-to-hold-leadership-election-after-hikmat-karki-refuses-to-resign.html"
     },
     {
-      "id": "act-live-4",
+      "id": "act-live-6",
       "category": "Domestic & Ministries",
       "time": "Dec 16, 2026",
       "agency": "OnlineKhabar",
@@ -66,7 +86,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/cold-wave-disrupts-daily-life-in-the-tarai.html"
     },
     {
-      "id": "act-live-5",
+      "id": "act-live-7",
       "category": "Domestic & Ministries",
       "time": "Dec 16, 2026",
       "agency": "OnlineKhabar",
@@ -76,7 +96,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/revenue-collection-exceeds-monthly-target-in-mangsir-reaches-94-4-of-5-month-target.html"
     },
     {
-      "id": "act-live-6",
+      "id": "act-live-8",
       "category": "Domestic & Ministries",
       "time": "Dec 16, 2026",
       "agency": "OnlineKhabar",
@@ -86,7 +106,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/ai-faster-than-regulators.html"
     },
     {
-      "id": "act-live-7",
+      "id": "act-live-9",
       "category": "Domestic & Ministries",
       "time": "Dec 16, 2026",
       "agency": "OnlineKhabar",
@@ -96,7 +116,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/big-cats-bigger-fears-as-human-wildlife-conflict-intensifies.html"
     },
     {
-      "id": "act-live-8",
+      "id": "act-live-10",
       "category": "Official & Diplomatic",
       "time": "Dec 16, 2026",
       "agency": "OnlineKhabar",
@@ -106,7 +126,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/gunfire-outside-ekta-kapoors-office-raises-security-concerns-in-bollywood.html"
     },
     {
-      "id": "act-live-9",
+      "id": "act-live-11",
       "category": "Domestic & Ministries",
       "time": "Dec 16, 2026",
       "agency": "OnlineKhabar",
@@ -114,26 +134,6 @@
       "summary": "Kathmandu, December 16 Newly elected Rastriya Prajatantra Party (RPP) Chairman Rajendra Lingden has said that his priority will be to unite the party and establish its agenda. Speaking while assuming office at the party headquarters in Dhumbarahi on Wednesday,...",
       "sourceName": "OnlineKhabar",
       "sourceUrl": "https://english.onlinekhabar.com/rpp-will-be-a-strong.html"
-    },
-    {
-      "id": "act-live-10",
-      "category": "Official & Diplomatic",
-      "time": "Dec 16, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Pokhara to host Dragon Boat Race, International Mountain Running Competition on December 19-20",
-      "summary": "Kaski, December 16 Pokhara is set to host the third Nepal-China Friendship Dragon Boat Race and the Pokhara International Mountain Running Competition on December 19 and 20, with the aim of strengthening bilateral ties through sports and tourism. The events ar...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/pokhara-to-host-dragon-boat-race-international-mountain-running-competition-on-december-19-20.html"
-    },
-    {
-      "id": "act-live-11",
-      "category": "Domestic & Ministries",
-      "time": "Dec 16, 2026",
-      "agency": "OnlineKhabar",
-      "title": "IPPAN welcomes government decision to extend RCOD for under-construction projects",
-      "summary": "Kathmandu, December 16 The Independent Power Producers’ Association, Nepal (IPPAN) has welcomed the government’s decision to extend the Required Commercial Operation Date (RCOD) for under-construction hydropower projects. IPPAN President Mohan Kumar Dangi said...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/ippan-welcomes-government-decision-to-extend-rcod-for-under-construction-projects.html"
     }
   ],
   "protests": [
