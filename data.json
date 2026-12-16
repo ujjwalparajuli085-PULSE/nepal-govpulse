@@ -3,20 +3,40 @@
   "bsDate": "७ मंसिर २०८३, सोमबार",
   "leadDispatch": {
     "kicker": "Lead Dispatch • OnlineKhabar",
-    "title": "Doctors’ revised OPD consultation fees come into effect today",
-    "summary": "Kathmandu, December 16 The revised outpatient department (OPD) consultation fees charged by doctors came into effect on Wednesday. The Nepal Medical Association (NMA) and the Association of Private Health Institutions of Nepal (APHIN) had increased consultatio...",
+    "title": "Tatopani border point to reopen temporarily from today",
+    "summary": "Kathmandu, December 16 The Tatopani border point between Nepal and China will temporarily reopen from Wednesday, according to the Ministry of Foreign Affairs. The ministry said it received the information from the Chinese Embassy in Kathmandu. According to the...",
     "primaryLinkText": "Read on OnlineKhabar",
-    "primaryLinkUrl": "https://english.onlinekhabar.com/revised-opd-consultation-fees.html"
+    "primaryLinkUrl": "https://english.onlinekhabar.com/tatopani-border-reopen-temporarily.html"
   },
   "breakingTicker": [
+    "Tatopani border point to reopen temporarily from today",
+    "Parliament will convene for at least a day on the basis of lawmakers’ petition, says RSP whip",
     "Doctors’ revised OPD consultation fees come into effect today",
-    "Hot wires in our cold mountains",
-    "Once a supporter of Dr KC, Education Minister Pokharel now defends Geta’s rushed launch",
-    "Slaughterhouse law remains largely on paper as Nepal struggles to enforce meat inspection rules"
+    "Hot wires in our cold mountains"
   ],
   "activities": [
     {
       "id": "act-live-0",
+      "category": "Official & Diplomatic",
+      "time": "Dec 16, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Tatopani border point to reopen temporarily from today",
+      "summary": "Kathmandu, December 16 The Tatopani border point between Nepal and China will temporarily reopen from Wednesday, according to the Ministry of Foreign Affairs. The ministry said it received the information from the Chinese Embassy in Kathmandu. According to the...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/tatopani-border-reopen-temporarily.html"
+    },
+    {
+      "id": "act-live-1",
+      "category": "Domestic & Ministries",
+      "time": "Dec 16, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Parliament will convene for at least a day on the basis of lawmakers’ petition, says RSP whip",
+      "summary": "Kathmandu, December 16 Rastriya Swatantra Party (RSP) whip Prakash Chandra Pariyar has said Parliament will now convene for at least one day following a petition submitted by lawmakers. Pariyar made the remarks amid a constitutional debate over the President’s...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/parliament-convene-lawmakers-petition.html"
+    },
+    {
+      "id": "act-live-3",
       "category": "Domestic & Ministries",
       "time": "Dec 16, 2026",
       "agency": "OnlineKhabar",
@@ -26,7 +46,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/revised-opd-consultation-fees.html"
     },
     {
-      "id": "act-live-1",
+      "id": "act-live-4",
       "category": "Official & Diplomatic",
       "time": "Dec 16, 2026",
       "agency": "OnlineKhabar",
@@ -36,7 +56,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/data-centre-and-climate-change.html"
     },
     {
-      "id": "act-live-2",
+      "id": "act-live-5",
       "category": "Judiciary & Law",
       "time": "Dec 16, 2026",
       "agency": "OnlineKhabar",
@@ -46,7 +66,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/kc-education-minister-geta-rushed.html"
     },
     {
-      "id": "act-live-3",
+      "id": "act-live-6",
       "category": "Domestic & Ministries",
       "time": "Dec 16, 2026",
       "agency": "OnlineKhabar",
@@ -56,7 +76,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/slaughterhouse-shut-no-inspection-rule.html"
     },
     {
-      "id": "act-live-4",
+      "id": "act-live-7",
       "category": "Official & Diplomatic",
       "time": "Dec 16, 2026",
       "agency": "OnlineKhabar",
@@ -66,7 +86,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/inflation-imports-remittances-up.html"
     },
     {
-      "id": "act-live-5",
+      "id": "act-live-8",
       "category": "Judiciary & Law",
       "time": "Dec 16, 2026",
       "agency": "OnlineKhabar",
@@ -76,7 +96,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/supreme-court-orders-government-to-submit-documents-on-ani-choying-drolmas-appointment.html"
     },
     {
-      "id": "act-live-6",
+      "id": "act-live-9",
       "category": "Judiciary & Law",
       "time": "Dec 16, 2026",
       "agency": "OnlineKhabar",
@@ -86,7 +106,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/president-summon-house-of-representatives.html"
     },
     {
-      "id": "act-live-7",
+      "id": "act-live-10",
       "category": "Judiciary & Law",
       "time": "Dec 16, 2026",
       "agency": "OnlineKhabar",
@@ -96,7 +116,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/opposition-president-summon-session-of-parliament.html"
     },
     {
-      "id": "act-live-8",
+      "id": "act-live-11",
       "category": "Official & Diplomatic",
       "time": "Dec 16, 2026",
       "agency": "OnlineKhabar",
@@ -106,47 +126,27 @@
       "sourceUrl": "https://english.onlinekhabar.com/us-india-trade-deal-g20-summit.html"
     },
     {
-      "id": "act-live-9",
+      "id": "act-live-12",
       "category": "Domestic & Ministries",
       "time": "Dec 16, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Speaker questions staff discipline as Parliament general secretary cautions against political interference",
-      "summary": "Kathmandu, December 15 The relationship between the Speaker, who leads the Federal Parliament politically, and the general secretary, who heads its administration, can significantly influence the functioning and progress of the legislature. At the 20th Federal...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/speaker-staff-discipline-parliament-general-secretary.html"
-    },
-    {
-      "id": "act-live-10",
-      "category": "Judiciary & Law",
-      "time": "Dec 16, 2026",
-      "agency": "OnlineKhabar",
-      "title": "NHRC summons Inam Sapkota’s wife",
-      "summary": "Kathmandu, December 15 The National Human Rights Commission (NHRC) has summoned Kavita Pandey, the wife of Inam Sapkota, who is currently in police custody. Pandey has been asked to appear at the commission’s office at 11 am on Wednesday, according to a source...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/nhrc-summons-inam-sapkotas-wife.html"
-    },
-    {
-      "id": "act-live-11",
-      "category": "Domestic & Ministries",
-      "time": "Dec 16, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Nepal Football League: These are the 10 marquee players of the 10 teams",
-      "summary": "Kathmandu, December 15 The teams taking part in the first edition of the Nepal Football League (NFL) are continuing to sign players, from marquee players to City Stars. Ten teams have been confirmed for the NFL, which is being prepared to begin on February 13....",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/10-marquee-players-of-the-10-teams.html"
+      "agency": "Nepal News",
+      "title": "22nd Lekhnath Festival to kick off in Pokhara from Thursday",
+      "summary": "GANDAKI: Pokhara is gearing up to host the 22nd edition of the Lekhnath Festival from Thursday, with preparations at Dandako Nak, Talchowk, in Pokhara Metropolitan City-27, Kaski, almost over. Organized by the Lekhnath Chamber of Commerce and Industry, the 13-...",
+      "sourceName": "Nepal News",
+      "sourceUrl": "https://english.nepalnews.com/s/travel-tourism/22nd-lekhnath-festival-to-kick-off-in-pokhara-from-thursday/"
     }
   ],
   "protests": [
     {
-      "id": "prot-live-11",
+      "id": "prot-live-2",
       "zone": "National / Kathmandu",
       "location": "Kathmandu / Nepal",
-      "date": "Dec 15, 2026",
-      "group": "The invaluable legacy of Lain Singh Bangdel",
-      "demand": "Whenever I hear the name Lain Singh Bangdel, the first thing that strikes me is his book ‘Stolen Images of Nepal’. In my work concerning Nepal’s stolen cultural heritage, I frequently turn to this publication as a reference. However, my engagement with his sch...",
+      "date": "Dec 16, 2026",
+      "group": "Dr Govinda KC’s health deteriorates as he continues hunger strike in Bardibas",
+      "demand": "Kathmandu, December 16 The health condition of Dr Govinda KC, who has been on a hunger strike in Bardibas since December 11, has become increasingly critical. KC, who began his fast-unto-death at the Bardibas Chamber of Commerce and Industry, was admitted to B...",
       "status": "Reported Today",
       "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/legacy-of-lain-singh-bangdel.html"
+      "sourceUrl": "https://english.onlinekhabar.com/govinda-kc-health-deteriorates.html"
     }
   ],
   "rumors": [
