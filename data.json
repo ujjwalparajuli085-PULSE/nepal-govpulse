@@ -3,20 +3,40 @@
   "bsDate": "७ मंसिर २०८३, सोमबार",
   "leadDispatch": {
     "kicker": "Lead Dispatch • OnlineKhabar",
-    "title": "Once a supporter of Dr KC, Education Minister Pokharel now defends Geta’s rushed launch",
-    "summary": "Kathmandu, December 16 Education Minister Sasmit Pokharel, who now presents himself in the media in a restrained and courteous manner, has a very different public image from the one seen in a video that has recently gone viral on social media. In the video, Po...",
+    "title": "Doctors’ revised OPD consultation fees come into effect today",
+    "summary": "Kathmandu, December 16 The revised outpatient department (OPD) consultation fees charged by doctors came into effect on Wednesday. The Nepal Medical Association (NMA) and the Association of Private Health Institutions of Nepal (APHIN) had increased consultatio...",
     "primaryLinkText": "Read on OnlineKhabar",
-    "primaryLinkUrl": "https://english.onlinekhabar.com/kc-education-minister-geta-rushed.html"
+    "primaryLinkUrl": "https://english.onlinekhabar.com/revised-opd-consultation-fees.html"
   },
   "breakingTicker": [
+    "Doctors’ revised OPD consultation fees come into effect today",
+    "Hot wires in our cold mountains",
     "Once a supporter of Dr KC, Education Minister Pokharel now defends Geta’s rushed launch",
-    "Slaughterhouse law remains largely on paper as Nepal struggles to enforce meat inspection rules",
-    "Inflation rises to 6.08 percent as imports, remittances and foreign reserves increase",
-    "Supreme Court orders government to submit documents on Ani Choying Drolma’s appointment"
+    "Slaughterhouse law remains largely on paper as Nepal struggles to enforce meat inspection rules"
   ],
   "activities": [
     {
       "id": "act-live-0",
+      "category": "Domestic & Ministries",
+      "time": "Dec 16, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Doctors’ revised OPD consultation fees come into effect today",
+      "summary": "Kathmandu, December 16 The revised outpatient department (OPD) consultation fees charged by doctors came into effect on Wednesday. The Nepal Medical Association (NMA) and the Association of Private Health Institutions of Nepal (APHIN) had increased consultatio...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/revised-opd-consultation-fees.html"
+    },
+    {
+      "id": "act-live-1",
+      "category": "Official & Diplomatic",
+      "time": "Dec 16, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Hot wires in our cold mountains",
+      "summary": "The cloud sounds weightless. Its infrastructure is not. Artificial intelligence runs on buildings packed with servers, cooling systems, fibre-optic cables and power lines. The digital economy may move at extraordinary speed, but its machinery has to stand some...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/data-centre-and-climate-change.html"
+    },
+    {
+      "id": "act-live-2",
       "category": "Judiciary & Law",
       "time": "Dec 16, 2026",
       "agency": "OnlineKhabar",
@@ -26,7 +46,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/kc-education-minister-geta-rushed.html"
     },
     {
-      "id": "act-live-1",
+      "id": "act-live-3",
       "category": "Domestic & Ministries",
       "time": "Dec 16, 2026",
       "agency": "OnlineKhabar",
@@ -36,7 +56,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/slaughterhouse-shut-no-inspection-rule.html"
     },
     {
-      "id": "act-live-2",
+      "id": "act-live-4",
       "category": "Official & Diplomatic",
       "time": "Dec 16, 2026",
       "agency": "OnlineKhabar",
@@ -46,7 +66,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/inflation-imports-remittances-up.html"
     },
     {
-      "id": "act-live-3",
+      "id": "act-live-5",
       "category": "Judiciary & Law",
       "time": "Dec 16, 2026",
       "agency": "OnlineKhabar",
@@ -56,7 +76,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/supreme-court-orders-government-to-submit-documents-on-ani-choying-drolmas-appointment.html"
     },
     {
-      "id": "act-live-4",
+      "id": "act-live-6",
       "category": "Judiciary & Law",
       "time": "Dec 16, 2026",
       "agency": "OnlineKhabar",
@@ -66,7 +86,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/president-summon-house-of-representatives.html"
     },
     {
-      "id": "act-live-5",
+      "id": "act-live-7",
       "category": "Judiciary & Law",
       "time": "Dec 16, 2026",
       "agency": "OnlineKhabar",
@@ -76,7 +96,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/opposition-president-summon-session-of-parliament.html"
     },
     {
-      "id": "act-live-6",
+      "id": "act-live-8",
       "category": "Official & Diplomatic",
       "time": "Dec 16, 2026",
       "agency": "OnlineKhabar",
@@ -86,7 +106,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/us-india-trade-deal-g20-summit.html"
     },
     {
-      "id": "act-live-7",
+      "id": "act-live-9",
       "category": "Domestic & Ministries",
       "time": "Dec 16, 2026",
       "agency": "OnlineKhabar",
@@ -96,7 +116,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/speaker-staff-discipline-parliament-general-secretary.html"
     },
     {
-      "id": "act-live-8",
+      "id": "act-live-10",
       "category": "Judiciary & Law",
       "time": "Dec 16, 2026",
       "agency": "OnlineKhabar",
@@ -106,7 +126,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/nhrc-summons-inam-sapkotas-wife.html"
     },
     {
-      "id": "act-live-9",
+      "id": "act-live-11",
       "category": "Domestic & Ministries",
       "time": "Dec 16, 2026",
       "agency": "OnlineKhabar",
@@ -114,26 +134,6 @@
       "summary": "Kathmandu, December 15 The teams taking part in the first edition of the Nepal Football League (NFL) are continuing to sign players, from marquee players to City Stars. Ten teams have been confirmed for the NFL, which is being prepared to begin on February 13....",
       "sourceName": "OnlineKhabar",
       "sourceUrl": "https://english.onlinekhabar.com/10-marquee-players-of-the-10-teams.html"
-    },
-    {
-      "id": "act-live-10",
-      "category": "Domestic & Ministries",
-      "time": "Dec 16, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Gurkhas still waiting for the equality they were promised",
-      "summary": "When British Ambassador to Nepal Rob Fenn stated that it “could be a tragedy if this dispute poisoned a beautiful history”, he expressed a sentiment shared by many on both sides. Few would dispute that the bond between Britain and Nepal, forged over more than ...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/gurkhas-waiti-for-equality-promised.html"
-    },
-    {
-      "id": "act-live-11",
-      "category": "Domestic & Ministries",
-      "time": "Dec 16, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Energy investors oppose new licence restrictions under electricity law amendments",
-      "summary": "Kathmandu, December 15 The government’s decision to open the door for private sector participation in electricity trading through amendments to the Nepal Electricity Authority Act, 1984, and the Electricity Act, 1992, has drawn criticism from energy investors,...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/investors-oppose-licence-restrictions-electricity-law.html"
     }
   ],
   "protests": [
