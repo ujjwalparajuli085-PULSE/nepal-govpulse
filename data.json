@@ -127,13 +127,13 @@
     },
     {
       "id": "act-live-12",
-      "category": "Domestic & Ministries",
+      "category": "Official & Diplomatic",
       "time": "Dec 16, 2026",
       "agency": "Nepal News",
-      "title": "Tatopani border point to resume operations from Thursday",
-      "summary": "KATHMANDU: The Tatopani border crossing is set to resume operations from Thursday. Although the border was scheduled to open from Dec. 16 to 20, no vehicles were cleared through customs on Wednesday. Officials at the Tatopani Customs Office stated they were pr...",
+      "title": "Foreign minister Khanal expresses grief over death of Nepali peacekeeper in Syria",
+      "summary": "KATHMANDU: Minister for Foreign Affairs Shishir Khanal has expressed deep sorrow and strongly condemned the death of a Nepali peacekeeper serving in a United Nations mission in Syria. Khanal stated that attacks on UN personnel and peacekeepers are unacceptable...",
       "sourceName": "Nepal News",
-      "sourceUrl": "https://english.nepalnews.com/s/nation/tatopani-border-point-to-resume-operations-from-thursday/"
+      "sourceUrl": "https://english.nepalnews.com/s/diplomacy/foreign-minister-khanal-expresses-grief-over-death-of-nepali-peacekeeper-in-syria/"
     }
   ],
   "protests": [
@@ -147,17 +147,6 @@
       "status": "Reported Today",
       "sourceName": "OnlineKhabar",
       "sourceUrl": "https://english.onlinekhabar.com/govinda-kc-health-bad-icu-needed.html"
-    },
-    {
-      "id": "prot-live-20",
-      "zone": "National / Kathmandu",
-      "location": "Kathmandu / Nepal",
-      "date": "Dec 16, 2026",
-      "group": "Doctors urge ICU transfer for Dr Govinda KC after serious deteriorating health condition",
-      "demand": "BARDIBAS: Doctors treating medical education reform activist Dr. Govinda KC, who has been on a hunger strike for six days, have recommended his immediate transfer to a hospital with intensive care facilities as his health deteriorates. His blood glucose level ...",
-      "status": "Reported Today",
-      "sourceName": "Nepal News",
-      "sourceUrl": "https://english.nepalnews.com/s/health/doctors-urge-icu-transfer-for-dr-govinda-kc-after-serious-deteriorating-health-condition/"
     }
   ],
   "rumors": [
