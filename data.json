@@ -3,20 +3,40 @@
   "bsDate": "७ मंसिर २०८३, सोमबार",
   "leadDispatch": {
     "kicker": "Lead Dispatch • OnlineKhabar",
-    "title": "Hikmat Kumar Karki retains leadership of UML Koshi parliamentary party in election",
-    "summary": "Biratnagar, December 16 Koshi Province Chief Minister Hikmat Kumar Karki has been elected leader of the CPN-UML Koshi Province Parliamentary Party. Karki defeated his rival, Til Kumar Menyangbo, by six votes in the election held on Wednesday. A total of 39 vot...",
+    "title": "Hikmat Karki defeats Oli-backed challenger, secures position as Koshi chief minister",
+    "summary": "Biratnagar, December 16 An attempt to replace Koshi Province Chief Minister Hikmat Kumar Karki through an internal power struggle in the CPN-UML has failed, with Karki defeating his challenger Til Kumar Menyangbo in a parliamentary party leadership election on...",
     "primaryLinkText": "Read on OnlineKhabar",
-    "primaryLinkUrl": "https://english.onlinekhabar.com/hikmat-kumar-karki-retains-leadership-of-uml-koshi-parliamentary-party-in-election.html"
+    "primaryLinkUrl": "https://english.onlinekhabar.com/karki-defeats-oli-challenge-koshi.html"
   },
   "breakingTicker": [
+    "Hikmat Karki defeats Oli-backed challenger, secures position as Koshi chief minister",
+    "Election Commission unlikely to recognise Deuba faction’s newly elected Congress committee",
     "Hikmat Kumar Karki retains leadership of UML Koshi parliamentary party in election",
-    "NEPSE gains 3.91 points after 3 consecutive sessions of decline",
-    "Govt waives VAT on monthly household electricity consumption up to 150 units",
-    "Govt says winter session preparations were underway before President’s summons"
+    "NEPSE gains 3.91 points after 3 consecutive sessions of decline"
   ],
   "activities": [
     {
       "id": "act-live-0",
+      "category": "Domestic & Ministries",
+      "time": "Dec 16, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Hikmat Karki defeats Oli-backed challenger, secures position as Koshi chief minister",
+      "summary": "Biratnagar, December 16 An attempt to replace Koshi Province Chief Minister Hikmat Kumar Karki through an internal power struggle in the CPN-UML has failed, with Karki defeating his challenger Til Kumar Menyangbo in a parliamentary party leadership election on...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/karki-defeats-oli-challenge-koshi.html"
+    },
+    {
+      "id": "act-live-1",
+      "category": "Domestic & Ministries",
+      "time": "Dec 16, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Election Commission unlikely to recognise Deuba faction’s newly elected Congress committee",
+      "summary": "Kathmandu, December 16 The Election Commission is almost certain to reject the request to update the records of the Nepali Congress committee elected by the faction led by former party president Sher Bahadur Deuba, according to a commission official. The offic...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/ec-unlikely-recognise-deuba-faction.html"
+    },
+    {
+      "id": "act-live-2",
       "category": "Domestic & Ministries",
       "time": "Dec 16, 2026",
       "agency": "OnlineKhabar",
@@ -26,7 +46,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/hikmat-kumar-karki-retains-leadership-of-uml-koshi-parliamentary-party-in-election.html"
     },
     {
-      "id": "act-live-2",
+      "id": "act-live-4",
       "category": "Domestic & Ministries",
       "time": "Dec 16, 2026",
       "agency": "OnlineKhabar",
@@ -36,7 +56,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/nepse-gains-3-91-points-after-3-consecutive-sessions-of-decline.html"
     },
     {
-      "id": "act-live-3",
+      "id": "act-live-5",
       "category": "Domestic & Ministries",
       "time": "Dec 16, 2026",
       "agency": "OnlineKhabar",
@@ -46,7 +66,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/govt-waives-vat-electricity-150-units.html"
     },
     {
-      "id": "act-live-4",
+      "id": "act-live-6",
       "category": "Judiciary & Law",
       "time": "Dec 16, 2026",
       "agency": "OnlineKhabar",
@@ -56,7 +76,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/winter-session-prep-underway-president.html"
     },
     {
-      "id": "act-live-5",
+      "id": "act-live-7",
       "category": "Official & Diplomatic",
       "time": "Dec 16, 2026",
       "agency": "OnlineKhabar",
@@ -66,7 +86,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/government-recommends-nine-ambassadors-for-diplomatic-postings.html"
     },
     {
-      "id": "act-live-6",
+      "id": "act-live-8",
       "category": "Domestic & Ministries",
       "time": "Dec 16, 2026",
       "agency": "OnlineKhabar",
@@ -76,7 +96,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/govt-bills-submission-parliament.html"
     },
     {
-      "id": "act-live-7",
+      "id": "act-live-9",
       "category": "Domestic & Ministries",
       "time": "Dec 16, 2026",
       "agency": "OnlineKhabar",
@@ -86,7 +106,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/govt-raises-minimum-prices-of-sugarcane-and-raw-milk.html"
     },
     {
-      "id": "act-live-8",
+      "id": "act-live-10",
       "category": "Domestic & Ministries",
       "time": "Dec 16, 2026",
       "agency": "OnlineKhabar",
@@ -96,7 +116,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/uml-koshi-to-hold-leadership-election-after-hikmat-karki-refuses-to-resign.html"
     },
     {
-      "id": "act-live-9",
+      "id": "act-live-11",
       "category": "Domestic & Ministries",
       "time": "Dec 16, 2026",
       "agency": "OnlineKhabar",
@@ -106,39 +126,19 @@
       "sourceUrl": "https://english.onlinekhabar.com/cold-wave-disrupts-daily-life-in-the-tarai.html"
     },
     {
-      "id": "act-live-10",
-      "category": "Domestic & Ministries",
-      "time": "Dec 16, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Revenue collection exceeds monthly target in Mangsir, reaches 94.4% of 5-month target",
-      "summary": "Kathmandu, December 16 The government collected more revenue than its target in Mangsir 2083, recording encouraging progress towards its overall revenue target for the first five months of the current fiscal year. According to the Ministry of Finance, the impr...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/revenue-collection-exceeds-monthly-target-in-mangsir-reaches-94-4-of-5-month-target.html"
-    },
-    {
-      "id": "act-live-11",
-      "category": "Domestic & Ministries",
-      "time": "Dec 16, 2026",
-      "agency": "OnlineKhabar",
-      "title": "AI is advancing faster than its regulators can keep up",
-      "summary": "The divergence between the rhetoric and reality of artificial intelligence governance became unmistakable on September 29, 2026, with the signing of the “White House Accord on Super Intelligence.” Bringing together executives from Google, Anthropic, Meta, Open...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/ai-faster-than-regulators.html"
-    },
-    {
       "id": "act-live-12",
-      "category": "Judiciary & Law",
+      "category": "Domestic & Ministries",
       "time": "Dec 16, 2026",
       "agency": "Nepal News",
-      "title": "Thirteen arrested with illegal drugs across Nepal",
-      "summary": "KATHMANDU: Police have arrested 13 individuals from various locations across the country for possession of illegal drugs during routine patrols. According to the Central Police News Room, two people were arrested from Chandragiri Municipality, four from Kathma...",
+      "title": "Prime Minister Shah appeals to register public grievances though Hello Sarkar",
+      "summary": "grievances-hearing mechanism of the government, to register their concerns and grievances or feedback in regard with public service delivery. He said the government is ever ready to increasing the effectiveness of the public service deliveries. The Prime Minis...",
       "sourceName": "Nepal News",
-      "sourceUrl": "https://english.nepalnews.com/s/crime-news/thirteen-arrested-with-illegal-drugs-across-nepal/"
+      "sourceUrl": "https://english.nepalnews.com/s/nation/prime-minister-shah-appeals-to-register-public-grievances-though-hello-sarkar/"
     }
   ],
   "protests": [
     {
-      "id": "prot-live-1",
+      "id": "prot-live-3",
       "zone": "National / Kathmandu",
       "location": "Kathmandu / Nepal",
       "date": "Dec 16, 2026",
@@ -149,7 +149,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/govinda-kc-health-bad-icu-needed.html"
     },
     {
-      "id": "prot-live-15",
+      "id": "prot-live-18",
       "zone": "National / Kathmandu",
       "location": "Kathmandu / Nepal",
       "date": "Dec 16, 2026",
