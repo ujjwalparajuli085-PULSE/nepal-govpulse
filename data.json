@@ -3,20 +3,30 @@
   "bsDate": "७ मंसिर २०८३, सोमबार",
   "leadDispatch": {
     "kicker": "Lead Dispatch • OnlineKhabar",
-    "title": "The global oil slump has yet to reach Nepal’s petrol pumps",
-    "summary": "Kathmandu, December 17 For motorists filling their tanks in Nepal, the falling price of oil in the international market has brought little relief. Petrol and diesel continue to sell at the same rates fixed four months ago, even as global crude prices slide to ...",
+    "title": "Four Nepali peacekeepers killed, 12 injured in Israeli military attack in Syria",
+    "summary": "Kathmandu, December 17 Four Nepali peacekeepers have been killed in Israeli military shelling on a United Nations peacekeeping camp in the Golan Heights in southern Syria. Another 12 Nepali peacekeepers were injured in the incident. The identities of the dead ...",
     "primaryLinkText": "Read on OnlineKhabar",
-    "primaryLinkUrl": "https://english.onlinekhabar.com/global-oil-slump-nepal-petrol-pumps.html"
+    "primaryLinkUrl": "https://english.onlinekhabar.com/four-nepali-peacekeepers-killed.html"
   },
   "breakingTicker": [
+    "Four Nepali peacekeepers killed, 12 injured in Israeli military attack in Syria",
     "The global oil slump has yet to reach Nepal’s petrol pumps",
     "Six days on, search continues for seven-year-old boy missing from school in Dhankuta",
-    "Congress leader Ramhari Khatiwada arrested over alleged Rs 30 million fraud",
-    "Hikmat Karki defeats Oli-backed challenger, secures position as Koshi chief minister"
+    "Congress leader Ramhari Khatiwada arrested over alleged Rs 30 million fraud"
   ],
   "activities": [
     {
       "id": "act-live-0",
+      "category": "Domestic & Ministries",
+      "time": "Dec 17, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Four Nepali peacekeepers killed, 12 injured in Israeli military attack in Syria",
+      "summary": "Kathmandu, December 17 Four Nepali peacekeepers have been killed in Israeli military shelling on a United Nations peacekeeping camp in the Golan Heights in southern Syria. Another 12 Nepali peacekeepers were injured in the incident. The identities of the dead ...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/four-nepali-peacekeepers-killed.html"
+    },
+    {
+      "id": "act-live-1",
       "category": "Domestic & Ministries",
       "time": "Dec 17, 2026",
       "agency": "OnlineKhabar",
@@ -26,7 +36,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/global-oil-slump-nepal-petrol-pumps.html"
     },
     {
-      "id": "act-live-1",
+      "id": "act-live-2",
       "category": "Judiciary & Law",
       "time": "Dec 17, 2026",
       "agency": "OnlineKhabar",
@@ -36,7 +46,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/riyansh-dhakal-missing.html"
     },
     {
-      "id": "act-live-2",
+      "id": "act-live-3",
       "category": "Judiciary & Law",
       "time": "Dec 17, 2026",
       "agency": "OnlineKhabar",
@@ -46,7 +56,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/ramhari-khatiwada-arrested.html"
     },
     {
-      "id": "act-live-3",
+      "id": "act-live-4",
       "category": "Domestic & Ministries",
       "time": "Dec 17, 2026",
       "agency": "OnlineKhabar",
@@ -56,7 +66,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/karki-defeats-oli-challenge-koshi.html"
     },
     {
-      "id": "act-live-4",
+      "id": "act-live-5",
       "category": "Domestic & Ministries",
       "time": "Dec 17, 2026",
       "agency": "OnlineKhabar",
@@ -66,7 +76,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/ec-unlikely-recognise-deuba-faction.html"
     },
     {
-      "id": "act-live-5",
+      "id": "act-live-6",
       "category": "Domestic & Ministries",
       "time": "Dec 17, 2026",
       "agency": "OnlineKhabar",
@@ -76,7 +86,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/hikmat-kumar-karki-retains-leadership-of-uml-koshi-parliamentary-party-in-election.html"
     },
     {
-      "id": "act-live-7",
+      "id": "act-live-8",
       "category": "Domestic & Ministries",
       "time": "Dec 17, 2026",
       "agency": "OnlineKhabar",
@@ -86,7 +96,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/nepse-gains-3-91-points-after-3-consecutive-sessions-of-decline.html"
     },
     {
-      "id": "act-live-8",
+      "id": "act-live-9",
       "category": "Domestic & Ministries",
       "time": "Dec 17, 2026",
       "agency": "OnlineKhabar",
@@ -96,7 +106,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/govt-waives-vat-electricity-150-units.html"
     },
     {
-      "id": "act-live-9",
+      "id": "act-live-10",
       "category": "Judiciary & Law",
       "time": "Dec 17, 2026",
       "agency": "OnlineKhabar",
@@ -106,7 +116,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/winter-session-prep-underway-president.html"
     },
     {
-      "id": "act-live-10",
+      "id": "act-live-11",
       "category": "Official & Diplomatic",
       "time": "Dec 17, 2026",
       "agency": "OnlineKhabar",
@@ -116,29 +126,19 @@
       "sourceUrl": "https://english.onlinekhabar.com/government-recommends-nine-ambassadors-for-diplomatic-postings.html"
     },
     {
-      "id": "act-live-11",
+      "id": "act-live-12",
       "category": "Domestic & Ministries",
       "time": "Dec 17, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Govt approves two bills for submission to Federal Parliament",
-      "summary": "Kathmandu, December 16 The government has approved the submission of two amendment bills to the Federal Parliament. Government spokesperson Sasmit Pokhrel said the decision was made at a Cabinet meeting on Wednesday. The Cabinet approved the submission of the ...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/govt-bills-submission-parliament.html"
-    },
-    {
-      "id": "act-live-12",
-      "category": "Official & Diplomatic",
-      "time": "Dec 17, 2026",
       "agency": "Nepal News",
-      "title": "Foreign minister Khanal expresses grief over death of Nepali peacekeeper in Syria",
-      "summary": "KATHMANDU: Minister for Foreign Affairs Shishir Khanal has expressed deep sorrow and strongly condemned the death of a Nepali peacekeeper serving in a United Nations mission in Syria. Khanal stated that attacks on UN personnel and peacekeepers are unacceptable...",
+      "title": "Karnali demonstrates its capabilities by successfully hosting 10th National Games: Chief Minister Shahi",
+      "summary": "KARNALI: Chief Minister of Karnali Province Mangal Bahadur Shahi has said that the Province has demonstrated its capacity at the national level by successfully hosting the 10th National Games. Speaking at a programme held at the Office of the Chief Minister an...",
       "sourceName": "Nepal News",
-      "sourceUrl": "https://english.nepalnews.com/s/diplomacy/foreign-minister-khanal-expresses-grief-over-death-of-nepali-peacekeeper-in-syria/"
+      "sourceUrl": "https://english.nepalnews.com/s/nation/karnali-demonstrates-its-capabilities-by-successfully-hosting-10th-national-games-chief-minister-shahi/"
     }
   ],
   "protests": [
     {
-      "id": "prot-live-6",
+      "id": "prot-live-7",
       "zone": "National / Kathmandu",
       "location": "Kathmandu / Nepal",
       "date": "Dec 17, 2026",
