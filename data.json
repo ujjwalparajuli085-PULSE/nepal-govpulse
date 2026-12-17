@@ -3,20 +3,30 @@
   "bsDate": "७ मंसिर २०८३, सोमबार",
   "leadDispatch": {
     "kicker": "Lead Dispatch • OnlineKhabar",
-    "title": "PM Shah condemns attack on Nepali peacekeepers, demands impartial probe",
-    "summary": "Kathmandu, December 17 Prime Minister Balendra Shah has strongly condemned the attack on Nepali peacekeepers serving with the United Nations Disengagement Observer Force (UNDOF) in Syria. He has also called for an immediate and impartial investigation into the...",
+    "title": "India strongly condemns attack on Nepali peacekeepers in southern Syria",
+    "summary": "Kathmandu, December 17 India has strongly condemned an attack on Nepali peacekeepers serving under a United Nations peacekeeping mission in southern Syria, expressing condolences over the deaths of four soldiers and wishing those injured a speedy recovery. Ind...",
     "primaryLinkText": "Read on OnlineKhabar",
-    "primaryLinkUrl": "https://english.onlinekhabar.com/pm-shah-condemns-attack-on-nepali.html"
+    "primaryLinkUrl": "https://english.onlinekhabar.com/india-condemn-attack-syria.html"
   },
   "breakingTicker": [
+    "India strongly condemns attack on Nepali peacekeepers in southern Syria",
     "PM Shah condemns attack on Nepali peacekeepers, demands impartial probe",
     "Two meteorology department employees face dismissal, given 30 days to explain",
-    "Four Nepali peacekeepers killed, 12 injured in Israeli military attack in Syria",
-    "The global oil slump has yet to reach Nepal’s petrol pumps"
+    "Four Nepali peacekeepers killed, 12 injured in Israeli military attack in Syria"
   ],
   "activities": [
     {
       "id": "act-live-0",
+      "category": "Official & Diplomatic",
+      "time": "Dec 17, 2026",
+      "agency": "OnlineKhabar",
+      "title": "India strongly condemns attack on Nepali peacekeepers in southern Syria",
+      "summary": "Kathmandu, December 17 India has strongly condemned an attack on Nepali peacekeepers serving under a United Nations peacekeeping mission in southern Syria, expressing condolences over the deaths of four soldiers and wishing those injured a speedy recovery. Ind...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/india-condemn-attack-syria.html"
+    },
+    {
+      "id": "act-live-1",
       "category": "Media & Civic",
       "time": "Dec 17, 2026",
       "agency": "OnlineKhabar",
@@ -26,7 +36,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/pm-shah-condemns-attack-on-nepali.html"
     },
     {
-      "id": "act-live-1",
+      "id": "act-live-2",
       "category": "Domestic & Ministries",
       "time": "Dec 17, 2026",
       "agency": "OnlineKhabar",
@@ -36,7 +46,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/meteorology-dept-employees-dismissal.html"
     },
     {
-      "id": "act-live-2",
+      "id": "act-live-3",
       "category": "Domestic & Ministries",
       "time": "Dec 17, 2026",
       "agency": "OnlineKhabar",
@@ -46,7 +56,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/four-nepali-peacekeepers-killed.html"
     },
     {
-      "id": "act-live-3",
+      "id": "act-live-4",
       "category": "Domestic & Ministries",
       "time": "Dec 17, 2026",
       "agency": "OnlineKhabar",
@@ -56,7 +66,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/global-oil-slump-nepal-petrol-pumps.html"
     },
     {
-      "id": "act-live-4",
+      "id": "act-live-5",
       "category": "Judiciary & Law",
       "time": "Dec 17, 2026",
       "agency": "OnlineKhabar",
@@ -66,7 +76,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/riyansh-dhakal-missing.html"
     },
     {
-      "id": "act-live-5",
+      "id": "act-live-6",
       "category": "Judiciary & Law",
       "time": "Dec 17, 2026",
       "agency": "OnlineKhabar",
@@ -76,7 +86,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/ramhari-khatiwada-arrested.html"
     },
     {
-      "id": "act-live-6",
+      "id": "act-live-7",
       "category": "Domestic & Ministries",
       "time": "Dec 17, 2026",
       "agency": "OnlineKhabar",
@@ -86,7 +96,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/karki-defeats-oli-challenge-koshi.html"
     },
     {
-      "id": "act-live-7",
+      "id": "act-live-8",
       "category": "Domestic & Ministries",
       "time": "Dec 17, 2026",
       "agency": "OnlineKhabar",
@@ -96,7 +106,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/ec-unlikely-recognise-deuba-faction.html"
     },
     {
-      "id": "act-live-8",
+      "id": "act-live-9",
       "category": "Domestic & Ministries",
       "time": "Dec 17, 2026",
       "agency": "OnlineKhabar",
@@ -106,7 +116,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/hikmat-kumar-karki-retains-leadership-of-uml-koshi-parliamentary-party-in-election.html"
     },
     {
-      "id": "act-live-10",
+      "id": "act-live-11",
       "category": "Domestic & Ministries",
       "time": "Dec 17, 2026",
       "agency": "OnlineKhabar",
@@ -116,29 +126,19 @@
       "sourceUrl": "https://english.onlinekhabar.com/nepse-gains-3-91-points-after-3-consecutive-sessions-of-decline.html"
     },
     {
-      "id": "act-live-11",
-      "category": "Domestic & Ministries",
-      "time": "Dec 17, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Govt waives VAT on monthly household electricity consumption up to 150 units",
-      "summary": "Kathmandu, December 16 The government has decided to waive value-added tax (VAT) on household electricity consumption of up to 150 units per month, aiming to provide relief to domestic consumers. A Cabinet meeting on Wednesday decided to implement the VAT exem...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/govt-waives-vat-electricity-150-units.html"
-    },
-    {
       "id": "act-live-12",
-      "category": "Domestic & Ministries",
+      "category": "Media & Civic",
       "time": "Dec 17, 2026",
       "agency": "Nepal News",
-      "title": "Four bridges constructed in Banke, boosting year-round connectivity",
-      "summary": "BANKE: Four bridges have been completed in Banke district, improving year-round connectivity for rural communities previously cut off by swollen streams during the monsoon. The bridges, located at Kiran Nala, Gijara along Jethi Nala, Bairahawa and Baniyabhar (...",
+      "title": "Prime Minister Calls for Investigation into Attack on Nepali Peacekeepers",
+      "summary": "In a statement posted on social media, the prime minister stated that the attack on peacekeepers, who serve on the front lines to protect global peace under difficult conditions, is unacceptable.",
       "sourceName": "Nepal News",
-      "sourceUrl": "https://english.nepalnews.com/s/nation/four-bridges-constructed-in-banke-boosting-year-round-connectivity/"
+      "sourceUrl": "https://english.nepalnews.com/s/politics/prime-minister-calls-for-investigation-into-attack-on-nepali-peacekeepers/"
     }
   ],
   "protests": [
     {
-      "id": "prot-live-9",
+      "id": "prot-live-10",
       "zone": "National / Kathmandu",
       "location": "Kathmandu / Nepal",
       "date": "Dec 17, 2026",
