@@ -3,20 +3,40 @@
   "bsDate": "७ मंसिर २०८३, सोमबार",
   "leadDispatch": {
     "kicker": "Lead Dispatch • OnlineKhabar",
-    "title": "Deuba faction refuses to accept Election Commission’s decision",
-    "summary": "Kathmandu, December 17 The Sher Bahadur Deuba faction of the Nepali Congress has said it will not accept the Election Commission’s decision to refuse an update of the central working committee elected at its 15th general convention. The faction’s vice-chairper...",
+    "title": "Painting a way back home: Riva Nayaju’s ‘Traces of Home’",
+    "summary": "No matter where life takes us, memories of home remain with us. We carry them in different forms — in souvenirs and old photographs, the little things that remind us of where we come from. Our birthplace leaves an imprint on our hearts, creating a connection t...",
     "primaryLinkText": "Read on OnlineKhabar",
-    "primaryLinkUrl": "https://english.onlinekhabar.com/deuba-faction-refuses-ec-decision.html"
+    "primaryLinkUrl": "https://english.onlinekhabar.com/painting-a-way-back-home-riva-nayajus-traces-of-home.html"
   },
   "breakingTicker": [
+    "Painting a way back home: Riva Nayaju’s ‘Traces of Home’",
+    "FIFA and AFC representatives hold talks with ANFA on election roadmap",
     "Deuba faction refuses to accept Election Commission’s decision",
-    "Atif Aslam to perform live in Itahari on Saturday",
-    "Court orders release of Nepali Congress leader Ramhari Khatiwada",
-    "Deuba faction to take Election Commission’s decision to Supreme Court"
+    "Atif Aslam to perform live in Itahari on Saturday"
   ],
   "activities": [
     {
       "id": "act-live-0",
+      "category": "Domestic & Ministries",
+      "time": "Dec 17, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Painting a way back home: Riva Nayaju’s ‘Traces of Home’",
+      "summary": "No matter where life takes us, memories of home remain with us. We carry them in different forms — in souvenirs and old photographs, the little things that remind us of where we come from. Our birthplace leaves an imprint on our hearts, creating a connection t...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/painting-a-way-back-home-riva-nayajus-traces-of-home.html"
+    },
+    {
+      "id": "act-live-1",
+      "category": "Domestic & Ministries",
+      "time": "Dec 17, 2026",
+      "agency": "OnlineKhabar",
+      "title": "FIFA and AFC representatives hold talks with ANFA on election roadmap",
+      "summary": "Kathmandu, December 17 Representatives of the International Federation of Association Football (FIFA) and the Asian Football Confederation (AFC), who are in Nepal to discuss a roadmap for the All Nepal Football Association (ANFA) elections, held talks with ANF...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/fifa-afc-anfa-election-roadmap.html"
+    },
+    {
+      "id": "act-live-2",
       "category": "Domestic & Ministries",
       "time": "Dec 17, 2026",
       "agency": "OnlineKhabar",
@@ -26,7 +46,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/deuba-faction-refuses-ec-decision.html"
     },
     {
-      "id": "act-live-1",
+      "id": "act-live-3",
       "category": "Media & Civic",
       "time": "Dec 17, 2026",
       "agency": "OnlineKhabar",
@@ -36,7 +56,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/atif-aslam-to-perform-live-in-itahari-on-saturday.html"
     },
     {
-      "id": "act-live-2",
+      "id": "act-live-4",
       "category": "Judiciary & Law",
       "time": "Dec 17, 2026",
       "agency": "OnlineKhabar",
@@ -46,7 +66,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/court-release-ramhari-khatiwada.html"
     },
     {
-      "id": "act-live-3",
+      "id": "act-live-5",
       "category": "Judiciary & Law",
       "time": "Dec 17, 2026",
       "agency": "OnlineKhabar",
@@ -56,7 +76,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/deuba-faction-ec-supreme-court.html"
     },
     {
-      "id": "act-live-4",
+      "id": "act-live-6",
       "category": "Domestic & Ministries",
       "time": "Dec 17, 2026",
       "agency": "OnlineKhabar",
@@ -66,7 +86,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/deuba-faction-central-committee-not-recognised.html"
     },
     {
-      "id": "act-live-5",
+      "id": "act-live-7",
       "category": "Domestic & Ministries",
       "time": "Dec 17, 2026",
       "agency": "OnlineKhabar",
@@ -76,7 +96,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/winner-of-nepal-namibia-match.html"
     },
     {
-      "id": "act-live-6",
+      "id": "act-live-8",
       "category": "Official & Diplomatic",
       "time": "Dec 17, 2026",
       "agency": "OnlineKhabar",
@@ -86,7 +106,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/death-toll-in-west-bengal-coal-mine-explosion-rises-to-33.html"
     },
     {
-      "id": "act-live-8",
+      "id": "act-live-10",
       "category": "Domestic & Ministries",
       "time": "Dec 17, 2026",
       "agency": "OnlineKhabar",
@@ -96,7 +116,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/election-commission-refuses-to-update-deuba-factions-central-committee-details.html"
     },
     {
-      "id": "act-live-9",
+      "id": "act-live-11",
       "category": "Domestic & Ministries",
       "time": "Dec 17, 2026",
       "agency": "OnlineKhabar",
@@ -106,39 +126,19 @@
       "sourceUrl": "https://english.onlinekhabar.com/four-new-ambassadors-take-oath.html"
     },
     {
-      "id": "act-live-10",
-      "category": "Domestic & Ministries",
-      "time": "Dec 17, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Singha Durbar canteens found selling unstamped meat",
-      "summary": "Kathmandu, December 17 Substandard meat has been found to be sold at canteens operating inside Singha Durbar, the country’s main administrative centre. During a joint surprise inspection conducted on Thursday by the Department of Livestock Services, the Depart...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/singha-durbar-canteens-found-selling-unstamped-meat.html"
-    },
-    {
       "id": "act-live-12",
       "category": "Judiciary & Law",
       "time": "Dec 17, 2026",
       "agency": "Nepal News",
-      "title": "Nepali Congress joint general secretary Ramhari Khatiwada released",
-      "summary": "KATHMANDU: Nepali Congress joint general secretary Ramhari Khatiwada has been released. The Bhaktapur District Court denied a police request to extend his detention, ordering his release instead. Police had presented Khatiwada before the bench of judge Chitra ...",
+      "title": "Four arrested for foreign employment fraud in Kathmandu",
+      "summary": "KATHMANDU: Police have arrested four individuals on charges of defrauding people with promises of lucrative foreign employment opportunities. The suspects have been identified as 36-year-old Santosh Gaire from Arghakhanchi, 35-year-old Kashmir Bahadur Singh fr...",
       "sourceName": "Nepal News",
-      "sourceUrl": "https://english.nepalnews.com/s/politics/nepali-congress-joint-general-secretary-ramhari-khatiwada-released/"
-    },
-    {
-      "id": "act-live-14",
-      "category": "Domestic & Ministries",
-      "time": "Dec 17, 2026",
-      "agency": "Nepal News",
-      "title": "Hetauda-Dhalkebar transmission line second circuit to operate within 15 days",
-      "summary": "KATHMANDU: Minister for Energy, Water Resources and Irrigation Birajbhakta Shrestha announced that the second circuit of the Hetauda-Dhalkebar 400 kV transmission line is set to become operational within 15 days. Following an inspection of the substation at Th...",
-      "sourceName": "Nepal News",
-      "sourceUrl": "https://english.nepalnews.com/s/nation/hetauda-dhalkebar-transmission-line-second-circuit-to-operate-within-15-days/"
+      "sourceUrl": "https://english.nepalnews.com/s/crime-news/four-arrested-for-foreign-employment-fraud-in-kathmandu-2/"
     }
   ],
   "protests": [
     {
-      "id": "prot-live-7",
+      "id": "prot-live-9",
       "zone": "National / Kathmandu",
       "location": "Kathmandu / Nepal",
       "date": "Dec 17, 2026",
@@ -149,7 +149,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/protest-in-kathmandu-against-israel.html"
     },
     {
-      "id": "prot-live-13",
+      "id": "prot-live-14",
       "zone": "National / Kathmandu",
       "location": "Kathmandu / Nepal",
       "date": "Dec 17, 2026",
