@@ -3,20 +3,50 @@
   "bsDate": "७ मंसिर २०८३, सोमबार",
   "leadDispatch": {
     "kicker": "Lead Dispatch • OnlineKhabar",
-    "title": "Deuba faction to take Election Commission’s decision to Supreme Court",
-    "summary": "Kathmandu, December 17 The Sher Bahadur Deuba faction of the Nepali Congress is preparing to move the Supreme Court after the Election Commission refused to update the details of the central working committee elected at its 15th general convention. Ramesh Lekh...",
+    "title": "Deuba faction refuses to accept Election Commission’s decision",
+    "summary": "Kathmandu, December 17 The Sher Bahadur Deuba faction of the Nepali Congress has said it will not accept the Election Commission’s decision to refuse an update of the central working committee elected at its 15th general convention. The faction’s vice-chairper...",
     "primaryLinkText": "Read on OnlineKhabar",
-    "primaryLinkUrl": "https://english.onlinekhabar.com/deuba-faction-ec-supreme-court.html"
+    "primaryLinkUrl": "https://english.onlinekhabar.com/deuba-faction-refuses-ec-decision.html"
   },
   "breakingTicker": [
-    "Deuba faction to take Election Commission’s decision to Supreme Court",
-    "Deuba faction’s new central committee not recognised in Election Commission records",
-    "Winner of Nepal-Namibia match certain to become play-off champions",
-    "Death toll in West Bengal coal mine explosion rises to 33"
+    "Deuba faction refuses to accept Election Commission’s decision",
+    "Atif Aslam to perform live in Itahari on Saturday",
+    "Court orders release of Nepali Congress leader Ramhari Khatiwada",
+    "Deuba faction to take Election Commission’s decision to Supreme Court"
   ],
   "activities": [
     {
       "id": "act-live-0",
+      "category": "Domestic & Ministries",
+      "time": "Dec 17, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Deuba faction refuses to accept Election Commission’s decision",
+      "summary": "Kathmandu, December 17 The Sher Bahadur Deuba faction of the Nepali Congress has said it will not accept the Election Commission’s decision to refuse an update of the central working committee elected at its 15th general convention. The faction’s vice-chairper...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/deuba-faction-refuses-ec-decision.html"
+    },
+    {
+      "id": "act-live-1",
+      "category": "Media & Civic",
+      "time": "Dec 17, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Atif Aslam to perform live in Itahari on Saturday",
+      "summary": "Kathmandu, December 17 Pakistani singer Atif Aslam is set to perform in Itahari, eastern Nepal, on Saturday, December 19, with a live concert scheduled at the Itahari Stadium. The concert, titled ‘Eastern Echoes’, is being organised by Jay Media Management Pvt...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/atif-aslam-to-perform-live-in-itahari-on-saturday.html"
+    },
+    {
+      "id": "act-live-2",
+      "category": "Judiciary & Law",
+      "time": "Dec 17, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Court orders release of Nepali Congress leader Ramhari Khatiwada",
+      "summary": "Kathmandu, December 17 Nepali Congress joint general secretary Ramhari Khatiwada is set to be released on Thursday after the Bhaktapur District Court refused to extend his remand. Khatiwada, who was arrested from Ghattekulo in Kathmandu on Wednesday, was produ...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/court-release-ramhari-khatiwada.html"
+    },
+    {
+      "id": "act-live-3",
       "category": "Judiciary & Law",
       "time": "Dec 17, 2026",
       "agency": "OnlineKhabar",
@@ -26,7 +56,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/deuba-faction-ec-supreme-court.html"
     },
     {
-      "id": "act-live-1",
+      "id": "act-live-4",
       "category": "Domestic & Ministries",
       "time": "Dec 17, 2026",
       "agency": "OnlineKhabar",
@@ -36,7 +66,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/deuba-faction-central-committee-not-recognised.html"
     },
     {
-      "id": "act-live-2",
+      "id": "act-live-5",
       "category": "Domestic & Ministries",
       "time": "Dec 17, 2026",
       "agency": "OnlineKhabar",
@@ -46,7 +76,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/winner-of-nepal-namibia-match.html"
     },
     {
-      "id": "act-live-3",
+      "id": "act-live-6",
       "category": "Official & Diplomatic",
       "time": "Dec 17, 2026",
       "agency": "OnlineKhabar",
@@ -56,7 +86,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/death-toll-in-west-bengal-coal-mine-explosion-rises-to-33.html"
     },
     {
-      "id": "act-live-5",
+      "id": "act-live-8",
       "category": "Domestic & Ministries",
       "time": "Dec 17, 2026",
       "agency": "OnlineKhabar",
@@ -66,7 +96,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/election-commission-refuses-to-update-deuba-factions-central-committee-details.html"
     },
     {
-      "id": "act-live-6",
+      "id": "act-live-9",
       "category": "Domestic & Ministries",
       "time": "Dec 17, 2026",
       "agency": "OnlineKhabar",
@@ -76,7 +106,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/four-new-ambassadors-take-oath.html"
     },
     {
-      "id": "act-live-7",
+      "id": "act-live-10",
       "category": "Domestic & Ministries",
       "time": "Dec 17, 2026",
       "agency": "OnlineKhabar",
@@ -86,37 +116,17 @@
       "sourceUrl": "https://english.onlinekhabar.com/singha-durbar-canteens-found-selling-unstamped-meat.html"
     },
     {
-      "id": "act-live-9",
+      "id": "act-live-12",
       "category": "Judiciary & Law",
       "time": "Dec 17, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Police arrest 39 for harassing passengers at Kathmandu transport hubs",
-      "summary": "Kathmandu, December 17 Police have taken 39 people into custody for harassing and behaving indecently with public transport passengers in various parts of Kathmandu. According to the District Police Range, Kathmandu, police stepped up surveillance and inspecti...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/police-arrest-39-for-harassing-passengers-at-kathmandu-transport-hubs.html"
+      "agency": "Nepal News",
+      "title": "Nepali Congress joint general secretary Ramhari Khatiwada released",
+      "summary": "KATHMANDU: Nepali Congress joint general secretary Ramhari Khatiwada has been released. The Bhaktapur District Court denied a police request to extend his detention, ordering his release instead. Police had presented Khatiwada before the bench of judge Chitra ...",
+      "sourceName": "Nepal News",
+      "sourceUrl": "https://english.nepalnews.com/s/politics/nepali-congress-joint-general-secretary-ramhari-khatiwada-released/"
     },
     {
-      "id": "act-live-10",
-      "category": "Domestic & Ministries",
-      "time": "Dec 17, 2026",
-      "agency": "OnlineKhabar",
-      "title": "NEPSE falls to 2.5-month low as daily turnover drops below Rs 3 billion",
-      "summary": "Kathmandu, December 17 Nepal’s stock market fell to its lowest point in two and a half months on Thursday, with the Nepal Stock Exchange (NEPSE) index declining by 7.18 points. With the decline, the NEPSE index settled at 2,571 points, its lowest level since O...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/nepse-falls-to-2-5-month-low-as-daily-turnover-drops-below-rs-3-billion.html"
-    },
-    {
-      "id": "act-live-11",
-      "category": "Domestic & Ministries",
-      "time": "Dec 17, 2026",
-      "agency": "OnlineKhabar",
-      "title": "The promise and problems of Nepal’s proposed AI data centre",
-      "summary": "Kathmandu, December 17 Nepal’s recently concluded infrastructure summit had 47 projects worth a combined $25 billion on display. Yet, despite the government’s elaborate preparations and promotion of the event, only five memorandums of understanding were signed...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/promise-problem-ai-data-centre.html"
-    },
-    {
-      "id": "act-live-13",
+      "id": "act-live-14",
       "category": "Domestic & Ministries",
       "time": "Dec 17, 2026",
       "agency": "Nepal News",
@@ -124,21 +134,11 @@
       "summary": "KATHMANDU: Minister for Energy, Water Resources and Irrigation Birajbhakta Shrestha announced that the second circuit of the Hetauda-Dhalkebar 400 kV transmission line is set to become operational within 15 days. Following an inspection of the substation at Th...",
       "sourceName": "Nepal News",
       "sourceUrl": "https://english.nepalnews.com/s/nation/hetauda-dhalkebar-transmission-line-second-circuit-to-operate-within-15-days/"
-    },
-    {
-      "id": "act-live-14",
-      "category": "Domestic & Ministries",
-      "time": "Dec 17, 2026",
-      "agency": "Nepal News",
-      "title": "Deuba faction expresses dissatisfaction over election commission delay",
-      "summary": "KATHMANDU: The faction led by Nepali Congress President Sher Bahadur Deuba has expressed dissatisfaction with the Election Commission for failing to update the party’s records. Leaders close to Deuba have raised concerns, stating that the delay in updating the...",
-      "sourceName": "Nepal News",
-      "sourceUrl": "https://english.nepalnews.com/s/politics/deuba-faction-expresses-dissatisfaction-over-election-commission-delay/"
     }
   ],
   "protests": [
     {
-      "id": "prot-live-4",
+      "id": "prot-live-7",
       "zone": "National / Kathmandu",
       "location": "Kathmandu / Nepal",
       "date": "Dec 17, 2026",
@@ -149,7 +149,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/protest-in-kathmandu-against-israel.html"
     },
     {
-      "id": "prot-live-12",
+      "id": "prot-live-13",
       "zone": "National / Kathmandu",
       "location": "Kathmandu / Nepal",
       "date": "Dec 17, 2026",
@@ -162,7 +162,7 @@
   ],
   "rumors": [
     {
-      "id": "rum-live-8",
+      "id": "rum-live-11",
       "status": "Active Controversy",
       "title": "Aasis Beats’ Grammy claim faces questions after artist denies his involvement",
       "circulatingOn": "OnlineKhabar (Dec 17, 2026)",
