@@ -3,20 +3,40 @@
   "bsDate": "७ मंसिर २०८३, सोमबार",
   "leadDispatch": {
     "kicker": "Lead Dispatch • OnlineKhabar",
-    "title": "Painting a way back home: Riva Nayaju’s ‘Traces of Home’",
-    "summary": "No matter where life takes us, memories of home remain with us. We carry them in different forms — in souvenirs and old photographs, the little things that remind us of where we come from. Our birthplace leaves an imprint on our hearts, creating a connection t...",
+    "title": "Crowne Plaza Kathmandu Pulchowk opens in Lalitpur",
+    "summary": "Kathmandu, December 17 Crowne Plaza Kathmandu Pulchowk, part of IHG Hotels & Resorts, has opened in Jhamsikhel, Lalitpur, marking the return of the premium hotel brand to Nepal. The opening adds to IHG’s growing presence in the country and reflects the company...",
     "primaryLinkText": "Read on OnlineKhabar",
-    "primaryLinkUrl": "https://english.onlinekhabar.com/painting-a-way-back-home-riva-nayajus-traces-of-home.html"
+    "primaryLinkUrl": "https://english.onlinekhabar.com/crowne-plaza-kathmandu-pulchowk.html"
   },
   "breakingTicker": [
+    "Crowne Plaza Kathmandu Pulchowk opens in Lalitpur",
+    "Supreme Court says Inam Sapkota’s arrest and investigation cannot be deemed illegal",
     "Painting a way back home: Riva Nayaju’s ‘Traces of Home’",
-    "FIFA and AFC representatives hold talks with ANFA on election roadmap",
-    "Deuba faction refuses to accept Election Commission’s decision",
-    "Atif Aslam to perform live in Itahari on Saturday"
+    "FIFA and AFC representatives hold talks with ANFA on election roadmap"
   ],
   "activities": [
     {
       "id": "act-live-0",
+      "category": "Domestic & Ministries",
+      "time": "Dec 17, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Crowne Plaza Kathmandu Pulchowk opens in Lalitpur",
+      "summary": "Kathmandu, December 17 Crowne Plaza Kathmandu Pulchowk, part of IHG Hotels & Resorts, has opened in Jhamsikhel, Lalitpur, marking the return of the premium hotel brand to Nepal. The opening adds to IHG’s growing presence in the country and reflects the company...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/crowne-plaza-kathmandu-pulchowk.html"
+    },
+    {
+      "id": "act-live-1",
+      "category": "Judiciary & Law",
+      "time": "Dec 17, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Supreme Court says Inam Sapkota’s arrest and investigation cannot be deemed illegal",
+      "summary": "Kathmandu, December 17 The Supreme Court has ruled that the arrest of Inam Sapkota and the subsequent investigation into him cannot be considered illegal. Kavita Pandey, Sapkota’s wife, had filed a habeas corpus petition at the Supreme Court, alleging that the...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/court-inam-sapkotas-arrest-lawful.html"
+    },
+    {
+      "id": "act-live-2",
       "category": "Domestic & Ministries",
       "time": "Dec 17, 2026",
       "agency": "OnlineKhabar",
@@ -26,7 +46,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/painting-a-way-back-home-riva-nayajus-traces-of-home.html"
     },
     {
-      "id": "act-live-1",
+      "id": "act-live-3",
       "category": "Domestic & Ministries",
       "time": "Dec 17, 2026",
       "agency": "OnlineKhabar",
@@ -36,7 +56,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/fifa-afc-anfa-election-roadmap.html"
     },
     {
-      "id": "act-live-2",
+      "id": "act-live-4",
       "category": "Domestic & Ministries",
       "time": "Dec 17, 2026",
       "agency": "OnlineKhabar",
@@ -46,7 +66,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/deuba-faction-refuses-ec-decision.html"
     },
     {
-      "id": "act-live-3",
+      "id": "act-live-5",
       "category": "Media & Civic",
       "time": "Dec 17, 2026",
       "agency": "OnlineKhabar",
@@ -56,7 +76,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/atif-aslam-to-perform-live-in-itahari-on-saturday.html"
     },
     {
-      "id": "act-live-4",
+      "id": "act-live-6",
       "category": "Judiciary & Law",
       "time": "Dec 17, 2026",
       "agency": "OnlineKhabar",
@@ -66,7 +86,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/court-release-ramhari-khatiwada.html"
     },
     {
-      "id": "act-live-5",
+      "id": "act-live-7",
       "category": "Judiciary & Law",
       "time": "Dec 17, 2026",
       "agency": "OnlineKhabar",
@@ -76,7 +96,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/deuba-faction-ec-supreme-court.html"
     },
     {
-      "id": "act-live-6",
+      "id": "act-live-8",
       "category": "Domestic & Ministries",
       "time": "Dec 17, 2026",
       "agency": "OnlineKhabar",
@@ -86,7 +106,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/deuba-faction-central-committee-not-recognised.html"
     },
     {
-      "id": "act-live-7",
+      "id": "act-live-9",
       "category": "Domestic & Ministries",
       "time": "Dec 17, 2026",
       "agency": "OnlineKhabar",
@@ -96,7 +116,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/winner-of-nepal-namibia-match.html"
     },
     {
-      "id": "act-live-8",
+      "id": "act-live-10",
       "category": "Official & Diplomatic",
       "time": "Dec 17, 2026",
       "agency": "OnlineKhabar",
@@ -106,39 +126,19 @@
       "sourceUrl": "https://english.onlinekhabar.com/death-toll-in-west-bengal-coal-mine-explosion-rises-to-33.html"
     },
     {
-      "id": "act-live-10",
-      "category": "Domestic & Ministries",
-      "time": "Dec 17, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Election Commission refuses to update Deuba faction’s central committee details",
-      "summary": "Kathmandu, December 17 The Election Commission has refused to update the details of the central working committee elected by the Sher Bahadur Deuba faction of the Nepali Congress at its 15th general convention. According to Commission spokesperson Narayan Pras...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/election-commission-refuses-to-update-deuba-factions-central-committee-details.html"
-    },
-    {
-      "id": "act-live-11",
-      "category": "Domestic & Ministries",
-      "time": "Dec 17, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Four new ambassadors take oath of office and secrecy",
-      "summary": "Kathmandu, December 17 Four newly appointed Nepali ambassadors have taken the oath of office and secrecy. President Ram Chandra Paudel administered the oath at a special ceremony at Sheetal Niwas, the Office of the President, on Thursday. According to the Pres...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/four-new-ambassadors-take-oath.html"
-    },
-    {
       "id": "act-live-12",
-      "category": "Judiciary & Law",
+      "category": "Domestic & Ministries",
       "time": "Dec 17, 2026",
       "agency": "Nepal News",
-      "title": "Four arrested for foreign employment fraud in Kathmandu",
-      "summary": "KATHMANDU: Police have arrested four individuals on charges of defrauding people with promises of lucrative foreign employment opportunities. The suspects have been identified as 36-year-old Santosh Gaire from Arghakhanchi, 35-year-old Kashmir Bahadur Singh fr...",
+      "title": "Over 318,000 smart driving licenses printed since mid-July",
+      "summary": "KATHMANDU: A total of 318,026 smart driving licenses have been printed in Nepal since the start of the current fiscal year 2083/84 through Dec. 17. According to the Security Printing Center, 270,530 of these cards have reached their respective transport manage...",
       "sourceName": "Nepal News",
-      "sourceUrl": "https://english.nepalnews.com/s/crime-news/four-arrested-for-foreign-employment-fraud-in-kathmandu-2/"
+      "sourceUrl": "https://english.nepalnews.com/s/nation/over-318000-smart-driving-licenses-printed-since-mid-july/"
     }
   ],
   "protests": [
     {
-      "id": "prot-live-9",
+      "id": "prot-live-11",
       "zone": "National / Kathmandu",
       "location": "Kathmandu / Nepal",
       "date": "Dec 17, 2026",
@@ -149,7 +149,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/protest-in-kathmandu-against-israel.html"
     },
     {
-      "id": "prot-live-14",
+      "id": "prot-live-16",
       "zone": "National / Kathmandu",
       "location": "Kathmandu / Nepal",
       "date": "Dec 17, 2026",
