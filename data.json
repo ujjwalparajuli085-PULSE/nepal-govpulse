@@ -3,20 +3,30 @@
   "bsDate": "७ मंसिर २०८३, सोमबार",
   "leadDispatch": {
     "kicker": "Lead Dispatch • OnlineKhabar",
-    "title": "Six days on, search continues for seven-year-old boy missing from school in Dhankuta",
-    "summary": "Kathmandu, December 16 For six consecutive days, police and Armed Police Force personnel in Dhankuta have been searching the same stretch of land, moving through streams, gullies, bushes, thickets and forest patches in the hope of finding a missing seven-year-...",
+    "title": "The global oil slump has yet to reach Nepal’s petrol pumps",
+    "summary": "Kathmandu, December 17 For motorists filling their tanks in Nepal, the falling price of oil in the international market has brought little relief. Petrol and diesel continue to sell at the same rates fixed four months ago, even as global crude prices slide to ...",
     "primaryLinkText": "Read on OnlineKhabar",
-    "primaryLinkUrl": "https://english.onlinekhabar.com/riyansh-dhakal-missing.html"
+    "primaryLinkUrl": "https://english.onlinekhabar.com/global-oil-slump-nepal-petrol-pumps.html"
   },
   "breakingTicker": [
+    "The global oil slump has yet to reach Nepal’s petrol pumps",
     "Six days on, search continues for seven-year-old boy missing from school in Dhankuta",
     "Congress leader Ramhari Khatiwada arrested over alleged Rs 30 million fraud",
-    "Hikmat Karki defeats Oli-backed challenger, secures position as Koshi chief minister",
-    "Election Commission unlikely to recognise Deuba faction’s newly elected Congress committee"
+    "Hikmat Karki defeats Oli-backed challenger, secures position as Koshi chief minister"
   ],
   "activities": [
     {
       "id": "act-live-0",
+      "category": "Domestic & Ministries",
+      "time": "Dec 17, 2026",
+      "agency": "OnlineKhabar",
+      "title": "The global oil slump has yet to reach Nepal’s petrol pumps",
+      "summary": "Kathmandu, December 17 For motorists filling their tanks in Nepal, the falling price of oil in the international market has brought little relief. Petrol and diesel continue to sell at the same rates fixed four months ago, even as global crude prices slide to ...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/global-oil-slump-nepal-petrol-pumps.html"
+    },
+    {
+      "id": "act-live-1",
       "category": "Judiciary & Law",
       "time": "Dec 17, 2026",
       "agency": "OnlineKhabar",
@@ -26,7 +36,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/riyansh-dhakal-missing.html"
     },
     {
-      "id": "act-live-1",
+      "id": "act-live-2",
       "category": "Judiciary & Law",
       "time": "Dec 17, 2026",
       "agency": "OnlineKhabar",
@@ -36,7 +46,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/ramhari-khatiwada-arrested.html"
     },
     {
-      "id": "act-live-2",
+      "id": "act-live-3",
       "category": "Domestic & Ministries",
       "time": "Dec 17, 2026",
       "agency": "OnlineKhabar",
@@ -46,7 +56,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/karki-defeats-oli-challenge-koshi.html"
     },
     {
-      "id": "act-live-3",
+      "id": "act-live-4",
       "category": "Domestic & Ministries",
       "time": "Dec 17, 2026",
       "agency": "OnlineKhabar",
@@ -56,7 +66,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/ec-unlikely-recognise-deuba-faction.html"
     },
     {
-      "id": "act-live-4",
+      "id": "act-live-5",
       "category": "Domestic & Ministries",
       "time": "Dec 17, 2026",
       "agency": "OnlineKhabar",
@@ -66,7 +76,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/hikmat-kumar-karki-retains-leadership-of-uml-koshi-parliamentary-party-in-election.html"
     },
     {
-      "id": "act-live-6",
+      "id": "act-live-7",
       "category": "Domestic & Ministries",
       "time": "Dec 17, 2026",
       "agency": "OnlineKhabar",
@@ -76,7 +86,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/nepse-gains-3-91-points-after-3-consecutive-sessions-of-decline.html"
     },
     {
-      "id": "act-live-7",
+      "id": "act-live-8",
       "category": "Domestic & Ministries",
       "time": "Dec 17, 2026",
       "agency": "OnlineKhabar",
@@ -86,7 +96,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/govt-waives-vat-electricity-150-units.html"
     },
     {
-      "id": "act-live-8",
+      "id": "act-live-9",
       "category": "Judiciary & Law",
       "time": "Dec 17, 2026",
       "agency": "OnlineKhabar",
@@ -96,7 +106,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/winter-session-prep-underway-president.html"
     },
     {
-      "id": "act-live-9",
+      "id": "act-live-10",
       "category": "Official & Diplomatic",
       "time": "Dec 17, 2026",
       "agency": "OnlineKhabar",
@@ -106,7 +116,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/government-recommends-nine-ambassadors-for-diplomatic-postings.html"
     },
     {
-      "id": "act-live-10",
+      "id": "act-live-11",
       "category": "Domestic & Ministries",
       "time": "Dec 17, 2026",
       "agency": "OnlineKhabar",
@@ -114,16 +124,6 @@
       "summary": "Kathmandu, December 16 The government has approved the submission of two amendment bills to the Federal Parliament. Government spokesperson Sasmit Pokhrel said the decision was made at a Cabinet meeting on Wednesday. The Cabinet approved the submission of the ...",
       "sourceName": "OnlineKhabar",
       "sourceUrl": "https://english.onlinekhabar.com/govt-bills-submission-parliament.html"
-    },
-    {
-      "id": "act-live-11",
-      "category": "Domestic & Ministries",
-      "time": "Dec 17, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Govt raises minimum prices of sugarcane and raw milk",
-      "summary": "Kathmandu, December 16 The government has increased the minimum prices of sugarcane and raw milk for the current fiscal year 2083/84. Government Spokesperson Sasmit Pokhrel said the Cabinet meeting held on Wednesday decided to set the minimum price of sugarcan...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/govt-raises-minimum-prices-of-sugarcane-and-raw-milk.html"
     },
     {
       "id": "act-live-12",
@@ -138,7 +138,7 @@
   ],
   "protests": [
     {
-      "id": "prot-live-5",
+      "id": "prot-live-6",
       "zone": "National / Kathmandu",
       "location": "Kathmandu / Nepal",
       "date": "Dec 17, 2026",
