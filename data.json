@@ -3,20 +3,80 @@
   "bsDate": "७ मंसिर २०८३, सोमबार",
   "leadDispatch": {
     "kicker": "Lead Dispatch • OnlineKhabar",
-    "title": "Khumche Monastery reconstructed in Barpak",
-    "summary": "Gorkha, December 17 Khumche Monastery, located in Ward No. 1 of Barpak Sulikot Rural Municipality, has been reconstructed after being completely destroyed in the 2015 earthquake. The monastery, reconstructed at a cost of around Rs 30 million, was inaugurated b...",
+    "title": "The promise and problems of Nepal’s proposed AI data centre",
+    "summary": "Kathmandu, December 17 Nepal’s recently concluded infrastructure summit had 47 projects worth a combined $25 billion on display. Yet, despite the government’s elaborate preparations and promotion of the event, only five memorandums of understanding were signed...",
     "primaryLinkText": "Read on OnlineKhabar",
-    "primaryLinkUrl": "https://english.onlinekhabar.com/khumche-monastery-reconstructed-in-barpak.html"
+    "primaryLinkUrl": "https://english.onlinekhabar.com/promise-problem-ai-data-centre.html"
   },
   "breakingTicker": [
-    "Khumche Monastery reconstructed in Barpak",
-    "Lalitpur’s heritage conservation and tech-friendly development exemplary, says Vice President Yadav",
-    "2 arrested for alleged cryptocurrency transactions worth Rs 145.99 million",
-    "Supreme Court postpones Lamichhane case hearing for third time since April"
+    "The promise and problems of Nepal’s proposed AI data centre",
+    "Nepal’s peacekeepers’ death toll reaches 78 after four soldiers killed in Syria",
+    "Angdembe says opposition called parliament session to hold government accountable",
+    "Woman wins Rs 1 million after buying momo worth Rs 170"
   ],
   "activities": [
     {
       "id": "act-live-0",
+      "category": "Domestic & Ministries",
+      "time": "Dec 17, 2026",
+      "agency": "OnlineKhabar",
+      "title": "The promise and problems of Nepal’s proposed AI data centre",
+      "summary": "Kathmandu, December 17 Nepal’s recently concluded infrastructure summit had 47 projects worth a combined $25 billion on display. Yet, despite the government’s elaborate preparations and promotion of the event, only five memorandums of understanding were signed...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/promise-problem-ai-data-centre.html"
+    },
+    {
+      "id": "act-live-1",
+      "category": "Domestic & Ministries",
+      "time": "Dec 17, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Nepal’s peacekeepers’ death toll reaches 78 after four soldiers killed in Syria",
+      "summary": "Kathmandu, December 17 The number of Nepali peacekeepers who have lost their lives on peacekeeping missions has reached 78, following the deaths of four soldiers in an Israeli military attack in Syria. Nepali Army spokesperson Brigadier General Rajendra Shrest...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/nepals-peacekeepers-death-toll-78.html"
+    },
+    {
+      "id": "act-live-2",
+      "category": "Judiciary & Law",
+      "time": "Dec 17, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Angdembe says opposition called parliament session to hold government accountable",
+      "summary": "Kathmandu, December 17 Nepali Congress parliamentary party leader Bhishmaraj Angdembe has said that the parliamentary session summoned at the request of opposition parties is aimed at holding the government accountable, not forming or toppling it. After Presid...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/angdembe-says-opposition-called-parliament-session-to-hold-government-accountable.html"
+    },
+    {
+      "id": "act-live-3",
+      "category": "Domestic & Ministries",
+      "time": "Dec 17, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Woman wins Rs 1 million after buying momo worth Rs 170",
+      "summary": "Kathmandu, December 17 Sandhya Singh of Janakpur has won Rs 1 million under the taxpayer incentive programme after buying momo worth Rs 170. Singh made the purchase last Saturday at Juju Momo Centre in Anamnagar, Kathmandu. It earned her the bumper prize for t...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/1-million-after-buying-momo.html"
+    },
+    {
+      "id": "act-live-4",
+      "category": "Domestic & Ministries",
+      "time": "Dec 17, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Veteran cricketer Karuna Bhandari announces retirement",
+      "summary": "Kathmandu, December 17 Karuna Bhandari, a veteran of the Nepali women’s national cricket team, has announced her retirement from the game. Bhandari made the announcement in Pokhara after the final of the Prime Minister Cup women’s cricket tournament. Her decis...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/karuna-bhandari-announces-retirement.html"
+    },
+    {
+      "id": "act-live-5",
+      "category": "Domestic & Ministries",
+      "time": "Dec 17, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Ten hydropower companies that declared the highest dividends this year",
+      "summary": "Kathmandu, December 17 The number of hydropower companies listed on the Nepal Stock Exchange (NEPSE) has reached 112. However, most have been unable to declare dividends again this year. According to NEPSE, 30 listed hydropower companies have announced dividen...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/the-highest-dividends-this-year.html"
+    },
+    {
+      "id": "act-live-6",
       "category": "Domestic & Ministries",
       "time": "Dec 17, 2026",
       "agency": "OnlineKhabar",
@@ -26,7 +86,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/khumche-monastery-reconstructed-in-barpak.html"
     },
     {
-      "id": "act-live-1",
+      "id": "act-live-7",
       "category": "Domestic & Ministries",
       "time": "Dec 17, 2026",
       "agency": "OnlineKhabar",
@@ -36,7 +96,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/lalitpurs-heritage-exemplary.html"
     },
     {
-      "id": "act-live-2",
+      "id": "act-live-8",
       "category": "Judiciary & Law",
       "time": "Dec 17, 2026",
       "agency": "OnlineKhabar",
@@ -46,7 +106,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/2-arrested-for-alleged-cryptocurrency-transactions-worth-rs-145-99-million.html"
     },
     {
-      "id": "act-live-3",
+      "id": "act-live-9",
       "category": "Judiciary & Law",
       "time": "Dec 17, 2026",
       "agency": "OnlineKhabar",
@@ -56,7 +116,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/sc-postpones-lamichhane-case-hearing.html"
     },
     {
-      "id": "act-live-4",
+      "id": "act-live-10",
       "category": "Judiciary & Law",
       "time": "Dec 17, 2026",
       "agency": "OnlineKhabar",
@@ -66,7 +126,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/apf-beat-army-to-win.html"
     },
     {
-      "id": "act-live-5",
+      "id": "act-live-11",
       "category": "Judiciary & Law",
       "time": "Dec 17, 2026",
       "agency": "OnlineKhabar",
@@ -74,66 +134,6 @@
       "summary": "Kathmandu, December 17 Police on regular patrol have arrested 20 people with drugs from various parts of the country. According to the Central Police News Room, three people were arrested from Bhimdhunga in Ward 8 of Nagarjun Municipality, Kathmandu; two from ...",
       "sourceName": "OnlineKhabar",
       "sourceUrl": "https://english.onlinekhabar.com/police-arrest-20-people-with-drugs-in-nationwide-crackdown.html"
-    },
-    {
-      "id": "act-live-6",
-      "category": "Domestic & Ministries",
-      "time": "Dec 17, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Migratory waterbirds flock to Ghodaghodi Lake",
-      "summary": "Kailali, December 17 Ghodaghodi Lake in Kailali has witnessed increased activity of migratory waterbirds as thousands of birds arrive in Nepal after travelling thousands of kilometres from different parts of the world to escape the winter cold. The birds, seen...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/migratory-waterbirds-flock-to-ghodaghodi-lake.html"
-    },
-    {
-      "id": "act-live-7",
-      "category": "Official & Diplomatic",
-      "time": "Dec 17, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Foreign Minister Khanal plans visits to Israel and Syria over deaths of Nepali peacekeepers",
-      "summary": "Kathmandu, December 17 Foreign Minister Shishir Khanal is preparing to visit Israel to investigate the incident in which Nepali peacekeepers were killed in Syria in an Israeli attack. Discussions are also underway about his visiting the site of the incident in...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/foreign-minister-khanal-plans-visits-to-israel-and-syria-over-deaths-of-nepali-peacekeepers.html"
-    },
-    {
-      "id": "act-live-8",
-      "category": "Domestic & Ministries",
-      "time": "Dec 17, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Govt to provide care and support to two boys orphaned in accident until age 18",
-      "summary": "Kathmandu, December 17 The government has initiated a process to take responsibility for the education, upbringing, healthcare and protection of two boys who lost both their parents in a van accident in Chisapani, Ward 6 of Bhimphedi Rural Municipality, Makwan...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/govt-to-provide-care-and-support-to-two-boys-orphaned-in-accident-until-age-18.html"
-    },
-    {
-      "id": "act-live-9",
-      "category": "Domestic & Ministries",
-      "time": "Dec 17, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Lalitpur Metropolitan City begins providing land services through ward offices",
-      "summary": "Lalitpur, December 17 Lalitpur Metropolitan City has started providing land administration services, including land surveying, verification and ownership transfers, directly through ward offices from Thursday. The land service programme was formally launched a...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/lalitpur-metropolitan-city-begins-providing-land-services-through-ward-offices.html"
-    },
-    {
-      "id": "act-live-10",
-      "category": "Domestic & Ministries",
-      "time": "Dec 17, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Congress sets 5-year membership requirement for district vice-president and secretary candidates",
-      "summary": "Kathmandu, December 17 The Nepali Congress, which has already elected its central leadership through its 15th General Convention, is currently holding elections to select district-level leaders. As various districts hold conventions to elect new leadership, th...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/congress-sets-5-year-membership-requirement-for-district-vice-president-and-secretary-candidates.html"
-    },
-    {
-      "id": "act-live-11",
-      "category": "Domestic & Ministries",
-      "time": "Dec 17, 2026",
-      "agency": "OnlineKhabar",
-      "title": "President appoints ambassadors to four countries",
-      "summary": "President Ramchandra Paudel has appointed ambassadors to four countries on the recommendation of the government. According to the Office of the President, Paudel appointed Chiran Jung Thapa 2wsas Nepal’s ambassador to the United States, Prof Dr Sangam Shrestha...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/president-appoints-ambassadors-to-four-countries.html"
     }
   ],
   "protests": [
