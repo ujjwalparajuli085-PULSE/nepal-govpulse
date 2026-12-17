@@ -3,20 +3,50 @@
   "bsDate": "७ मंसिर २०८३, सोमबार",
   "leadDispatch": {
     "kicker": "Lead Dispatch • OnlineKhabar",
-    "title": "Nepali Army condemns ‘heinous attack’ that killed four peacekeepers in Syria",
-    "summary": "Kathmandu, December 17 Four Nepali peacekeepers were killed and 11 others injured after a projectile shell landed and exploded at a base where Nepali troops are deployed under the United Nations peacekeeping mission in Syria, the Nepali Army said. In a stateme...",
+    "title": "Attorney general’s letter leads to postponement of Lamichhane case hearing",
+    "summary": "Kathmandu, December 17 The Supreme Court has postponed the hearing on writ petitions challenging the attorney general’s decision to withdraw two charges against Rastriya Swatantra Party (RSP) chair Rabi Lamichhane. The case was listed before a bench comprising...",
     "primaryLinkText": "Read on OnlineKhabar",
-    "primaryLinkUrl": "https://english.onlinekhabar.com/nepali-army-condemns-attack-syria.html"
+    "primaryLinkUrl": "https://english.onlinekhabar.com/attorney-general-letter-lamichhane-hearing.html"
   },
   "breakingTicker": [
-    "Nepali Army condemns ‘heinous attack’ that killed four peacekeepers in Syria",
-    "Free entry creates management challenges at Chitwan’s elephant and gharial breeding centres",
-    "India strongly condemns attack on Nepali peacekeepers in southern Syria",
-    "PM Shah condemns attack on Nepali peacekeepers, demands impartial probe"
+    "Attorney general’s letter leads to postponement of Lamichhane case hearing",
+    "Foreign minister raises IDF involvement in talks with Israeli counterpart",
+    "Supreme Court hears petition challenging decision to withdraw charges against Rabi Lamichhane",
+    "Nepali Army condemns ‘heinous attack’ that killed four peacekeepers in Syria"
   ],
   "activities": [
     {
       "id": "act-live-0",
+      "category": "Judiciary & Law",
+      "time": "Dec 17, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Attorney general’s letter leads to postponement of Lamichhane case hearing",
+      "summary": "Kathmandu, December 17 The Supreme Court has postponed the hearing on writ petitions challenging the attorney general’s decision to withdraw two charges against Rastriya Swatantra Party (RSP) chair Rabi Lamichhane. The case was listed before a bench comprising...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/attorney-general-letter-lamichhane-hearing.html"
+    },
+    {
+      "id": "act-live-1",
+      "category": "Official & Diplomatic",
+      "time": "Dec 17, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Foreign minister raises IDF involvement in talks with Israeli counterpart",
+      "summary": "Kathmandu, December 17 Foreign Minister Shishir Khanal has strongly condemned the attack on Nepali peacekeepers serving under the United Nations mission in Syria, saying attacks on security personnel carrying out peacekeeping duties are unacceptable under any ...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/foreign-minister-raises-idf-involvement-in-talks-with-israeli-counterpart.html"
+    },
+    {
+      "id": "act-live-2",
+      "category": "Judiciary & Law",
+      "time": "Dec 17, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Supreme Court hears petition challenging decision to withdraw charges against Rabi Lamichhane",
+      "summary": "Kathmandu, December 17 The Supreme Court is hearing a writ petition challenging the attorney general’s decision to withdraw money laundering and organised crime charges against Rastriya Swatantra Party (RSP) chair Rabi Lamichhane. A full bench comprising senio...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/sc-petition-charges-rabi-lamichhane.html"
+    },
+    {
+      "id": "act-live-3",
       "category": "Domestic & Ministries",
       "time": "Dec 17, 2026",
       "agency": "OnlineKhabar",
@@ -26,7 +56,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/nepali-army-condemns-attack-syria.html"
     },
     {
-      "id": "act-live-1",
+      "id": "act-live-4",
       "category": "Domestic & Ministries",
       "time": "Dec 17, 2026",
       "agency": "OnlineKhabar",
@@ -36,7 +66,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/free-entry-chaos-elephant-gharial-centres.html"
     },
     {
-      "id": "act-live-2",
+      "id": "act-live-5",
       "category": "Official & Diplomatic",
       "time": "Dec 17, 2026",
       "agency": "OnlineKhabar",
@@ -46,7 +76,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/india-condemn-attack-syria.html"
     },
     {
-      "id": "act-live-3",
+      "id": "act-live-6",
       "category": "Media & Civic",
       "time": "Dec 17, 2026",
       "agency": "OnlineKhabar",
@@ -56,7 +86,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/pm-shah-condemns-attack-on-nepali.html"
     },
     {
-      "id": "act-live-4",
+      "id": "act-live-7",
       "category": "Domestic & Ministries",
       "time": "Dec 17, 2026",
       "agency": "OnlineKhabar",
@@ -66,7 +96,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/meteorology-dept-employees-dismissal.html"
     },
     {
-      "id": "act-live-5",
+      "id": "act-live-8",
       "category": "Domestic & Ministries",
       "time": "Dec 17, 2026",
       "agency": "OnlineKhabar",
@@ -76,7 +106,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/four-nepali-peacekeepers-killed.html"
     },
     {
-      "id": "act-live-6",
+      "id": "act-live-9",
       "category": "Domestic & Ministries",
       "time": "Dec 17, 2026",
       "agency": "OnlineKhabar",
@@ -86,7 +116,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/global-oil-slump-nepal-petrol-pumps.html"
     },
     {
-      "id": "act-live-7",
+      "id": "act-live-10",
       "category": "Judiciary & Law",
       "time": "Dec 17, 2026",
       "agency": "OnlineKhabar",
@@ -96,7 +126,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/riyansh-dhakal-missing.html"
     },
     {
-      "id": "act-live-8",
+      "id": "act-live-11",
       "category": "Judiciary & Law",
       "time": "Dec 17, 2026",
       "agency": "OnlineKhabar",
@@ -104,36 +134,6 @@
       "summary": "Kathmandu, December 16 Nepali Congress central committee member and joint general secretary Ramhari Khatiwada was arrested from Ghattekulo, Kathmandu, on Wednesday evening over allegations of fraud and criminal breach of trust. Bhaktapur Police arrested Khatiw...",
       "sourceName": "OnlineKhabar",
       "sourceUrl": "https://english.onlinekhabar.com/ramhari-khatiwada-arrested.html"
-    },
-    {
-      "id": "act-live-9",
-      "category": "Domestic & Ministries",
-      "time": "Dec 17, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Hikmat Karki defeats Oli-backed challenger, secures position as Koshi chief minister",
-      "summary": "Biratnagar, December 16 An attempt to replace Koshi Province Chief Minister Hikmat Kumar Karki through an internal power struggle in the CPN-UML has failed, with Karki defeating his challenger Til Kumar Menyangbo in a parliamentary party leadership election on...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/karki-defeats-oli-challenge-koshi.html"
-    },
-    {
-      "id": "act-live-10",
-      "category": "Domestic & Ministries",
-      "time": "Dec 17, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Election Commission unlikely to recognise Deuba faction’s newly elected Congress committee",
-      "summary": "Kathmandu, December 16 The Election Commission is almost certain to reject the request to update the records of the Nepali Congress committee elected by the faction led by former party president Sher Bahadur Deuba, according to a commission official. The offic...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/ec-unlikely-recognise-deuba-faction.html"
-    },
-    {
-      "id": "act-live-11",
-      "category": "Domestic & Ministries",
-      "time": "Dec 17, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Hikmat Kumar Karki retains leadership of UML Koshi parliamentary party in election",
-      "summary": "Biratnagar, December 16 Koshi Province Chief Minister Hikmat Kumar Karki has been elected leader of the CPN-UML Koshi Province Parliamentary Party. Karki defeated his rival, Til Kumar Menyangbo, by six votes in the election held on Wednesday. A total of 39 vot...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/hikmat-kumar-karki-retains-leadership-of-uml-koshi-parliamentary-party-in-election.html"
     }
   ],
   "protests": [
