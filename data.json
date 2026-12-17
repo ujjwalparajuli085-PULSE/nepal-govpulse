@@ -3,20 +3,50 @@
   "bsDate": "७ मंसिर २०८३, सोमबार",
   "leadDispatch": {
     "kicker": "Lead Dispatch • OnlineKhabar",
-    "title": "Death toll in West Bengal coal mine explosion rises to 33",
-    "summary": "The death toll from an accident at the Chinakuri underground coal mine in India’s West Bengal has reached 33. According to Eastern Coalfields Limited (ECL), the bodies of 15 more people were found inside the mine on Thursday. Efforts are underway to bring them...",
+    "title": "Deuba faction to take Election Commission’s decision to Supreme Court",
+    "summary": "Kathmandu, December 17 The Sher Bahadur Deuba faction of the Nepali Congress is preparing to move the Supreme Court after the Election Commission refused to update the details of the central working committee elected at its 15th general convention. Ramesh Lekh...",
     "primaryLinkText": "Read on OnlineKhabar",
-    "primaryLinkUrl": "https://english.onlinekhabar.com/death-toll-in-west-bengal-coal-mine-explosion-rises-to-33.html"
+    "primaryLinkUrl": "https://english.onlinekhabar.com/deuba-faction-ec-supreme-court.html"
   },
   "breakingTicker": [
-    "Death toll in West Bengal coal mine explosion rises to 33",
-    "Election Commission refuses to update Deuba faction’s central committee details",
-    "Four new ambassadors take oath of office and secrecy",
-    "Singha Durbar canteens found selling unstamped meat"
+    "Deuba faction to take Election Commission’s decision to Supreme Court",
+    "Deuba faction’s new central committee not recognised in Election Commission records",
+    "Winner of Nepal-Namibia match certain to become play-off champions",
+    "Death toll in West Bengal coal mine explosion rises to 33"
   ],
   "activities": [
     {
       "id": "act-live-0",
+      "category": "Judiciary & Law",
+      "time": "Dec 17, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Deuba faction to take Election Commission’s decision to Supreme Court",
+      "summary": "Kathmandu, December 17 The Sher Bahadur Deuba faction of the Nepali Congress is preparing to move the Supreme Court after the Election Commission refused to update the details of the central working committee elected at its 15th general convention. Ramesh Lekh...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/deuba-faction-ec-supreme-court.html"
+    },
+    {
+      "id": "act-live-1",
+      "category": "Domestic & Ministries",
+      "time": "Dec 17, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Deuba faction’s new central committee not recognised in Election Commission records",
+      "summary": "Kathmandu, December 17 The Election Commission has refused to update the details of the central working committee elected by the Sher Bahadur Deuba faction of the Nepali Congress at its 15th general convention. According to Commission spokesperson Narayan Pras...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/deuba-faction-central-committee-not-recognised.html"
+    },
+    {
+      "id": "act-live-2",
+      "category": "Domestic & Ministries",
+      "time": "Dec 17, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Winner of Nepal-Namibia match certain to become play-off champions",
+      "summary": "Kathmandu, December 17 The winner of Friday’s match between hosts Nepal and Namibia is certain to become champions of the ICC Men’s Cricket World Cup Qualifier Play-off. Kuwait’s victory over Italy on Thursday left Nepal and Namibia as the only teams capable o...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/winner-of-nepal-namibia-match.html"
+    },
+    {
+      "id": "act-live-3",
       "category": "Official & Diplomatic",
       "time": "Dec 17, 2026",
       "agency": "OnlineKhabar",
@@ -26,7 +56,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/death-toll-in-west-bengal-coal-mine-explosion-rises-to-33.html"
     },
     {
-      "id": "act-live-2",
+      "id": "act-live-5",
       "category": "Domestic & Ministries",
       "time": "Dec 17, 2026",
       "agency": "OnlineKhabar",
@@ -36,7 +66,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/election-commission-refuses-to-update-deuba-factions-central-committee-details.html"
     },
     {
-      "id": "act-live-3",
+      "id": "act-live-6",
       "category": "Domestic & Ministries",
       "time": "Dec 17, 2026",
       "agency": "OnlineKhabar",
@@ -46,7 +76,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/four-new-ambassadors-take-oath.html"
     },
     {
-      "id": "act-live-4",
+      "id": "act-live-7",
       "category": "Domestic & Ministries",
       "time": "Dec 17, 2026",
       "agency": "OnlineKhabar",
@@ -56,7 +86,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/singha-durbar-canteens-found-selling-unstamped-meat.html"
     },
     {
-      "id": "act-live-6",
+      "id": "act-live-9",
       "category": "Judiciary & Law",
       "time": "Dec 17, 2026",
       "agency": "OnlineKhabar",
@@ -66,7 +96,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/police-arrest-39-for-harassing-passengers-at-kathmandu-transport-hubs.html"
     },
     {
-      "id": "act-live-7",
+      "id": "act-live-10",
       "category": "Domestic & Ministries",
       "time": "Dec 17, 2026",
       "agency": "OnlineKhabar",
@@ -76,7 +106,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/nepse-falls-to-2-5-month-low-as-daily-turnover-drops-below-rs-3-billion.html"
     },
     {
-      "id": "act-live-8",
+      "id": "act-live-11",
       "category": "Domestic & Ministries",
       "time": "Dec 17, 2026",
       "agency": "OnlineKhabar",
@@ -86,59 +116,29 @@
       "sourceUrl": "https://english.onlinekhabar.com/promise-problem-ai-data-centre.html"
     },
     {
-      "id": "act-live-9",
-      "category": "Domestic & Ministries",
-      "time": "Dec 17, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Nepal’s peacekeepers’ death toll reaches 78 after four soldiers killed in Syria",
-      "summary": "Kathmandu, December 17 The number of Nepali peacekeepers who have lost their lives on peacekeeping missions has reached 78, following the deaths of four soldiers in an Israeli military attack in Syria. Nepali Army spokesperson Brigadier General Rajendra Shrest...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/nepals-peacekeepers-death-toll-78.html"
-    },
-    {
-      "id": "act-live-10",
-      "category": "Judiciary & Law",
-      "time": "Dec 17, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Angdembe says opposition called parliament session to hold government accountable",
-      "summary": "Kathmandu, December 17 Nepali Congress parliamentary party leader Bhishmaraj Angdembe has said that the parliamentary session summoned at the request of opposition parties is aimed at holding the government accountable, not forming or toppling it. After Presid...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/angdembe-says-opposition-called-parliament-session-to-hold-government-accountable.html"
-    },
-    {
-      "id": "act-live-11",
-      "category": "Domestic & Ministries",
-      "time": "Dec 17, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Woman wins Rs 1 million after buying momo worth Rs 170",
-      "summary": "Kathmandu, December 17 Sandhya Singh of Janakpur has won Rs 1 million under the taxpayer incentive programme after buying momo worth Rs 170. Singh made the purchase last Saturday at Juju Momo Centre in Anamnagar, Kathmandu. It earned her the bumper prize for t...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/1-million-after-buying-momo.html"
-    },
-    {
-      "id": "act-live-12",
-      "category": "Domestic & Ministries",
-      "time": "Dec 17, 2026",
-      "agency": "Nepal News",
-      "title": "President appoints Ambassador to four countries",
-      "summary": "KATHMANDU: President Ramchandra Paudel has appointed residential ambassadors of Nepal to four different countries. President Paudel made these appointments in accordance with Article 282 (1) of the Constitution, based on the recommendation of the Council of Mi...",
-      "sourceName": "Nepal News",
-      "sourceUrl": "https://english.nepalnews.com/s/politics/president-appoints-ambassador-to-four-countries/"
-    },
-    {
       "id": "act-live-13",
       "category": "Domestic & Ministries",
       "time": "Dec 17, 2026",
       "agency": "Nepal News",
-      "title": "Minister Shrestha takes initiatives to make power supply smooth, reliable",
-      "summary": "KATHMANDU: With increasing cold, the consumption of electricity across the country including Kathmandu Valley has increased. Minister for Energy, Water Resources and Irrigation, Biraj Bhakta Shrestha, today held discussion with representatives of concerned bod...",
+      "title": "Hetauda-Dhalkebar transmission line second circuit to operate within 15 days",
+      "summary": "KATHMANDU: Minister for Energy, Water Resources and Irrigation Birajbhakta Shrestha announced that the second circuit of the Hetauda-Dhalkebar 400 kV transmission line is set to become operational within 15 days. Following an inspection of the substation at Th...",
       "sourceName": "Nepal News",
-      "sourceUrl": "https://english.nepalnews.com/s/nation/minister-shrestha-takes-initiatives-to-make-power-supply-smooth-reliable/"
+      "sourceUrl": "https://english.nepalnews.com/s/nation/hetauda-dhalkebar-transmission-line-second-circuit-to-operate-within-15-days/"
+    },
+    {
+      "id": "act-live-14",
+      "category": "Domestic & Ministries",
+      "time": "Dec 17, 2026",
+      "agency": "Nepal News",
+      "title": "Deuba faction expresses dissatisfaction over election commission delay",
+      "summary": "KATHMANDU: The faction led by Nepali Congress President Sher Bahadur Deuba has expressed dissatisfaction with the Election Commission for failing to update the party’s records. Leaders close to Deuba have raised concerns, stating that the delay in updating the...",
+      "sourceName": "Nepal News",
+      "sourceUrl": "https://english.nepalnews.com/s/politics/deuba-faction-expresses-dissatisfaction-over-election-commission-delay/"
     }
   ],
   "protests": [
     {
-      "id": "prot-live-1",
+      "id": "prot-live-4",
       "zone": "National / Kathmandu",
       "location": "Kathmandu / Nepal",
       "date": "Dec 17, 2026",
@@ -147,11 +147,22 @@
       "status": "Reported Today",
       "sourceName": "OnlineKhabar",
       "sourceUrl": "https://english.onlinekhabar.com/protest-in-kathmandu-against-israel.html"
+    },
+    {
+      "id": "prot-live-12",
+      "zone": "National / Kathmandu",
+      "location": "Kathmandu / Nepal",
+      "date": "Dec 17, 2026",
+      "group": "Israel yet to issue written apology for killing Nepali peacekeepers, unlike 40 years ago",
+      "demand": "KATHMANDU: Israel has yet to issue a formal written apology for an artillery strike that killed four Nepali peacekeepers and wounded 11 others serving with the United Nations in the Golan Heights, despite acknowledging that its forces mistakenly struck their p...",
+      "status": "Reported Today",
+      "sourceName": "Nepal News",
+      "sourceUrl": "https://english.nepalnews.com/s/diplomacy/israel-yet-to-issue-written-apology-for-killing-nepali-peacekeepers-unlike-40-years-ago/"
     }
   ],
   "rumors": [
     {
-      "id": "rum-live-5",
+      "id": "rum-live-8",
       "status": "Active Controversy",
       "title": "Aasis Beats’ Grammy claim faces questions after artist denies his involvement",
       "circulatingOn": "OnlineKhabar (Dec 17, 2026)",
