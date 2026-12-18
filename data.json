@@ -3,20 +3,40 @@
   "bsDate": "७ मंसिर २०८३, सोमबार",
   "leadDispatch": {
     "kicker": "Lead Dispatch • OnlineKhabar",
-    "title": "Nepal beat Namibia to win World Cup Qualifier Play-off and secure 2027 Qualifier spot",
-    "summary": "Kathmandu, December 18 Nepal defeated Namibia by eight runs in a virtual final at the Tribhuvan University International Cricket Ground in Kirtipur on Friday to win the ICC Men’s Cricket World Cup Qualifier Play-off and secure a place in the 2027 Cricket World...",
+    "title": "Bagmati Province offers up to 80% subsidy for modern greenhouses",
+    "summary": "Kathmandu, December 18 The Bagmati provincial government is offering subsidies covering up to 80 per cent of the cost of building modern greenhouses to promote flower farming, encourage the use of modern technology and reduce reliance on imports. The Floricult...",
     "primaryLinkText": "Read on OnlineKhabar",
-    "primaryLinkUrl": "https://english.onlinekhabar.com/nepal-win-world-cup-qualifier-play-off.html"
+    "primaryLinkUrl": "https://english.onlinekhabar.com/bagmati-subsidy-modern-greenhouses.html"
   },
   "breakingTicker": [
+    "Bagmati Province offers up to 80% subsidy for modern greenhouses",
+    "Power outage scheduled in parts of Kathmandu for six hours on Saturday",
     "Nepal beat Namibia to win World Cup Qualifier Play-off and secure 2027 Qualifier spot",
-    "Kathmandu authorities warn against growing violations of no-horn policy",
-    "Govt orders ministries to return staff assigned as PAs to Joint Secretaries to their original offices",
-    "Jaishankar expresses condolences over Mahanta Thakur’s death"
+    "Kathmandu authorities warn against growing violations of no-horn policy"
   ],
   "activities": [
     {
       "id": "act-live-0",
+      "category": "Domestic & Ministries",
+      "time": "Dec 18, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Bagmati Province offers up to 80% subsidy for modern greenhouses",
+      "summary": "Kathmandu, December 18 The Bagmati provincial government is offering subsidies covering up to 80 per cent of the cost of building modern greenhouses to promote flower farming, encourage the use of modern technology and reduce reliance on imports. The Floricult...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/bagmati-subsidy-modern-greenhouses.html"
+    },
+    {
+      "id": "act-live-1",
+      "category": "Domestic & Ministries",
+      "time": "Dec 18, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Power outage scheduled in parts of Kathmandu for six hours on Saturday",
+      "summary": "Kathmandu, December 18 Several areas of Kathmandu will face a six-hour power outage on Saturday as the Nepal Electricity Authority (NEA) carries out maintenance and infrastructure upgrades at the Balaju substation. The electricity supply will be interrupted fr...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/power-outage-kathmandu-dec-19.html"
+    },
+    {
+      "id": "act-live-2",
       "category": "Domestic & Ministries",
       "time": "Dec 18, 2026",
       "agency": "OnlineKhabar",
@@ -26,7 +46,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/nepal-win-world-cup-qualifier-play-off.html"
     },
     {
-      "id": "act-live-1",
+      "id": "act-live-3",
       "category": "Domestic & Ministries",
       "time": "Dec 18, 2026",
       "agency": "OnlineKhabar",
@@ -36,7 +56,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/ktm-dao-warn-violate-no-horn-policy.html"
     },
     {
-      "id": "act-live-2",
+      "id": "act-live-4",
       "category": "Media & Civic",
       "time": "Dec 18, 2026",
       "agency": "OnlineKhabar",
@@ -46,7 +66,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/govt-orders-ministries-to-return-staff-assigned-as-pas-to-joint-secretaries-to-their-original-offices.html"
     },
     {
-      "id": "act-live-3",
+      "id": "act-live-5",
       "category": "Official & Diplomatic",
       "time": "Dec 18, 2026",
       "agency": "OnlineKhabar",
@@ -56,7 +76,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/jaishankar-condolences-mahanta-thakur.html"
     },
     {
-      "id": "act-live-4",
+      "id": "act-live-6",
       "category": "Domestic & Ministries",
       "time": "Dec 18, 2026",
       "agency": "OnlineKhabar",
@@ -66,7 +86,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/most-listed-companies-see-share-prices-fall-as-nepse-remains-flat.html"
     },
     {
-      "id": "act-live-5",
+      "id": "act-live-7",
       "category": "Official & Diplomatic",
       "time": "Dec 18, 2026",
       "agency": "OnlineKhabar",
@@ -76,7 +96,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/melamchi-water-treatment-plan.html"
     },
     {
-      "id": "act-live-6",
+      "id": "act-live-8",
       "category": "Domestic & Ministries",
       "time": "Dec 18, 2026",
       "agency": "OnlineKhabar",
@@ -86,7 +106,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/15700-cross-thorong-la-2026.html"
     },
     {
-      "id": "act-live-7",
+      "id": "act-live-9",
       "category": "Official & Diplomatic",
       "time": "Dec 18, 2026",
       "agency": "OnlineKhabar",
@@ -96,7 +116,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/un-peacekeeping-mission-in-lebanon-set-to-end-after-nearly-50-years.html"
     },
     {
-      "id": "act-live-8",
+      "id": "act-live-10",
       "category": "Judiciary & Law",
       "time": "Dec 18, 2026",
       "agency": "OnlineKhabar",
@@ -106,7 +126,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/supreme-court-bars-national-id-bank.html"
     },
     {
-      "id": "act-live-9",
+      "id": "act-live-11",
       "category": "Official & Diplomatic",
       "time": "Dec 18, 2026",
       "agency": "OnlineKhabar",
@@ -114,42 +134,11 @@
       "summary": "Kathmandu, December 18 Foreign Minister Shishir Khanal and Indonesian Health Minister Budi Gunadi Sadikin have discussed ways to strengthen bilateral relations and expand cooperation between Nepal and Indonesia. During a meeting at the Ministry of Foreign Affa...",
       "sourceName": "OnlineKhabar",
       "sourceUrl": "https://english.onlinekhabar.com/nepal-indonesia-health-trade-tourism.html"
-    },
-    {
-      "id": "act-live-10",
-      "category": "Judiciary & Law",
-      "time": "Dec 18, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Police assistant head constable resigns after request for transfer on deputation goes unheeded",
-      "summary": "Dhangadhi, December 18 Police Assistant Head Constable Chandrika Kumari Deuba, who received praise and awards for helping a woman deliver a baby safely on the roadside in Kailali a year and a half ago, has resigned from the police service. She said she had req...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/police-assistant-head-constable-resigns-after-request-for-transfer-on-deputation-goes-unheeded.html"
-    },
-    {
-      "id": "act-live-12",
-      "category": "Domestic & Ministries",
-      "time": "Dec 18, 2026",
-      "agency": "Nepal News",
-      "title": "Government seeks asset valuers for troubled cooperatives",
-      "summary": "KATHMANDU: The government has invited applications from qualified asset valuers and service consultants to facilitate the management of assets and settlement of liabilities of cooperatives declared problematic. The Office of the Problematic Cooperative Managem...",
-      "sourceName": "Nepal News",
-      "sourceUrl": "https://english.nepalnews.com/s/business/government-seeks-asset-valuers-for-troubled-cooperatives/"
     }
   ],
   "protests": [
     {
-      "id": "prot-live-11",
-      "zone": "National / Kathmandu",
-      "location": "Kathmandu / Nepal",
-      "date": "Dec 18, 2026",
-      "group": "NEA meter readers stage protest demanding equal benefits and job security",
-      "demand": "Kathmandu, December 18 Meter readers working under the piece-rate system at the Nepal Electricity Authority (NEA) have launched a protest demanding equal benefits, job security and an end to the piece-rate payment system. Meter readers from all seven provinces...",
-      "status": "Reported Today",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/nea-meter-readers-stage-protest-demanding-equal-benefits-and-job-security.html"
-    },
-    {
-      "id": "prot-live-17",
+      "id": "prot-live-21",
       "zone": "National / Kathmandu",
       "location": "Kathmandu / Nepal",
       "date": "Dec 18, 2026",
@@ -160,7 +149,7 @@
       "sourceUrl": "https://english.nepalnews.com/s/security/nepali-army-explicitly-blames-israel-for-peacekeepers-deaths/"
     },
     {
-      "id": "prot-live-18",
+      "id": "prot-live-22",
       "zone": "National / Kathmandu",
       "location": "Kathmandu / Nepal",
       "date": "Dec 18, 2026",
@@ -171,7 +160,7 @@
       "sourceUrl": "https://english.nepalnews.com/s/nation/622-nea-meter-readers-halt-work-over-unequal-benefits/"
     },
     {
-      "id": "prot-live-19",
+      "id": "prot-live-23",
       "zone": "National / Kathmandu",
       "location": "Kathmandu / Nepal",
       "date": "Dec 18, 2026",
