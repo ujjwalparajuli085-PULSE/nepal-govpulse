@@ -138,7 +138,18 @@
   ],
   "protests": [
     {
-      "id": "prot-live-17",
+      "id": "prot-live-13",
+      "zone": "National / Kathmandu",
+      "location": "Kathmandu / Nepal",
+      "date": "Dec 18, 2026",
+      "group": "Dr. KC’s 26th hunger strike exposes government’s broken pomises",
+      "demand": "KATHMANDU: Medical education reform activist Dr. Govinda KC’s satyagraha (It is Mahatma Gandhi’s philosophy of active, nonviolent resistance that fights injustice through truth and moral courage) reached its eighth day on Friday. Demanding medical education re...",
+      "status": "Reported Today",
+      "sourceName": "Nepal News",
+      "sourceUrl": "https://english.nepalnews.com/s/health/dr-kcs-26th-hunger-strike-exposes-governments-broken-pomises/"
+    },
+    {
+      "id": "prot-live-19",
       "zone": "National / Kathmandu",
       "location": "Kathmandu / Nepal",
       "date": "Dec 18, 2026",
