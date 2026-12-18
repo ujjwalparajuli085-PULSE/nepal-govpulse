@@ -3,20 +3,80 @@
   "bsDate": "७ मंसिर २०८३, सोमबार",
   "leadDispatch": {
     "kicker": "Lead Dispatch • OnlineKhabar",
-    "title": "Nepal, Indonesia discuss expanding cooperation in health, trade and tourism",
-    "summary": "Kathmandu, December 18 Foreign Minister Shishir Khanal and Indonesian Health Minister Budi Gunadi Sadikin have discussed ways to strengthen bilateral relations and expand cooperation between Nepal and Indonesia. During a meeting at the Ministry of Foreign Affa...",
+    "title": "Jaishankar expresses condolences over Mahanta Thakur’s death",
+    "summary": "Kathmandu, December 18 Indian External Affairs Minister S Jaishankar has expressed grief over the death of veteran Nepali politician and National Assembly member Mahanta Thakur. In a post on X on Thursday, Jaishankar offered his condolences to Thakur’s family ...",
     "primaryLinkText": "Read on OnlineKhabar",
-    "primaryLinkUrl": "https://english.onlinekhabar.com/nepal-indonesia-health-trade-tourism.html"
+    "primaryLinkUrl": "https://english.onlinekhabar.com/jaishankar-condolences-mahanta-thakur.html"
   },
   "breakingTicker": [
-    "Nepal, Indonesia discuss expanding cooperation in health, trade and tourism",
-    "Police assistant head constable resigns after request for transfer on deputation goes unheeded",
-    "Nepal, Indonesia discuss strengthening health cooperation",
-    "UML bars municipal chairpersons and secretaries from contesting local elections"
+    "Jaishankar expresses condolences over Mahanta Thakur’s death",
+    "Most listed companies see share prices fall as NEPSE remains flat",
+    "Govt moves ahead with plans for additional structures at Melamchi water treatment plant",
+    "More than 15,700 trekkers cross Thorong La in eight months"
   ],
   "activities": [
     {
       "id": "act-live-0",
+      "category": "Official & Diplomatic",
+      "time": "Dec 18, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Jaishankar expresses condolences over Mahanta Thakur’s death",
+      "summary": "Kathmandu, December 18 Indian External Affairs Minister S Jaishankar has expressed grief over the death of veteran Nepali politician and National Assembly member Mahanta Thakur. In a post on X on Thursday, Jaishankar offered his condolences to Thakur’s family ...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/jaishankar-condolences-mahanta-thakur.html"
+    },
+    {
+      "id": "act-live-1",
+      "category": "Domestic & Ministries",
+      "time": "Dec 18, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Most listed companies see share prices fall as NEPSE remains flat",
+      "summary": "Kathmandu, December 18 Share prices of most companies fell on Friday, with 136 companies recording losses, while 128 saw their prices rise. The prices of 16 companies remained unchanged. The Nepal Stock Exchange (NEPSE) index edged up by just 0.13 points, rema...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/most-listed-companies-see-share-prices-fall-as-nepse-remains-flat.html"
+    },
+    {
+      "id": "act-live-2",
+      "category": "Official & Diplomatic",
+      "time": "Dec 18, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Govt moves ahead with plans for additional structures at Melamchi water treatment plant",
+      "summary": "Kathmandu, December 18 The government has begun the process of clearing trees and coordinating with relevant authorities to build additional infrastructure for the water treatment facility under the Melamchi Water Supply Project, a national pride project. The ...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/melamchi-water-treatment-plan.html"
+    },
+    {
+      "id": "act-live-3",
+      "category": "Domestic & Ministries",
+      "time": "Dec 18, 2026",
+      "agency": "OnlineKhabar",
+      "title": "More than 15,700 trekkers cross Thorong La in eight months",
+      "summary": "Kathmandu, December 18 More than 15,700 domestic and international trekkers completed the Annapurna Circuit via Thorong La between April and November this year, reflecting growing interest in one of the world’s highest trekking routes. According to the Distric...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/15700-cross-thorong-la-2026.html"
+    },
+    {
+      "id": "act-live-4",
+      "category": "Official & Diplomatic",
+      "time": "Dec 18, 2026",
+      "agency": "OnlineKhabar",
+      "title": "UN peacekeeping mission in Lebanon set to end after nearly 50 years",
+      "summary": "The United Nations Security Council is scheduled to vote on Friday on a proposal to begin the process of ending its nearly 50-year-old peacekeeping mission in Lebanon while allowing peacekeepers to continue carrying out limited tasks. The mission, known as the...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/un-peacekeeping-mission-in-lebanon-set-to-end-after-nearly-50-years.html"
+    },
+    {
+      "id": "act-live-5",
+      "category": "Judiciary & Law",
+      "time": "Dec 18, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Supreme Court bars making national ID mandatory for banking services",
+      "summary": "Kathmandu, December 18 Nepal’s Supreme Court has directed Nepal Rastra Bank not to make the national identity card the sole requirement for accessing banking services until the government introduces an independent law guaranteeing the protection and privacy of...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/supreme-court-bars-national-id-bank.html"
+    },
+    {
+      "id": "act-live-6",
       "category": "Official & Diplomatic",
       "time": "Dec 18, 2026",
       "agency": "OnlineKhabar",
@@ -26,7 +86,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/nepal-indonesia-health-trade-tourism.html"
     },
     {
-      "id": "act-live-1",
+      "id": "act-live-7",
       "category": "Judiciary & Law",
       "time": "Dec 18, 2026",
       "agency": "OnlineKhabar",
@@ -36,7 +96,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/police-assistant-head-constable-resigns-after-request-for-transfer-on-deputation-goes-unheeded.html"
     },
     {
-      "id": "act-live-4",
+      "id": "act-live-10",
       "category": "Official & Diplomatic",
       "time": "Dec 18, 2026",
       "agency": "OnlineKhabar",
@@ -46,7 +106,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/nepal-indonesia-discuss-strengthening-health-cooperation.html"
     },
     {
-      "id": "act-live-5",
+      "id": "act-live-11",
       "category": "Domestic & Ministries",
       "time": "Dec 18, 2026",
       "agency": "OnlineKhabar",
@@ -56,89 +116,29 @@
       "sourceUrl": "https://english.onlinekhabar.com/uml-bars-municipal-chairpersons-and-secretaries-from-contesting-local-elections.html"
     },
     {
-      "id": "act-live-6",
-      "category": "Domestic & Ministries",
-      "time": "Dec 18, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Loss and Damage Fund approves $83.6 million in aid for five countries, excludes Nepal",
-      "summary": "Kathmandu, December 18 The Fund for Responding to Loss and Damage, established under the United Nations climate change framework, has approved five financial assistance proposals for the first time under the Barbados Implementation Modalities. The fund’s 10th ...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/loss-and-damage-fund-approves-83-6-million-in-aid-for-five-countries-excludes-nepal.html"
-    },
-    {
-      "id": "act-live-7",
-      "category": "Domestic & Ministries",
-      "time": "Dec 18, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Ranju, who had promised to return in April, dies in Syria",
-      "summary": "Gorkha, December 18 Ranju Ale Magar of Gorkha was serving at a United Nations peacekeeping mission camp in southern Syria. News of her death has left her family in Pauwatar Kharka, Palungtar Municipality-6, in deep grief. Ale, 29, went to Syria as a peacekeepe...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/ranju-who-had-promised-to-return.html"
-    },
-    {
-      "id": "act-live-8",
-      "category": "Domestic & Ministries",
-      "time": "Dec 18, 2026",
-      "agency": "OnlineKhabar",
-      "title": "West Bengal coal mine accident death toll reaches 42, 20 still trapped",
-      "summary": "Kathmandu, December 18 The death toll from the coal mine accident in West Bengal has risen to 42. The toll increased after the bodies of six more workers were recovered from the mine. According to local officials, 20 people are still trapped inside the mine. R...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/west-bengal-coal-mine-accident-death-toll-reaches-42-20-still-trapped.html"
-    },
-    {
-      "id": "act-live-9",
-      "category": "Domestic & Ministries",
-      "time": "Dec 18, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Nepali Army begins process to repatriate bodies of four soldiers killed in Syria",
-      "summary": "Kathmandu, December 18 The process of bringing home the bodies of four Nepali soldiers killed in an Israeli military attack in Syria is underway. The Nepali Army Headquarters said in a statement that it had initiated the process in coordination with the famili...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/nepal-army-begins-process-to-repatriate-bodies-of-four-soldiers-killed-in-syria.html"
-    },
-    {
-      "id": "act-live-10",
-      "category": "Official & Diplomatic",
-      "time": "Dec 18, 2026",
-      "agency": "OnlineKhabar",
-      "title": "14th Nepal Human Rights International Film Festival begins today",
-      "summary": "Kathmandu, December 18 The 14th Nepal Human Rights International Film Festival 2026 began today. Organised by the Human Rights Film Centre, the festival will run until December 21 at the Film Development Board in Chabahil. This year’s central theme is ‘Climate...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/14th-nepal-human-rights-international-film-festival-begins-today.html"
-    },
-    {
-      "id": "act-live-11",
-      "category": "Domestic & Ministries",
-      "time": "Dec 18, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Khya: Games secures Rs 20 million investment from all five sharks on Shark Tank Nepal",
-      "summary": "Kathmandu, December 18 Khya: Games, a gaming company that combines Nepal’s indigenous culture and traditional games with digital technology, has secured an investment of Rs 20 million from Shark Tank Nepal. In the sixth episode of the show’s second season, the...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/khya-games-secures-rs-20-million-investment-from-all-five-sharks-on-shark-tank-nepal.html"
-    },
-    {
-      "id": "act-live-12",
-      "category": "Media & Civic",
-      "time": "Dec 18, 2026",
-      "agency": "Nepal News",
-      "title": "Building safer digital spaces for kids",
-      "summary": "Should we take mobile phones out of children’s hands, or make them safe inside the phone? Should we set an age limit on social media, or control its harmful structures? In the name of protecting children’s mental health, how much can we restrict their rights t...",
-      "sourceName": "Nepal News",
-      "sourceUrl": "https://english.nepalnews.com/s/science-technology/building-safer-digital-spaces-for-kids/"
-    },
-    {
-      "id": "act-live-13",
+      "id": "act-live-14",
       "category": "Domestic & Ministries",
       "time": "Dec 18, 2026",
       "agency": "Nepal News",
-      "title": "Over 15,000 tourists trek Manang-Mustang route in eight months",
-      "summary": "MUSTANG: The Thorong La Pass, a key section of the Annapurna Circuit in the Manang-Mustang region, has seen a significant rise in tourist arrivals. Over 15,712 domestic and international trekkers completed the high-altitude trek between mid-April and mid-Decem...",
+      "title": "A day meant for joy, a lifetime of loss",
+      "summary": "KATHMANDU: The family had been preparing to celebrate a new beginning. In Attariya, western Nepal, relatives gathered to name a newborn boy. Thousands of kilometres away in Syria, the child’s father was serving as a United Nations peacekeeper, looking forward ...",
       "sourceName": "Nepal News",
-      "sourceUrl": "https://english.nepalnews.com/s/travel-tourism/over-15000-tourists-trek-manang-mustang-route-in-eight-months/"
+      "sourceUrl": "https://english.nepalnews.com/s/security/a-day-meant-for-joy-a-lifetime-of-loss/"
+    },
+    {
+      "id": "act-live-15",
+      "category": "Judiciary & Law",
+      "time": "Dec 18, 2026",
+      "agency": "Nepal News",
+      "title": "Nepal Police adds 1,678 positions, promotions loom",
+      "summary": "KATHMANDU: Nepal Police has added 1,678 positions across its ranks, including one technical deputy inspector general (DIG), after the Ministry of Finance approved a revised staffing proposal, paving the way for promotions across the force. The approved positio...",
+      "sourceName": "Nepal News",
+      "sourceUrl": "https://english.nepalnews.com/s/security/nepal-police-adds-1678-positions-promotions-loom/"
     }
   ],
   "protests": [
     {
-      "id": "prot-live-2",
+      "id": "prot-live-8",
       "zone": "National / Kathmandu",
       "location": "Kathmandu / Nepal",
       "date": "Dec 18, 2026",
@@ -149,7 +149,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/nea-meter-readers-stage-protest-demanding-equal-benefits-and-job-security.html"
     },
     {
-      "id": "prot-live-3",
+      "id": "prot-live-9",
       "zone": "National / Kathmandu",
       "location": "Kathmandu / Nepal",
       "date": "Dec 18, 2026",
@@ -160,7 +160,29 @@
       "sourceUrl": "https://english.onlinekhabar.com/intern-doctors-continue-protest-today.html"
     },
     {
-      "id": "prot-live-16",
+      "id": "prot-live-12",
+      "zone": "National / Kathmandu",
+      "location": "Kathmandu / Nepal",
+      "date": "Dec 18, 2026",
+      "group": "622 NEA meter readers halt work over unequal benefits",
+      "demand": "KATHMANDU: Meter readers at the Nepal Electricity Authority (NEA) have halted work and begun a sit-in at its central office, demanding equal pay, job security and an end to the piece-rate payment system. Workers from all seven provinces have been protesting si...",
+      "status": "Reported Today",
+      "sourceName": "Nepal News",
+      "sourceUrl": "https://english.nepalnews.com/s/nation/622-nea-meter-readers-halt-work-over-unequal-benefits/"
+    },
+    {
+      "id": "prot-live-13",
+      "zone": "National / Kathmandu",
+      "location": "Kathmandu / Nepal",
+      "date": "Dec 18, 2026",
+      "group": "Nepali citizens protest at Israeli embassy over peacekeepers’ deaths",
+      "demand": "KATHMANDU: A group of Nepali civil society figures has protested at the Israeli Embassy in Kathmandu following an attack on a United Nations peacekeeping camp in Syria that killed four Nepali soldiers and injured 11 others. The group attempted to submit a form...",
+      "status": "Reported Today",
+      "sourceName": "Nepal News",
+      "sourceUrl": "https://english.nepalnews.com/s/capital/nepali-citizens-protest-at-israeli-embassy-over-peacekeepers-deaths/"
+    },
+    {
+      "id": "prot-live-23",
       "zone": "National / Kathmandu",
       "location": "Kathmandu / Nepal",
       "date": "Dec 18, 2026",
@@ -169,17 +191,6 @@
       "status": "Reported Today",
       "sourceName": "Nepal News",
       "sourceUrl": "https://english.nepalnews.com/s/nation/foreign-minister-khanal-leaves-for-syria-israel-today-evening/"
-    },
-    {
-      "id": "prot-live-20",
-      "zone": "National / Kathmandu",
-      "location": "Kathmandu / Nepal",
-      "date": "Dec 18, 2026",
-      "group": "Protest held outside Israeli Embassy in Kathmandu over deaths of four Nepali peacekeepers",
-      "demand": "KATHMANDU: A protest was held outside the Israeli Embassy in Lazimpat, Kathmandu, on Friday morning against an Israeli military attack in Syria that killed four Nepali peacekeepers serving with a United Nations mission. Protesters displayed placards bearing sl...",
-      "status": "Reported Today",
-      "sourceName": "Nepal News",
-      "sourceUrl": "https://english.nepalnews.com/s/nation/protest-held-outside-israeli-embassy-in-kathmandu-over-deaths-of-four-nepali-peacekeepers/"
     }
   ],
   "rumors": [
