@@ -3,20 +3,30 @@
   "bsDate": "७ मंसिर २०८३, सोमबार",
   "leadDispatch": {
     "kicker": "Lead Dispatch • OnlineKhabar",
-    "title": "Veteran Madhes leader Mahanta Thakur dies at 84",
-    "summary": "Kathmandu, December 18 Mahanta Thakur, a senior Madhes-based political leader and member of the National Assembly, died on Friday at the age of 84 while undergoing treatment at Sumeru Hospital in Lalitpur. Thakur was taken to the hospital on Thursday night aft...",
+    "title": "Health ministry objects to OPD fee hike but fails to stop its implementation",
+    "summary": "Kathmandu, December 18 Nepal’s private hospitals and doctors have begun implementing increased outpatient department (OPD) consultation fees despite the Ministry of Health and Food Hygiene declaring the decision illegal, exposing the government’s failure to en...",
     "primaryLinkText": "Read on OnlineKhabar",
-    "primaryLinkUrl": "https://english.onlinekhabar.com/veteran-madhes-leader-mahanta-thakur-dies-at-84.html"
+    "primaryLinkUrl": "https://english.onlinekhabar.com/ministry-objects-opd-fee-hike-but-fails-to-stop.html"
   },
   "breakingTicker": [
+    "Health ministry objects to OPD fee hike but fails to stop its implementation",
     "Veteran Madhes leader Mahanta Thakur dies at 84",
     "The UN can’t agree on a new secretary-general. What happens now?",
-    "A year after the Gen Z agreement, promises remain on paper",
-    "Crowne Plaza Kathmandu Pulchowk opens in Lalitpur"
+    "A year after the Gen Z agreement, promises remain on paper"
   ],
   "activities": [
     {
       "id": "act-live-0",
+      "category": "Official & Diplomatic",
+      "time": "Dec 18, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Health ministry objects to OPD fee hike but fails to stop its implementation",
+      "summary": "Kathmandu, December 18 Nepal’s private hospitals and doctors have begun implementing increased outpatient department (OPD) consultation fees despite the Ministry of Health and Food Hygiene declaring the decision illegal, exposing the government’s failure to en...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/ministry-objects-opd-fee-hike-but-fails-to-stop.html"
+    },
+    {
+      "id": "act-live-1",
       "category": "Domestic & Ministries",
       "time": "Dec 18, 2026",
       "agency": "OnlineKhabar",
@@ -26,7 +36,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/veteran-madhes-leader-mahanta-thakur-dies-at-84.html"
     },
     {
-      "id": "act-live-1",
+      "id": "act-live-2",
       "category": "Official & Diplomatic",
       "time": "Dec 18, 2026",
       "agency": "OnlineKhabar",
@@ -36,7 +46,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/un-cant-agree-on-secretary-general.html"
     },
     {
-      "id": "act-live-2",
+      "id": "act-live-3",
       "category": "Domestic & Ministries",
       "time": "Dec 18, 2026",
       "agency": "OnlineKhabar",
@@ -46,7 +56,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/gen-z-agreement-promises-unfulfilled.html"
     },
     {
-      "id": "act-live-4",
+      "id": "act-live-5",
       "category": "Domestic & Ministries",
       "time": "Dec 18, 2026",
       "agency": "OnlineKhabar",
@@ -56,7 +66,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/crowne-plaza-kathmandu-pulchowk.html"
     },
     {
-      "id": "act-live-5",
+      "id": "act-live-6",
       "category": "Judiciary & Law",
       "time": "Dec 18, 2026",
       "agency": "OnlineKhabar",
@@ -66,7 +76,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/court-inam-sapkotas-arrest-lawful.html"
     },
     {
-      "id": "act-live-6",
+      "id": "act-live-7",
       "category": "Domestic & Ministries",
       "time": "Dec 18, 2026",
       "agency": "OnlineKhabar",
@@ -76,7 +86,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/painting-a-way-back-home-riva-nayajus-traces-of-home.html"
     },
     {
-      "id": "act-live-7",
+      "id": "act-live-8",
       "category": "Domestic & Ministries",
       "time": "Dec 18, 2026",
       "agency": "OnlineKhabar",
@@ -86,7 +96,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/fifa-afc-anfa-election-roadmap.html"
     },
     {
-      "id": "act-live-8",
+      "id": "act-live-9",
       "category": "Domestic & Ministries",
       "time": "Dec 18, 2026",
       "agency": "OnlineKhabar",
@@ -96,7 +106,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/deuba-faction-refuses-ec-decision.html"
     },
     {
-      "id": "act-live-9",
+      "id": "act-live-10",
       "category": "Media & Civic",
       "time": "Dec 18, 2026",
       "agency": "OnlineKhabar",
@@ -106,7 +116,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/atif-aslam-to-perform-live-in-itahari-on-saturday.html"
     },
     {
-      "id": "act-live-10",
+      "id": "act-live-11",
       "category": "Judiciary & Law",
       "time": "Dec 18, 2026",
       "agency": "OnlineKhabar",
@@ -116,29 +126,19 @@
       "sourceUrl": "https://english.onlinekhabar.com/court-release-ramhari-khatiwada.html"
     },
     {
-      "id": "act-live-11",
-      "category": "Judiciary & Law",
-      "time": "Dec 18, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Deuba faction to take Election Commission’s decision to Supreme Court",
-      "summary": "Kathmandu, December 17 The Sher Bahadur Deuba faction of the Nepali Congress is preparing to move the Supreme Court after the Election Commission refused to update the details of the central working committee elected at its 15th general convention. Ramesh Lekh...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/deuba-faction-ec-supreme-court.html"
-    },
-    {
       "id": "act-live-12",
       "category": "Domestic & Ministries",
       "time": "Dec 18, 2026",
       "agency": "Nepal News",
-      "title": "Suresh Adhikari Elected Unopposed as Nepali Congress Salyan President",
-      "summary": "SALLYAN: Suresh Adhikari has been elected unopposed as the president of the Nepali Congress Salyan district chapter during its 15th district convention. The convention also selected Dilli Prasad Jaisi and Sabitra Basnet Gharti as vice presidents. Janak Raj Gau...",
+      "title": "World Cup Qualifier playoff: Nepal facing Namibia for title today",
+      "summary": "KATHMANDU: Nepal is facing Namibia in their sixth match in the ICC Men’s Cricket World Cup Qualifier playoff one-day tournament. The match beginning today at 9:00 am at the Tribhuvan International Cricket Ground in Kirtipur will be a chance for Nepal not only ...",
       "sourceName": "Nepal News",
-      "sourceUrl": "https://english.nepalnews.com/s/nation/suresh-adhikari-elected-unopposed-as-nepali-congress-salyan-president/"
+      "sourceUrl": "https://english.nepalnews.com/s/sports/world-cup-qualifier-playoff-nepal-facing-namibia-for-title-today/"
     }
   ],
   "protests": [
     {
-      "id": "prot-live-3",
+      "id": "prot-live-4",
       "zone": "National / Kathmandu",
       "location": "Kathmandu / Nepal",
       "date": "Dec 18, 2026",
