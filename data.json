@@ -3,20 +3,30 @@
   "bsDate": "७ मंसिर २०८३, सोमबार",
   "leadDispatch": {
     "kicker": "Lead Dispatch • OnlineKhabar",
-    "title": "Crowne Plaza Kathmandu Pulchowk opens in Lalitpur",
-    "summary": "Kathmandu, December 17 Crowne Plaza Kathmandu Pulchowk, part of IHG Hotels & Resorts, has opened in Jhamsikhel, Lalitpur, marking the return of the premium hotel brand to Nepal. The opening adds to IHG’s growing presence in the country and reflects the company...",
+    "title": "A year after the Gen Z agreement, promises remain on paper",
+    "summary": "Kathmandu, December 18 The fourth floor of the Office of the Prime Minister and Council of Ministers houses Sagarmatha Hall, a venue where some of the government’s most important meetings take place. Two floors below it, on the first floor, is the prime minist...",
     "primaryLinkText": "Read on OnlineKhabar",
-    "primaryLinkUrl": "https://english.onlinekhabar.com/crowne-plaza-kathmandu-pulchowk.html"
+    "primaryLinkUrl": "https://english.onlinekhabar.com/gen-z-agreement-promises-unfulfilled.html"
   },
   "breakingTicker": [
+    "A year after the Gen Z agreement, promises remain on paper",
     "Crowne Plaza Kathmandu Pulchowk opens in Lalitpur",
     "Supreme Court says Inam Sapkota’s arrest and investigation cannot be deemed illegal",
-    "Painting a way back home: Riva Nayaju’s ‘Traces of Home’",
-    "FIFA and AFC representatives hold talks with ANFA on election roadmap"
+    "Painting a way back home: Riva Nayaju’s ‘Traces of Home’"
   ],
   "activities": [
     {
-      "id": "act-live-1",
+      "id": "act-live-0",
+      "category": "Domestic & Ministries",
+      "time": "Dec 18, 2026",
+      "agency": "OnlineKhabar",
+      "title": "A year after the Gen Z agreement, promises remain on paper",
+      "summary": "Kathmandu, December 18 The fourth floor of the Office of the Prime Minister and Council of Ministers houses Sagarmatha Hall, a venue where some of the government’s most important meetings take place. Two floors below it, on the first floor, is the prime minist...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/gen-z-agreement-promises-unfulfilled.html"
+    },
+    {
+      "id": "act-live-2",
       "category": "Domestic & Ministries",
       "time": "Dec 18, 2026",
       "agency": "OnlineKhabar",
@@ -26,7 +36,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/crowne-plaza-kathmandu-pulchowk.html"
     },
     {
-      "id": "act-live-2",
+      "id": "act-live-3",
       "category": "Judiciary & Law",
       "time": "Dec 18, 2026",
       "agency": "OnlineKhabar",
@@ -36,7 +46,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/court-inam-sapkotas-arrest-lawful.html"
     },
     {
-      "id": "act-live-3",
+      "id": "act-live-4",
       "category": "Domestic & Ministries",
       "time": "Dec 18, 2026",
       "agency": "OnlineKhabar",
@@ -46,7 +56,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/painting-a-way-back-home-riva-nayajus-traces-of-home.html"
     },
     {
-      "id": "act-live-4",
+      "id": "act-live-5",
       "category": "Domestic & Ministries",
       "time": "Dec 18, 2026",
       "agency": "OnlineKhabar",
@@ -56,7 +66,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/fifa-afc-anfa-election-roadmap.html"
     },
     {
-      "id": "act-live-5",
+      "id": "act-live-6",
       "category": "Domestic & Ministries",
       "time": "Dec 18, 2026",
       "agency": "OnlineKhabar",
@@ -66,7 +76,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/deuba-faction-refuses-ec-decision.html"
     },
     {
-      "id": "act-live-6",
+      "id": "act-live-7",
       "category": "Media & Civic",
       "time": "Dec 18, 2026",
       "agency": "OnlineKhabar",
@@ -76,7 +86,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/atif-aslam-to-perform-live-in-itahari-on-saturday.html"
     },
     {
-      "id": "act-live-7",
+      "id": "act-live-8",
       "category": "Judiciary & Law",
       "time": "Dec 18, 2026",
       "agency": "OnlineKhabar",
@@ -86,7 +96,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/court-release-ramhari-khatiwada.html"
     },
     {
-      "id": "act-live-8",
+      "id": "act-live-9",
       "category": "Judiciary & Law",
       "time": "Dec 18, 2026",
       "agency": "OnlineKhabar",
@@ -96,7 +106,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/deuba-faction-ec-supreme-court.html"
     },
     {
-      "id": "act-live-9",
+      "id": "act-live-10",
       "category": "Domestic & Ministries",
       "time": "Dec 18, 2026",
       "agency": "OnlineKhabar",
@@ -106,7 +116,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/deuba-faction-central-committee-not-recognised.html"
     },
     {
-      "id": "act-live-10",
+      "id": "act-live-11",
       "category": "Domestic & Ministries",
       "time": "Dec 18, 2026",
       "agency": "OnlineKhabar",
@@ -114,16 +124,6 @@
       "summary": "Kathmandu, December 17 The winner of Friday’s match between hosts Nepal and Namibia is certain to become champions of the ICC Men’s Cricket World Cup Qualifier Play-off. Kuwait’s victory over Italy on Thursday left Nepal and Namibia as the only teams capable o...",
       "sourceName": "OnlineKhabar",
       "sourceUrl": "https://english.onlinekhabar.com/winner-of-nepal-namibia-match.html"
-    },
-    {
-      "id": "act-live-11",
-      "category": "Official & Diplomatic",
-      "time": "Dec 18, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Death toll in West Bengal coal mine explosion rises to 33",
-      "summary": "The death toll from an accident at the Chinakuri underground coal mine in India’s West Bengal has reached 33. According to Eastern Coalfields Limited (ECL), the bodies of 15 more people were found inside the mine on Thursday. Efforts are underway to bring them...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/death-toll-in-west-bengal-coal-mine-explosion-rises-to-33.html"
     },
     {
       "id": "act-live-12",
@@ -138,7 +138,7 @@
   ],
   "protests": [
     {
-      "id": "prot-live-0",
+      "id": "prot-live-1",
       "zone": "National / Kathmandu",
       "location": "Kathmandu / Nepal",
       "date": "Dec 18, 2026",
