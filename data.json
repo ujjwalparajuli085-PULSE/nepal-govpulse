@@ -138,37 +138,15 @@
   ],
   "protests": [
     {
-      "id": "prot-live-21",
+      "id": "prot-live-14",
       "zone": "National / Kathmandu",
       "location": "Kathmandu / Nepal",
       "date": "Dec 18, 2026",
-      "group": "Nepali Army explicitly blames Israel for peacekeepers’ deaths",
-      "demand": "KATHMANDU: The Nepali Army has explicitly identified the Israeli military as responsible for a projectile strike that killed four Nepali peacekeepers and injured 11 others at a United Nations mission position in Syria, marking a shift from its earlier statemen...",
+      "group": "Foreign Minister Khanal leaves for Syria and Israel",
+      "demand": "KATHMANDU: Minister for Foreign Affairs, Shisir Khanal, left here this evening for Syria and Israel. He is leading a 10-member high-level Nepali delegation. #The visit follows the tragic artillery strike on December 16 in southern Syria that hit a United Natio...",
       "status": "Reported Today",
       "sourceName": "Nepal News",
-      "sourceUrl": "https://english.nepalnews.com/s/security/nepali-army-explicitly-blames-israel-for-peacekeepers-deaths/"
-    },
-    {
-      "id": "prot-live-22",
-      "zone": "National / Kathmandu",
-      "location": "Kathmandu / Nepal",
-      "date": "Dec 18, 2026",
-      "group": "622 NEA meter readers halt work over unequal benefits",
-      "demand": "KATHMANDU: Meter readers at the Nepal Electricity Authority (NEA) have halted work and begun a sit-in at its central office, demanding equal pay, job security and an end to the piece-rate payment system. Workers from all seven provinces have been protesting si...",
-      "status": "Reported Today",
-      "sourceName": "Nepal News",
-      "sourceUrl": "https://english.nepalnews.com/s/nation/622-nea-meter-readers-halt-work-over-unequal-benefits/"
-    },
-    {
-      "id": "prot-live-23",
-      "zone": "National / Kathmandu",
-      "location": "Kathmandu / Nepal",
-      "date": "Dec 18, 2026",
-      "group": "Nepali citizens protest at Israeli embassy over peacekeepers’ deaths",
-      "demand": "KATHMANDU: A group of Nepali civil society figures has protested at the Israeli Embassy in Kathmandu following an attack on a United Nations peacekeeping camp in Syria that killed four Nepali soldiers and injured 11 others. The group attempted to submit a form...",
-      "status": "Reported Today",
-      "sourceName": "Nepal News",
-      "sourceUrl": "https://english.nepalnews.com/s/capital/nepali-citizens-protest-at-israeli-embassy-over-peacekeepers-deaths/"
+      "sourceUrl": "https://english.nepalnews.com/s/politics/foreign-minister-khanal-leaves-for-syria-and-israel/"
     }
   ],
   "rumors": [
