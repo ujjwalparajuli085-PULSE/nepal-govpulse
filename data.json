@@ -3,20 +3,60 @@
   "bsDate": "७ मंसिर २०८३, सोमबार",
   "leadDispatch": {
     "kicker": "Lead Dispatch • OnlineKhabar",
-    "title": "The Voice Kids Nepal” digital auditions open",
-    "summary": "Kathmandu, December 18 Digital auditions have opened for the sixth season of the Nepali edition of the singing reality show “The Voice Kids”. The new season of the show, which will be aired on Himalaya Television, is titled “Fruit Gems Presents The Voice Kids ...",
+    "title": "Lalitpur Metropolitan City launches smart parking service",
+    "summary": "Kathmandu, December 18 Lalitpur Metropolitan City has launched a smart parking service for two-wheelers. The service has been introduced on a trial basis along Satyamohan Joshi Marg, the road in front of the metropolitan city office. The facility can accommoda...",
     "primaryLinkText": "Read on OnlineKhabar",
-    "primaryLinkUrl": "https://english.onlinekhabar.com/the-voice-kids-digital-auditions.html"
+    "primaryLinkUrl": "https://english.onlinekhabar.com/lalitpur-metropolitan-city-launches-smart-parking-service.html"
   },
   "breakingTicker": [
-    "The Voice Kids Nepal” digital auditions open",
-    "With Thakur’s death, the country has lost a democrat and an experienced, simple politician: President Paudel",
-    "Him Parbat Hydropower IPO shares allotted",
-    "Deuba faction decides to fight final legal battle at Supreme Court after Election Commission decision"
+    "Lalitpur Metropolitan City launches smart parking service",
+    "Newly appointed SAARC Secretary-General Topge meets President",
+    "Lalibazar released in five languages including Haryanvi, available on Stage OTT",
+    "Know who is in the foreign minister’s 10-member team to Syria and Israel"
   ],
   "activities": [
     {
+      "id": "act-live-0",
+      "category": "Domestic & Ministries",
+      "time": "Dec 18, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Lalitpur Metropolitan City launches smart parking service",
+      "summary": "Kathmandu, December 18 Lalitpur Metropolitan City has launched a smart parking service for two-wheelers. The service has been introduced on a trial basis along Satyamohan Joshi Marg, the road in front of the metropolitan city office. The facility can accommoda...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/lalitpur-metropolitan-city-launches-smart-parking-service.html"
+    },
+    {
       "id": "act-live-1",
+      "category": "Domestic & Ministries",
+      "time": "Dec 18, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Newly appointed SAARC Secretary-General Topge meets President",
+      "summary": "Kathmandu, December 18 The newly appointed Secretary-General of the South Asian Association for Regional Cooperation (SAARC), Dasho Sonam Topgay, has met President Ramchandra Paudel. During the meeting, President Paudel congratulated Topgay and wished him succ...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/topge-meets-president.html"
+    },
+    {
+      "id": "act-live-2",
+      "category": "Official & Diplomatic",
+      "time": "Dec 18, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Lalibazar released in five languages including Haryanvi, available on Stage OTT",
+      "summary": "Kathmandu, December 18 The Nepali film “Lalibazar” has been released on Stage, an OTT streaming platform focused on regional languages and dialects of India. Targeting regional audiences and entertainment lovers, the platform, operated by Stage Technologies Pr...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/lalibazar-released-in-five-languages.html"
+    },
+    {
+      "id": "act-live-3",
+      "category": "Official & Diplomatic",
+      "time": "Dec 18, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Know who is in the foreign minister’s 10-member team to Syria and Israel",
+      "summary": "A 10-member team led by Foreign Minister Shishir Khanal will travel to Syria and Israel to inspect the site of the attack on Nepali peacekeepers in Syria. The high-level team will include representatives of the Office of the Prime Minister and Council of Minis...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/foreign-ministers-10-member-team.html"
+    },
+    {
+      "id": "act-live-5",
       "category": "Domestic & Ministries",
       "time": "Dec 18, 2026",
       "agency": "OnlineKhabar",
@@ -26,7 +66,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/the-voice-kids-digital-auditions.html"
     },
     {
-      "id": "act-live-2",
+      "id": "act-live-6",
       "category": "Domestic & Ministries",
       "time": "Dec 18, 2026",
       "agency": "OnlineKhabar",
@@ -36,7 +76,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/with-thakurs-death-lost-a-democrat.html"
     },
     {
-      "id": "act-live-3",
+      "id": "act-live-7",
       "category": "Domestic & Ministries",
       "time": "Dec 18, 2026",
       "agency": "OnlineKhabar",
@@ -46,7 +86,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/him-parbat-hydropower-ipo.html"
     },
     {
-      "id": "act-live-4",
+      "id": "act-live-8",
       "category": "Judiciary & Law",
       "time": "Dec 18, 2026",
       "agency": "OnlineKhabar",
@@ -56,7 +96,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/deuba-faction-final-legal-battle.html"
     },
     {
-      "id": "act-live-5",
+      "id": "act-live-9",
       "category": "Domestic & Ministries",
       "time": "Dec 18, 2026",
       "agency": "OnlineKhabar",
@@ -66,7 +106,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/pm-shah-pays-tribute-to-thakur.html"
     },
     {
-      "id": "act-live-6",
+      "id": "act-live-10",
       "category": "Domestic & Ministries",
       "time": "Dec 18, 2026",
       "agency": "OnlineKhabar",
@@ -76,7 +116,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/gold-and-silver-prices-fall-4.html"
     },
     {
-      "id": "act-live-7",
+      "id": "act-live-11",
       "category": "Domestic & Ministries",
       "time": "Dec 18, 2026",
       "agency": "OnlineKhabar",
@@ -86,59 +126,19 @@
       "sourceUrl": "https://english.onlinekhabar.com/peacekeeper-bikrams-last-words.html"
     },
     {
-      "id": "act-live-8",
+      "id": "act-live-12",
       "category": "Domestic & Ministries",
       "time": "Dec 18, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Nepal’s 5G rollout stalls as telecom operators hesitate over investment",
-      "summary": "Kathmandu, December 18 Nepal’s plan to expand 5G services across the country by 2035 remains uncertain, even as several other countries move towards the next generation of mobile technology. Nepal Telecom completed a limited 5G trial in Kathmandu in 2023, but ...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/nepal-5g-stalls-over-investment.html"
-    },
-    {
-      "id": "act-live-9",
-      "category": "Official & Diplomatic",
-      "time": "Dec 18, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Madhesh Province declares mourning holiday today over Thakur’s death",
-      "summary": "Kathmandu, December 18 The Madhesh Province government has declared a public holiday today in mourning for the death of Mahantha Thakur. Thakur was a member of the National Assembly, a former minister and a patron of the Janata Samajbadi Party Nepal. The decis...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/holiday-today-over-thakurs-death.html"
-    },
-    {
-      "id": "act-live-10",
-      "category": "Official & Diplomatic",
-      "time": "Dec 18, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Team led by Foreign Minister Khanal to leave for Israel and Syria today",
-      "summary": "Kathmandu, December 18 A team led by Foreign Minister Shishir Khanal is leaving for Israel today to learn more about the killing of Nepali peacekeepers in Syria in an Israeli attack. A source said the Nepali team will also travel from Israel to the site of the...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/khanal-to-leave-for-israel.html"
-    },
-    {
-      "id": "act-live-11",
-      "category": "Official & Diplomatic",
-      "time": "Dec 18, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Health ministry objects to OPD fee hike but fails to stop its implementation",
-      "summary": "Kathmandu, December 18 Nepal’s private hospitals and doctors have begun implementing increased outpatient department (OPD) consultation fees despite the Ministry of Health and Food Hygiene declaring the decision illegal, exposing the government’s failure to en...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/ministry-objects-opd-fee-hike-but-fails-to-stop.html"
-    },
-    {
-      "id": "act-live-12",
-      "category": "Media & Civic",
-      "time": "Dec 18, 2026",
       "agency": "Nepal News",
-      "title": "RSP Chair Lamichhane expresses grief over the demise of Thakur",
-      "summary": "KATHMANDU: President of Rastriya Swatantra Party (RSP), Rabi Lamichhane, has expressed grief over the demise of senior politician and a prominent leader of the Madhesh movement, Mahantha Thakur. Through a post on social media today, Lamichhane stated that he w...",
+      "title": "HED: Madan Kundari substation in Kavrepalanchowk set to begin operations",
+      "summary": "KAVREPALANCHOWK: The preparations are underway to bring a newly constructed 33/11 kV substation in Majhipheda and Madan Kundari of Chaurideurali Rural Municipality-3 into operation. The substation, built under the Nepal Electricity Authority’s (NEA) Panchkhal ...",
       "sourceName": "Nepal News",
-      "sourceUrl": "https://english.nepalnews.com/s/nation/rsp-chair-lamichhane-expresses-grief-over-the-demise-of-thakur/"
+      "sourceUrl": "https://english.nepalnews.com/s/nation/hed-madan-kundari-substation-in-kavrepalanchowk-set-to-begin-operations/"
     }
   ],
   "protests": [
     {
-      "id": "prot-live-0",
+      "id": "prot-live-4",
       "zone": "National / Kathmandu",
       "location": "Kathmandu / Nepal",
       "date": "Dec 18, 2026",
