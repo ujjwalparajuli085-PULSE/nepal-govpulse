@@ -3,20 +3,60 @@
   "bsDate": "७ मंसिर २०८३, सोमबार",
   "leadDispatch": {
     "kicker": "Lead Dispatch • OnlineKhabar",
-    "title": "PM Shah pays tribute to Thakur, calls him a political voice for Madhesh’s rights and identity",
-    "summary": "Kathmandu, December 18 Prime Minister Balendra Shah has paid heartfelt tribute to Mahantha Thakur following his death. In a Facebook post, Prime Minister Shah expressed his condolences over the death of Thakur, a member of the National Assembly and patron of t...",
+    "title": "The Voice Kids Nepal” digital auditions open",
+    "summary": "Kathmandu, December 18 Digital auditions have opened for the sixth season of the Nepali edition of the singing reality show “The Voice Kids”. The new season of the show, which will be aired on Himalaya Television, is titled “Fruit Gems Presents The Voice Kids ...",
     "primaryLinkText": "Read on OnlineKhabar",
-    "primaryLinkUrl": "https://english.onlinekhabar.com/pm-shah-pays-tribute-to-thakur.html"
+    "primaryLinkUrl": "https://english.onlinekhabar.com/the-voice-kids-digital-auditions.html"
   },
   "breakingTicker": [
-    "PM Shah pays tribute to Thakur, calls him a political voice for Madhesh’s rights and identity",
-    "Gold and silver prices fall",
-    "Peacekeeper Bikram’s last words: “Hold our son’s naming ceremony properly, we’ll talk again at night”",
-    "Nepal’s 5G rollout stalls as telecom operators hesitate over investment"
+    "The Voice Kids Nepal” digital auditions open",
+    "With Thakur’s death, the country has lost a democrat and an experienced, simple politician: President Paudel",
+    "Him Parbat Hydropower IPO shares allotted",
+    "Deuba faction decides to fight final legal battle at Supreme Court after Election Commission decision"
   ],
   "activities": [
     {
-      "id": "act-live-0",
+      "id": "act-live-1",
+      "category": "Domestic & Ministries",
+      "time": "Dec 18, 2026",
+      "agency": "OnlineKhabar",
+      "title": "The Voice Kids Nepal” digital auditions open",
+      "summary": "Kathmandu, December 18 Digital auditions have opened for the sixth season of the Nepali edition of the singing reality show “The Voice Kids”. The new season of the show, which will be aired on Himalaya Television, is titled “Fruit Gems Presents The Voice Kids ...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/the-voice-kids-digital-auditions.html"
+    },
+    {
+      "id": "act-live-2",
+      "category": "Domestic & Ministries",
+      "time": "Dec 18, 2026",
+      "agency": "OnlineKhabar",
+      "title": "With Thakur’s death, the country has lost a democrat and an experienced, simple politician: President Paudel",
+      "summary": "Kathmandu, December 18 President Ramchandra Paudel has said he is shocked by the news of the death of National Assembly member Mahantha Thakur. “Thakur, who fought on the front lines in the movements to establish and restore democracy in the country, was a lea...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/with-thakurs-death-lost-a-democrat.html"
+    },
+    {
+      "id": "act-live-3",
+      "category": "Domestic & Ministries",
+      "time": "Dec 18, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Him Parbat Hydropower IPO shares allotted",
+      "summary": "Kathmandu, December 18 Shares from the initial public offering (IPO) of Him Parbat Hydropower have been allotted. Citizens Capital, the issue and sales manager, held a formal programme on Friday to allot the shares. The company had opened 3,464,500 units of sh...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/him-parbat-hydropower-ipo.html"
+    },
+    {
+      "id": "act-live-4",
+      "category": "Judiciary & Law",
+      "time": "Dec 18, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Deuba faction decides to fight final legal battle at Supreme Court after Election Commission decision",
+      "summary": "Kathmandu, December 18 The Deuba faction of the Nepali Congress has decided to wage a final legal battle at the Supreme Court after the Election Commission did not update its Central Working Committee records. A meeting of office-bearers held at party presiden...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/deuba-faction-final-legal-battle.html"
+    },
+    {
+      "id": "act-live-5",
       "category": "Domestic & Ministries",
       "time": "Dec 18, 2026",
       "agency": "OnlineKhabar",
@@ -26,7 +66,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/pm-shah-pays-tribute-to-thakur.html"
     },
     {
-      "id": "act-live-1",
+      "id": "act-live-6",
       "category": "Domestic & Ministries",
       "time": "Dec 18, 2026",
       "agency": "OnlineKhabar",
@@ -36,7 +76,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/gold-and-silver-prices-fall-4.html"
     },
     {
-      "id": "act-live-2",
+      "id": "act-live-7",
       "category": "Domestic & Ministries",
       "time": "Dec 18, 2026",
       "agency": "OnlineKhabar",
@@ -46,7 +86,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/peacekeeper-bikrams-last-words.html"
     },
     {
-      "id": "act-live-3",
+      "id": "act-live-8",
       "category": "Domestic & Ministries",
       "time": "Dec 18, 2026",
       "agency": "OnlineKhabar",
@@ -56,7 +96,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/nepal-5g-stalls-over-investment.html"
     },
     {
-      "id": "act-live-4",
+      "id": "act-live-9",
       "category": "Official & Diplomatic",
       "time": "Dec 18, 2026",
       "agency": "OnlineKhabar",
@@ -66,7 +106,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/holiday-today-over-thakurs-death.html"
     },
     {
-      "id": "act-live-5",
+      "id": "act-live-10",
       "category": "Official & Diplomatic",
       "time": "Dec 18, 2026",
       "agency": "OnlineKhabar",
@@ -76,7 +116,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/khanal-to-leave-for-israel.html"
     },
     {
-      "id": "act-live-6",
+      "id": "act-live-11",
       "category": "Official & Diplomatic",
       "time": "Dec 18, 2026",
       "agency": "OnlineKhabar",
@@ -86,67 +126,27 @@
       "sourceUrl": "https://english.onlinekhabar.com/ministry-objects-opd-fee-hike-but-fails-to-stop.html"
     },
     {
-      "id": "act-live-7",
-      "category": "Domestic & Ministries",
-      "time": "Dec 18, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Veteran Madhes leader Mahanta Thakur dies at 84",
-      "summary": "Kathmandu, December 18 Mahanta Thakur, a senior Madhes-based political leader and member of the National Assembly, died on Friday at the age of 84 while undergoing treatment at Sumeru Hospital in Lalitpur. Thakur was taken to the hospital on Thursday night aft...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/veteran-madhes-leader-mahanta-thakur-dies-at-84.html"
-    },
-    {
-      "id": "act-live-8",
-      "category": "Official & Diplomatic",
-      "time": "Dec 18, 2026",
-      "agency": "OnlineKhabar",
-      "title": "The UN can’t agree on a new secretary-general. What happens now?",
-      "summary": "After 11 rounds of informal voting over many months, the United Nations Security Council remains deadlocked on the next secretary-general. The current secretary-general, António Guterres, completes his term on December 31. The UN has never begun a new year wit...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/un-cant-agree-on-secretary-general.html"
-    },
-    {
-      "id": "act-live-9",
-      "category": "Domestic & Ministries",
-      "time": "Dec 18, 2026",
-      "agency": "OnlineKhabar",
-      "title": "A year after the Gen Z agreement, promises remain on paper",
-      "summary": "Kathmandu, December 18 The fourth floor of the Office of the Prime Minister and Council of Ministers houses Sagarmatha Hall, a venue where some of the government’s most important meetings take place. Two floors below it, on the first floor, is the prime minist...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/gen-z-agreement-promises-unfulfilled.html"
-    },
-    {
-      "id": "act-live-11",
-      "category": "Domestic & Ministries",
-      "time": "Dec 18, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Crowne Plaza Kathmandu Pulchowk opens in Lalitpur",
-      "summary": "Kathmandu, December 17 Crowne Plaza Kathmandu Pulchowk, part of IHG Hotels & Resorts, has opened in Jhamsikhel, Lalitpur, marking the return of the premium hotel brand to Nepal. The opening adds to IHG’s growing presence in the country and reflects the company...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/crowne-plaza-kathmandu-pulchowk.html"
-    },
-    {
       "id": "act-live-12",
       "category": "Media & Civic",
       "time": "Dec 18, 2026",
       "agency": "Nepal News",
-      "title": "PM Shah offers tribute to Mahantha Thakur",
-      "summary": "KATHMANDU: Prime Minister Balendra Shah has paid tribute to departed soul of Mahantha Thakur, National Assembly member and Janata Samajwadi Party (JSP) Nepal patron, who passed away this morning. Posting a condolence message on social media today, Prime Minist...",
+      "title": "RSP Chair Lamichhane expresses grief over the demise of Thakur",
+      "summary": "KATHMANDU: President of Rastriya Swatantra Party (RSP), Rabi Lamichhane, has expressed grief over the demise of senior politician and a prominent leader of the Madhesh movement, Mahantha Thakur. Through a post on social media today, Lamichhane stated that he w...",
       "sourceName": "Nepal News",
-      "sourceUrl": "https://english.nepalnews.com/s/nation/pm-shah-offers-tribute-to-mahantha-thakur/"
+      "sourceUrl": "https://english.nepalnews.com/s/nation/rsp-chair-lamichhane-expresses-grief-over-the-demise-of-thakur/"
     }
   ],
   "protests": [
     {
-      "id": "prot-live-10",
+      "id": "prot-live-0",
       "zone": "National / Kathmandu",
       "location": "Kathmandu / Nepal",
       "date": "Dec 18, 2026",
-      "group": "Nepal seeks answers after Israeli strike kills four peacekeepers in Syria",
-      "demand": "Kathmandu, December 17 Four Nepali peacekeepers serving with a United Nations mission in Syria have been killed and 11 injured after a projectile struck their post near Mount Hermon in the Israeli-occupied Golan Heights. The Nepali Army confirmed the deaths an...",
+      "group": "Protest held in front of Israeli embassy over killing of Nepali peacekeepers",
+      "demand": "Kathmandu, December 18 A protest has been held in Kathmandu against the deaths of four Nepali peacekeepers in an Israeli attack in Syria. Protesters gathered in front of the Israeli embassy in Lazimpat on Friday morning to demonstrate against the Israeli attac...",
       "status": "Reported Today",
       "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/nepal-seeks-answers-after-israeli-strike.html"
+      "sourceUrl": "https://english.onlinekhabar.com/protest-in-front-of-israeli-embassy.html"
     }
   ],
   "rumors": [
