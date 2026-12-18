@@ -3,20 +3,30 @@
   "bsDate": "७ मंसिर २०८३, सोमबार",
   "leadDispatch": {
     "kicker": "Lead Dispatch • OnlineKhabar",
-    "title": "Education Ministry sends TVET bill to Law Ministry for review",
-    "summary": "Kathmandu, December 18 The Ministry of Education and Sports has forwarded a draft bill on Technical and Vocational Education and Training (TVET) to the Ministry of Law, Justice and Parliamentary Affairs for review and consent. The bill was sent to the Law Mini...",
+    "title": "Transport operators asked to implement eight-point plan to improve public transport services",
+    "summary": "Kathmandu, December 18 The Nepal National Federation of Transport Entrepreneurs has written to its subordinate offices nationwide, directing them to implement decisions made by the Department of Transport Management to improve public transport services. Federa...",
     "primaryLinkText": "Read on OnlineKhabar",
-    "primaryLinkUrl": "https://english.onlinekhabar.com/education-ministry-tvet-bill-law-ministry.html"
+    "primaryLinkUrl": "https://english.onlinekhabar.com/operators-implement-improve-public-transport.html"
   },
   "breakingTicker": [
+    "Transport operators asked to implement eight-point plan to improve public transport services",
     "Education Ministry sends TVET bill to Law Ministry for review",
     "Bagmati Province offers up to 80% subsidy for modern greenhouses",
-    "Power outage scheduled in parts of Kathmandu for six hours on Saturday",
-    "Nepal beat Namibia to win World Cup Qualifier Play-off and secure 2027 Qualifier spot"
+    "Power outage scheduled in parts of Kathmandu for six hours on Saturday"
   ],
   "activities": [
     {
       "id": "act-live-0",
+      "category": "Domestic & Ministries",
+      "time": "Dec 18, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Transport operators asked to implement eight-point plan to improve public transport services",
+      "summary": "Kathmandu, December 18 The Nepal National Federation of Transport Entrepreneurs has written to its subordinate offices nationwide, directing them to implement decisions made by the Department of Transport Management to improve public transport services. Federa...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/operators-implement-improve-public-transport.html"
+    },
+    {
+      "id": "act-live-1",
       "category": "Domestic & Ministries",
       "time": "Dec 18, 2026",
       "agency": "OnlineKhabar",
@@ -26,7 +36,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/education-ministry-tvet-bill-law-ministry.html"
     },
     {
-      "id": "act-live-1",
+      "id": "act-live-2",
       "category": "Domestic & Ministries",
       "time": "Dec 18, 2026",
       "agency": "OnlineKhabar",
@@ -36,7 +46,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/bagmati-subsidy-modern-greenhouses.html"
     },
     {
-      "id": "act-live-2",
+      "id": "act-live-3",
       "category": "Domestic & Ministries",
       "time": "Dec 18, 2026",
       "agency": "OnlineKhabar",
@@ -46,7 +56,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/power-outage-kathmandu-dec-19.html"
     },
     {
-      "id": "act-live-3",
+      "id": "act-live-4",
       "category": "Domestic & Ministries",
       "time": "Dec 18, 2026",
       "agency": "OnlineKhabar",
@@ -56,7 +66,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/nepal-win-world-cup-qualifier-play-off.html"
     },
     {
-      "id": "act-live-4",
+      "id": "act-live-5",
       "category": "Domestic & Ministries",
       "time": "Dec 18, 2026",
       "agency": "OnlineKhabar",
@@ -66,7 +76,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/ktm-dao-warn-violate-no-horn-policy.html"
     },
     {
-      "id": "act-live-5",
+      "id": "act-live-6",
       "category": "Media & Civic",
       "time": "Dec 18, 2026",
       "agency": "OnlineKhabar",
@@ -76,7 +86,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/govt-orders-ministries-to-return-staff-assigned-as-pas-to-joint-secretaries-to-their-original-offices.html"
     },
     {
-      "id": "act-live-6",
+      "id": "act-live-7",
       "category": "Official & Diplomatic",
       "time": "Dec 18, 2026",
       "agency": "OnlineKhabar",
@@ -86,7 +96,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/jaishankar-condolences-mahanta-thakur.html"
     },
     {
-      "id": "act-live-7",
+      "id": "act-live-8",
       "category": "Domestic & Ministries",
       "time": "Dec 18, 2026",
       "agency": "OnlineKhabar",
@@ -96,7 +106,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/most-listed-companies-see-share-prices-fall-as-nepse-remains-flat.html"
     },
     {
-      "id": "act-live-8",
+      "id": "act-live-9",
       "category": "Official & Diplomatic",
       "time": "Dec 18, 2026",
       "agency": "OnlineKhabar",
@@ -106,7 +116,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/melamchi-water-treatment-plan.html"
     },
     {
-      "id": "act-live-9",
+      "id": "act-live-10",
       "category": "Domestic & Ministries",
       "time": "Dec 18, 2026",
       "agency": "OnlineKhabar",
@@ -116,7 +126,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/15700-cross-thorong-la-2026.html"
     },
     {
-      "id": "act-live-10",
+      "id": "act-live-11",
       "category": "Official & Diplomatic",
       "time": "Dec 18, 2026",
       "agency": "OnlineKhabar",
@@ -124,16 +134,6 @@
       "summary": "The United Nations Security Council is scheduled to vote on Friday on a proposal to begin the process of ending its nearly 50-year-old peacekeeping mission in Lebanon while allowing peacekeepers to continue carrying out limited tasks. The mission, known as the...",
       "sourceName": "OnlineKhabar",
       "sourceUrl": "https://english.onlinekhabar.com/un-peacekeeping-mission-in-lebanon-set-to-end-after-nearly-50-years.html"
-    },
-    {
-      "id": "act-live-11",
-      "category": "Judiciary & Law",
-      "time": "Dec 18, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Supreme Court bars making national ID mandatory for banking services",
-      "summary": "Kathmandu, December 18 Nepal’s Supreme Court has directed Nepal Rastra Bank not to make the national identity card the sole requirement for accessing banking services until the government introduces an independent law guaranteeing the protection and privacy of...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/supreme-court-bars-national-id-bank.html"
     }
   ],
   "protests": [
