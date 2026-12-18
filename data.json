@@ -3,20 +3,40 @@
   "bsDate": "७ मंसिर २०८३, सोमबार",
   "leadDispatch": {
     "kicker": "Lead Dispatch • OnlineKhabar",
-    "title": "Health ministry objects to OPD fee hike but fails to stop its implementation",
-    "summary": "Kathmandu, December 18 Nepal’s private hospitals and doctors have begun implementing increased outpatient department (OPD) consultation fees despite the Ministry of Health and Food Hygiene declaring the decision illegal, exposing the government’s failure to en...",
+    "title": "Madhesh Province declares mourning holiday today over Thakur’s death",
+    "summary": "Kathmandu, December 18 The Madhesh Province government has declared a public holiday today in mourning for the death of Mahantha Thakur. Thakur was a member of the National Assembly, a former minister and a patron of the Janata Samajbadi Party Nepal. The decis...",
     "primaryLinkText": "Read on OnlineKhabar",
-    "primaryLinkUrl": "https://english.onlinekhabar.com/ministry-objects-opd-fee-hike-but-fails-to-stop.html"
+    "primaryLinkUrl": "https://english.onlinekhabar.com/holiday-today-over-thakurs-death.html"
   },
   "breakingTicker": [
+    "Madhesh Province declares mourning holiday today over Thakur’s death",
+    "Team led by Foreign Minister Khanal to leave for Israel and Syria today",
     "Health ministry objects to OPD fee hike but fails to stop its implementation",
-    "Veteran Madhes leader Mahanta Thakur dies at 84",
-    "The UN can’t agree on a new secretary-general. What happens now?",
-    "A year after the Gen Z agreement, promises remain on paper"
+    "Veteran Madhes leader Mahanta Thakur dies at 84"
   ],
   "activities": [
     {
       "id": "act-live-0",
+      "category": "Official & Diplomatic",
+      "time": "Dec 18, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Madhesh Province declares mourning holiday today over Thakur’s death",
+      "summary": "Kathmandu, December 18 The Madhesh Province government has declared a public holiday today in mourning for the death of Mahantha Thakur. Thakur was a member of the National Assembly, a former minister and a patron of the Janata Samajbadi Party Nepal. The decis...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/holiday-today-over-thakurs-death.html"
+    },
+    {
+      "id": "act-live-1",
+      "category": "Official & Diplomatic",
+      "time": "Dec 18, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Team led by Foreign Minister Khanal to leave for Israel and Syria today",
+      "summary": "Kathmandu, December 18 A team led by Foreign Minister Shishir Khanal is leaving for Israel today to learn more about the killing of Nepali peacekeepers in Syria in an Israeli attack. A source said the Nepali team will also travel from Israel to the site of the...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/khanal-to-leave-for-israel.html"
+    },
+    {
+      "id": "act-live-2",
       "category": "Official & Diplomatic",
       "time": "Dec 18, 2026",
       "agency": "OnlineKhabar",
@@ -26,7 +46,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/ministry-objects-opd-fee-hike-but-fails-to-stop.html"
     },
     {
-      "id": "act-live-1",
+      "id": "act-live-3",
       "category": "Domestic & Ministries",
       "time": "Dec 18, 2026",
       "agency": "OnlineKhabar",
@@ -36,7 +56,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/veteran-madhes-leader-mahanta-thakur-dies-at-84.html"
     },
     {
-      "id": "act-live-2",
+      "id": "act-live-4",
       "category": "Official & Diplomatic",
       "time": "Dec 18, 2026",
       "agency": "OnlineKhabar",
@@ -46,7 +66,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/un-cant-agree-on-secretary-general.html"
     },
     {
-      "id": "act-live-3",
+      "id": "act-live-5",
       "category": "Domestic & Ministries",
       "time": "Dec 18, 2026",
       "agency": "OnlineKhabar",
@@ -56,7 +76,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/gen-z-agreement-promises-unfulfilled.html"
     },
     {
-      "id": "act-live-5",
+      "id": "act-live-7",
       "category": "Domestic & Ministries",
       "time": "Dec 18, 2026",
       "agency": "OnlineKhabar",
@@ -66,7 +86,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/crowne-plaza-kathmandu-pulchowk.html"
     },
     {
-      "id": "act-live-6",
+      "id": "act-live-8",
       "category": "Judiciary & Law",
       "time": "Dec 18, 2026",
       "agency": "OnlineKhabar",
@@ -76,7 +96,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/court-inam-sapkotas-arrest-lawful.html"
     },
     {
-      "id": "act-live-7",
+      "id": "act-live-9",
       "category": "Domestic & Ministries",
       "time": "Dec 18, 2026",
       "agency": "OnlineKhabar",
@@ -86,7 +106,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/painting-a-way-back-home-riva-nayajus-traces-of-home.html"
     },
     {
-      "id": "act-live-8",
+      "id": "act-live-10",
       "category": "Domestic & Ministries",
       "time": "Dec 18, 2026",
       "agency": "OnlineKhabar",
@@ -96,7 +116,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/fifa-afc-anfa-election-roadmap.html"
     },
     {
-      "id": "act-live-9",
+      "id": "act-live-11",
       "category": "Domestic & Ministries",
       "time": "Dec 18, 2026",
       "agency": "OnlineKhabar",
@@ -106,39 +126,19 @@
       "sourceUrl": "https://english.onlinekhabar.com/deuba-faction-refuses-ec-decision.html"
     },
     {
-      "id": "act-live-10",
+      "id": "act-live-12",
       "category": "Media & Civic",
       "time": "Dec 18, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Atif Aslam to perform live in Itahari on Saturday",
-      "summary": "Kathmandu, December 17 Pakistani singer Atif Aslam is set to perform in Itahari, eastern Nepal, on Saturday, December 19, with a live concert scheduled at the Itahari Stadium. The concert, titled ‘Eastern Echoes’, is being organised by Jay Media Management Pvt...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/atif-aslam-to-perform-live-in-itahari-on-saturday.html"
-    },
-    {
-      "id": "act-live-11",
-      "category": "Judiciary & Law",
-      "time": "Dec 18, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Court orders release of Nepali Congress leader Ramhari Khatiwada",
-      "summary": "Kathmandu, December 17 Nepali Congress joint general secretary Ramhari Khatiwada is set to be released on Thursday after the Bhaktapur District Court refused to extend his remand. Khatiwada, who was arrested from Ghattekulo in Kathmandu on Wednesday, was produ...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/court-release-ramhari-khatiwada.html"
-    },
-    {
-      "id": "act-live-12",
-      "category": "Domestic & Ministries",
-      "time": "Dec 18, 2026",
       "agency": "Nepal News",
-      "title": "NC President Thapa condoles Thakur’s demise",
-      "summary": "KATHMANDU: Nepali Congress President Gagan Kumar Thapa expressed grief over the passing of National Assembly member and Janata Samajwadi Party (JSP) Nepal’s patron, Mahantha Thakur. President Thapa issued a condolence statement today, saying Thakur’s death mar...",
+      "title": "PM Shah offers tribute to Mahantha Thakur",
+      "summary": "KATHMANDU: Prime Minister Balendra Shah has paid tribute to departed soul of Mahantha Thakur, National Assembly member and Janata Samajwadi Party (JSP) Nepal patron, who passed away this morning. Posting a condolence message on social media today, Prime Minist...",
       "sourceName": "Nepal News",
-      "sourceUrl": "https://english.nepalnews.com/s/nation/nc-president-thapa-condoles-thakurs-demise/"
+      "sourceUrl": "https://english.nepalnews.com/s/nation/pm-shah-offers-tribute-to-mahantha-thakur/"
     }
   ],
   "protests": [
     {
-      "id": "prot-live-4",
+      "id": "prot-live-6",
       "zone": "National / Kathmandu",
       "location": "Kathmandu / Nepal",
       "date": "Dec 18, 2026",
