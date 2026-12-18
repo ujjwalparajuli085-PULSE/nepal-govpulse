@@ -3,20 +3,120 @@
   "bsDate": "७ मंसिर २०८३, सोमबार",
   "leadDispatch": {
     "kicker": "Lead Dispatch • OnlineKhabar",
-    "title": "Lalitpur Metropolitan City launches smart parking service",
-    "summary": "Kathmandu, December 18 Lalitpur Metropolitan City has launched a smart parking service for two-wheelers. The service has been introduced on a trial basis along Satyamohan Joshi Marg, the road in front of the metropolitan city office. The facility can accommoda...",
+    "title": "Nepal, Indonesia discuss strengthening health cooperation",
+    "summary": "Kathmandu, December 18 Minister for Health and Food Safety Nisha Mehta held discussions with her Indonesian counterpart, Budi Gunadi Sadikin, on establishing bilateral cooperation in the health sector. Visiting Indonesian Health Minister Sadikin met Minister M...",
     "primaryLinkText": "Read on OnlineKhabar",
-    "primaryLinkUrl": "https://english.onlinekhabar.com/lalitpur-metropolitan-city-launches-smart-parking-service.html"
+    "primaryLinkUrl": "https://english.onlinekhabar.com/nepal-indonesia-discuss-strengthening-health-cooperation.html"
   },
   "breakingTicker": [
-    "Lalitpur Metropolitan City launches smart parking service",
-    "Newly appointed SAARC Secretary-General Topge meets President",
-    "Lalibazar released in five languages including Haryanvi, available on Stage OTT",
-    "Know who is in the foreign minister’s 10-member team to Syria and Israel"
+    "Nepal, Indonesia discuss strengthening health cooperation",
+    "UML bars municipal chairpersons and secretaries from contesting local elections",
+    "Loss and Damage Fund approves $83.6 million in aid for five countries, excludes Nepal",
+    "Ranju, who had promised to return in April, dies in Syria"
   ],
   "activities": [
     {
       "id": "act-live-0",
+      "category": "Official & Diplomatic",
+      "time": "Dec 18, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Nepal, Indonesia discuss strengthening health cooperation",
+      "summary": "Kathmandu, December 18 Minister for Health and Food Safety Nisha Mehta held discussions with her Indonesian counterpart, Budi Gunadi Sadikin, on establishing bilateral cooperation in the health sector. Visiting Indonesian Health Minister Sadikin met Minister M...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/nepal-indonesia-discuss-strengthening-health-cooperation.html"
+    },
+    {
+      "id": "act-live-1",
+      "category": "Domestic & Ministries",
+      "time": "Dec 18, 2026",
+      "agency": "OnlineKhabar",
+      "title": "UML bars municipal chairpersons and secretaries from contesting local elections",
+      "summary": "Kathmandu, December 18 The CPN-UML has introduced a provision barring municipal-level office-bearers from contesting the upcoming local elections. Issuing a circular, General Secretary Shankar Pokhrel informed party members that individuals elected to executiv...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/uml-bars-municipal-chairpersons-and-secretaries-from-contesting-local-elections.html"
+    },
+    {
+      "id": "act-live-2",
+      "category": "Domestic & Ministries",
+      "time": "Dec 18, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Loss and Damage Fund approves $83.6 million in aid for five countries, excludes Nepal",
+      "summary": "Kathmandu, December 18 The Fund for Responding to Loss and Damage, established under the United Nations climate change framework, has approved five financial assistance proposals for the first time under the Barbados Implementation Modalities. The fund’s 10th ...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/loss-and-damage-fund-approves-83-6-million-in-aid-for-five-countries-excludes-nepal.html"
+    },
+    {
+      "id": "act-live-3",
+      "category": "Domestic & Ministries",
+      "time": "Dec 18, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Ranju, who had promised to return in April, dies in Syria",
+      "summary": "Gorkha, December 18 Ranju Ale Magar of Gorkha was serving at a United Nations peacekeeping mission camp in southern Syria. News of her death has left her family in Pauwatar Kharka, Palungtar Municipality-6, in deep grief. Ale, 29, went to Syria as a peacekeepe...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/ranju-who-had-promised-to-return.html"
+    },
+    {
+      "id": "act-live-4",
+      "category": "Domestic & Ministries",
+      "time": "Dec 18, 2026",
+      "agency": "OnlineKhabar",
+      "title": "West Bengal coal mine accident death toll reaches 42, 20 still trapped",
+      "summary": "Kathmandu, December 18 The death toll from the coal mine accident in West Bengal has risen to 42. The toll increased after the bodies of six more workers were recovered from the mine. According to local officials, 20 people are still trapped inside the mine. R...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/west-bengal-coal-mine-accident-death-toll-reaches-42-20-still-trapped.html"
+    },
+    {
+      "id": "act-live-5",
+      "category": "Domestic & Ministries",
+      "time": "Dec 18, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Nepali Army begins process to repatriate bodies of four soldiers killed in Syria",
+      "summary": "Kathmandu, December 18 The process of bringing home the bodies of four Nepali soldiers killed in an Israeli military attack in Syria is underway. The Nepali Army Headquarters said in a statement that it had initiated the process in coordination with the famili...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/nepal-army-begins-process-to-repatriate-bodies-of-four-soldiers-killed-in-syria.html"
+    },
+    {
+      "id": "act-live-6",
+      "category": "Official & Diplomatic",
+      "time": "Dec 18, 2026",
+      "agency": "OnlineKhabar",
+      "title": "14th Nepal Human Rights International Film Festival begins today",
+      "summary": "Kathmandu, December 18 The 14th Nepal Human Rights International Film Festival 2026 began today. Organised by the Human Rights Film Centre, the festival will run until December 21 at the Film Development Board in Chabahil. This year’s central theme is ‘Climate...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/14th-nepal-human-rights-international-film-festival-begins-today.html"
+    },
+    {
+      "id": "act-live-7",
+      "category": "Domestic & Ministries",
+      "time": "Dec 18, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Khya: Games secures Rs 20 million investment from all five sharks on Shark Tank Nepal",
+      "summary": "Kathmandu, December 18 Khya: Games, a gaming company that combines Nepal’s indigenous culture and traditional games with digital technology, has secured an investment of Rs 20 million from Shark Tank Nepal. In the sixth episode of the show’s second season, the...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/khya-games-secures-rs-20-million-investment-from-all-five-sharks-on-shark-tank-nepal.html"
+    },
+    {
+      "id": "act-live-8",
+      "category": "Domestic & Ministries",
+      "time": "Dec 18, 2026",
+      "agency": "OnlineKhabar",
+      "title": "The Next Protein Nepal secures Rs 7.5 million investment on Shark Tank Nepal",
+      "summary": "Kathmandu, December 18 The Next Protein Nepal, a startup producing plant-based meat alternatives for Nepali kitchens, has secured an investment of Rs 7.5 million from Shark Tank Nepal. In the sixth episode of the show’s second season, the startup’s co-founders...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/the-next-protein-nepal-secures-rs-7-5-million-investment-on-shark-tank-nepal.html"
+    },
+    {
+      "id": "act-live-9",
+      "category": "Domestic & Ministries",
+      "time": "Dec 18, 2026",
+      "agency": "OnlineKhabar",
+      "title": "What a decade of asteroid hunting tells us about science education in Nepal",
+      "summary": "A group of students gathers around a laptop. On the screen are four images of the same small patch of sky, captured minutes apart by a telescope in Hawaii, thousands of kilometres away. They move between the images, examining the same stretch of darkness repea...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/asteroid-hunting-science-education.html"
+    },
+    {
+      "id": "act-live-10",
       "category": "Domestic & Ministries",
       "time": "Dec 18, 2026",
       "agency": "OnlineKhabar",
@@ -26,7 +126,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/lalitpur-metropolitan-city-launches-smart-parking-service.html"
     },
     {
-      "id": "act-live-1",
+      "id": "act-live-11",
       "category": "Domestic & Ministries",
       "time": "Dec 18, 2026",
       "agency": "OnlineKhabar",
@@ -34,119 +134,30 @@
       "summary": "Kathmandu, December 18 The newly appointed Secretary-General of the South Asian Association for Regional Cooperation (SAARC), Dasho Sonam Topgay, has met President Ramchandra Paudel. During the meeting, President Paudel congratulated Topgay and wished him succ...",
       "sourceName": "OnlineKhabar",
       "sourceUrl": "https://english.onlinekhabar.com/topge-meets-president.html"
-    },
-    {
-      "id": "act-live-2",
-      "category": "Official & Diplomatic",
-      "time": "Dec 18, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Lalibazar released in five languages including Haryanvi, available on Stage OTT",
-      "summary": "Kathmandu, December 18 The Nepali film “Lalibazar” has been released on Stage, an OTT streaming platform focused on regional languages and dialects of India. Targeting regional audiences and entertainment lovers, the platform, operated by Stage Technologies Pr...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/lalibazar-released-in-five-languages.html"
-    },
-    {
-      "id": "act-live-3",
-      "category": "Official & Diplomatic",
-      "time": "Dec 18, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Know who is in the foreign minister’s 10-member team to Syria and Israel",
-      "summary": "A 10-member team led by Foreign Minister Shishir Khanal will travel to Syria and Israel to inspect the site of the attack on Nepali peacekeepers in Syria. The high-level team will include representatives of the Office of the Prime Minister and Council of Minis...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/foreign-ministers-10-member-team.html"
-    },
-    {
-      "id": "act-live-5",
-      "category": "Domestic & Ministries",
-      "time": "Dec 18, 2026",
-      "agency": "OnlineKhabar",
-      "title": "The Voice Kids Nepal” digital auditions open",
-      "summary": "Kathmandu, December 18 Digital auditions have opened for the sixth season of the Nepali edition of the singing reality show “The Voice Kids”. The new season of the show, which will be aired on Himalaya Television, is titled “Fruit Gems Presents The Voice Kids ...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/the-voice-kids-digital-auditions.html"
-    },
-    {
-      "id": "act-live-6",
-      "category": "Domestic & Ministries",
-      "time": "Dec 18, 2026",
-      "agency": "OnlineKhabar",
-      "title": "With Thakur’s death, the country has lost a democrat and an experienced, simple politician: President Paudel",
-      "summary": "Kathmandu, December 18 President Ramchandra Paudel has said he is shocked by the news of the death of National Assembly member Mahantha Thakur. “Thakur, who fought on the front lines in the movements to establish and restore democracy in the country, was a lea...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/with-thakurs-death-lost-a-democrat.html"
-    },
-    {
-      "id": "act-live-7",
-      "category": "Domestic & Ministries",
-      "time": "Dec 18, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Him Parbat Hydropower IPO shares allotted",
-      "summary": "Kathmandu, December 18 Shares from the initial public offering (IPO) of Him Parbat Hydropower have been allotted. Citizens Capital, the issue and sales manager, held a formal programme on Friday to allot the shares. The company had opened 3,464,500 units of sh...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/him-parbat-hydropower-ipo.html"
-    },
-    {
-      "id": "act-live-8",
-      "category": "Judiciary & Law",
-      "time": "Dec 18, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Deuba faction decides to fight final legal battle at Supreme Court after Election Commission decision",
-      "summary": "Kathmandu, December 18 The Deuba faction of the Nepali Congress has decided to wage a final legal battle at the Supreme Court after the Election Commission did not update its Central Working Committee records. A meeting of office-bearers held at party presiden...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/deuba-faction-final-legal-battle.html"
-    },
-    {
-      "id": "act-live-9",
-      "category": "Domestic & Ministries",
-      "time": "Dec 18, 2026",
-      "agency": "OnlineKhabar",
-      "title": "PM Shah pays tribute to Thakur, calls him a political voice for Madhesh’s rights and identity",
-      "summary": "Kathmandu, December 18 Prime Minister Balendra Shah has paid heartfelt tribute to Mahantha Thakur following his death. In a Facebook post, Prime Minister Shah expressed his condolences over the death of Thakur, a member of the National Assembly and patron of t...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/pm-shah-pays-tribute-to-thakur.html"
-    },
-    {
-      "id": "act-live-10",
-      "category": "Domestic & Ministries",
-      "time": "Dec 18, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Gold and silver prices fall",
-      "summary": "Kathmandu, December 18 Gold and silver prices fell slightly on Friday. According to the Federation of Nepal Gold and Silver Dealers’ Association, gold is down by Rs 700 per tola today. Gold, which traded at Rs 249,900 per tola the previous day, is now priced a...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/gold-and-silver-prices-fall-4.html"
-    },
-    {
-      "id": "act-live-11",
-      "category": "Domestic & Ministries",
-      "time": "Dec 18, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Peacekeeper Bikram’s last words: “Hold our son’s naming ceremony properly, we’ll talk again at night”",
-      "summary": "“Hold our son’s naming ceremony properly. We’ll talk again at night.” The above mentioned phrase is the last words Peacekeeper Bikram Singh Karki said to his family in a video call from Syria on Wednesday evening. Bikram spoke first with his wife Nirmala and t...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/peacekeeper-bikrams-last-words.html"
-    },
-    {
-      "id": "act-live-12",
-      "category": "Domestic & Ministries",
-      "time": "Dec 18, 2026",
-      "agency": "Nepal News",
-      "title": "HED: Madan Kundari substation in Kavrepalanchowk set to begin operations",
-      "summary": "KAVREPALANCHOWK: The preparations are underway to bring a newly constructed 33/11 kV substation in Majhipheda and Madan Kundari of Chaurideurali Rural Municipality-3 into operation. The substation, built under the Nepal Electricity Authority’s (NEA) Panchkhal ...",
-      "sourceName": "Nepal News",
-      "sourceUrl": "https://english.nepalnews.com/s/nation/hed-madan-kundari-substation-in-kavrepalanchowk-set-to-begin-operations/"
     }
   ],
   "protests": [
     {
-      "id": "prot-live-4",
+      "id": "prot-live-13",
       "zone": "National / Kathmandu",
       "location": "Kathmandu / Nepal",
       "date": "Dec 18, 2026",
-      "group": "Protest held in front of Israeli embassy over killing of Nepali peacekeepers",
-      "demand": "Kathmandu, December 18 A protest has been held in Kathmandu against the deaths of four Nepali peacekeepers in an Israeli attack in Syria. Protesters gathered in front of the Israeli embassy in Lazimpat on Friday morning to demonstrate against the Israeli attac...",
+      "group": "Foreign Minister Khanal leaves for Syria, Israel today evening",
+      "demand": "KATHMANDU: The Foreign Minister Shisir Khanal is leaving for the Syrian Arab Republic and Israel on Friday evening to discuss the killing of four Nepali peacekeepers in an artillery strike on a United Nations Disengagement Observer Force (UNDOF) position in so...",
       "status": "Reported Today",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/protest-in-front-of-israeli-embassy.html"
+      "sourceName": "Nepal News",
+      "sourceUrl": "https://english.nepalnews.com/s/nation/foreign-minister-khanal-leaves-for-syria-israel-today-evening/"
+    },
+    {
+      "id": "prot-live-17",
+      "zone": "National / Kathmandu",
+      "location": "Kathmandu / Nepal",
+      "date": "Dec 18, 2026",
+      "group": "Protest held outside Israeli Embassy in Kathmandu over deaths of four Nepali peacekeepers",
+      "demand": "KATHMANDU: A protest was held outside the Israeli Embassy in Lazimpat, Kathmandu, on Friday morning against an Israeli military attack in Syria that killed four Nepali peacekeepers serving with a United Nations mission. Protesters displayed placards bearing sl...",
+      "status": "Reported Today",
+      "sourceName": "Nepal News",
+      "sourceUrl": "https://english.nepalnews.com/s/nation/protest-held-outside-israeli-embassy-in-kathmandu-over-deaths-of-four-nepali-peacekeepers/"
     }
   ],
   "rumors": [
