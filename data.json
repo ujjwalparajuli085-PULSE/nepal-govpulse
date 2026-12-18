@@ -3,20 +3,40 @@
   "bsDate": "७ मंसिर २०८३, सोमबार",
   "leadDispatch": {
     "kicker": "Lead Dispatch • OnlineKhabar",
-    "title": "Nepal, Indonesia discuss strengthening health cooperation",
-    "summary": "Kathmandu, December 18 Minister for Health and Food Safety Nisha Mehta held discussions with her Indonesian counterpart, Budi Gunadi Sadikin, on establishing bilateral cooperation in the health sector. Visiting Indonesian Health Minister Sadikin met Minister M...",
+    "title": "Nepal, Indonesia discuss expanding cooperation in health, trade and tourism",
+    "summary": "Kathmandu, December 18 Foreign Minister Shishir Khanal and Indonesian Health Minister Budi Gunadi Sadikin have discussed ways to strengthen bilateral relations and expand cooperation between Nepal and Indonesia. During a meeting at the Ministry of Foreign Affa...",
     "primaryLinkText": "Read on OnlineKhabar",
-    "primaryLinkUrl": "https://english.onlinekhabar.com/nepal-indonesia-discuss-strengthening-health-cooperation.html"
+    "primaryLinkUrl": "https://english.onlinekhabar.com/nepal-indonesia-health-trade-tourism.html"
   },
   "breakingTicker": [
+    "Nepal, Indonesia discuss expanding cooperation in health, trade and tourism",
+    "Police assistant head constable resigns after request for transfer on deputation goes unheeded",
     "Nepal, Indonesia discuss strengthening health cooperation",
-    "UML bars municipal chairpersons and secretaries from contesting local elections",
-    "Loss and Damage Fund approves $83.6 million in aid for five countries, excludes Nepal",
-    "Ranju, who had promised to return in April, dies in Syria"
+    "UML bars municipal chairpersons and secretaries from contesting local elections"
   ],
   "activities": [
     {
       "id": "act-live-0",
+      "category": "Official & Diplomatic",
+      "time": "Dec 18, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Nepal, Indonesia discuss expanding cooperation in health, trade and tourism",
+      "summary": "Kathmandu, December 18 Foreign Minister Shishir Khanal and Indonesian Health Minister Budi Gunadi Sadikin have discussed ways to strengthen bilateral relations and expand cooperation between Nepal and Indonesia. During a meeting at the Ministry of Foreign Affa...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/nepal-indonesia-health-trade-tourism.html"
+    },
+    {
+      "id": "act-live-1",
+      "category": "Judiciary & Law",
+      "time": "Dec 18, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Police assistant head constable resigns after request for transfer on deputation goes unheeded",
+      "summary": "Dhangadhi, December 18 Police Assistant Head Constable Chandrika Kumari Deuba, who received praise and awards for helping a woman deliver a baby safely on the roadside in Kailali a year and a half ago, has resigned from the police service. She said she had req...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/police-assistant-head-constable-resigns-after-request-for-transfer-on-deputation-goes-unheeded.html"
+    },
+    {
+      "id": "act-live-4",
       "category": "Official & Diplomatic",
       "time": "Dec 18, 2026",
       "agency": "OnlineKhabar",
@@ -26,7 +46,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/nepal-indonesia-discuss-strengthening-health-cooperation.html"
     },
     {
-      "id": "act-live-1",
+      "id": "act-live-5",
       "category": "Domestic & Ministries",
       "time": "Dec 18, 2026",
       "agency": "OnlineKhabar",
@@ -36,7 +56,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/uml-bars-municipal-chairpersons-and-secretaries-from-contesting-local-elections.html"
     },
     {
-      "id": "act-live-2",
+      "id": "act-live-6",
       "category": "Domestic & Ministries",
       "time": "Dec 18, 2026",
       "agency": "OnlineKhabar",
@@ -46,7 +66,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/loss-and-damage-fund-approves-83-6-million-in-aid-for-five-countries-excludes-nepal.html"
     },
     {
-      "id": "act-live-3",
+      "id": "act-live-7",
       "category": "Domestic & Ministries",
       "time": "Dec 18, 2026",
       "agency": "OnlineKhabar",
@@ -56,7 +76,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/ranju-who-had-promised-to-return.html"
     },
     {
-      "id": "act-live-4",
+      "id": "act-live-8",
       "category": "Domestic & Ministries",
       "time": "Dec 18, 2026",
       "agency": "OnlineKhabar",
@@ -66,7 +86,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/west-bengal-coal-mine-accident-death-toll-reaches-42-20-still-trapped.html"
     },
     {
-      "id": "act-live-5",
+      "id": "act-live-9",
       "category": "Domestic & Ministries",
       "time": "Dec 18, 2026",
       "agency": "OnlineKhabar",
@@ -76,7 +96,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/nepal-army-begins-process-to-repatriate-bodies-of-four-soldiers-killed-in-syria.html"
     },
     {
-      "id": "act-live-6",
+      "id": "act-live-10",
       "category": "Official & Diplomatic",
       "time": "Dec 18, 2026",
       "agency": "OnlineKhabar",
@@ -86,7 +106,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/14th-nepal-human-rights-international-film-festival-begins-today.html"
     },
     {
-      "id": "act-live-7",
+      "id": "act-live-11",
       "category": "Domestic & Ministries",
       "time": "Dec 18, 2026",
       "agency": "OnlineKhabar",
@@ -96,49 +116,51 @@
       "sourceUrl": "https://english.onlinekhabar.com/khya-games-secures-rs-20-million-investment-from-all-five-sharks-on-shark-tank-nepal.html"
     },
     {
-      "id": "act-live-8",
-      "category": "Domestic & Ministries",
+      "id": "act-live-12",
+      "category": "Media & Civic",
       "time": "Dec 18, 2026",
-      "agency": "OnlineKhabar",
-      "title": "The Next Protein Nepal secures Rs 7.5 million investment on Shark Tank Nepal",
-      "summary": "Kathmandu, December 18 The Next Protein Nepal, a startup producing plant-based meat alternatives for Nepali kitchens, has secured an investment of Rs 7.5 million from Shark Tank Nepal. In the sixth episode of the show’s second season, the startup’s co-founders...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/the-next-protein-nepal-secures-rs-7-5-million-investment-on-shark-tank-nepal.html"
+      "agency": "Nepal News",
+      "title": "Building safer digital spaces for kids",
+      "summary": "Should we take mobile phones out of children’s hands, or make them safe inside the phone? Should we set an age limit on social media, or control its harmful structures? In the name of protecting children’s mental health, how much can we restrict their rights t...",
+      "sourceName": "Nepal News",
+      "sourceUrl": "https://english.nepalnews.com/s/science-technology/building-safer-digital-spaces-for-kids/"
     },
     {
-      "id": "act-live-9",
+      "id": "act-live-13",
       "category": "Domestic & Ministries",
       "time": "Dec 18, 2026",
-      "agency": "OnlineKhabar",
-      "title": "What a decade of asteroid hunting tells us about science education in Nepal",
-      "summary": "A group of students gathers around a laptop. On the screen are four images of the same small patch of sky, captured minutes apart by a telescope in Hawaii, thousands of kilometres away. They move between the images, examining the same stretch of darkness repea...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/asteroid-hunting-science-education.html"
-    },
-    {
-      "id": "act-live-10",
-      "category": "Domestic & Ministries",
-      "time": "Dec 18, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Lalitpur Metropolitan City launches smart parking service",
-      "summary": "Kathmandu, December 18 Lalitpur Metropolitan City has launched a smart parking service for two-wheelers. The service has been introduced on a trial basis along Satyamohan Joshi Marg, the road in front of the metropolitan city office. The facility can accommoda...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/lalitpur-metropolitan-city-launches-smart-parking-service.html"
-    },
-    {
-      "id": "act-live-11",
-      "category": "Domestic & Ministries",
-      "time": "Dec 18, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Newly appointed SAARC Secretary-General Topge meets President",
-      "summary": "Kathmandu, December 18 The newly appointed Secretary-General of the South Asian Association for Regional Cooperation (SAARC), Dasho Sonam Topgay, has met President Ramchandra Paudel. During the meeting, President Paudel congratulated Topgay and wished him succ...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/topge-meets-president.html"
+      "agency": "Nepal News",
+      "title": "Over 15,000 tourists trek Manang-Mustang route in eight months",
+      "summary": "MUSTANG: The Thorong La Pass, a key section of the Annapurna Circuit in the Manang-Mustang region, has seen a significant rise in tourist arrivals. Over 15,712 domestic and international trekkers completed the high-altitude trek between mid-April and mid-Decem...",
+      "sourceName": "Nepal News",
+      "sourceUrl": "https://english.nepalnews.com/s/travel-tourism/over-15000-tourists-trek-manang-mustang-route-in-eight-months/"
     }
   ],
   "protests": [
     {
-      "id": "prot-live-13",
+      "id": "prot-live-2",
+      "zone": "National / Kathmandu",
+      "location": "Kathmandu / Nepal",
+      "date": "Dec 18, 2026",
+      "group": "NEA meter readers stage protest demanding equal benefits and job security",
+      "demand": "Kathmandu, December 18 Meter readers working under the piece-rate system at the Nepal Electricity Authority (NEA) have launched a protest demanding equal benefits, job security and an end to the piece-rate payment system. Meter readers from all seven provinces...",
+      "status": "Reported Today",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/nea-meter-readers-stage-protest-demanding-equal-benefits-and-job-security.html"
+    },
+    {
+      "id": "prot-live-3",
+      "zone": "National / Kathmandu",
+      "location": "Kathmandu / Nepal",
+      "date": "Dec 18, 2026",
+      "group": "Intern doctors continue protest today",
+      "demand": "Kathmandu, December 18 The Joint Intern Doctors Struggle Committee continued its protest today, demanding the immediate implementation of a provision to set interns’ remuneration at 50 per cent of the salary of an eighth-level government employee. Intern docto...",
+      "status": "Reported Today",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/intern-doctors-continue-protest-today.html"
+    },
+    {
+      "id": "prot-live-16",
       "zone": "National / Kathmandu",
       "location": "Kathmandu / Nepal",
       "date": "Dec 18, 2026",
@@ -149,7 +171,7 @@
       "sourceUrl": "https://english.nepalnews.com/s/nation/foreign-minister-khanal-leaves-for-syria-israel-today-evening/"
     },
     {
-      "id": "prot-live-17",
+      "id": "prot-live-20",
       "zone": "National / Kathmandu",
       "location": "Kathmandu / Nepal",
       "date": "Dec 18, 2026",
