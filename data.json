@@ -3,20 +3,30 @@
   "bsDate": "७ मंसिर २०८३, सोमबार",
   "leadDispatch": {
     "kicker": "Lead Dispatch • OnlineKhabar",
-    "title": "The Kumari tradition and the legal contradiction Nepal has yet to address",
-    "summary": "The Kumari tradition occupies a distinctive place in Nepal’s religious and cultural heritage. A young girl is worshipped as a living goddess, receives reverence from devotees and becomes the centre of an institution that has existed for centuries. Yet behind t...",
+    "title": "Nepal’s agricultural problem is not just production. It is value addition.",
+    "summary": "A pineapple can be more than a pineapple. It can become juice, dried fruit, preserved food or a packaged product with a recognisable brand and a traceable origin. The same is true of almost any agricultural commodity. The value of a crop does not end when it i...",
     "primaryLinkText": "Read on OnlineKhabar",
-    "primaryLinkUrl": "https://english.onlinekhabar.com/kumari-tradition-legal-contradiction.html"
+    "primaryLinkUrl": "https://english.onlinekhabar.com/nepal-agricultural-problem-value-addition.html"
   },
   "breakingTicker": [
+    "Nepal’s agricultural problem is not just production. It is value addition.",
     "The Kumari tradition and the legal contradiction Nepal has yet to address",
     "Govt threatens action over uninspected meat, but Kathmandu lacks enough certified supply",
-    "Fukuwa and the art of meaningful travel",
-    "Geta medical college puts Govinda KC’s fight for quality medical education to the test"
+    "Fukuwa and the art of meaningful travel"
   ],
   "activities": [
     {
       "id": "act-live-0",
+      "category": "Domestic & Ministries",
+      "time": "Dec 19, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Nepal’s agricultural problem is not just production. It is value addition.",
+      "summary": "A pineapple can be more than a pineapple. It can become juice, dried fruit, preserved food or a packaged product with a recognisable brand and a traceable origin. The same is true of almost any agricultural commodity. The value of a crop does not end when it i...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/nepal-agricultural-problem-value-addition.html"
+    },
+    {
+      "id": "act-live-1",
       "category": "Domestic & Ministries",
       "time": "Dec 19, 2026",
       "agency": "OnlineKhabar",
@@ -26,7 +36,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/kumari-tradition-legal-contradiction.html"
     },
     {
-      "id": "act-live-1",
+      "id": "act-live-2",
       "category": "Domestic & Ministries",
       "time": "Dec 19, 2026",
       "agency": "OnlineKhabar",
@@ -36,7 +46,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/uninspected-meat-lacks-certified-supply.html"
     },
     {
-      "id": "act-live-2",
+      "id": "act-live-3",
       "category": "Domestic & Ministries",
       "time": "Dec 19, 2026",
       "agency": "OnlineKhabar",
@@ -46,7 +56,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/fukuwa-meaningful-travel.html"
     },
     {
-      "id": "act-live-3",
+      "id": "act-live-4",
       "category": "Domestic & Ministries",
       "time": "Dec 19, 2026",
       "agency": "OnlineKhabar",
@@ -56,7 +66,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/govinda-kc-geta-hunger-strike.html"
     },
     {
-      "id": "act-live-4",
+      "id": "act-live-5",
       "category": "Domestic & Ministries",
       "time": "Dec 19, 2026",
       "agency": "OnlineKhabar",
@@ -66,7 +76,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/operators-implement-improve-public-transport.html"
     },
     {
-      "id": "act-live-5",
+      "id": "act-live-6",
       "category": "Domestic & Ministries",
       "time": "Dec 19, 2026",
       "agency": "OnlineKhabar",
@@ -76,7 +86,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/education-ministry-tvet-bill-law-ministry.html"
     },
     {
-      "id": "act-live-6",
+      "id": "act-live-7",
       "category": "Domestic & Ministries",
       "time": "Dec 19, 2026",
       "agency": "OnlineKhabar",
@@ -86,7 +96,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/bagmati-subsidy-modern-greenhouses.html"
     },
     {
-      "id": "act-live-7",
+      "id": "act-live-8",
       "category": "Domestic & Ministries",
       "time": "Dec 19, 2026",
       "agency": "OnlineKhabar",
@@ -96,7 +106,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/power-outage-kathmandu-dec-19.html"
     },
     {
-      "id": "act-live-8",
+      "id": "act-live-9",
       "category": "Domestic & Ministries",
       "time": "Dec 19, 2026",
       "agency": "OnlineKhabar",
@@ -106,7 +116,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/nepal-win-world-cup-qualifier-play-off.html"
     },
     {
-      "id": "act-live-9",
+      "id": "act-live-10",
       "category": "Domestic & Ministries",
       "time": "Dec 19, 2026",
       "agency": "OnlineKhabar",
@@ -116,7 +126,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/ktm-dao-warn-violate-no-horn-policy.html"
     },
     {
-      "id": "act-live-10",
+      "id": "act-live-11",
       "category": "Media & Civic",
       "time": "Dec 19, 2026",
       "agency": "OnlineKhabar",
@@ -124,21 +134,11 @@
       "summary": "Kathmandu, December 18 The government has directed ministries to immediately send back assistant-level employees who have been assigned as private assistants (PAs) to joint secretaries beyond their approved positions to the offices where their posts are offici...",
       "sourceName": "OnlineKhabar",
       "sourceUrl": "https://english.onlinekhabar.com/govt-orders-ministries-to-return-staff-assigned-as-pas-to-joint-secretaries-to-their-original-offices.html"
-    },
-    {
-      "id": "act-live-11",
-      "category": "Official & Diplomatic",
-      "time": "Dec 19, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Jaishankar expresses condolences over Mahanta Thakur’s death",
-      "summary": "Kathmandu, December 18 Indian External Affairs Minister S Jaishankar has expressed grief over the death of veteran Nepali politician and National Assembly member Mahanta Thakur. In a post on X on Thursday, Jaishankar offered his condolences to Thakur’s family ...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/jaishankar-condolences-mahanta-thakur.html"
     }
   ],
   "protests": [
     {
-      "id": "prot-live-21",
+      "id": "prot-live-22",
       "zone": "National / Kathmandu",
       "location": "Kathmandu / Nepal",
       "date": "Dec 19, 2026",
@@ -151,7 +151,7 @@
   ],
   "rumors": [
     {
-      "id": "rum-live-19",
+      "id": "rum-live-20",
       "status": "Active Controversy",
       "title": "UK Court jails Nepali woman for £101,174 romance fraud",
       "circulatingOn": "Nepal News (Dec 19, 2026)",
