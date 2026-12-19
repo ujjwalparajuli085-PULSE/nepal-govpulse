@@ -3,20 +3,30 @@
   "bsDate": "७ मंसिर २०८३, सोमबार",
   "leadDispatch": {
     "kicker": "Lead Dispatch • OnlineKhabar",
-    "title": "Fukuwa and the art of meaningful travel",
-    "summary": "Some books tell stories. Others guide us through unfamiliar places. Fukuwa by BN Joshi achieves something far rarer: it transforms travel into an intimate conversation between memory, culture, history and the human spirit. From its opening pages, Fukuwa refuse...",
+    "title": "Govt threatens action over uninspected meat, but Kathmandu lacks enough certified supply",
+    "summary": "Kathmandu, December 19 A joint inspection team from the Department of Food Technology and Quality Control and Kathmandu Metropolitan City entered Singha Durbar, Nepal’s principal administrative complex, on Thursday to inspect the meat used in its central cante...",
     "primaryLinkText": "Read on OnlineKhabar",
-    "primaryLinkUrl": "https://english.onlinekhabar.com/fukuwa-meaningful-travel.html"
+    "primaryLinkUrl": "https://english.onlinekhabar.com/uninspected-meat-lacks-certified-supply.html"
   },
   "breakingTicker": [
+    "Govt threatens action over uninspected meat, but Kathmandu lacks enough certified supply",
     "Fukuwa and the art of meaningful travel",
     "Geta medical college puts Govinda KC’s fight for quality medical education to the test",
-    "Transport operators asked to implement eight-point plan to improve public transport services",
-    "Education Ministry sends TVET bill to Law Ministry for review"
+    "Transport operators asked to implement eight-point plan to improve public transport services"
   ],
   "activities": [
     {
       "id": "act-live-0",
+      "category": "Domestic & Ministries",
+      "time": "Dec 19, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Govt threatens action over uninspected meat, but Kathmandu lacks enough certified supply",
+      "summary": "Kathmandu, December 19 A joint inspection team from the Department of Food Technology and Quality Control and Kathmandu Metropolitan City entered Singha Durbar, Nepal’s principal administrative complex, on Thursday to inspect the meat used in its central cante...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/uninspected-meat-lacks-certified-supply.html"
+    },
+    {
+      "id": "act-live-1",
       "category": "Domestic & Ministries",
       "time": "Dec 19, 2026",
       "agency": "OnlineKhabar",
@@ -26,7 +36,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/fukuwa-meaningful-travel.html"
     },
     {
-      "id": "act-live-1",
+      "id": "act-live-2",
       "category": "Domestic & Ministries",
       "time": "Dec 19, 2026",
       "agency": "OnlineKhabar",
@@ -36,7 +46,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/govinda-kc-geta-hunger-strike.html"
     },
     {
-      "id": "act-live-2",
+      "id": "act-live-3",
       "category": "Domestic & Ministries",
       "time": "Dec 19, 2026",
       "agency": "OnlineKhabar",
@@ -46,7 +56,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/operators-implement-improve-public-transport.html"
     },
     {
-      "id": "act-live-3",
+      "id": "act-live-4",
       "category": "Domestic & Ministries",
       "time": "Dec 19, 2026",
       "agency": "OnlineKhabar",
@@ -56,7 +66,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/education-ministry-tvet-bill-law-ministry.html"
     },
     {
-      "id": "act-live-4",
+      "id": "act-live-5",
       "category": "Domestic & Ministries",
       "time": "Dec 19, 2026",
       "agency": "OnlineKhabar",
@@ -66,7 +76,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/bagmati-subsidy-modern-greenhouses.html"
     },
     {
-      "id": "act-live-5",
+      "id": "act-live-6",
       "category": "Domestic & Ministries",
       "time": "Dec 19, 2026",
       "agency": "OnlineKhabar",
@@ -76,7 +86,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/power-outage-kathmandu-dec-19.html"
     },
     {
-      "id": "act-live-6",
+      "id": "act-live-7",
       "category": "Domestic & Ministries",
       "time": "Dec 19, 2026",
       "agency": "OnlineKhabar",
@@ -86,7 +96,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/nepal-win-world-cup-qualifier-play-off.html"
     },
     {
-      "id": "act-live-7",
+      "id": "act-live-8",
       "category": "Domestic & Ministries",
       "time": "Dec 19, 2026",
       "agency": "OnlineKhabar",
@@ -96,7 +106,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/ktm-dao-warn-violate-no-horn-policy.html"
     },
     {
-      "id": "act-live-8",
+      "id": "act-live-9",
       "category": "Media & Civic",
       "time": "Dec 19, 2026",
       "agency": "OnlineKhabar",
@@ -106,7 +116,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/govt-orders-ministries-to-return-staff-assigned-as-pas-to-joint-secretaries-to-their-original-offices.html"
     },
     {
-      "id": "act-live-9",
+      "id": "act-live-10",
       "category": "Official & Diplomatic",
       "time": "Dec 19, 2026",
       "agency": "OnlineKhabar",
@@ -116,7 +126,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/jaishankar-condolences-mahanta-thakur.html"
     },
     {
-      "id": "act-live-10",
+      "id": "act-live-11",
       "category": "Domestic & Ministries",
       "time": "Dec 19, 2026",
       "agency": "OnlineKhabar",
@@ -124,21 +134,11 @@
       "summary": "Kathmandu, December 18 Share prices of most companies fell on Friday, with 136 companies recording losses, while 128 saw their prices rise. The prices of 16 companies remained unchanged. The Nepal Stock Exchange (NEPSE) index edged up by just 0.13 points, rema...",
       "sourceName": "OnlineKhabar",
       "sourceUrl": "https://english.onlinekhabar.com/most-listed-companies-see-share-prices-fall-as-nepse-remains-flat.html"
-    },
-    {
-      "id": "act-live-11",
-      "category": "Official & Diplomatic",
-      "time": "Dec 19, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Govt moves ahead with plans for additional structures at Melamchi water treatment plant",
-      "summary": "Kathmandu, December 18 The government has begun the process of clearing trees and coordinating with relevant authorities to build additional infrastructure for the water treatment facility under the Melamchi Water Supply Project, a national pride project. The ...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/melamchi-water-treatment-plan.html"
     }
   ],
   "protests": [
     {
-      "id": "prot-live-19",
+      "id": "prot-live-20",
       "zone": "National / Kathmandu",
       "location": "Kathmandu / Nepal",
       "date": "Dec 19, 2026",
