@@ -3,20 +3,30 @@
   "bsDate": "७ मंसिर २०८३, सोमबार",
   "leadDispatch": {
     "kicker": "Lead Dispatch • OnlineKhabar",
-    "title": "Harka Sampang proposes early election with directly elected prime minister",
-    "summary": "Kathmandu, December 20 Shram Sanskriti Party Chair Harka Sampang has proposed holding a snap election to establish a system in which the prime minister is directly elected by voters. Speaking at an event in Kathmandu on Sunday, Sampang called for the dissoluti...",
+    "title": "DDC raises milk prices by up to Rs 20 per litre, drawing consumer backlash",
+    "summary": "Kathmandu, December 20 Consumers in Nepal are facing a steep increase in milk prices, with the state-owned Dairy Development Corporation (DDC) raising retail rates by up to Rs 20 per litre, despite farmers receiving an increase of only Rs 7 to Rs 8 per litre f...",
     "primaryLinkText": "Read on OnlineKhabar",
-    "primaryLinkUrl": "https://english.onlinekhabar.com/harka-sampang-proposes-early-election-with-directly-elected-prime-minister.html"
+    "primaryLinkUrl": "https://english.onlinekhabar.com/ddc-raises-milk-prices.html"
   },
   "breakingTicker": [
+    "DDC raises milk prices by up to Rs 20 per litre, drawing consumer backlash",
     "Harka Sampang proposes early election with directly elected prime minister",
     "Govt wrong to issue so many ordinances, says RSP spokesperson Kharel",
-    "Opposition parties to meet again to finalise issues for parliamentary discussion",
-    "Why is Shankar Agrawal in jail despite Supreme Court’s bail order?"
+    "Opposition parties to meet again to finalise issues for parliamentary discussion"
   ],
   "activities": [
     {
       "id": "act-live-0",
+      "category": "Domestic & Ministries",
+      "time": "Dec 20, 2026",
+      "agency": "OnlineKhabar",
+      "title": "DDC raises milk prices by up to Rs 20 per litre, drawing consumer backlash",
+      "summary": "Kathmandu, December 20 Consumers in Nepal are facing a steep increase in milk prices, with the state-owned Dairy Development Corporation (DDC) raising retail rates by up to Rs 20 per litre, despite farmers receiving an increase of only Rs 7 to Rs 8 per litre f...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/ddc-raises-milk-prices.html"
+    },
+    {
+      "id": "act-live-1",
       "category": "Domestic & Ministries",
       "time": "Dec 20, 2026",
       "agency": "OnlineKhabar",
@@ -26,7 +36,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/harka-sampang-proposes-early-election-with-directly-elected-prime-minister.html"
     },
     {
-      "id": "act-live-1",
+      "id": "act-live-2",
       "category": "Media & Civic",
       "time": "Dec 20, 2026",
       "agency": "OnlineKhabar",
@@ -36,7 +46,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/govt-wrong-to-issue-so-many-ordinances-says-rsp-spokesperson-kharel.html"
     },
     {
-      "id": "act-live-2",
+      "id": "act-live-3",
       "category": "Domestic & Ministries",
       "time": "Dec 20, 2026",
       "agency": "OnlineKhabar",
@@ -46,7 +56,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/opposition-parties-finalise-issues.html"
     },
     {
-      "id": "act-live-3",
+      "id": "act-live-4",
       "category": "Judiciary & Law",
       "time": "Dec 20, 2026",
       "agency": "OnlineKhabar",
@@ -56,7 +66,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/shankar-agrawal-jail-despite-bail-order.html"
     },
     {
-      "id": "act-live-4",
+      "id": "act-live-5",
       "category": "Domestic & Ministries",
       "time": "Dec 20, 2026",
       "agency": "OnlineKhabar",
@@ -66,7 +76,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/spacex-attempt-double-catch.html"
     },
     {
-      "id": "act-live-5",
+      "id": "act-live-6",
       "category": "Domestic & Ministries",
       "time": "Dec 20, 2026",
       "agency": "OnlineKhabar",
@@ -76,7 +86,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/damak-view-tower-it-hub.html"
     },
     {
-      "id": "act-live-6",
+      "id": "act-live-7",
       "category": "Official & Diplomatic",
       "time": "Dec 20, 2026",
       "agency": "OnlineKhabar",
@@ -86,7 +96,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/china-gdp-per-capita-income-new-high.html"
     },
     {
-      "id": "act-live-7",
+      "id": "act-live-8",
       "category": "Official & Diplomatic",
       "time": "Dec 20, 2026",
       "agency": "OnlineKhabar",
@@ -96,7 +106,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/avengers-doomsday-earns-rs-59-million.html"
     },
     {
-      "id": "act-live-8",
+      "id": "act-live-9",
       "category": "Domestic & Ministries",
       "time": "Dec 20, 2026",
       "agency": "OnlineKhabar",
@@ -106,7 +116,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/division-in-congress-deuba-camp-says.html"
     },
     {
-      "id": "act-live-9",
+      "id": "act-live-10",
       "category": "Judiciary & Law",
       "time": "Dec 20, 2026",
       "agency": "OnlineKhabar",
@@ -116,7 +126,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/dead-in-bajhang-granddaughter-missing.html"
     },
     {
-      "id": "act-live-10",
+      "id": "act-live-11",
       "category": "Domestic & Ministries",
       "time": "Dec 20, 2026",
       "agency": "OnlineKhabar",
@@ -124,16 +134,6 @@
       "summary": "Kathmandu, December 20 The 20th season of the Surya Nepal Golf Tour will begin on Monday. The season’s first tournament, the Surya Nepal Central Open, will be held from December 21 to 24 at Gokarna Golf Club. The Nepal Professional Golfers’ Association (NPGA) ...",
       "sourceName": "OnlineKhabar",
       "sourceUrl": "https://english.onlinekhabar.com/surya-nepal-golf-tour-20th-season.html"
-    },
-    {
-      "id": "act-live-11",
-      "category": "Domestic & Ministries",
-      "time": "Dec 20, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Congress calls parliamentary party meeting",
-      "summary": "Kathmandu, December 20 The Nepali Congress parliamentary party will meet on Monday. The party has called the meeting for 2 pm at its parliamentary party office in Singha Durbar. The meeting is expected to discuss the agenda of the House of Representatives sess...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/congress-calls-parliamentary-party.html"
     }
   ],
   "protests": [
