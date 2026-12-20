@@ -3,20 +3,80 @@
   "bsDate": "७ मंसिर २०८३, सोमबार",
   "leadDispatch": {
     "kicker": "Lead Dispatch • OnlineKhabar",
-    "title": "128 films from 48 countries selected for 8th Nepal Cultural International Film Festival",
-    "summary": "Kathmandu, December 20 The Nepal Culture and Film Centre (NCFC) has announced the official selection for the 8th Nepal Cultural International Film Festival (NCIFF) 2027. A total of 128 films from 48 countries will be screened in Kathmandu from January 30 to Fe...",
+    "title": "Parajuli says policy changes are meant to build a strong base, not discourage private sector",
+    "summary": "Kathmandu, December 20 Ganesh Parajuli, deputy leader of the Rastriya Swatantra Party (RSP) parliamentary party, has said the private sector has no reason to panic over ongoing policy and structural changes. He said the government will adopt a liberal economic...",
     "primaryLinkText": "Read on OnlineKhabar",
-    "primaryLinkUrl": "https://english.onlinekhabar.com/128-films-from-48-countries-selected.html"
+    "primaryLinkUrl": "https://english.onlinekhabar.com/parajuli-policy-changes-strong-base.html"
   },
   "breakingTicker": [
-    "128 films from 48 countries selected for 8th Nepal Cultural International Film Festival",
-    "Gold prices fell by Rs 1,000 per tola on Sunday",
-    "Nuwakot has enough flood relief supplies, but delivery to remote settlements delayed: CDO",
-    "Four-hour daily traffic restrictions on Prithvi Highway for road upgrades in Dhading"
+    "Parajuli says policy changes are meant to build a strong base, not discourage private sector",
+    "Police fire shots to seize Indian vehicle carrying 78 kg of marijuana in Siraha",
+    "Kolkata’s “Main Tainu Phir Milangi” and “Main Madhubala” to be staged in Kathmandu on December 26",
+    "As Indian trade dominates, Nepal holds a fifth of its foreign exchange reserves in rupees"
   ],
   "activities": [
     {
       "id": "act-live-0",
+      "category": "Domestic & Ministries",
+      "time": "Dec 20, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Parajuli says policy changes are meant to build a strong base, not discourage private sector",
+      "summary": "Kathmandu, December 20 Ganesh Parajuli, deputy leader of the Rastriya Swatantra Party (RSP) parliamentary party, has said the private sector has no reason to panic over ongoing policy and structural changes. He said the government will adopt a liberal economic...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/parajuli-policy-changes-strong-base.html"
+    },
+    {
+      "id": "act-live-1",
+      "category": "Judiciary & Law",
+      "time": "Dec 20, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Police fire shots to seize Indian vehicle carrying 78 kg of marijuana in Siraha",
+      "summary": "Kathmandu, December Police in Siraha have seized an Indian-registered jeep carrying marijuana after firing shots at it. Police stopped the jeep, with registration number HR 22 AG 6733, at Radiyahi in Siraha Municipality-19 at around 12:15 am last night. It was...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/78-kg-of-marijuana-in-siraha.html"
+    },
+    {
+      "id": "act-live-2",
+      "category": "Official & Diplomatic",
+      "time": "Dec 20, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Kolkata’s “Main Tainu Phir Milangi” and “Main Madhubala” to be staged in Kathmandu on December 26",
+      "summary": "Kathmandu, December 20 Two plays from Kolkata, India, “Main Tainu Phir Milangi” and “Main Madhubala”, are set to be staged in Kathmandu on Saturday, December 26. The shows will be held at Shilpee Theatre in Battisputali. Gates will open at 12:30 pm and 4:30 pm...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/kolkatas-to-be-staged-in-kathmandu.html"
+    },
+    {
+      "id": "act-live-3",
+      "category": "Official & Diplomatic",
+      "time": "Dec 20, 2026",
+      "agency": "OnlineKhabar",
+      "title": "As Indian trade dominates, Nepal holds a fifth of its foreign exchange reserves in rupees",
+      "summary": "Kathmandu, December 20 Nepal holds the largest stock of Indian rupees among countries maintaining the currency as part of their foreign exchange reserves, with the Indian currency accounting for more than a fifth of the country’s total reserves. Nearly one-fou...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/indian-trade-foreign-exchange-reserves.html"
+    },
+    {
+      "id": "act-live-4",
+      "category": "Domestic & Ministries",
+      "time": "Dec 20, 2026",
+      "agency": "OnlineKhabar",
+      "title": "This winter likely to be warmer than average",
+      "summary": "Kathmandu, December 20 The Department of Hydrology and Meteorology has forecast that this winter will be warmer than average overall. Temperatures are likely to stay above average across Nepal, with more snowfall and rain in the Himalayan region and below-aver...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/this-winter-likely-to-be-warmer.html"
+    },
+    {
+      "id": "act-live-5",
+      "category": "Judiciary & Law",
+      "time": "Dec 20, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Youth arrested with pistol in Parsa",
+      "summary": "Kathmandu, December 20 A youth has been arrested with a pistol in Parsa. According to Parsa Police, the arrested person is Rohit Yadav, 18, of Bahuari, Birgunj Metropolitan City-24. He was caught while entering Nepal from India on a motorcycle with registratio...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/youth-arrested-with-pistol-in-parsa.html"
+    },
+    {
+      "id": "act-live-6",
       "category": "Domestic & Ministries",
       "time": "Dec 20, 2026",
       "agency": "OnlineKhabar",
@@ -26,7 +86,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/128-films-from-48-countries-selected.html"
     },
     {
-      "id": "act-live-1",
+      "id": "act-live-7",
       "category": "Domestic & Ministries",
       "time": "Dec 20, 2026",
       "agency": "OnlineKhabar",
@@ -36,7 +96,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/gold-prices-fell-by-rs-1000.html"
     },
     {
-      "id": "act-live-2",
+      "id": "act-live-8",
       "category": "Domestic & Ministries",
       "time": "Dec 20, 2026",
       "agency": "OnlineKhabar",
@@ -46,7 +106,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/nuwakot-enough-flood-relief-supplies.html"
     },
     {
-      "id": "act-live-3",
+      "id": "act-live-9",
       "category": "Domestic & Ministries",
       "time": "Dec 20, 2026",
       "agency": "OnlineKhabar",
@@ -56,7 +116,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/four-hour-traffic-restrict-prithvi-highway.html"
     },
     {
-      "id": "act-live-4",
+      "id": "act-live-10",
       "category": "Domestic & Ministries",
       "time": "Dec 20, 2026",
       "agency": "OnlineKhabar",
@@ -66,7 +126,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/uk-university-licence-revocation-nepalis.html"
     },
     {
-      "id": "act-live-5",
+      "id": "act-live-11",
       "category": "Official & Diplomatic",
       "time": "Dec 20, 2026",
       "agency": "OnlineKhabar",
@@ -74,66 +134,6 @@
       "summary": "Kathmandu, December 20 Foreign Minister Shishir Khanal has urged the Syrian government to cooperate fully with an independent, multilateral and impartial investigation led by the United Nations (UN) into an attack on Nepali peacekeepers serving in Syria. Khana...",
       "sourceName": "OnlineKhabar",
       "sourceUrl": "https://english.onlinekhabar.com/nepal-probe-attack-syria.html"
-    },
-    {
-      "id": "act-live-6",
-      "category": "Domestic & Ministries",
-      "time": "Dec 20, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Nepal’s agricultural problem is not just production. It is value addition.",
-      "summary": "A pineapple can be more than a pineapple. It can become juice, dried fruit, preserved food or a packaged product with a recognisable brand and a traceable origin. The same is true of almost any agricultural commodity. The value of a crop does not end when it i...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/nepal-agricultural-problem-value-addition.html"
-    },
-    {
-      "id": "act-live-7",
-      "category": "Domestic & Ministries",
-      "time": "Dec 20, 2026",
-      "agency": "OnlineKhabar",
-      "title": "The Kumari tradition and the legal contradiction Nepal has yet to address",
-      "summary": "Editor’s Note: This opinion article was published to encourage discussion on the Kumari tradition and its relationship with children’s constitutional rights. However, acknowledging the concerns and public sentiment it has generated, we have decided to withdraw...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/kumari-tradition-legal-contradiction.html"
-    },
-    {
-      "id": "act-live-8",
-      "category": "Domestic & Ministries",
-      "time": "Dec 20, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Govt threatens action over uninspected meat, but Kathmandu lacks enough certified supply",
-      "summary": "Kathmandu, December 19 A joint inspection team from the Department of Food Technology and Quality Control and Kathmandu Metropolitan City entered Singha Durbar, Nepal’s principal administrative complex, on Thursday to inspect the meat used in its central cante...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/uninspected-meat-lacks-certified-supply.html"
-    },
-    {
-      "id": "act-live-9",
-      "category": "Domestic & Ministries",
-      "time": "Dec 20, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Fukuwa and the art of meaningful travel",
-      "summary": "Some books tell stories. Others guide us through unfamiliar places. Fukuwa by BN Joshi achieves something far rarer: it transforms travel into an intimate conversation between memory, culture, history and the human spirit. From its opening pages, Fukuwa refuse...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/fukuwa-meaningful-travel.html"
-    },
-    {
-      "id": "act-live-10",
-      "category": "Domestic & Ministries",
-      "time": "Dec 20, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Geta medical college puts Govinda KC’s fight for quality medical education to the test",
-      "summary": "Kathmandu, December 19 Dr Govinda KC’s demands have remained remarkably consistent, even as successive governments have changed. Yet, despite repeatedly taking his grievances to the streets and negotiating with successive administrations, the medical reform ca...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/govinda-kc-geta-hunger-strike.html"
-    },
-    {
-      "id": "act-live-11",
-      "category": "Domestic & Ministries",
-      "time": "Dec 20, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Transport operators asked to implement eight-point plan to improve public transport services",
-      "summary": "Kathmandu, December 18 The Nepal National Federation of Transport Entrepreneurs has written to its subordinate offices nationwide, directing them to implement decisions made by the Department of Transport Management to improve public transport services. Federa...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/operators-implement-improve-public-transport.html"
     }
   ],
   "protests": [
