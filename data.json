@@ -3,20 +3,90 @@
   "bsDate": "७ मंसिर २०८३, सोमबार",
   "leadDispatch": {
     "kicker": "Lead Dispatch • OnlineKhabar",
-    "title": "Assessing the APF’s role in the Bhotekoshi disaster",
-    "summary": "Just before 0830 hours on August 26, it seemed a normal day, with clear skies and a gentle sun spreading its golden rays across the foothills of Rasuwa. Uphill at Timure, Rasuwa (145 km north of Kathmandu) near the Nepal-China Border, where a border Outpost of...",
+    "title": "Mother-in-law and daughter-in-law missing for two days found dead in Bajhang, granddaughter still missing",
+    "summary": "Dhangadhi, December 20 A mother-in-law and daughter-in-law who had been missing for two days in Bajhang have been found dead in a river. Police Inspector Deepak Bista of the District Police Office identified the victims as 45-year-old Kuturi Devi Bohara of Bun...",
     "primaryLinkText": "Read on OnlineKhabar",
-    "primaryLinkUrl": "https://english.onlinekhabar.com/apfs-role-in-the-bhotekoshi-disaster.html"
+    "primaryLinkUrl": "https://english.onlinekhabar.com/dead-in-bajhang-granddaughter-missing.html"
   },
   "breakingTicker": [
-    "Assessing the APF’s role in the Bhotekoshi disaster",
-    "First and second wives have equal claim to deceased husband’s pension, rules Supreme Court",
-    "Nepal Football League explained, from marquee players to talent hunt",
-    "Ten senior Nepal Police officers retire at once, leaving key command positions vacant"
+    "Mother-in-law and daughter-in-law missing for two days found dead in Bajhang, granddaughter still missing",
+    "Surya Nepal Golf Tour to feature eight tournaments in 20th season",
+    "Congress calls parliamentary party meeting",
+    "Education Minister tells teachers to leave the marker behind if they want to do politics"
   ],
   "activities": [
     {
       "id": "act-live-0",
+      "category": "Judiciary & Law",
+      "time": "Dec 20, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Mother-in-law and daughter-in-law missing for two days found dead in Bajhang, granddaughter still missing",
+      "summary": "Dhangadhi, December 20 A mother-in-law and daughter-in-law who had been missing for two days in Bajhang have been found dead in a river. Police Inspector Deepak Bista of the District Police Office identified the victims as 45-year-old Kuturi Devi Bohara of Bun...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/dead-in-bajhang-granddaughter-missing.html"
+    },
+    {
+      "id": "act-live-1",
+      "category": "Domestic & Ministries",
+      "time": "Dec 20, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Surya Nepal Golf Tour to feature eight tournaments in 20th season",
+      "summary": "Kathmandu, December 20 The 20th season of the Surya Nepal Golf Tour will begin on Monday. The season’s first tournament, the Surya Nepal Central Open, will be held from December 21 to 24 at Gokarna Golf Club. The Nepal Professional Golfers’ Association (NPGA) ...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/surya-nepal-golf-tour-20th-season.html"
+    },
+    {
+      "id": "act-live-2",
+      "category": "Domestic & Ministries",
+      "time": "Dec 20, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Congress calls parliamentary party meeting",
+      "summary": "Kathmandu, December 20 The Nepali Congress parliamentary party will meet on Monday. The party has called the meeting for 2 pm at its parliamentary party office in Singha Durbar. The meeting is expected to discuss the agenda of the House of Representatives sess...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/congress-calls-parliamentary-party.html"
+    },
+    {
+      "id": "act-live-3",
+      "category": "Domestic & Ministries",
+      "time": "Dec 20, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Education Minister tells teachers to leave the marker behind if they want to do politics",
+      "summary": "Kathmandu, December 20 Education and Sports Minister Sasmit Pokharel has urged professors, staff and student organisations to keep school and university campuses free of political activity. Addressing a workshop in Lalitpur attended by Tribhuvan University off...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/minister-tells-teachers-leave-marker.html"
+    },
+    {
+      "id": "act-live-4",
+      "category": "Domestic & Ministries",
+      "time": "Dec 20, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Groundwork for regular Pokhara, Bhairahawa airport operations getting stronger, says Finance Minister Wagle",
+      "summary": "Finance Minister Swarnim Wagle has said the groundwork for regular operation of Pokhara and Bhairahawa international airports is getting stronger. He said air connectivity is expanding through Mahendranagar and Nepalgunj, and claimed that Bhairahawa’s air conn...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/pokhara-bhairahawa-airport-wagle.html"
+    },
+    {
+      "id": "act-live-5",
+      "category": "Official & Diplomatic",
+      "time": "Dec 20, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Swastima and Simran, both fresh from commercial hits, team up again",
+      "summary": "Kathmandu, December 20 Swastima Khadka and Simran Khadka, two actresses who have earned commercial success with their recent films, will now appear in the same movie. Production has begun on Junkiri Rani, which brings the two together after the success of Swas...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/swastima-and-simran-team-up-again.html"
+    },
+    {
+      "id": "act-live-6",
+      "category": "Official & Diplomatic",
+      "time": "Dec 20, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Foreign Minister tells Syria talks Nepal will not accept deaths of peacekeepers as routine war casualties",
+      "summary": "Kathmandu, December 20 Foreign Minister Shishir Khanal has called for an independent and impartial investigation into the incident that killed four Nepali peacekeepers serving under the United Nations Disengagement Observer Force (UNDOF) in Syria, demanding fu...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/nepal-wont-accept-deaths-of-peacekeepers.html"
+    },
+    {
+      "id": "act-live-7",
       "category": "Official & Diplomatic",
       "time": "Dec 20, 2026",
       "agency": "OnlineKhabar",
@@ -26,7 +96,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/apfs-role-in-the-bhotekoshi-disaster.html"
     },
     {
-      "id": "act-live-1",
+      "id": "act-live-8",
       "category": "Judiciary & Law",
       "time": "Dec 20, 2026",
       "agency": "OnlineKhabar",
@@ -36,7 +106,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/first-second-wives-claim-pension.html"
     },
     {
-      "id": "act-live-2",
+      "id": "act-live-9",
       "category": "Domestic & Ministries",
       "time": "Dec 20, 2026",
       "agency": "OnlineKhabar",
@@ -46,7 +116,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/nepal-football-league-explained.html"
     },
     {
-      "id": "act-live-3",
+      "id": "act-live-10",
       "category": "Judiciary & Law",
       "time": "Dec 20, 2026",
       "agency": "OnlineKhabar",
@@ -56,7 +126,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/senior-nepal-police-officers-retire-at-once.html"
     },
     {
-      "id": "act-live-4",
+      "id": "act-live-11",
       "category": "Official & Diplomatic",
       "time": "Dec 20, 2026",
       "agency": "OnlineKhabar",
@@ -64,81 +134,11 @@
       "summary": "Kathmandu, December 20 Nepal holds the largest stock of Indian rupees among countries maintaining the currency as part of their foreign exchange reserves, with the Indian currency accounting for more than a fifth of the country’s total reserves. Nearly one-fou...",
       "sourceName": "OnlineKhabar",
       "sourceUrl": "https://english.onlinekhabar.com/indian-trade-foreign-exchange-reserves.html"
-    },
-    {
-      "id": "act-live-5",
-      "category": "Domestic & Ministries",
-      "time": "Dec 20, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Rajib Dutta makes winning start as Nepal’s interim coach, but future remains uncertain",
-      "summary": "Kathmandu, December 20 Rajib Dutta, who took charge of Nepal’s national cricket team just 48 hours before the tournament began, guided the side to the ICC Cricket World Cup Qualifier Play-off title in his first assignment. Appointed as interim coach for the to...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/rajib-dutta-makes-winning-start.html"
-    },
-    {
-      "id": "act-live-6",
-      "category": "Domestic & Ministries",
-      "time": "Dec 20, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Parajuli says policy changes are meant to build a strong base, not discourage private sector",
-      "summary": "Kathmandu, December 20 Ganesh Parajuli, deputy leader of the Rastriya Swatantra Party (RSP) parliamentary party, has said the private sector has no reason to panic over ongoing policy and structural changes. He said the government will adopt a liberal economic...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/parajuli-policy-changes-strong-base.html"
-    },
-    {
-      "id": "act-live-7",
-      "category": "Judiciary & Law",
-      "time": "Dec 20, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Police fire shots to seize Indian vehicle carrying 78 kg of marijuana in Siraha",
-      "summary": "Kathmandu, December Police in Siraha have seized an Indian-registered jeep carrying marijuana after firing shots at it. Police stopped the jeep, with registration number HR 22 AG 6733, at Radiyahi in Siraha Municipality-19 at around 12:15 am last night. It was...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/78-kg-of-marijuana-in-siraha.html"
-    },
-    {
-      "id": "act-live-8",
-      "category": "Official & Diplomatic",
-      "time": "Dec 20, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Kolkata’s “Main Tainu Phir Milangi” and “Main Madhubala” to be staged in Kathmandu on December 26",
-      "summary": "Kathmandu, December 20 Two plays from Kolkata, India, “Main Tainu Phir Milangi” and “Main Madhubala”, are set to be staged in Kathmandu on Saturday, December 26. The shows will be held at Shilpee Theatre in Battisputali. Gates will open at 12:30 pm and 4:30 pm...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/kolkatas-to-be-staged-in-kathmandu.html"
-    },
-    {
-      "id": "act-live-9",
-      "category": "Domestic & Ministries",
-      "time": "Dec 20, 2026",
-      "agency": "OnlineKhabar",
-      "title": "This winter likely to be warmer than average",
-      "summary": "Kathmandu, December 20 The Department of Hydrology and Meteorology has forecast that this winter will be warmer than average overall. Temperatures are likely to stay above average across Nepal, with more snowfall and rain in the Himalayan region and below-aver...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/this-winter-likely-to-be-warmer.html"
-    },
-    {
-      "id": "act-live-10",
-      "category": "Judiciary & Law",
-      "time": "Dec 20, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Youth arrested with pistol in Parsa",
-      "summary": "Kathmandu, December 20 A youth has been arrested with a pistol in Parsa. According to Parsa Police, the arrested person is Rohit Yadav, 18, of Bahuari, Birgunj Metropolitan City-24. He was caught while entering Nepal from India on a motorcycle with registratio...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/youth-arrested-with-pistol-in-parsa.html"
-    },
-    {
-      "id": "act-live-11",
-      "category": "Domestic & Ministries",
-      "time": "Dec 20, 2026",
-      "agency": "OnlineKhabar",
-      "title": "128 films from 48 countries selected for 8th Nepal Cultural International Film Festival",
-      "summary": "Kathmandu, December 20 The Nepal Culture and Film Centre (NCFC) has announced the official selection for the 8th Nepal Cultural International Film Festival (NCIFF) 2027. A total of 128 films from 48 countries will be screened in Kathmandu from January 30 to Fe...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/128-films-from-48-countries-selected.html"
     }
   ],
   "protests": [
     {
-      "id": "prot-live-12",
+      "id": "prot-live-15",
       "zone": "National / Kathmandu",
       "location": "Kathmandu / Nepal",
       "date": "Dec 20, 2026",
