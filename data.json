@@ -3,20 +3,60 @@
   "bsDate": "७ मंसिर २०८३, सोमबार",
   "leadDispatch": {
     "kicker": "Lead Dispatch • OnlineKhabar",
-    "title": "Mother-in-law and daughter-in-law missing for two days found dead in Bajhang, granddaughter still missing",
-    "summary": "Dhangadhi, December 20 A mother-in-law and daughter-in-law who had been missing for two days in Bajhang have been found dead in a river. Police Inspector Deepak Bista of the District Police Office identified the victims as 45-year-old Kuturi Devi Bohara of Bun...",
+    "title": "Damak View Tower to be developed as IT hub and technology city: Minister",
+    "summary": "Kathmandu, December 20 Infrastructure Development Minister Sunil Lamsal has said the Damak View Tower in Jhapa will be developed into an information technology (IT) hub and technology city. Lamsal made the announcement while inspecting the tower at Dapgachhi i...",
     "primaryLinkText": "Read on OnlineKhabar",
-    "primaryLinkUrl": "https://english.onlinekhabar.com/dead-in-bajhang-granddaughter-missing.html"
+    "primaryLinkUrl": "https://english.onlinekhabar.com/damak-view-tower-it-hub.html"
   },
   "breakingTicker": [
-    "Mother-in-law and daughter-in-law missing for two days found dead in Bajhang, granddaughter still missing",
-    "Surya Nepal Golf Tour to feature eight tournaments in 20th season",
-    "Congress calls parliamentary party meeting",
-    "Education Minister tells teachers to leave the marker behind if they want to do politics"
+    "Damak View Tower to be developed as IT hub and technology city: Minister",
+    "China’s GDP and per capita income expected to reach new highs in 2026",
+    "Avengers: Doomsday earns Rs 59 million in two days in Nepal",
+    "Election Commission has planted seeds of division in Congress, Deuba camp says"
   ],
   "activities": [
     {
       "id": "act-live-0",
+      "category": "Domestic & Ministries",
+      "time": "Dec 20, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Damak View Tower to be developed as IT hub and technology city: Minister",
+      "summary": "Kathmandu, December 20 Infrastructure Development Minister Sunil Lamsal has said the Damak View Tower in Jhapa will be developed into an information technology (IT) hub and technology city. Lamsal made the announcement while inspecting the tower at Dapgachhi i...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/damak-view-tower-it-hub.html"
+    },
+    {
+      "id": "act-live-1",
+      "category": "Official & Diplomatic",
+      "time": "Dec 20, 2026",
+      "agency": "OnlineKhabar",
+      "title": "China’s GDP and per capita income expected to reach new highs in 2026",
+      "summary": "Kathmandu, December 20 China’s gross domestic product (GDP) and per capita GDP are expected to reach record levels in 2026, the opening year of its 15th Five-Year Plan (2026-2030), a senior official said on Sunday. Han Wenxiu, executive deputy director of the ...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/china-gdp-per-capita-income-new-high.html"
+    },
+    {
+      "id": "act-live-2",
+      "category": "Official & Diplomatic",
+      "time": "Dec 20, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Avengers: Doomsday earns Rs 59 million in two days in Nepal",
+      "summary": "Kathmandu, December 20 Hollywood’s long-awaited superhero film Avengers: Doomsday is making waves at the global box office. From North America to India and Nepal, the film is doing aggressive business. After record-breaking earnings from its opening, it has se...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/avengers-doomsday-earns-rs-59-million.html"
+    },
+    {
+      "id": "act-live-3",
+      "category": "Domestic & Ministries",
+      "time": "Dec 20, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Election Commission has planted seeds of division in Congress, Deuba camp says",
+      "summary": "Kathmandu, December 20 The Sher Bahadur Deuba faction of the Nepali Congress has expressed dissatisfaction with the Election Commission’s decision on updating the party’s records. It has announced that it will fight for justice through both legal and political...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/division-in-congress-deuba-camp-says.html"
+    },
+    {
+      "id": "act-live-4",
       "category": "Judiciary & Law",
       "time": "Dec 20, 2026",
       "agency": "OnlineKhabar",
@@ -26,7 +66,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/dead-in-bajhang-granddaughter-missing.html"
     },
     {
-      "id": "act-live-1",
+      "id": "act-live-5",
       "category": "Domestic & Ministries",
       "time": "Dec 20, 2026",
       "agency": "OnlineKhabar",
@@ -36,7 +76,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/surya-nepal-golf-tour-20th-season.html"
     },
     {
-      "id": "act-live-2",
+      "id": "act-live-6",
       "category": "Domestic & Ministries",
       "time": "Dec 20, 2026",
       "agency": "OnlineKhabar",
@@ -46,7 +86,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/congress-calls-parliamentary-party.html"
     },
     {
-      "id": "act-live-3",
+      "id": "act-live-7",
       "category": "Domestic & Ministries",
       "time": "Dec 20, 2026",
       "agency": "OnlineKhabar",
@@ -56,7 +96,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/minister-tells-teachers-leave-marker.html"
     },
     {
-      "id": "act-live-4",
+      "id": "act-live-8",
       "category": "Domestic & Ministries",
       "time": "Dec 20, 2026",
       "agency": "OnlineKhabar",
@@ -66,7 +106,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/pokhara-bhairahawa-airport-wagle.html"
     },
     {
-      "id": "act-live-5",
+      "id": "act-live-9",
       "category": "Official & Diplomatic",
       "time": "Dec 20, 2026",
       "agency": "OnlineKhabar",
@@ -76,7 +116,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/swastima-and-simran-team-up-again.html"
     },
     {
-      "id": "act-live-6",
+      "id": "act-live-10",
       "category": "Official & Diplomatic",
       "time": "Dec 20, 2026",
       "agency": "OnlineKhabar",
@@ -86,7 +126,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/nepal-wont-accept-deaths-of-peacekeepers.html"
     },
     {
-      "id": "act-live-7",
+      "id": "act-live-11",
       "category": "Official & Diplomatic",
       "time": "Dec 20, 2026",
       "agency": "OnlineKhabar",
@@ -94,51 +134,11 @@
       "summary": "Just before 0830 hours on August 26, it seemed a normal day, with clear skies and a gentle sun spreading its golden rays across the foothills of Rasuwa. Uphill at Timure, Rasuwa (145 km north of Kathmandu) near the Nepal-China Border, where a border Outpost of...",
       "sourceName": "OnlineKhabar",
       "sourceUrl": "https://english.onlinekhabar.com/apfs-role-in-the-bhotekoshi-disaster.html"
-    },
-    {
-      "id": "act-live-8",
-      "category": "Judiciary & Law",
-      "time": "Dec 20, 2026",
-      "agency": "OnlineKhabar",
-      "title": "First and second wives have equal claim to deceased husband’s pension, rules Supreme Court",
-      "summary": "Kathmandu, December 20 The Supreme Court has established a precedent that the family members of a deceased civil servant are entitled to an equal share of the family pension, ruling that a first wife does not lose her pension rights merely because she had rece...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/first-second-wives-claim-pension.html"
-    },
-    {
-      "id": "act-live-9",
-      "category": "Domestic & Ministries",
-      "time": "Dec 20, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Nepal Football League explained, from marquee players to talent hunt",
-      "summary": "Discussion about the Nepal Football League (NFL), which is being organised for the first time, is growing as its player auction nears. Teams have already signed their marquee players, and local players are being signed as city stars. Some teams have also appoi...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/nepal-football-league-explained.html"
-    },
-    {
-      "id": "act-live-10",
-      "category": "Judiciary & Law",
-      "time": "Dec 20, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Ten senior Nepal Police officers retire at once, leaving key command positions vacant",
-      "summary": "Kathmandu, December 1 Five additional inspectors general of police (AIGs) and five deputy inspectors general of police (DIGs) have retired from Nepal Police at once, creating vacancies in several senior positions and setting the stage for a major round of prom...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/senior-nepal-police-officers-retire-at-once.html"
-    },
-    {
-      "id": "act-live-11",
-      "category": "Official & Diplomatic",
-      "time": "Dec 20, 2026",
-      "agency": "OnlineKhabar",
-      "title": "As Indian trade dominates, Nepal holds a fifth of its foreign exchange reserves in rupees",
-      "summary": "Kathmandu, December 20 Nepal holds the largest stock of Indian rupees among countries maintaining the currency as part of their foreign exchange reserves, with the Indian currency accounting for more than a fifth of the country’s total reserves. Nearly one-fou...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/indian-trade-foreign-exchange-reserves.html"
     }
   ],
   "protests": [
     {
-      "id": "prot-live-15",
+      "id": "prot-live-18",
       "zone": "National / Kathmandu",
       "location": "Kathmandu / Nepal",
       "date": "Dec 20, 2026",
