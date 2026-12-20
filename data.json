@@ -3,20 +3,40 @@
   "bsDate": "७ मंसिर २०८३, सोमबार",
   "leadDispatch": {
     "kicker": "Lead Dispatch • OnlineKhabar",
-    "title": "DDC raises milk prices by up to Rs 20 per litre, drawing consumer backlash",
-    "summary": "Kathmandu, December 20 Consumers in Nepal are facing a steep increase in milk prices, with the state-owned Dairy Development Corporation (DDC) raising retail rates by up to Rs 20 per litre, despite farmers receiving an increase of only Rs 7 to Rs 8 per litre f...",
+    "title": "Govt designates eight laboratories for meat inspection and animal testing",
+    "summary": "Kathmandu, December 20 The government has designated eight laboratories across the country to carry out meat inspection, animal breed identification and veterinary drug residue testing. According to the National Animal Disease Control and Public Health Protect...",
     "primaryLinkText": "Read on OnlineKhabar",
-    "primaryLinkUrl": "https://english.onlinekhabar.com/ddc-raises-milk-prices.html"
+    "primaryLinkUrl": "https://english.onlinekhabar.com/govt-designates-labs-meat-inspection.html"
   },
   "breakingTicker": [
+    "Govt designates eight laboratories for meat inspection and animal testing",
+    "SEE exams may shift to provincial governments under proposed curriculum framework",
     "DDC raises milk prices by up to Rs 20 per litre, drawing consumer backlash",
-    "Harka Sampang proposes early election with directly elected prime minister",
-    "Govt wrong to issue so many ordinances, says RSP spokesperson Kharel",
-    "Opposition parties to meet again to finalise issues for parliamentary discussion"
+    "Harka Sampang proposes early election with directly elected prime minister"
   ],
   "activities": [
     {
       "id": "act-live-0",
+      "category": "Domestic & Ministries",
+      "time": "Dec 20, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Govt designates eight laboratories for meat inspection and animal testing",
+      "summary": "Kathmandu, December 20 The government has designated eight laboratories across the country to carry out meat inspection, animal breed identification and veterinary drug residue testing. According to the National Animal Disease Control and Public Health Protect...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/govt-designates-labs-meat-inspection.html"
+    },
+    {
+      "id": "act-live-1",
+      "category": "Domestic & Ministries",
+      "time": "Dec 20, 2026",
+      "agency": "OnlineKhabar",
+      "title": "SEE exams may shift to provincial governments under proposed curriculum framework",
+      "summary": "Kathmandu, December 20 A task force formed to revise the National Curriculum Framework for School Education has proposed transferring the responsibility for conducting and certifying the Secondary Education Examination (SEE) to provincial governments. The task...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/see-exams-may-shift-to-province.html"
+    },
+    {
+      "id": "act-live-2",
       "category": "Domestic & Ministries",
       "time": "Dec 20, 2026",
       "agency": "OnlineKhabar",
@@ -26,7 +46,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/ddc-raises-milk-prices.html"
     },
     {
-      "id": "act-live-1",
+      "id": "act-live-3",
       "category": "Domestic & Ministries",
       "time": "Dec 20, 2026",
       "agency": "OnlineKhabar",
@@ -36,7 +56,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/harka-sampang-proposes-early-election-with-directly-elected-prime-minister.html"
     },
     {
-      "id": "act-live-2",
+      "id": "act-live-4",
       "category": "Media & Civic",
       "time": "Dec 20, 2026",
       "agency": "OnlineKhabar",
@@ -46,7 +66,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/govt-wrong-to-issue-so-many-ordinances-says-rsp-spokesperson-kharel.html"
     },
     {
-      "id": "act-live-3",
+      "id": "act-live-5",
       "category": "Domestic & Ministries",
       "time": "Dec 20, 2026",
       "agency": "OnlineKhabar",
@@ -56,7 +76,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/opposition-parties-finalise-issues.html"
     },
     {
-      "id": "act-live-4",
+      "id": "act-live-6",
       "category": "Judiciary & Law",
       "time": "Dec 20, 2026",
       "agency": "OnlineKhabar",
@@ -66,7 +86,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/shankar-agrawal-jail-despite-bail-order.html"
     },
     {
-      "id": "act-live-5",
+      "id": "act-live-7",
       "category": "Domestic & Ministries",
       "time": "Dec 20, 2026",
       "agency": "OnlineKhabar",
@@ -76,7 +96,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/spacex-attempt-double-catch.html"
     },
     {
-      "id": "act-live-6",
+      "id": "act-live-8",
       "category": "Domestic & Ministries",
       "time": "Dec 20, 2026",
       "agency": "OnlineKhabar",
@@ -86,7 +106,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/damak-view-tower-it-hub.html"
     },
     {
-      "id": "act-live-7",
+      "id": "act-live-9",
       "category": "Official & Diplomatic",
       "time": "Dec 20, 2026",
       "agency": "OnlineKhabar",
@@ -96,7 +116,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/china-gdp-per-capita-income-new-high.html"
     },
     {
-      "id": "act-live-8",
+      "id": "act-live-10",
       "category": "Official & Diplomatic",
       "time": "Dec 20, 2026",
       "agency": "OnlineKhabar",
@@ -106,7 +126,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/avengers-doomsday-earns-rs-59-million.html"
     },
     {
-      "id": "act-live-9",
+      "id": "act-live-11",
       "category": "Domestic & Ministries",
       "time": "Dec 20, 2026",
       "agency": "OnlineKhabar",
@@ -114,26 +134,6 @@
       "summary": "Kathmandu, December 20 The Sher Bahadur Deuba faction of the Nepali Congress has expressed dissatisfaction with the Election Commission’s decision on updating the party’s records. It has announced that it will fight for justice through both legal and political...",
       "sourceName": "OnlineKhabar",
       "sourceUrl": "https://english.onlinekhabar.com/division-in-congress-deuba-camp-says.html"
-    },
-    {
-      "id": "act-live-10",
-      "category": "Judiciary & Law",
-      "time": "Dec 20, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Mother-in-law and daughter-in-law missing for two days found dead in Bajhang, granddaughter still missing",
-      "summary": "Dhangadhi, December 20 A mother-in-law and daughter-in-law who had been missing for two days in Bajhang have been found dead in a river. Police Inspector Deepak Bista of the District Police Office identified the victims as 45-year-old Kuturi Devi Bohara of Bun...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/dead-in-bajhang-granddaughter-missing.html"
-    },
-    {
-      "id": "act-live-11",
-      "category": "Domestic & Ministries",
-      "time": "Dec 20, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Surya Nepal Golf Tour to feature eight tournaments in 20th season",
-      "summary": "Kathmandu, December 20 The 20th season of the Surya Nepal Golf Tour will begin on Monday. The season’s first tournament, the Surya Nepal Central Open, will be held from December 21 to 24 at Gokarna Golf Club. The Nepal Professional Golfers’ Association (NPGA) ...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/surya-nepal-golf-tour-20th-season.html"
     }
   ],
   "protests": [
