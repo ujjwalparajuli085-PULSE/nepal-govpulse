@@ -3,20 +3,30 @@
   "bsDate": "७ मंसिर २०८३, सोमबार",
   "leadDispatch": {
     "kicker": "Lead Dispatch • OnlineKhabar",
-    "title": "SpaceX to attempt double catch in next Starship test flight",
-    "summary": "Kathmandu, December 20 SpaceX is preparing for its next Starship test flight on Sunday, aiming to catch both stages of its next-generation rocket after launch. The attempt follows a historic milestone last month, when the company successfully caught the spacec...",
+    "title": "Why is Shankar Agrawal in jail despite Supreme Court’s bail order?",
+    "summary": "Kathmandu, December 20 The principle that “bail is the rule and jail the exception”, a long-established doctrine in criminal jurisprudence, has come under scrutiny in the case of 70-year-old industrialist Shankar Agrawal, who was sent to judicial custody by th...",
     "primaryLinkText": "Read on OnlineKhabar",
-    "primaryLinkUrl": "https://english.onlinekhabar.com/spacex-attempt-double-catch.html"
+    "primaryLinkUrl": "https://english.onlinekhabar.com/shankar-agrawal-jail-despite-bail-order.html"
   },
   "breakingTicker": [
+    "Why is Shankar Agrawal in jail despite Supreme Court’s bail order?",
     "SpaceX to attempt double catch in next Starship test flight",
     "Damak View Tower to be developed as IT hub and technology city: Minister",
-    "China’s GDP and per capita income expected to reach new highs in 2026",
-    "Avengers: Doomsday earns Rs 59 million in two days in Nepal"
+    "China’s GDP and per capita income expected to reach new highs in 2026"
   ],
   "activities": [
     {
       "id": "act-live-0",
+      "category": "Judiciary & Law",
+      "time": "Dec 20, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Why is Shankar Agrawal in jail despite Supreme Court’s bail order?",
+      "summary": "Kathmandu, December 20 The principle that “bail is the rule and jail the exception”, a long-established doctrine in criminal jurisprudence, has come under scrutiny in the case of 70-year-old industrialist Shankar Agrawal, who was sent to judicial custody by th...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/shankar-agrawal-jail-despite-bail-order.html"
+    },
+    {
+      "id": "act-live-1",
       "category": "Domestic & Ministries",
       "time": "Dec 20, 2026",
       "agency": "OnlineKhabar",
@@ -26,7 +36,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/spacex-attempt-double-catch.html"
     },
     {
-      "id": "act-live-1",
+      "id": "act-live-2",
       "category": "Domestic & Ministries",
       "time": "Dec 20, 2026",
       "agency": "OnlineKhabar",
@@ -36,7 +46,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/damak-view-tower-it-hub.html"
     },
     {
-      "id": "act-live-2",
+      "id": "act-live-3",
       "category": "Official & Diplomatic",
       "time": "Dec 20, 2026",
       "agency": "OnlineKhabar",
@@ -46,7 +56,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/china-gdp-per-capita-income-new-high.html"
     },
     {
-      "id": "act-live-3",
+      "id": "act-live-4",
       "category": "Official & Diplomatic",
       "time": "Dec 20, 2026",
       "agency": "OnlineKhabar",
@@ -56,7 +66,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/avengers-doomsday-earns-rs-59-million.html"
     },
     {
-      "id": "act-live-4",
+      "id": "act-live-5",
       "category": "Domestic & Ministries",
       "time": "Dec 20, 2026",
       "agency": "OnlineKhabar",
@@ -66,7 +76,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/division-in-congress-deuba-camp-says.html"
     },
     {
-      "id": "act-live-5",
+      "id": "act-live-6",
       "category": "Judiciary & Law",
       "time": "Dec 20, 2026",
       "agency": "OnlineKhabar",
@@ -76,7 +86,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/dead-in-bajhang-granddaughter-missing.html"
     },
     {
-      "id": "act-live-6",
+      "id": "act-live-7",
       "category": "Domestic & Ministries",
       "time": "Dec 20, 2026",
       "agency": "OnlineKhabar",
@@ -86,7 +96,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/surya-nepal-golf-tour-20th-season.html"
     },
     {
-      "id": "act-live-7",
+      "id": "act-live-8",
       "category": "Domestic & Ministries",
       "time": "Dec 20, 2026",
       "agency": "OnlineKhabar",
@@ -96,7 +106,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/congress-calls-parliamentary-party.html"
     },
     {
-      "id": "act-live-8",
+      "id": "act-live-9",
       "category": "Domestic & Ministries",
       "time": "Dec 20, 2026",
       "agency": "OnlineKhabar",
@@ -106,7 +116,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/minister-tells-teachers-leave-marker.html"
     },
     {
-      "id": "act-live-9",
+      "id": "act-live-10",
       "category": "Domestic & Ministries",
       "time": "Dec 20, 2026",
       "agency": "OnlineKhabar",
@@ -116,7 +126,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/pokhara-bhairahawa-airport-wagle.html"
     },
     {
-      "id": "act-live-10",
+      "id": "act-live-11",
       "category": "Official & Diplomatic",
       "time": "Dec 20, 2026",
       "agency": "OnlineKhabar",
@@ -124,21 +134,11 @@
       "summary": "Kathmandu, December 20 Swastima Khadka and Simran Khadka, two actresses who have earned commercial success with their recent films, will now appear in the same movie. Production has begun on Junkiri Rani, which brings the two together after the success of Swas...",
       "sourceName": "OnlineKhabar",
       "sourceUrl": "https://english.onlinekhabar.com/swastima-and-simran-team-up-again.html"
-    },
-    {
-      "id": "act-live-11",
-      "category": "Official & Diplomatic",
-      "time": "Dec 20, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Foreign Minister tells Syria talks Nepal will not accept deaths of peacekeepers as routine war casualties",
-      "summary": "Kathmandu, December 20 Foreign Minister Shishir Khanal has called for an independent and impartial investigation into the incident that killed four Nepali peacekeepers serving under the United Nations Disengagement Observer Force (UNDOF) in Syria, demanding fu...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/nepal-wont-accept-deaths-of-peacekeepers.html"
     }
   ],
   "protests": [
     {
-      "id": "prot-live-20",
+      "id": "prot-live-23",
       "zone": "National / Kathmandu",
       "location": "Kathmandu / Nepal",
       "date": "Dec 20, 2026",
