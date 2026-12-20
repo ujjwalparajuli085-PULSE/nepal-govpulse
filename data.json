@@ -3,20 +3,40 @@
   "bsDate": "७ मंसिर २०८३, सोमबार",
   "leadDispatch": {
     "kicker": "Lead Dispatch • OnlineKhabar",
-    "title": "Why is Shankar Agrawal in jail despite Supreme Court’s bail order?",
-    "summary": "Kathmandu, December 20 The principle that “bail is the rule and jail the exception”, a long-established doctrine in criminal jurisprudence, has come under scrutiny in the case of 70-year-old industrialist Shankar Agrawal, who was sent to judicial custody by th...",
+    "title": "Govt wrong to issue so many ordinances, says RSP spokesperson Kharel",
+    "summary": "Kathmandu, December 20 Rastriya Swatantra Party (RSP) spokesperson Jagadish Kharel has criticised the government for issuing ordinances in quick succession, saying the party believes the government should not have introduced so many laws through the ordinance ...",
     "primaryLinkText": "Read on OnlineKhabar",
-    "primaryLinkUrl": "https://english.onlinekhabar.com/shankar-agrawal-jail-despite-bail-order.html"
+    "primaryLinkUrl": "https://english.onlinekhabar.com/govt-wrong-to-issue-so-many-ordinances-says-rsp-spokesperson-kharel.html"
   },
   "breakingTicker": [
+    "Govt wrong to issue so many ordinances, says RSP spokesperson Kharel",
+    "Opposition parties to meet again to finalise issues for parliamentary discussion",
     "Why is Shankar Agrawal in jail despite Supreme Court’s bail order?",
-    "SpaceX to attempt double catch in next Starship test flight",
-    "Damak View Tower to be developed as IT hub and technology city: Minister",
-    "China’s GDP and per capita income expected to reach new highs in 2026"
+    "SpaceX to attempt double catch in next Starship test flight"
   ],
   "activities": [
     {
       "id": "act-live-0",
+      "category": "Media & Civic",
+      "time": "Dec 20, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Govt wrong to issue so many ordinances, says RSP spokesperson Kharel",
+      "summary": "Kathmandu, December 20 Rastriya Swatantra Party (RSP) spokesperson Jagadish Kharel has criticised the government for issuing ordinances in quick succession, saying the party believes the government should not have introduced so many laws through the ordinance ...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/govt-wrong-to-issue-so-many-ordinances-says-rsp-spokesperson-kharel.html"
+    },
+    {
+      "id": "act-live-1",
+      "category": "Domestic & Ministries",
+      "time": "Dec 20, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Opposition parties to meet again to finalise issues for parliamentary discussion",
+      "summary": "Kathmandu, December 20 Opposition parties are set to hold another meeting on Monday to decide on issues they will raise and proposals they will present for discussion in Parliament. The meeting is scheduled for 9:30 am at the Nepali Congress parliamentary part...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/opposition-parties-finalise-issues.html"
+    },
+    {
+      "id": "act-live-2",
       "category": "Judiciary & Law",
       "time": "Dec 20, 2026",
       "agency": "OnlineKhabar",
@@ -26,7 +46,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/shankar-agrawal-jail-despite-bail-order.html"
     },
     {
-      "id": "act-live-1",
+      "id": "act-live-3",
       "category": "Domestic & Ministries",
       "time": "Dec 20, 2026",
       "agency": "OnlineKhabar",
@@ -36,7 +56,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/spacex-attempt-double-catch.html"
     },
     {
-      "id": "act-live-2",
+      "id": "act-live-4",
       "category": "Domestic & Ministries",
       "time": "Dec 20, 2026",
       "agency": "OnlineKhabar",
@@ -46,7 +66,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/damak-view-tower-it-hub.html"
     },
     {
-      "id": "act-live-3",
+      "id": "act-live-5",
       "category": "Official & Diplomatic",
       "time": "Dec 20, 2026",
       "agency": "OnlineKhabar",
@@ -56,7 +76,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/china-gdp-per-capita-income-new-high.html"
     },
     {
-      "id": "act-live-4",
+      "id": "act-live-6",
       "category": "Official & Diplomatic",
       "time": "Dec 20, 2026",
       "agency": "OnlineKhabar",
@@ -66,7 +86,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/avengers-doomsday-earns-rs-59-million.html"
     },
     {
-      "id": "act-live-5",
+      "id": "act-live-7",
       "category": "Domestic & Ministries",
       "time": "Dec 20, 2026",
       "agency": "OnlineKhabar",
@@ -76,7 +96,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/division-in-congress-deuba-camp-says.html"
     },
     {
-      "id": "act-live-6",
+      "id": "act-live-8",
       "category": "Judiciary & Law",
       "time": "Dec 20, 2026",
       "agency": "OnlineKhabar",
@@ -86,7 +106,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/dead-in-bajhang-granddaughter-missing.html"
     },
     {
-      "id": "act-live-7",
+      "id": "act-live-9",
       "category": "Domestic & Ministries",
       "time": "Dec 20, 2026",
       "agency": "OnlineKhabar",
@@ -96,7 +116,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/surya-nepal-golf-tour-20th-season.html"
     },
     {
-      "id": "act-live-8",
+      "id": "act-live-10",
       "category": "Domestic & Ministries",
       "time": "Dec 20, 2026",
       "agency": "OnlineKhabar",
@@ -106,7 +126,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/congress-calls-parliamentary-party.html"
     },
     {
-      "id": "act-live-9",
+      "id": "act-live-11",
       "category": "Domestic & Ministries",
       "time": "Dec 20, 2026",
       "agency": "OnlineKhabar",
@@ -114,26 +134,6 @@
       "summary": "Kathmandu, December 20 Education and Sports Minister Sasmit Pokharel has urged professors, staff and student organisations to keep school and university campuses free of political activity. Addressing a workshop in Lalitpur attended by Tribhuvan University off...",
       "sourceName": "OnlineKhabar",
       "sourceUrl": "https://english.onlinekhabar.com/minister-tells-teachers-leave-marker.html"
-    },
-    {
-      "id": "act-live-10",
-      "category": "Domestic & Ministries",
-      "time": "Dec 20, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Groundwork for regular Pokhara, Bhairahawa airport operations getting stronger, says Finance Minister Wagle",
-      "summary": "Finance Minister Swarnim Wagle has said the groundwork for regular operation of Pokhara and Bhairahawa international airports is getting stronger. He said air connectivity is expanding through Mahendranagar and Nepalgunj, and claimed that Bhairahawa’s air conn...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/pokhara-bhairahawa-airport-wagle.html"
-    },
-    {
-      "id": "act-live-11",
-      "category": "Official & Diplomatic",
-      "time": "Dec 20, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Swastima and Simran, both fresh from commercial hits, team up again",
-      "summary": "Kathmandu, December 20 Swastima Khadka and Simran Khadka, two actresses who have earned commercial success with their recent films, will now appear in the same movie. Production has begun on Junkiri Rani, which brings the two together after the success of Swas...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/swastima-and-simran-team-up-again.html"
     }
   ],
   "protests": [
