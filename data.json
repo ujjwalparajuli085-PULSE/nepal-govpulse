@@ -3,20 +3,70 @@
   "bsDate": "७ मंसिर २०८३, सोमबार",
   "leadDispatch": {
     "kicker": "Lead Dispatch • OnlineKhabar",
-    "title": "Pokhara Street Festival to begin on December 28",
-    "summary": "Kathmandu, December 21 Pokhara is set to welcome the New Year with the 28th Pokhara Street Festival. The Restaurant and Bar Association of Nepal (REBAN), Pokhara, is organising the five-day event from December 28 to January 1. It will take place along a stretc...",
+    "title": "62 fires in Jhapa cause property damage worth over Rs 343 million in 3 months",
+    "summary": "Jhapa, December 21 A total of 62 fire incidents were reported in Jhapa between October and December 21, causing property damage worth more than Rs 340 million. According to DSP Prakash Dahal, information officer at the District Police Office, 12 fire incidents...",
     "primaryLinkText": "Read on OnlineKhabar",
-    "primaryLinkUrl": "https://english.onlinekhabar.com/pokhara-street-festival-december-28.html"
+    "primaryLinkUrl": "https://english.onlinekhabar.com/62-fires-in-jhapa-cause-property-damage-worth-over-rs-343-million-in-3-months.html"
   },
   "breakingTicker": [
-    "Pokhara Street Festival to begin on December 28",
-    "Body of missing girl found in Bajhang river",
-    "Minister Lamsal announces termination of Koshi Hospital building contract",
-    "‘Pension Patta’ earns Rs 103.9 million in 101 days"
+    "62 fires in Jhapa cause property damage worth over Rs 343 million in 3 months",
+    "Public procurement hurdles threaten Kathmandu’s capital spending, says Deputy Mayor Dangol",
+    "NEPSE falls to lowest level since September 11",
+    "Arrest warrant issued against Nepali Congress leader Umesh Shrestha"
   ],
   "activities": [
     {
       "id": "act-live-0",
+      "category": "Judiciary & Law",
+      "time": "Dec 21, 2026",
+      "agency": "OnlineKhabar",
+      "title": "62 fires in Jhapa cause property damage worth over Rs 343 million in 3 months",
+      "summary": "Jhapa, December 21 A total of 62 fire incidents were reported in Jhapa between October and December 21, causing property damage worth more than Rs 340 million. According to DSP Prakash Dahal, information officer at the District Police Office, 12 fire incidents...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/62-fires-in-jhapa-cause-property-damage-worth-over-rs-343-million-in-3-months.html"
+    },
+    {
+      "id": "act-live-1",
+      "category": "Domestic & Ministries",
+      "time": "Dec 21, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Public procurement hurdles threaten Kathmandu’s capital spending, says Deputy Mayor Dangol",
+      "summary": "Kathmandu, December 21 Kathmandu Metropolitan City’s development projects have been affected by disruptions in the public procurement process, with low capital expenditure likely to continue in the current fiscal year, Acting Mayor Sunita Dangol has said. Revi...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/public-procurement-hurdles-threat-spending.html"
+    },
+    {
+      "id": "act-live-2",
+      "category": "Domestic & Ministries",
+      "time": "Dec 21, 2026",
+      "agency": "OnlineKhabar",
+      "title": "NEPSE falls to lowest level since September 11",
+      "summary": "Kathmandu, December 21 All stock market indicators declined on Monday, the first trading day of the week. The Nepal Stock Exchange (NEPSE) index fell by 10.14 points, or 0.39 per cent, compared to the previous trading day. Following the decline, the NEPSE inde...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/nepse-falls-to-lowest-level-since-september-11.html"
+    },
+    {
+      "id": "act-live-3",
+      "category": "Judiciary & Law",
+      "time": "Dec 21, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Arrest warrant issued against Nepali Congress leader Umesh Shrestha",
+      "summary": "Kathmandu, December 21 The Kathmandu District Court on Monday issued an arrest warrant against Nepali Congress leader Umesh Shrestha in connection with the Inam Sapkota case. A police team has reached Shrestha’s residence in Sanepa to arrest him. According to ...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/arrest-warrant-against-umesh-shrestha.html"
+    },
+    {
+      "id": "act-live-4",
+      "category": "Domestic & Ministries",
+      "time": "Dec 21, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Teku Hospital shifts to digital medical records system",
+      "summary": "When Himal Shrestha visited the outpatient department (OPD) of Sukraraj Tropical and Infectious Disease Hospital in Teku for treatment this time, he was no longer carrying the thick paper file he used to bring on previous visits. Nor was he carrying a bag full...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/teku-hospital-shifts-to-digital-medical-records-system.html"
+    },
+    {
+      "id": "act-live-5",
       "category": "Domestic & Ministries",
       "time": "Dec 21, 2026",
       "agency": "OnlineKhabar",
@@ -26,7 +76,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/pokhara-street-festival-december-28.html"
     },
     {
-      "id": "act-live-2",
+      "id": "act-live-7",
       "category": "Judiciary & Law",
       "time": "Dec 21, 2026",
       "agency": "OnlineKhabar",
@@ -36,7 +86,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/body-of-missing-girl-found.html"
     },
     {
-      "id": "act-live-3",
+      "id": "act-live-8",
       "category": "Domestic & Ministries",
       "time": "Dec 21, 2026",
       "agency": "OnlineKhabar",
@@ -46,7 +96,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/lamsal-announces-termination-koshi.html"
     },
     {
-      "id": "act-live-4",
+      "id": "act-live-9",
       "category": "Domestic & Ministries",
       "time": "Dec 21, 2026",
       "agency": "OnlineKhabar",
@@ -56,7 +106,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/pension-patta-earns-rs-103-9-million.html"
     },
     {
-      "id": "act-live-5",
+      "id": "act-live-10",
       "category": "Official & Diplomatic",
       "time": "Dec 21, 2026",
       "agency": "OnlineKhabar",
@@ -66,7 +116,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/nepal-kuwait-world-cup-qualifier-playoff.html"
     },
     {
-      "id": "act-live-6",
+      "id": "act-live-11",
       "category": "Judiciary & Law",
       "time": "Dec 21, 2026",
       "agency": "OnlineKhabar",
@@ -76,69 +126,19 @@
       "sourceUrl": "https://english.onlinekhabar.com/supreme-court-not-reduce-retired-police-benefits.html"
     },
     {
-      "id": "act-live-7",
-      "category": "Judiciary & Law",
-      "time": "Dec 21, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Seized phones reveal suspicious dealings by government employees",
-      "summary": "Kathmandu, December 21 Mobile phones seized by security personnel have started to reveal suspicious dealings by government employees. Police last week seized more than 100 phones from offices under the infrastructure ministry. According to senior sources at Ne...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/phones-reveal-suspicious-dealings.html"
-    },
-    {
-      "id": "act-live-8",
-      "category": "Domestic & Ministries",
-      "time": "Dec 21, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Nepal Oil Corporation proposes merging gas firms into ‘single cylinder’ system",
-      "summary": "Kathmandu, December 21 Nepal Oil Corporation (NOC) has proposed merging gas companies and moving to a “single cylinder” system under a public-private partnership (PPP) model. NOC Managing Director Nagendra Sah put forward the proposal on Sunday at the 28th ann...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/merging-gas-single-cylinder-system.html"
-    },
-    {
-      "id": "act-live-9",
+      "id": "act-live-12",
       "category": "Official & Diplomatic",
       "time": "Dec 21, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Kailali orders fairs and festivals to close by 5 pm",
-      "summary": "Dhangadhi, December 21 The District Administration Office, Kailali, has directed that fairs, festivals and cultural programmes in the district run only until 5 pm. Chief District Officer Hiralal Regmi issued a public notice to make such events orderly, decent ...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/kailali-orders-fairs-by-5-pm.html"
-    },
-    {
-      "id": "act-live-10",
-      "category": "Judiciary & Law",
-      "time": "Dec 21, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Eight senior police officers, including SSP, face departmental action",
-      "summary": "Kathmandu, December 21 Police Headquarters has taken departmental action against eight senior police officers, ranging in rank up to Senior Superintendent of Police (SSP). Those facing action are SSP Hobindra Bogati; SPs Gautam Mishra, Mukunda Rijal and Rugam ...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/police-officers-departmental-action.html"
-    },
-    {
-      "id": "act-live-11",
-      "category": "Domestic & Ministries",
-      "time": "Dec 21, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Nepal Bank proposes dividend after four years",
-      "summary": "Kathmandu, December 21 Nepal Bank has announced a dividend for its shareholders from the profit of the last fiscal year. This is the first time in four years that the bank has done so. A meeting of the bank’s board of directors has proposed bonus shares and a ...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/nepal-bank-proposes-dividend.html"
-    },
-    {
-      "id": "act-live-12",
-      "category": "Judiciary & Law",
-      "time": "Dec 21, 2026",
       "agency": "Nepal News",
-      "title": "Seven injured in Rolpa road accident",
-      "summary": "KATHMANDU: Seven people were injured when a passenger vehicle met with an accident in Rolpa today. Four of the injured are reported to be in critical condition, police said. According to Krishna Shrestha, Information Officer and Police Inspector at the Distric...",
+      "title": "Media vital to deepening Nepal-China people-to-people relations: Minister Timilsina",
+      "summary": "KATHMANDU: Minister for Information and Communications, Dr Bikram Timilsina, has underscored the pivotal role of Nepali and Chinese media in further strengthening the longstanding friendly ties between the two countries through people-to-people exchanges. The ...",
       "sourceName": "Nepal News",
-      "sourceUrl": "https://english.nepalnews.com/s/society/seven-injured-in-rolpa-road-accident/"
+      "sourceUrl": "https://english.nepalnews.com/s/diplomacy/media-vital-to-deepening-nepal-china-people-to-people-relations-minister-timilsina/"
     }
   ],
   "protests": [
     {
-      "id": "prot-live-1",
+      "id": "prot-live-6",
       "zone": "National / Kathmandu",
       "location": "Kathmandu / Nepal",
       "date": "Dec 21, 2026",
@@ -147,6 +147,17 @@
       "status": "Reported Today",
       "sourceName": "OnlineKhabar",
       "sourceUrl": "https://english.onlinekhabar.com/govinda-kc-health-deteriorates-2.html"
+    },
+    {
+      "id": "prot-live-13",
+      "zone": "National / Kathmandu",
+      "location": "Kathmandu / Nepal",
+      "date": "Dec 21, 2026",
+      "group": "Progressive Front rifts deepen after Madhesh government fall",
+      "demand": "DHANUSHA: The Progressive Front, which has been running protests and awareness campaigns against the federal government, is now embroiled in internal dispute. Disputes and clashes began among the parties affiliated with the front after the People’s Socialist P...",
+      "status": "Reported Today",
+      "sourceName": "Nepal News",
+      "sourceUrl": "https://english.nepalnews.com/s/politics/progressive-front-rifts-deepen-after-madhesh-government-fall/"
     }
   ],
   "rumors": [
