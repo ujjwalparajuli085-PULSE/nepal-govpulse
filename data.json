@@ -3,20 +3,40 @@
   "bsDate": "७ मंसिर २०८३, सोमबार",
   "leadDispatch": {
     "kicker": "Lead Dispatch • OnlineKhabar",
-    "title": "Opposition parties seek ruling bloc’s support for proposals in special House session",
-    "summary": "Kathmandu, December 20 Opposition parties have sought the support of the ruling party to jointly prepare proposals for discussion in the House of Representatives session called following their petition to the President. The opposition parties are preparing to ...",
+    "title": "Rising human-wildlife conflict puts communities around Chitwan National Park at growing risk",
+    "summary": "Kathmandu, December 21 The death of Krishna Devkota of Krishnanagar, Madi Municipality-9, in a tiger attack on December 2 has heightened fears among residents living around Chitwan National Park. The following day, a tiger attacked and killed two cows tied ins...",
     "primaryLinkText": "Read on OnlineKhabar",
-    "primaryLinkUrl": "https://english.onlinekhabar.com/opposition-parties-seek-ruling-support.html"
+    "primaryLinkUrl": "https://english.onlinekhabar.com/rising-human-wildlife-conflict-chitwan.html"
   },
   "breakingTicker": [
+    "Rising human-wildlife conflict puts communities around Chitwan National Park at growing risk",
+    "Govt proposes commission to investigate Gen Z movement cases, including those pending in courts",
     "Opposition parties seek ruling bloc’s support for proposals in special House session",
-    "Govt designates eight laboratories for meat inspection and animal testing",
-    "SEE exams may shift to provincial governments under proposed curriculum framework",
-    "DDC raises milk prices by up to Rs 20 per litre, drawing consumer backlash"
+    "Govt designates eight laboratories for meat inspection and animal testing"
   ],
   "activities": [
     {
       "id": "act-live-0",
+      "category": "Domestic & Ministries",
+      "time": "Dec 21, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Rising human-wildlife conflict puts communities around Chitwan National Park at growing risk",
+      "summary": "Kathmandu, December 21 The death of Krishna Devkota of Krishnanagar, Madi Municipality-9, in a tiger attack on December 2 has heightened fears among residents living around Chitwan National Park. The following day, a tiger attacked and killed two cows tied ins...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/rising-human-wildlife-conflict-chitwan.html"
+    },
+    {
+      "id": "act-live-1",
+      "category": "Judiciary & Law",
+      "time": "Dec 21, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Govt proposes commission to investigate Gen Z movement cases, including those pending in courts",
+      "summary": "Kathmandu, December 21 The government has proposed forming a separate commission to investigate incidents related to the Gen Z movement, with authority extending to cases currently pending before courts at any level. A proposed ordinance, currently under consi...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/commission-investigate-gen-z-movement.html"
+    },
+    {
+      "id": "act-live-2",
       "category": "Domestic & Ministries",
       "time": "Dec 21, 2026",
       "agency": "OnlineKhabar",
@@ -26,7 +46,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/opposition-parties-seek-ruling-support.html"
     },
     {
-      "id": "act-live-1",
+      "id": "act-live-3",
       "category": "Domestic & Ministries",
       "time": "Dec 21, 2026",
       "agency": "OnlineKhabar",
@@ -36,7 +56,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/govt-designates-labs-meat-inspection.html"
     },
     {
-      "id": "act-live-2",
+      "id": "act-live-4",
       "category": "Domestic & Ministries",
       "time": "Dec 21, 2026",
       "agency": "OnlineKhabar",
@@ -46,7 +66,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/see-exams-may-shift-to-province.html"
     },
     {
-      "id": "act-live-3",
+      "id": "act-live-5",
       "category": "Domestic & Ministries",
       "time": "Dec 21, 2026",
       "agency": "OnlineKhabar",
@@ -56,7 +76,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/ddc-raises-milk-prices.html"
     },
     {
-      "id": "act-live-4",
+      "id": "act-live-6",
       "category": "Domestic & Ministries",
       "time": "Dec 21, 2026",
       "agency": "OnlineKhabar",
@@ -66,7 +86,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/harka-sampang-proposes-early-election-with-directly-elected-prime-minister.html"
     },
     {
-      "id": "act-live-5",
+      "id": "act-live-7",
       "category": "Media & Civic",
       "time": "Dec 21, 2026",
       "agency": "OnlineKhabar",
@@ -76,7 +96,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/govt-wrong-to-issue-so-many-ordinances-says-rsp-spokesperson-kharel.html"
     },
     {
-      "id": "act-live-6",
+      "id": "act-live-8",
       "category": "Domestic & Ministries",
       "time": "Dec 21, 2026",
       "agency": "OnlineKhabar",
@@ -86,7 +106,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/opposition-parties-finalise-issues.html"
     },
     {
-      "id": "act-live-7",
+      "id": "act-live-9",
       "category": "Judiciary & Law",
       "time": "Dec 21, 2026",
       "agency": "OnlineKhabar",
@@ -96,7 +116,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/shankar-agrawal-jail-despite-bail-order.html"
     },
     {
-      "id": "act-live-8",
+      "id": "act-live-10",
       "category": "Domestic & Ministries",
       "time": "Dec 21, 2026",
       "agency": "OnlineKhabar",
@@ -106,7 +126,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/spacex-attempt-double-catch.html"
     },
     {
-      "id": "act-live-9",
+      "id": "act-live-11",
       "category": "Domestic & Ministries",
       "time": "Dec 21, 2026",
       "agency": "OnlineKhabar",
@@ -114,26 +134,6 @@
       "summary": "Kathmandu, December 20 Infrastructure Development Minister Sunil Lamsal has said the Damak View Tower in Jhapa will be developed into an information technology (IT) hub and technology city. Lamsal made the announcement while inspecting the tower at Dapgachhi i...",
       "sourceName": "OnlineKhabar",
       "sourceUrl": "https://english.onlinekhabar.com/damak-view-tower-it-hub.html"
-    },
-    {
-      "id": "act-live-10",
-      "category": "Official & Diplomatic",
-      "time": "Dec 21, 2026",
-      "agency": "OnlineKhabar",
-      "title": "China’s GDP and per capita income expected to reach new highs in 2026",
-      "summary": "Kathmandu, December 20 China’s gross domestic product (GDP) and per capita GDP are expected to reach record levels in 2026, the opening year of its 15th Five-Year Plan (2026-2030), a senior official said on Sunday. Han Wenxiu, executive deputy director of the ...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/china-gdp-per-capita-income-new-high.html"
-    },
-    {
-      "id": "act-live-11",
-      "category": "Official & Diplomatic",
-      "time": "Dec 21, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Avengers: Doomsday earns Rs 59 million in two days in Nepal",
-      "summary": "Kathmandu, December 20 Hollywood’s long-awaited superhero film Avengers: Doomsday is making waves at the global box office. From North America to India and Nepal, the film is doing aggressive business. After record-breaking earnings from its opening, it has se...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/avengers-doomsday-earns-rs-59-million.html"
     }
   ],
   "protests": [
