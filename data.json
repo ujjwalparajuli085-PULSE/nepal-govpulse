@@ -3,20 +3,120 @@
   "bsDate": "७ मंसिर २०८३, सोमबार",
   "leadDispatch": {
     "kicker": "Lead Dispatch • OnlineKhabar",
-    "title": "Rising human-wildlife conflict puts communities around Chitwan National Park at growing risk",
-    "summary": "Kathmandu, December 21 The death of Krishna Devkota of Krishnanagar, Madi Municipality-9, in a tiger attack on December 2 has heightened fears among residents living around Chitwan National Park. The following day, a tiger attacked and killed two cows tied ins...",
+    "title": "Country could face serious crisis if old generation refuses to reform and new generation refuses to learn: Bhattarai",
+    "summary": "Kathmandu, December 21 Former Prime Minister Dr Baburam Bhattarai has expressed concern over the country’s current situation, warning that the country could face a serious crisis. Sharing a photograph of the swearing-in ceremony of the Cabinet led by Prime Min...",
     "primaryLinkText": "Read on OnlineKhabar",
-    "primaryLinkUrl": "https://english.onlinekhabar.com/rising-human-wildlife-conflict-chitwan.html"
+    "primaryLinkUrl": "https://english.onlinekhabar.com/country-could-face-serious-crisis-if-old-generation-refuses-to-reform-and-new-generation-refuses-to-learn-bhattarai.html"
   },
   "breakingTicker": [
-    "Rising human-wildlife conflict puts communities around Chitwan National Park at growing risk",
-    "Govt proposes commission to investigate Gen Z movement cases, including those pending in courts",
-    "Opposition parties seek ruling bloc’s support for proposals in special House session",
-    "Govt designates eight laboratories for meat inspection and animal testing"
+    "Country could face serious crisis if old generation refuses to reform and new generation refuses to learn: Bhattarai",
+    "Geta University Senate meeting scheduled today, experts to inspect hospital",
+    "Motorcycle catches fire while travelling in Gulmi",
+    "Temporary vehicle crossing established over Budhi Gandaki River using concrete pipes"
   ],
   "activities": [
     {
       "id": "act-live-0",
+      "category": "Domestic & Ministries",
+      "time": "Dec 21, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Country could face serious crisis if old generation refuses to reform and new generation refuses to learn: Bhattarai",
+      "summary": "Kathmandu, December 21 Former Prime Minister Dr Baburam Bhattarai has expressed concern over the country’s current situation, warning that the country could face a serious crisis. Sharing a photograph of the swearing-in ceremony of the Cabinet led by Prime Min...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/country-could-face-serious-crisis-if-old-generation-refuses-to-reform-and-new-generation-refuses-to-learn-bhattarai.html"
+    },
+    {
+      "id": "act-live-1",
+      "category": "Domestic & Ministries",
+      "time": "Dec 21, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Geta University Senate meeting scheduled today, experts to inspect hospital",
+      "summary": "Kathmandu, December 21 The Senate meeting of Shahid Dashrath Chand University of Health Sciences (Geta) is scheduled to take place today, with a team of 12 senior doctors from Kathmandu set to conduct an on-site inspection of Geta Hospital ahead of the meeting...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/geta-university-senate-meeting.html"
+    },
+    {
+      "id": "act-live-2",
+      "category": "Domestic & Ministries",
+      "time": "Dec 21, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Motorcycle catches fire while travelling in Gulmi",
+      "summary": "Gulmi, December 21 A motorcycle caught fire while travelling in Gulmi district. The motorcycle, bearing registration number Lu 49 Pa 9816, suddenly caught fire while travelling through Wahadi in Ward 5 of Ruru Kshetra Rural Municipality. According to the Distr...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/motorcycle-catches-fire-while-travelling-in-gulmi.html"
+    },
+    {
+      "id": "act-live-3",
+      "category": "Domestic & Ministries",
+      "time": "Dec 21, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Temporary vehicle crossing established over Budhi Gandaki River using concrete pipes",
+      "summary": "Gorkha, December 21 A temporary vehicle crossing has been opened over the Budhi Gandaki River at Soti in Ward 3 of Aarughat Rural Municipality by laying concrete pipes across the river. Aarughat Rural Municipality Chairperson Raju Gurung said the pipes had bee...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/temporary-vehicle-crossing-established-over-budhi-gandaki-river-using-concrete-pipes.html"
+    },
+    {
+      "id": "act-live-4",
+      "category": "Domestic & Ministries",
+      "time": "Dec 21, 2026",
+      "agency": "OnlineKhabar",
+      "title": "How much does a Nepal Rastra Bank governor earn?",
+      "summary": "Kathmandu, December 21 Every Nepali banknote in circulation carries the signature of the governor of Nepal Rastra Bank (NRB). But how much does the person heading the country’s central bank earn in salary and allowances? It may seem natural to assume that the ...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/nepal-rastra-bank-governor-salary.html"
+    },
+    {
+      "id": "act-live-5",
+      "category": "Domestic & Ministries",
+      "time": "Dec 21, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Bhirkot Municipality generates Rs 7.95 million from waste management in 6 years",
+      "summary": "Syangja, December 21 While waste management remains a major challenge for most local governments in Syangja, Bhirkot Municipality has turned waste into a source of revenue. Through waste segregation, organic fertiliser production, the sale of recyclable materi...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/bhirkot-municipality-generates-rs-7-95-million-from-waste-management-in-6-years.html"
+    },
+    {
+      "id": "act-live-6",
+      "category": "Judiciary & Law",
+      "time": "Dec 21, 2026",
+      "agency": "OnlineKhabar",
+      "title": "2 killed in motorcycle collision in Dhangadhi",
+      "summary": "Dhangadhi, December 21 Two people have died after two motorcycles collided in Dhangadhi. According to police, the riders of both motorcycles died when a motorcycle bearing registration number Supa Pra 01014 Pa 2333 collided with another bearing number Supa Pra...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/2-killed-in-motorcycle-collision-in-dhangadhi.html"
+    },
+    {
+      "id": "act-live-7",
+      "category": "Domestic & Ministries",
+      "time": "Dec 21, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Sharada Municipality’s electricity subsidy programme to benefit 7,200 households",
+      "summary": "Salyan, December 21 Although the federal government has repeatedly raised the issue of providing free electricity, the policy has not been fully implemented. However, Sharada Municipality in Salyan district has introduced a programme under which the local gove...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/sharada-municipalitys-electricity-subsidy-programme-to-benefit-7200-households.html"
+    },
+    {
+      "id": "act-live-8",
+      "category": "Judiciary & Law",
+      "time": "Dec 21, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Indian woman arrested with 238 ampoules of narcotic drugs in Parsa",
+      "summary": "Kathmandu, December 21 An Indian woman has been arrested from Pokhariya in Parsa district with 238 ampoules of prohibited narcotic drugs. The arrested woman has been identified as 30-year-old Nirmala Devi, a resident of Bettiah in West Champaran district of Bi...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/indian-woman-arrested-with-238-ampoules-of-narcotic-drugs-in-parsa.html"
+    },
+    {
+      "id": "act-live-9",
+      "category": "Official & Diplomatic",
+      "time": "Dec 21, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Foreign minister visits site of attack that killed four Nepali peacekeepers in Syria",
+      "summary": "Kathmandu, December 21 Foreign Minister Shishir Khanal has visited the site in Syria where four Nepali peacekeepers were killed in an attack on a United Nations peacekeeping camp, calling for an independent and impartial investigation led by the United Nations...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/foreign-minister-site-of-attack-syria.html"
+    },
+    {
+      "id": "act-live-10",
       "category": "Domestic & Ministries",
       "time": "Dec 21, 2026",
       "agency": "OnlineKhabar",
@@ -26,7 +126,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/rising-human-wildlife-conflict-chitwan.html"
     },
     {
-      "id": "act-live-1",
+      "id": "act-live-11",
       "category": "Judiciary & Law",
       "time": "Dec 21, 2026",
       "agency": "OnlineKhabar",
@@ -34,106 +134,6 @@
       "summary": "Kathmandu, December 21 The government has proposed forming a separate commission to investigate incidents related to the Gen Z movement, with authority extending to cases currently pending before courts at any level. A proposed ordinance, currently under consi...",
       "sourceName": "OnlineKhabar",
       "sourceUrl": "https://english.onlinekhabar.com/commission-investigate-gen-z-movement.html"
-    },
-    {
-      "id": "act-live-2",
-      "category": "Domestic & Ministries",
-      "time": "Dec 21, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Opposition parties seek ruling bloc’s support for proposals in special House session",
-      "summary": "Kathmandu, December 20 Opposition parties have sought the support of the ruling party to jointly prepare proposals for discussion in the House of Representatives session called following their petition to the President. The opposition parties are preparing to ...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/opposition-parties-seek-ruling-support.html"
-    },
-    {
-      "id": "act-live-3",
-      "category": "Domestic & Ministries",
-      "time": "Dec 21, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Govt designates eight laboratories for meat inspection and animal testing",
-      "summary": "Kathmandu, December 20 The government has designated eight laboratories across the country to carry out meat inspection, animal breed identification and veterinary drug residue testing. According to the National Animal Disease Control and Public Health Protect...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/govt-designates-labs-meat-inspection.html"
-    },
-    {
-      "id": "act-live-4",
-      "category": "Domestic & Ministries",
-      "time": "Dec 21, 2026",
-      "agency": "OnlineKhabar",
-      "title": "SEE exams may shift to provincial governments under proposed curriculum framework",
-      "summary": "Kathmandu, December 20 A task force formed to revise the National Curriculum Framework for School Education has proposed transferring the responsibility for conducting and certifying the Secondary Education Examination (SEE) to provincial governments. The task...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/see-exams-may-shift-to-province.html"
-    },
-    {
-      "id": "act-live-5",
-      "category": "Domestic & Ministries",
-      "time": "Dec 21, 2026",
-      "agency": "OnlineKhabar",
-      "title": "DDC raises milk prices by up to Rs 20 per litre, drawing consumer backlash",
-      "summary": "Kathmandu, December 20 Consumers in Nepal are facing a steep increase in milk prices, with the state-owned Dairy Development Corporation (DDC) raising retail rates by up to Rs 20 per litre, despite farmers receiving an increase of only Rs 7 to Rs 8 per litre f...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/ddc-raises-milk-prices.html"
-    },
-    {
-      "id": "act-live-6",
-      "category": "Domestic & Ministries",
-      "time": "Dec 21, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Harka Sampang proposes early election with directly elected prime minister",
-      "summary": "Kathmandu, December 20 Shram Sanskriti Party Chair Harka Sampang has proposed holding a snap election to establish a system in which the prime minister is directly elected by voters. Speaking at an event in Kathmandu on Sunday, Sampang called for the dissoluti...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/harka-sampang-proposes-early-election-with-directly-elected-prime-minister.html"
-    },
-    {
-      "id": "act-live-7",
-      "category": "Media & Civic",
-      "time": "Dec 21, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Govt wrong to issue so many ordinances, says RSP spokesperson Kharel",
-      "summary": "Kathmandu, December 20 Rastriya Swatantra Party (RSP) spokesperson Jagadish Kharel has criticised the government for issuing ordinances in quick succession, saying the party believes the government should not have introduced so many laws through the ordinance ...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/govt-wrong-to-issue-so-many-ordinances-says-rsp-spokesperson-kharel.html"
-    },
-    {
-      "id": "act-live-8",
-      "category": "Domestic & Ministries",
-      "time": "Dec 21, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Opposition parties to meet again to finalise issues for parliamentary discussion",
-      "summary": "Kathmandu, December 20 Opposition parties are set to hold another meeting on Monday to decide on issues they will raise and proposals they will present for discussion in Parliament. The meeting is scheduled for 9:30 am at the Nepali Congress parliamentary part...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/opposition-parties-finalise-issues.html"
-    },
-    {
-      "id": "act-live-9",
-      "category": "Judiciary & Law",
-      "time": "Dec 21, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Why is Shankar Agrawal in jail despite Supreme Court’s bail order?",
-      "summary": "Kathmandu, December 20 The principle that “bail is the rule and jail the exception”, a long-established doctrine in criminal jurisprudence, has come under scrutiny in the case of 70-year-old industrialist Shankar Agrawal, who was sent to judicial custody by th...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/shankar-agrawal-jail-despite-bail-order.html"
-    },
-    {
-      "id": "act-live-10",
-      "category": "Domestic & Ministries",
-      "time": "Dec 21, 2026",
-      "agency": "OnlineKhabar",
-      "title": "SpaceX to attempt double catch in next Starship test flight",
-      "summary": "Kathmandu, December 20 SpaceX is preparing for its next Starship test flight on Sunday, aiming to catch both stages of its next-generation rocket after launch. The attempt follows a historic milestone last month, when the company successfully caught the spacec...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/spacex-attempt-double-catch.html"
-    },
-    {
-      "id": "act-live-11",
-      "category": "Domestic & Ministries",
-      "time": "Dec 21, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Damak View Tower to be developed as IT hub and technology city: Minister",
-      "summary": "Kathmandu, December 20 Infrastructure Development Minister Sunil Lamsal has said the Damak View Tower in Jhapa will be developed into an information technology (IT) hub and technology city. Lamsal made the announcement while inspecting the tower at Dapgachhi i...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/damak-view-tower-it-hub.html"
     }
   ],
   "protests": [
