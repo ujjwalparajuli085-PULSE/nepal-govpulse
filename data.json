@@ -3,20 +3,40 @@
   "bsDate": "७ मंसिर २०८३, सोमबार",
   "leadDispatch": {
     "kicker": "Lead Dispatch • OnlineKhabar",
-    "title": "Oli directs UML lawmakers to hold government accountable in Parliament",
-    "summary": "Kathmandu, December 21 The CPN-UML has decided to strongly challenge the government’s working style in the House of Representatives during the special session scheduled to begin on December 23. Speaking to journalists after a meeting of the party’s parliamenta...",
+    "title": "As study destinations shift, Nepal’s overseas education bill keeps rising",
+    "summary": "Kathmandu, December 21 Niranjan Humagain left Nepal for the United States 12 years ago to pursue opportunities that he felt were difficult to find at home. Today, working in the information technology sector, he has little intention of returning permanently. F...",
     "primaryLinkText": "Read on OnlineKhabar",
-    "primaryLinkUrl": "https://english.onlinekhabar.com/uml-question-govts-conduct.html"
+    "primaryLinkUrl": "https://english.onlinekhabar.com/nepal-overseas-education-bill-rising.html"
   },
   "breakingTicker": [
+    "As study destinations shift, Nepal’s overseas education bill keeps rising",
+    "Senior police officer awarded for arresting 29 people in drug cases in a month",
     "Oli directs UML lawmakers to hold government accountable in Parliament",
-    "OpenAI suspends experimental AI model after agents abandon assigned tasks",
-    "Finance Minister Wagle gives four-week deadline for reforms at Tribhuvan airport customs",
-    "2 killed in EV accident in Siraha"
+    "OpenAI suspends experimental AI model after agents abandon assigned tasks"
   ],
   "activities": [
     {
       "id": "act-live-0",
+      "category": "Domestic & Ministries",
+      "time": "Dec 21, 2026",
+      "agency": "OnlineKhabar",
+      "title": "As study destinations shift, Nepal’s overseas education bill keeps rising",
+      "summary": "Kathmandu, December 21 Niranjan Humagain left Nepal for the United States 12 years ago to pursue opportunities that he felt were difficult to find at home. Today, working in the information technology sector, he has little intention of returning permanently. F...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/nepal-overseas-education-bill-rising.html"
+    },
+    {
+      "id": "act-live-1",
+      "category": "Judiciary & Law",
+      "time": "Dec 21, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Senior police officer awarded for arresting 29 people in drug cases in a month",
+      "summary": "Kathmandu, December 21 Senior Sub-Inspector Balkrishna Sanjel of Nepal Police has been named the Best Police Officer of the Month for arresting 29 people in drug-related cases within a month. Sanjel, who is currently assigned to the Narcotics Control Bureau in...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/senior-police-officer-awarded.html"
+    },
+    {
+      "id": "act-live-4",
       "category": "Media & Civic",
       "time": "Dec 21, 2026",
       "agency": "OnlineKhabar",
@@ -26,7 +46,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/uml-question-govts-conduct.html"
     },
     {
-      "id": "act-live-1",
+      "id": "act-live-5",
       "category": "Domestic & Ministries",
       "time": "Dec 21, 2026",
       "agency": "OnlineKhabar",
@@ -36,7 +56,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/openai-suspend-experimental-ai-model.html"
     },
     {
-      "id": "act-live-2",
+      "id": "act-live-6",
       "category": "Domestic & Ministries",
       "time": "Dec 21, 2026",
       "agency": "OnlineKhabar",
@@ -46,7 +66,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/finance-minister-reforms-airport-customs.html"
     },
     {
-      "id": "act-live-3",
+      "id": "act-live-7",
       "category": "Domestic & Ministries",
       "time": "Dec 21, 2026",
       "agency": "OnlineKhabar",
@@ -56,7 +76,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/2-killed-in-ev-accident-in-siraha.html"
     },
     {
-      "id": "act-live-4",
+      "id": "act-live-8",
       "category": "Judiciary & Law",
       "time": "Dec 21, 2026",
       "agency": "OnlineKhabar",
@@ -66,7 +86,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/62-fires-in-jhapa-cause-property-damage-worth-over-rs-343-million-in-3-months.html"
     },
     {
-      "id": "act-live-5",
+      "id": "act-live-9",
       "category": "Domestic & Ministries",
       "time": "Dec 21, 2026",
       "agency": "OnlineKhabar",
@@ -76,7 +96,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/public-procurement-hurdles-threat-spending.html"
     },
     {
-      "id": "act-live-6",
+      "id": "act-live-10",
       "category": "Domestic & Ministries",
       "time": "Dec 21, 2026",
       "agency": "OnlineKhabar",
@@ -86,7 +106,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/nepse-falls-to-lowest-level-since-september-11.html"
     },
     {
-      "id": "act-live-7",
+      "id": "act-live-11",
       "category": "Judiciary & Law",
       "time": "Dec 21, 2026",
       "agency": "OnlineKhabar",
@@ -96,60 +116,51 @@
       "sourceUrl": "https://english.onlinekhabar.com/arrest-warrant-against-umesh-shrestha.html"
     },
     {
-      "id": "act-live-8",
-      "category": "Domestic & Ministries",
-      "time": "Dec 21, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Teku Hospital shifts to digital medical records system",
-      "summary": "When Himal Shrestha visited the outpatient department (OPD) of Sukraraj Tropical and Infectious Disease Hospital in Teku for treatment this time, he was no longer carrying the thick paper file he used to bring on previous visits. Nor was he carrying a bag full...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/teku-hospital-shifts-to-digital-medical-records-system.html"
-    },
-    {
-      "id": "act-live-9",
-      "category": "Domestic & Ministries",
-      "time": "Dec 21, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Pokhara Street Festival to begin on December 28",
-      "summary": "Kathmandu, December 21 Pokhara is set to welcome the New Year with the 28th Pokhara Street Festival. The Restaurant and Bar Association of Nepal (REBAN), Pokhara, is organising the five-day event from December 28 to January 1. It will take place along a stretc...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/pokhara-street-festival-december-28.html"
-    },
-    {
-      "id": "act-live-11",
-      "category": "Judiciary & Law",
-      "time": "Dec 21, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Body of missing girl found in Bajhang river",
-      "summary": "Dhangadhi, December 21 Police have recovered the body of a two-year-old girl who went missing after falling into a river in Bajhang. The body of Nisha Bohara of Bungal Municipality-5 was found near the Kalanga hydropower project, according to Police Inspector ...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/body-of-missing-girl-found.html"
-    },
-    {
       "id": "act-live-12",
       "category": "Domestic & Ministries",
       "time": "Dec 21, 2026",
       "agency": "Nepal News",
-      "title": "CG Electronics introduces LG’s New AI TV Lineup in Nepal",
-      "summary": "KATHMANDU: CG Electronics, the authorized distributor of LG Electronics in Nepal, has introduced LG’s new 2026 AI TV lineup in the Nepali market. The lineup includes LG OLED evo AI, QNED evo AI Mini LED, NANO 4K UHD AI and FHD Smart TV series, featuring advanc...",
+      "title": "Ebola outbreak in Congo kills 6,800 amid armed conflict",
+      "summary": "KATHMANDU: The death toll from the Ebola outbreak in the Democratic Republic of Congo has reached 6,800. The World Health Organization (WHO) reported that armed violence in the eastern part of the country is severely hampering efforts to contain the epidemic. ...",
       "sourceName": "Nepal News",
-      "sourceUrl": "https://english.nepalnews.com/s/science-technology/cg-electronics-introduces-lgs-new-ai-tv-lineup-in-nepal/"
+      "sourceUrl": "https://english.nepalnews.com/s/international/ebola-outbreak-in-congo-kills-6800-amid-armed-conflict/"
+    },
+    {
+      "id": "act-live-13",
+      "category": "Domestic & Ministries",
+      "time": "Dec 21, 2026",
+      "agency": "Nepal News",
+      "title": "Minister Mehta stresses preventive approach to healthcare",
+      "summary": "KATHMANDU: Minister for Health and Food Safety, Nisha Mehta, has underscored the importance of adopting preventive approach to healthcare rather than focusing solely on curative services. The Health Minister made the appeal while addressing a programme organiz...",
+      "sourceName": "Nepal News",
+      "sourceUrl": "https://english.nepalnews.com/s/health/minister-mehta-stresses-preventive-approach-to-healthcare/"
     }
   ],
   "protests": [
     {
-      "id": "prot-live-10",
+      "id": "prot-live-2",
       "zone": "National / Kathmandu",
       "location": "Kathmandu / Nepal",
       "date": "Dec 21, 2026",
-      "group": "Dr Govinda KC’s health deteriorates as govt remains silent on talks",
-      "demand": "Kathmandu, December 21 The health condition of medical reform activist Dr Govinda KC is deteriorating, with doctors warning that his condition is becoming critical as his hunger strike enters its 11th day. However, the government has yet to initiate formal dia...",
+      "group": "Sugarcane farmers announce relay hunger strike, mill shutdown over prices",
+      "demand": "Kathmandu, December 21 Sugarcane farmers dissatisfied with the minimum purchase price fixed by the government have announced a second phase of protests, including relay hunger strikes and the closure of sugar mills. A meeting of the Nepal Sugarcane Producers F...",
       "status": "Reported Today",
       "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/govinda-kc-health-deteriorates-2.html"
+      "sourceUrl": "https://english.onlinekhabar.com/sugarcane-farmers-announce-protest.html"
     },
     {
-      "id": "prot-live-16",
+      "id": "prot-live-3",
+      "zone": "National / Kathmandu",
+      "location": "Kathmandu / Nepal",
+      "date": "Dec 21, 2026",
+      "group": "Nepali Congress committee burns effigy, demands agriculture minister’s resignation",
+      "demand": "Kathmandu, December 21 The Kathmandu Metropolitan City Committee of the Nepali Congress staged a protest in Asan on Monday, burning an effigy of Agriculture Minister Geeta Chaudhary and demanding her resignation over the government’s failure to control rising ...",
+      "status": "Reported Today",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/congress-burns-effigy-agriculture-minister.html"
+    },
+    {
+      "id": "prot-live-18",
       "zone": "National / Kathmandu",
       "location": "Kathmandu / Nepal",
       "date": "Dec 21, 2026",
