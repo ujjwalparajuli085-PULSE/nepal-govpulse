@@ -3,20 +3,60 @@
   "bsDate": "७ मंसिर २०८३, सोमबार",
   "leadDispatch": {
     "kicker": "Lead Dispatch • OnlineKhabar",
-    "title": "Nepal thrash Kuwait to end World Cup Qualifier Play-off campaign with sixth consecutive win",
-    "summary": "Kathmandu, December 21 Nepal continued their impressive run in the ICC Cricket World Cup Qualifier Play-off, defeating Kuwait by 210 runs at Kirtipur on Monday. Batting first, Nepal posted 279/6 in their allotted 50 overs before bowling Kuwait out for just 69 ...",
+    "title": "Pokhara Street Festival to begin on December 28",
+    "summary": "Kathmandu, December 21 Pokhara is set to welcome the New Year with the 28th Pokhara Street Festival. The Restaurant and Bar Association of Nepal (REBAN), Pokhara, is organising the five-day event from December 28 to January 1. It will take place along a stretc...",
     "primaryLinkText": "Read on OnlineKhabar",
-    "primaryLinkUrl": "https://english.onlinekhabar.com/nepal-kuwait-world-cup-qualifier-playoff.html"
+    "primaryLinkUrl": "https://english.onlinekhabar.com/pokhara-street-festival-december-28.html"
   },
   "breakingTicker": [
-    "Nepal thrash Kuwait to end World Cup Qualifier Play-off campaign with sixth consecutive win",
-    "Supreme Court orders govt not to reduce retired police personnel’s pension benefits",
-    "Seized phones reveal suspicious dealings by government employees",
-    "Nepal Oil Corporation proposes merging gas firms into ‘single cylinder’ system"
+    "Pokhara Street Festival to begin on December 28",
+    "Body of missing girl found in Bajhang river",
+    "Minister Lamsal announces termination of Koshi Hospital building contract",
+    "‘Pension Patta’ earns Rs 103.9 million in 101 days"
   ],
   "activities": [
     {
       "id": "act-live-0",
+      "category": "Domestic & Ministries",
+      "time": "Dec 21, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Pokhara Street Festival to begin on December 28",
+      "summary": "Kathmandu, December 21 Pokhara is set to welcome the New Year with the 28th Pokhara Street Festival. The Restaurant and Bar Association of Nepal (REBAN), Pokhara, is organising the five-day event from December 28 to January 1. It will take place along a stretc...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/pokhara-street-festival-december-28.html"
+    },
+    {
+      "id": "act-live-2",
+      "category": "Judiciary & Law",
+      "time": "Dec 21, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Body of missing girl found in Bajhang river",
+      "summary": "Dhangadhi, December 21 Police have recovered the body of a two-year-old girl who went missing after falling into a river in Bajhang. The body of Nisha Bohara of Bungal Municipality-5 was found near the Kalanga hydropower project, according to Police Inspector ...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/body-of-missing-girl-found.html"
+    },
+    {
+      "id": "act-live-3",
+      "category": "Domestic & Ministries",
+      "time": "Dec 21, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Minister Lamsal announces termination of Koshi Hospital building contract",
+      "summary": "Biratnagar, December 21 Minister for Infrastructure Development Sunil Lamsal has announced the termination of the contract for an under-construction building at Koshi Hospital. Lamsal, who was in Koshi Province to inspect infrastructure projects, announced the...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/lamsal-announces-termination-koshi.html"
+    },
+    {
+      "id": "act-live-4",
+      "category": "Domestic & Ministries",
+      "time": "Dec 21, 2026",
+      "agency": "OnlineKhabar",
+      "title": "‘Pension Patta’ earns Rs 103.9 million in 101 days",
+      "summary": "Kathmandu, December 21 The Nepali film Pension Patta has grossed Rs 103.9 million as it completes 101 days in cinemas. Directed by Maotse Gurung and led by actor Dayahang Rai, the film was released on September 11. It held its ground despite competition from D...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/pension-patta-earns-rs-103-9-million.html"
+    },
+    {
+      "id": "act-live-5",
       "category": "Official & Diplomatic",
       "time": "Dec 21, 2026",
       "agency": "OnlineKhabar",
@@ -26,7 +66,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/nepal-kuwait-world-cup-qualifier-playoff.html"
     },
     {
-      "id": "act-live-1",
+      "id": "act-live-6",
       "category": "Judiciary & Law",
       "time": "Dec 21, 2026",
       "agency": "OnlineKhabar",
@@ -36,7 +76,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/supreme-court-not-reduce-retired-police-benefits.html"
     },
     {
-      "id": "act-live-2",
+      "id": "act-live-7",
       "category": "Judiciary & Law",
       "time": "Dec 21, 2026",
       "agency": "OnlineKhabar",
@@ -46,7 +86,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/phones-reveal-suspicious-dealings.html"
     },
     {
-      "id": "act-live-3",
+      "id": "act-live-8",
       "category": "Domestic & Ministries",
       "time": "Dec 21, 2026",
       "agency": "OnlineKhabar",
@@ -56,7 +96,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/merging-gas-single-cylinder-system.html"
     },
     {
-      "id": "act-live-4",
+      "id": "act-live-9",
       "category": "Official & Diplomatic",
       "time": "Dec 21, 2026",
       "agency": "OnlineKhabar",
@@ -66,7 +106,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/kailali-orders-fairs-by-5-pm.html"
     },
     {
-      "id": "act-live-5",
+      "id": "act-live-10",
       "category": "Judiciary & Law",
       "time": "Dec 21, 2026",
       "agency": "OnlineKhabar",
@@ -76,7 +116,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/police-officers-departmental-action.html"
     },
     {
-      "id": "act-live-6",
+      "id": "act-live-11",
       "category": "Domestic & Ministries",
       "time": "Dec 21, 2026",
       "agency": "OnlineKhabar",
@@ -86,67 +126,27 @@
       "sourceUrl": "https://english.onlinekhabar.com/nepal-bank-proposes-dividend.html"
     },
     {
-      "id": "act-live-7",
+      "id": "act-live-12",
       "category": "Judiciary & Law",
       "time": "Dec 21, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Woman dies in police custody at New Bus Park",
-      "summary": "Kathmandu, December 21 A woman has died while in the custody of the New Bus Park Police Sector in Kathmandu. According to SP Dan Bahadur Thapa of the District Police Range, Kathmandu, officers detained her at around 1:30 am on Monday. They acted on a call to t...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/woman-dies-in-police-custody.html"
-    },
-    {
-      "id": "act-live-8",
-      "category": "Domestic & Ministries",
-      "time": "Dec 21, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Four injured in Rolpa minibus accident",
-      "summary": "Kathmandu, December 21 Four people have been seriously injured after a minibus fell off a road in Rolpa. The Force minibus (Lu Pra 01-001 Ja 0001) was heading from Simleni to Sulichaur when the accident occurred. It took place on an unpaved interior road at Dh...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/four-injured-rolpa-minibus-accident.html"
-    },
-    {
-      "id": "act-live-9",
-      "category": "Domestic & Ministries",
-      "time": "Dec 21, 2026",
-      "agency": "OnlineKhabar",
-      "title": "11 companies reach final stages of IPO approval",
-      "summary": "Kathmandu, December 21 As many as 119 companies are currently in the pipeline of the Securities Board of Nepal (SEBON) awaiting approval for initial public offerings (IPOs). The board has divided them into six stages based on their progress in the approval pro...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/11-companies-ipo-approval.html"
-    },
-    {
-      "id": "act-live-10",
-      "category": "Official & Diplomatic",
-      "time": "Dec 21, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Veg Fest 2026 to be held in Boudha on December 25",
-      "summary": "Kathmandu, December 21 Sneha’s Care is organising the 6th Annual Veg Fest 2026 in Kathmandu on Friday to promote animal rights, animal welfare, environmental protection and plant-based food choices. The event will run from 10 am to 5 pm on December 25 at Utpal...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/veg-fest-2026-to-be-held.html"
-    },
-    {
-      "id": "act-live-11",
-      "category": "Media & Civic",
-      "time": "Dec 21, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Opposition to take floods, ordinances and Devanganj incident to Parliament",
-      "summary": "Kathmandu, December 21 Opposition parties are set to register resolutions, calling-attention motions, and motions of urgent public importance in Parliament. They believe the ruling Rastriya Swatantra Party (RSP) will also support these proposals. A joint meeti...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/opposition-to-take-floods-parliament.html"
+      "agency": "Nepal News",
+      "title": "Seven injured in Rolpa road accident",
+      "summary": "KATHMANDU: Seven people were injured when a passenger vehicle met with an accident in Rolpa today. Four of the injured are reported to be in critical condition, police said. According to Krishna Shrestha, Information Officer and Police Inspector at the Distric...",
+      "sourceName": "Nepal News",
+      "sourceUrl": "https://english.nepalnews.com/s/society/seven-injured-in-rolpa-road-accident/"
     }
   ],
   "protests": [
     {
-      "id": "prot-live-23",
+      "id": "prot-live-1",
       "zone": "National / Kathmandu",
       "location": "Kathmandu / Nepal",
-      "date": "Dec 20, 2026",
-      "group": "Syrian president expresses condolences over deaths of four Nepali peacekeepers, backs UN-led probe",
-      "demand": "DAMASCUS: The Syrian President Ahmad al-Sharaa has expressed deep sorrow over the deaths of four Nepali peacekeepers in an artillery strike on a United Nations Disengagement Observer Force (UNDOF) position in southern Syria and extended solidarity to the Gover...",
+      "date": "Dec 21, 2026",
+      "group": "Dr Govinda KC’s health deteriorates as govt remains silent on talks",
+      "demand": "Kathmandu, December 21 The health condition of medical reform activist Dr Govinda KC is deteriorating, with doctors warning that his condition is becoming critical as his hunger strike enters its 11th day. However, the government has yet to initiate formal dia...",
       "status": "Reported Today",
-      "sourceName": "Nepal News",
-      "sourceUrl": "https://english.nepalnews.com/s/diplomacy/syrian-president-expresses-condolences-over-deaths-of-four-nepali-peacekeepers-backs-un-led-probe/"
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/govinda-kc-health-deteriorates-2.html"
     }
   ],
   "rumors": [
