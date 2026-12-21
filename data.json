@@ -117,6 +117,16 @@
     },
     {
       "id": "act-live-12",
+      "category": "Domestic & Ministries",
+      "time": "Dec 21, 2026",
+      "agency": "Nepal News",
+      "title": "20th Chitwan Elephant cum Tourism Festival from Dec 26",
+      "summary": "KATHMANDU: The 20th Chitwan Elephant and Tourism Festival is going to be organised in Sauraha, the main touristic area of Chitwan, from December 26. The Regional Hotel Association Nepal, Chitwan, is organising the festival at Baghmara Ground of Ratnanagar Muni...",
+      "sourceName": "Nepal News",
+      "sourceUrl": "https://english.nepalnews.com/s/tourism/20th-chitwan-elephant-cum-tourism-festival-from-dec-26/"
+    },
+    {
+      "id": "act-live-13",
       "category": "Judiciary & Law",
       "time": "Dec 21, 2026",
       "agency": "Nepal News",
@@ -124,16 +134,6 @@
       "summary": "KATHMANDU: The Supreme Court has issued a mandamus order requiring Gandaki Province Chief Minister Surendra Raj Pandey to seek a vote of confidence from the provincial assembly within 30 days. A joint bench of judges Dr. Nahakul Subedi and Dr. Ratna Bahadur Ba...",
       "sourceName": "Nepal News",
       "sourceUrl": "https://english.nepalnews.com/s/politics/sc-orders-gandaki-chief-minister-to-seek-vote-of-confidence/"
-    },
-    {
-      "id": "act-live-13",
-      "category": "Domestic & Ministries",
-      "time": "Dec 21, 2026",
-      "agency": "Nepal News",
-      "title": "Chief Information Commissioner and Information Commissioners appointed",
-      "summary": "KATHMANDU: Hira Bahadur Gharti Magar has been appointed as the Chief Information Commissioner of the National Information Commission. In addition, Navaraj Pandey and Durga Kumari Karki have been appointed as Information Commissioners. The newly appointed Chief...",
-      "sourceName": "Nepal News",
-      "sourceUrl": "https://english.nepalnews.com/s/nation/chief-information-commissioner-and-information-commissioners-appointed/"
     }
   ],
   "protests": [
