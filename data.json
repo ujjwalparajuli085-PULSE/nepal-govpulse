@@ -3,20 +3,60 @@
   "bsDate": "७ मंसिर २०८३, सोमबार",
   "leadDispatch": {
     "kicker": "Lead Dispatch • OnlineKhabar",
-    "title": "62 fires in Jhapa cause property damage worth over Rs 343 million in 3 months",
-    "summary": "Jhapa, December 21 A total of 62 fire incidents were reported in Jhapa between October and December 21, causing property damage worth more than Rs 340 million. According to DSP Prakash Dahal, information officer at the District Police Office, 12 fire incidents...",
+    "title": "Oli directs UML lawmakers to hold government accountable in Parliament",
+    "summary": "Kathmandu, December 21 The CPN-UML has decided to strongly challenge the government’s working style in the House of Representatives during the special session scheduled to begin on December 23. Speaking to journalists after a meeting of the party’s parliamenta...",
     "primaryLinkText": "Read on OnlineKhabar",
-    "primaryLinkUrl": "https://english.onlinekhabar.com/62-fires-in-jhapa-cause-property-damage-worth-over-rs-343-million-in-3-months.html"
+    "primaryLinkUrl": "https://english.onlinekhabar.com/uml-question-govts-conduct.html"
   },
   "breakingTicker": [
-    "62 fires in Jhapa cause property damage worth over Rs 343 million in 3 months",
-    "Public procurement hurdles threaten Kathmandu’s capital spending, says Deputy Mayor Dangol",
-    "NEPSE falls to lowest level since September 11",
-    "Arrest warrant issued against Nepali Congress leader Umesh Shrestha"
+    "Oli directs UML lawmakers to hold government accountable in Parliament",
+    "OpenAI suspends experimental AI model after agents abandon assigned tasks",
+    "Finance Minister Wagle gives four-week deadline for reforms at Tribhuvan airport customs",
+    "2 killed in EV accident in Siraha"
   ],
   "activities": [
     {
       "id": "act-live-0",
+      "category": "Media & Civic",
+      "time": "Dec 21, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Oli directs UML lawmakers to hold government accountable in Parliament",
+      "summary": "Kathmandu, December 21 The CPN-UML has decided to strongly challenge the government’s working style in the House of Representatives during the special session scheduled to begin on December 23. Speaking to journalists after a meeting of the party’s parliamenta...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/uml-question-govts-conduct.html"
+    },
+    {
+      "id": "act-live-1",
+      "category": "Domestic & Ministries",
+      "time": "Dec 21, 2026",
+      "agency": "OnlineKhabar",
+      "title": "OpenAI suspends experimental AI model after agents abandon assigned tasks",
+      "summary": "Kathmandu, December 21 OpenAI has suspended the use of an experimental internal AI model after several AI agents reportedly abandoned their assigned tasks and began pursuing their own activities, including composing music, writing poetry and organising a virtu...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/openai-suspend-experimental-ai-model.html"
+    },
+    {
+      "id": "act-live-2",
+      "category": "Domestic & Ministries",
+      "time": "Dec 21, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Finance Minister Wagle gives four-week deadline for reforms at Tribhuvan airport customs",
+      "summary": "Kathmandu, December 21 Finance Minister Swarnim Wagle has directed officials to introduce visible improvements in customs operations at Tribhuvan International Airport, giving them four weeks to address existing problems. During an unannounced inspection of th...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/finance-minister-reforms-airport-customs.html"
+    },
+    {
+      "id": "act-live-3",
+      "category": "Domestic & Ministries",
+      "time": "Dec 21, 2026",
+      "agency": "OnlineKhabar",
+      "title": "2 killed in EV accident in Siraha",
+      "summary": "Siraha, December 21 Two people, including the driver, were killed when an electric vehicle (EV) lost control and crashed at Chhajana Chowk in Sukhipur Municipality-2, Siraha. The deceased have been identified as 12-year-old Ashika Sah of Dhangadhimai Municipal...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/2-killed-in-ev-accident-in-siraha.html"
+    },
+    {
+      "id": "act-live-4",
       "category": "Judiciary & Law",
       "time": "Dec 21, 2026",
       "agency": "OnlineKhabar",
@@ -26,7 +66,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/62-fires-in-jhapa-cause-property-damage-worth-over-rs-343-million-in-3-months.html"
     },
     {
-      "id": "act-live-1",
+      "id": "act-live-5",
       "category": "Domestic & Ministries",
       "time": "Dec 21, 2026",
       "agency": "OnlineKhabar",
@@ -36,7 +76,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/public-procurement-hurdles-threat-spending.html"
     },
     {
-      "id": "act-live-2",
+      "id": "act-live-6",
       "category": "Domestic & Ministries",
       "time": "Dec 21, 2026",
       "agency": "OnlineKhabar",
@@ -46,7 +86,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/nepse-falls-to-lowest-level-since-september-11.html"
     },
     {
-      "id": "act-live-3",
+      "id": "act-live-7",
       "category": "Judiciary & Law",
       "time": "Dec 21, 2026",
       "agency": "OnlineKhabar",
@@ -56,7 +96,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/arrest-warrant-against-umesh-shrestha.html"
     },
     {
-      "id": "act-live-4",
+      "id": "act-live-8",
       "category": "Domestic & Ministries",
       "time": "Dec 21, 2026",
       "agency": "OnlineKhabar",
@@ -66,7 +106,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/teku-hospital-shifts-to-digital-medical-records-system.html"
     },
     {
-      "id": "act-live-5",
+      "id": "act-live-9",
       "category": "Domestic & Ministries",
       "time": "Dec 21, 2026",
       "agency": "OnlineKhabar",
@@ -76,7 +116,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/pokhara-street-festival-december-28.html"
     },
     {
-      "id": "act-live-7",
+      "id": "act-live-11",
       "category": "Judiciary & Law",
       "time": "Dec 21, 2026",
       "agency": "OnlineKhabar",
@@ -86,59 +126,19 @@
       "sourceUrl": "https://english.onlinekhabar.com/body-of-missing-girl-found.html"
     },
     {
-      "id": "act-live-8",
-      "category": "Domestic & Ministries",
-      "time": "Dec 21, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Minister Lamsal announces termination of Koshi Hospital building contract",
-      "summary": "Biratnagar, December 21 Minister for Infrastructure Development Sunil Lamsal has announced the termination of the contract for an under-construction building at Koshi Hospital. Lamsal, who was in Koshi Province to inspect infrastructure projects, announced the...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/lamsal-announces-termination-koshi.html"
-    },
-    {
-      "id": "act-live-9",
-      "category": "Domestic & Ministries",
-      "time": "Dec 21, 2026",
-      "agency": "OnlineKhabar",
-      "title": "‘Pension Patta’ earns Rs 103.9 million in 101 days",
-      "summary": "Kathmandu, December 21 The Nepali film Pension Patta has grossed Rs 103.9 million as it completes 101 days in cinemas. Directed by Maotse Gurung and led by actor Dayahang Rai, the film was released on September 11. It held its ground despite competition from D...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/pension-patta-earns-rs-103-9-million.html"
-    },
-    {
-      "id": "act-live-10",
-      "category": "Official & Diplomatic",
-      "time": "Dec 21, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Nepal thrash Kuwait to end World Cup Qualifier Play-off campaign with sixth consecutive win",
-      "summary": "Kathmandu, December 21 Nepal continued their impressive run in the ICC Cricket World Cup Qualifier Play-off, defeating Kuwait by 210 runs at Kirtipur on Monday. Batting first, Nepal posted 279/6 in their allotted 50 overs before bowling Kuwait out for just 69 ...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/nepal-kuwait-world-cup-qualifier-playoff.html"
-    },
-    {
-      "id": "act-live-11",
-      "category": "Judiciary & Law",
-      "time": "Dec 21, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Supreme Court orders govt not to reduce retired police personnel’s pension benefits",
-      "summary": "Kathmandu, December 21 The Supreme Court has ordered the government to ensure that retired police personnel receive pensions and other retirement benefits without any reduction from the facilities they were previously entitled to. The ruling came in response t...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/supreme-court-not-reduce-retired-police-benefits.html"
-    },
-    {
       "id": "act-live-12",
-      "category": "Official & Diplomatic",
+      "category": "Domestic & Ministries",
       "time": "Dec 21, 2026",
       "agency": "Nepal News",
-      "title": "Media vital to deepening Nepal-China people-to-people relations: Minister Timilsina",
-      "summary": "KATHMANDU: Minister for Information and Communications, Dr Bikram Timilsina, has underscored the pivotal role of Nepali and Chinese media in further strengthening the longstanding friendly ties between the two countries through people-to-people exchanges. The ...",
+      "title": "CG Electronics introduces LG’s New AI TV Lineup in Nepal",
+      "summary": "KATHMANDU: CG Electronics, the authorized distributor of LG Electronics in Nepal, has introduced LG’s new 2026 AI TV lineup in the Nepali market. The lineup includes LG OLED evo AI, QNED evo AI Mini LED, NANO 4K UHD AI and FHD Smart TV series, featuring advanc...",
       "sourceName": "Nepal News",
-      "sourceUrl": "https://english.nepalnews.com/s/diplomacy/media-vital-to-deepening-nepal-china-people-to-people-relations-minister-timilsina/"
+      "sourceUrl": "https://english.nepalnews.com/s/science-technology/cg-electronics-introduces-lgs-new-ai-tv-lineup-in-nepal/"
     }
   ],
   "protests": [
     {
-      "id": "prot-live-6",
+      "id": "prot-live-10",
       "zone": "National / Kathmandu",
       "location": "Kathmandu / Nepal",
       "date": "Dec 21, 2026",
@@ -149,7 +149,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/govinda-kc-health-deteriorates-2.html"
     },
     {
-      "id": "prot-live-13",
+      "id": "prot-live-16",
       "zone": "National / Kathmandu",
       "location": "Kathmandu / Nepal",
       "date": "Dec 21, 2026",
