@@ -3,20 +3,30 @@
   "bsDate": "७ मंसिर २०८३, सोमबार",
   "leadDispatch": {
     "kicker": "Lead Dispatch • OnlineKhabar",
-    "title": "As study destinations shift, Nepal’s overseas education bill keeps rising",
-    "summary": "Kathmandu, December 21 Niranjan Humagain left Nepal for the United States 12 years ago to pursue opportunities that he felt were difficult to find at home. Today, working in the information technology sector, he has little intention of returning permanently. F...",
+    "title": "RSP bars Khagendra Sunar from performing duties as central committee member",
+    "summary": "Kathmandu, December 21 The Rastriya Swatantra Party (RSP) has barred lawmaker Khagendra Sunar from carrying out his duties as a central committee member until further notice. The decision was taken at a Central Secretariat meeting on Monday afternoon, party sp...",
     "primaryLinkText": "Read on OnlineKhabar",
-    "primaryLinkUrl": "https://english.onlinekhabar.com/nepal-overseas-education-bill-rising.html"
+    "primaryLinkUrl": "https://english.onlinekhabar.com/rsp-bars-khagendra-sunar-central-committee-member.html"
   },
   "breakingTicker": [
+    "RSP bars Khagendra Sunar from performing duties as central committee member",
     "As study destinations shift, Nepal’s overseas education bill keeps rising",
     "Senior police officer awarded for arresting 29 people in drug cases in a month",
-    "Oli directs UML lawmakers to hold government accountable in Parliament",
-    "OpenAI suspends experimental AI model after agents abandon assigned tasks"
+    "Oli directs UML lawmakers to hold government accountable in Parliament"
   ],
   "activities": [
     {
       "id": "act-live-0",
+      "category": "Domestic & Ministries",
+      "time": "Dec 21, 2026",
+      "agency": "OnlineKhabar",
+      "title": "RSP bars Khagendra Sunar from performing duties as central committee member",
+      "summary": "Kathmandu, December 21 The Rastriya Swatantra Party (RSP) has barred lawmaker Khagendra Sunar from carrying out his duties as a central committee member until further notice. The decision was taken at a Central Secretariat meeting on Monday afternoon, party sp...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/rsp-bars-khagendra-sunar-central-committee-member.html"
+    },
+    {
+      "id": "act-live-1",
       "category": "Domestic & Ministries",
       "time": "Dec 21, 2026",
       "agency": "OnlineKhabar",
@@ -26,7 +36,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/nepal-overseas-education-bill-rising.html"
     },
     {
-      "id": "act-live-1",
+      "id": "act-live-2",
       "category": "Judiciary & Law",
       "time": "Dec 21, 2026",
       "agency": "OnlineKhabar",
@@ -36,7 +46,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/senior-police-officer-awarded.html"
     },
     {
-      "id": "act-live-4",
+      "id": "act-live-5",
       "category": "Media & Civic",
       "time": "Dec 21, 2026",
       "agency": "OnlineKhabar",
@@ -46,7 +56,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/uml-question-govts-conduct.html"
     },
     {
-      "id": "act-live-5",
+      "id": "act-live-6",
       "category": "Domestic & Ministries",
       "time": "Dec 21, 2026",
       "agency": "OnlineKhabar",
@@ -56,7 +66,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/openai-suspend-experimental-ai-model-eim1.html"
     },
     {
-      "id": "act-live-6",
+      "id": "act-live-7",
       "category": "Domestic & Ministries",
       "time": "Dec 21, 2026",
       "agency": "OnlineKhabar",
@@ -66,7 +76,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/finance-minister-reforms-airport-customs.html"
     },
     {
-      "id": "act-live-7",
+      "id": "act-live-8",
       "category": "Domestic & Ministries",
       "time": "Dec 21, 2026",
       "agency": "OnlineKhabar",
@@ -76,7 +86,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/2-killed-in-ev-accident-in-siraha.html"
     },
     {
-      "id": "act-live-8",
+      "id": "act-live-9",
       "category": "Judiciary & Law",
       "time": "Dec 21, 2026",
       "agency": "OnlineKhabar",
@@ -86,7 +96,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/62-fires-in-jhapa-cause-property-damage-worth-over-rs-343-million-in-3-months.html"
     },
     {
-      "id": "act-live-9",
+      "id": "act-live-10",
       "category": "Domestic & Ministries",
       "time": "Dec 21, 2026",
       "agency": "OnlineKhabar",
@@ -96,7 +106,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/public-procurement-hurdles-threat-spending.html"
     },
     {
-      "id": "act-live-10",
+      "id": "act-live-11",
       "category": "Domestic & Ministries",
       "time": "Dec 21, 2026",
       "agency": "OnlineKhabar",
@@ -106,17 +116,17 @@
       "sourceUrl": "https://english.onlinekhabar.com/nepse-falls-to-lowest-level-since-september-11.html"
     },
     {
-      "id": "act-live-11",
+      "id": "act-live-12",
       "category": "Judiciary & Law",
       "time": "Dec 21, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Arrest warrant issued against Nepali Congress leader Umesh Shrestha",
-      "summary": "Kathmandu, December 21 The Kathmandu District Court on Monday issued an arrest warrant against Nepali Congress leader Umesh Shrestha in connection with the Inam Sapkota case. A police team has reached Shrestha’s residence in Sanepa to arrest him. According to ...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/arrest-warrant-against-umesh-shrestha.html"
+      "agency": "Nepal News",
+      "title": "SC orders Gandaki chief minister to seek vote of confidence",
+      "summary": "KATHMANDU: The Supreme Court has issued a mandamus order requiring Gandaki Province Chief Minister Surendra Raj Pandey to seek a vote of confidence from the provincial assembly within 30 days. A joint bench of judges Dr. Nahakul Subedi and Dr. Ratna Bahadur Ba...",
+      "sourceName": "Nepal News",
+      "sourceUrl": "https://english.nepalnews.com/s/politics/sc-orders-gandaki-chief-minister-to-seek-vote-of-confidence/"
     },
     {
-      "id": "act-live-12",
+      "id": "act-live-13",
       "category": "Domestic & Ministries",
       "time": "Dec 21, 2026",
       "agency": "Nepal News",
@@ -124,21 +134,11 @@
       "summary": "KATHMANDU: Hira Bahadur Gharti Magar has been appointed as the Chief Information Commissioner of the National Information Commission. In addition, Navaraj Pandey and Durga Kumari Karki have been appointed as Information Commissioners. The newly appointed Chief...",
       "sourceName": "Nepal News",
       "sourceUrl": "https://english.nepalnews.com/s/nation/chief-information-commissioner-and-information-commissioners-appointed/"
-    },
-    {
-      "id": "act-live-13",
-      "category": "Domestic & Ministries",
-      "time": "Dec 21, 2026",
-      "agency": "Nepal News",
-      "title": "Sri Lanka’s inflation rises to 9.8 pct in November",
-      "summary": "COLOMBO: Sri Lanka’s headline inflation, measured by the National Consumer Price Index (NCPI), rose to 9.8 percent in November from 8.5 percent in October, the Department of Census and Statistics said. Food inflation accelerated to 9.6 percent from 7.2 percent...",
-      "sourceName": "Nepal News",
-      "sourceUrl": "https://english.nepalnews.com/s/south-asia/sri-lankas-inflation-rises-to-9-8-pct-in-november/"
     }
   ],
   "protests": [
     {
-      "id": "prot-live-2",
+      "id": "prot-live-3",
       "zone": "National / Kathmandu",
       "location": "Kathmandu / Nepal",
       "date": "Dec 21, 2026",
@@ -149,7 +149,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/sugarcane-farmers-announce-protest.html"
     },
     {
-      "id": "prot-live-3",
+      "id": "prot-live-4",
       "zone": "National / Kathmandu",
       "location": "Kathmandu / Nepal",
       "date": "Dec 21, 2026",
@@ -158,17 +158,6 @@
       "status": "Reported Today",
       "sourceName": "OnlineKhabar",
       "sourceUrl": "https://english.onlinekhabar.com/congress-burns-effigy-agriculture-minister.html"
-    },
-    {
-      "id": "prot-live-23",
-      "zone": "National / Kathmandu",
-      "location": "Kathmandu / Nepal",
-      "date": "Dec 21, 2026",
-      "group": "Progressive Front rifts deepen after Madhesh government fall",
-      "demand": "DHANUSHA: The Progressive Front, which has been running protests and awareness campaigns against the federal government, is now embroiled in internal dispute. Disputes and clashes began among the parties affiliated with the front after the People’s Socialist P...",
-      "status": "Reported Today",
-      "sourceName": "Nepal News",
-      "sourceUrl": "https://english.nepalnews.com/s/politics/progressive-front-rifts-deepen-after-madhesh-government-fall/"
     }
   ],
   "rumors": [
