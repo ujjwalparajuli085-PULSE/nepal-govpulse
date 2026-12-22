@@ -3,20 +3,50 @@
   "bsDate": "७ मंसिर २०८३, सोमबार",
   "leadDispatch": {
     "kicker": "Lead Dispatch • OnlineKhabar",
-    "title": "Declining marks at Pulchowk Campus prompt calls for review of evaluation system",
-    "summary": "Kathmandu, December 22 Students at Pulchowk Campus under the Institute of Engineering (IOE) have recorded a declining trend in examination marks, prompting the Free Students’ Union (FSU) to question the fairness and transparency of the institution’s evaluation...",
+    "title": "Govt to use public and private land to resettle Rasuwa, Nuwakot flood victims",
+    "summary": "Kathmandu, December 22 The government has approved land arrangements for the permanent resettlement of people displaced by floods in Rasuwa and Nuwakot districts. The decisions were taken at a Cabinet meeting held at the Office of the Prime Minister and Counci...",
     "primaryLinkText": "Read on OnlineKhabar",
-    "primaryLinkUrl": "https://english.onlinekhabar.com/pulchowk-campus-marks-declining.html"
+    "primaryLinkUrl": "https://english.onlinekhabar.com/govt-public-private-land-flood-victims.html"
   },
   "breakingTicker": [
-    "Declining marks at Pulchowk Campus prompt calls for review of evaluation system",
-    "Former FNJ president Taranath Dahal joins RSP, appointed Training Department secretary",
-    "Risk of glacial lake outburst floods and landslides from China to Nepal increasing, says disaster analyst Dulal",
-    "Fugitive arrested over Rs 5.34 million in fines and damages"
+    "Govt to use public and private land to resettle Rasuwa, Nuwakot flood victims",
+    "Court rejects Cholendra Rana’s arrest warrant, police summon him for questioning",
+    "Govt scraps Department of Railways, transfers its functions to Railway Board",
+    "Declining marks at Pulchowk Campus prompt calls for review of evaluation system"
   ],
   "activities": [
     {
       "id": "act-live-0",
+      "category": "Domestic & Ministries",
+      "time": "Dec 22, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Govt to use public and private land to resettle Rasuwa, Nuwakot flood victims",
+      "summary": "Kathmandu, December 22 The government has approved land arrangements for the permanent resettlement of people displaced by floods in Rasuwa and Nuwakot districts. The decisions were taken at a Cabinet meeting held at the Office of the Prime Minister and Counci...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/govt-public-private-land-flood-victims.html"
+    },
+    {
+      "id": "act-live-1",
+      "category": "Judiciary & Law",
+      "time": "Dec 22, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Court rejects Cholendra Rana’s arrest warrant, police summon him for questioning",
+      "summary": "Kathmandu, December 22 The Kathmandu District Police Range has summoned former Chief Justice Cholendra Rana for questioning in connection with three alleged offences linked to the Inam Sapkota case. Police have asked Rana to appear at the police office at 10 a...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/cholendra-ranas-police-summon.html"
+    },
+    {
+      "id": "act-live-2",
+      "category": "Domestic & Ministries",
+      "time": "Dec 22, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Govt scraps Department of Railways, transfers its functions to Railway Board",
+      "summary": "Kathmandu, December 22 The government has decided to scrap the Department of Railways. A Cabinet meeting held on Tuesday afternoon took the decision, Communications Minister Bikram Timilsina said. According to the Cabinet decision, the department will be scrap...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/govt-scraps-department-of-railways.html"
+    },
+    {
+      "id": "act-live-3",
       "category": "Domestic & Ministries",
       "time": "Dec 22, 2026",
       "agency": "OnlineKhabar",
@@ -26,7 +56,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/pulchowk-campus-marks-declining.html"
     },
     {
-      "id": "act-live-1",
+      "id": "act-live-4",
       "category": "Media & Civic",
       "time": "Dec 22, 2026",
       "agency": "OnlineKhabar",
@@ -36,7 +66,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/former-fnj-president-taranath-dahal-joins-rsp-appointed-training-department-secretary.html"
     },
     {
-      "id": "act-live-2",
+      "id": "act-live-5",
       "category": "Official & Diplomatic",
       "time": "Dec 22, 2026",
       "agency": "OnlineKhabar",
@@ -46,7 +76,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/risk-of-glacial-lake-outburst-floods-and-landslides-from-china-to-nepal-increasing-says-disaster-analyst-dulal.html"
     },
     {
-      "id": "act-live-3",
+      "id": "act-live-6",
       "category": "Judiciary & Law",
       "time": "Dec 22, 2026",
       "agency": "OnlineKhabar",
@@ -56,7 +86,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/fugitive-arrested-over-rs-5-34-million-in-fines-and-damages.html"
     },
     {
-      "id": "act-live-4",
+      "id": "act-live-7",
       "category": "Domestic & Ministries",
       "time": "Dec 22, 2026",
       "agency": "OnlineKhabar",
@@ -66,7 +96,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/ku-appoints-chancellors-representative-paving-the-way-for-permanent-staff-recruitment-and-promotions.html"
     },
     {
-      "id": "act-live-5",
+      "id": "act-live-8",
       "category": "Domestic & Ministries",
       "time": "Dec 22, 2026",
       "agency": "OnlineKhabar",
@@ -76,7 +106,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/nrns-nepali-driving-licence-category.html"
     },
     {
-      "id": "act-live-6",
+      "id": "act-live-9",
       "category": "Media & Civic",
       "time": "Dec 22, 2026",
       "agency": "OnlineKhabar",
@@ -86,7 +116,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/minister-lamsal-clarifies-hang-contractors-remark-says-law-will-hold-them-accountable.html"
     },
     {
-      "id": "act-live-7",
+      "id": "act-live-10",
       "category": "Domestic & Ministries",
       "time": "Dec 22, 2026",
       "agency": "OnlineKhabar",
@@ -96,7 +126,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/nepal-tea-festival-held-in-colorado-to-promote-ilam-tea-in-the-us.html"
     },
     {
-      "id": "act-live-8",
+      "id": "act-live-11",
       "category": "Domestic & Ministries",
       "time": "Dec 22, 2026",
       "agency": "OnlineKhabar",
@@ -104,36 +134,6 @@
       "summary": "Kathmandu, December 22 Rastriya Swatantra Party (RSP) lawmaker Vidushi Rana has said that revenue leakage cannot be controlled through the enactment and amendment of laws alone, stressing the need for an effective monitoring system. Speaking at a meeting of th...",
       "sourceName": "OnlineKhabar",
       "sourceUrl": "https://english.onlinekhabar.com/revenue-leakage-will-persist-without-action-against-errant-traders-says-rsp-lawmaker-rana.html"
-    },
-    {
-      "id": "act-live-9",
-      "category": "Domestic & Ministries",
-      "time": "Dec 22, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Parliamentary committee directs govt to address concerns of Bancharedanda landfill-affected residents",
-      "summary": "Kathmandu, December 22 The Infrastructure Development Committee of the House of Representatives has directed the government to ensure proper management of residents affected by the sanitary landfill site at Bancharedanda. A meeting of the committee held at Sin...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/parliamentary-committee-directs-govt-to-address-concerns-of-bancharedanda-landfill-affected-residents.html"
-    },
-    {
-      "id": "act-live-10",
-      "category": "Judiciary & Law",
-      "time": "Dec 22, 2026",
-      "agency": "OnlineKhabar",
-      "title": "CIB submits report on DDC irregularities, recommends prosecution of 51 individuals and eight firms",
-      "summary": "Kathmandu, December 22 The Central Investigation Bureau (CIB) of Nepal Police has submitted an investigation report to the government attorney’s office over alleged financial irregularities at the state-owned Dairy Development Corporation (DDC), involving ille...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/cib-submits-report-on-ddc-irregularities-recommends-prosecution-of-51-individuals-and-eight-firms.html"
-    },
-    {
-      "id": "act-live-11",
-      "category": "Domestic & Ministries",
-      "time": "Dec 22, 2026",
-      "agency": "OnlineKhabar",
-      "title": "NEPSE rises 7.52 points as trading volume increases to Rs 3.53 billion",
-      "summary": "Kathmandu, December 22 The Nepal Stock Exchange (NEPSE) index rose by 7.52 points to close at 2,568 points on Tuesday, supported by strong gains in the banking sector. The index had fallen by 10.14 points on the previous trading day, reaching its lowest level ...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/nepse-rises-7-52-points-as-trading-volume-increases-to-rs-3-53-billion.html"
     }
   ],
   "protests": [
