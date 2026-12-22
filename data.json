@@ -3,20 +3,50 @@
   "bsDate": "७ मंसिर २०८३, सोमबार",
   "leadDispatch": {
     "kicker": "Lead Dispatch • OnlineKhabar",
-    "title": "Dhankuta all set for 14th Bhedetar Food Festival",
-    "summary": "Dhankuta, December 22 The 14th Bhedetar Food Festival will be held in Bhedetar, a major tourist destination in Koshi Province’s Dhankuta district, from December 31 to January 2. The Hotel Association Bhedetar is organising the three-day festival to mark the be...",
+    "title": "Traffic police impound 1,513 motorcycles with modified silencers in 38-day crackdown",
+    "summary": "Kathmandu, December 22 Traffic police have impounded 1,513 motorcycles fitted with modified silencers during a 38-day crackdown on noise pollution in the Kathmandu Valley. The campaign was launched on November 12 in response to growing public complaints about ...",
     "primaryLinkText": "Read on OnlineKhabar",
-    "primaryLinkUrl": "https://english.onlinekhabar.com/dhankuta-all-set-for-14th-bhedetar-food-festival.html"
+    "primaryLinkUrl": "https://english.onlinekhabar.com/police-impound-modified-silencer.html"
   },
   "breakingTicker": [
-    "Dhankuta all set for 14th Bhedetar Food Festival",
-    "When AI creates, what happens to children’s creativity?",
-    "Bodies of 4 Nepali peacekeepers killed in Syria to arrive in Kathmandu on Wednesday",
-    "15 police officers selected for staff college course"
+    "Traffic police impound 1,513 motorcycles with modified silencers in 38-day crackdown",
+    "Bagmati distributes THC test kits to strengthen drug screening of drivers",
+    "How vulnerable is Nepal to MERS coronavirus after cases emerge in China?",
+    "Dhankuta all set for 14th Bhedetar Food Festival"
   ],
   "activities": [
     {
       "id": "act-live-0",
+      "category": "Judiciary & Law",
+      "time": "Dec 22, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Traffic police impound 1,513 motorcycles with modified silencers in 38-day crackdown",
+      "summary": "Kathmandu, December 22 Traffic police have impounded 1,513 motorcycles fitted with modified silencers during a 38-day crackdown on noise pollution in the Kathmandu Valley. The campaign was launched on November 12 in response to growing public complaints about ...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/police-impound-modified-silencer.html"
+    },
+    {
+      "id": "act-live-1",
+      "category": "Judiciary & Law",
+      "time": "Dec 22, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Bagmati distributes THC test kits to strengthen drug screening of drivers",
+      "summary": "Hetauda, December 22 The Bagmati Province Government has provided 2,500 Tetrahydrocannabinol (THC) test kits to traffic police in Makawanpur and Chitwan districts to strengthen drug testing among drivers and help reduce road accidents. At a programme held in H...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/thc-test-kits-drug-screening-drivers.html"
+    },
+    {
+      "id": "act-live-2",
+      "category": "Official & Diplomatic",
+      "time": "Dec 22, 2026",
+      "agency": "OnlineKhabar",
+      "title": "How vulnerable is Nepal to MERS coronavirus after cases emerge in China?",
+      "summary": "Middle East respiratory syndrome (MERS) coronavirus has been detected in Urumqi, Xinjiang, China, just a few days ago. On December 18, China’s National Disease Control and Prevention Administration informed the World Health Organization (WHO) that laboratory t...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/how-vulnerable-is-nepal-to-mers-coronavirus-after-cases-emerge-in-china.html"
+    },
+    {
+      "id": "act-live-3",
       "category": "Domestic & Ministries",
       "time": "Dec 22, 2026",
       "agency": "OnlineKhabar",
@@ -26,7 +56,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/dhankuta-all-set-for-14th-bhedetar-food-festival.html"
     },
     {
-      "id": "act-live-1",
+      "id": "act-live-4",
       "category": "Domestic & Ministries",
       "time": "Dec 22, 2026",
       "agency": "OnlineKhabar",
@@ -36,7 +66,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/ai-creates-doubt-childrens-creativity.html"
     },
     {
-      "id": "act-live-2",
+      "id": "act-live-5",
       "category": "Domestic & Ministries",
       "time": "Dec 22, 2026",
       "agency": "OnlineKhabar",
@@ -46,7 +76,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/bodies-of-4-nepali-peacekeepers-killed-in-syria-to-arrive-in-kathmandu-on-wednesday.html"
     },
     {
-      "id": "act-live-3",
+      "id": "act-live-6",
       "category": "Judiciary & Law",
       "time": "Dec 22, 2026",
       "agency": "OnlineKhabar",
@@ -56,7 +86,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/police-officers-staff-college.html"
     },
     {
-      "id": "act-live-4",
+      "id": "act-live-7",
       "category": "Media & Civic",
       "time": "Dec 22, 2026",
       "agency": "OnlineKhabar",
@@ -66,7 +96,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/ordinance-based-governance-disrespects-speaker-and-lawmakers-says-aaren-rai.html"
     },
     {
-      "id": "act-live-5",
+      "id": "act-live-8",
       "category": "Domestic & Ministries",
       "time": "Dec 22, 2026",
       "agency": "OnlineKhabar",
@@ -76,7 +106,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/finance-minister-urges-practical-approach-to-amendments-to-finance-related-laws.html"
     },
     {
-      "id": "act-live-6",
+      "id": "act-live-9",
       "category": "Domestic & Ministries",
       "time": "Dec 22, 2026",
       "agency": "OnlineKhabar",
@@ -86,7 +116,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/shah-rukh-khans-king-earns-rs-36-85-crore-from-advance-bookings-before-release.html"
     },
     {
-      "id": "act-live-7",
+      "id": "act-live-10",
       "category": "Domestic & Ministries",
       "time": "Dec 22, 2026",
       "agency": "OnlineKhabar",
@@ -96,7 +126,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/bfa-show-2026-explores-cultural-heritage-collective-memory-and-personal-identity.html"
     },
     {
-      "id": "act-live-8",
+      "id": "act-live-11",
       "category": "Judiciary & Law",
       "time": "Dec 22, 2026",
       "agency": "OnlineKhabar",
@@ -104,36 +134,6 @@
       "summary": "Jhapa, December 22 An inmate of Jhapa Prison died during treatment on Monday. The deceased, Raju Thapa Magar, was the operator of Maa Durga Order Suppliers in Bhadrapur. He had been arrested in a case involving the seizure of melon seeds imported from a third ...",
       "sourceName": "OnlineKhabar",
       "sourceUrl": "https://english.onlinekhabar.com/jhapa-prison-inmate-dies.html"
-    },
-    {
-      "id": "act-live-9",
-      "category": "Media & Civic",
-      "time": "Dec 22, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Government has failed to heed inflation and flood victims, says Khushbu Oli",
-      "summary": "Kathmandu, December 22 Rastriya Prajatantra Party (RPP) Chief Whip Khushbu Oli has accused the government of failing to bring ordinances that address people’s immediate problems, despite governing through ordinances. Speaking to reporters on Tuesday after meet...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/government-has-failed-khushbu-oli.html"
-    },
-    {
-      "id": "act-live-10",
-      "category": "Domestic & Ministries",
-      "time": "Dec 22, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Nepal Bar Association marks 71st establishment day",
-      "summary": "Kathmandu, December 22 The Nepal Bar Association (NBA), the umbrella organisation of legal professionals across Nepal, is marking its 71st Establishment Day on Tuesday with a special programme in Kathmandu. Established in December 1956 (Poush 7, 2013 BS), the ...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/nepal-bar-association-marks-71st-establishment-day.html"
-    },
-    {
-      "id": "act-live-11",
-      "category": "Domestic & Ministries",
-      "time": "Dec 22, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Lumbini proposed as international centre for meditation and spiritual tourism",
-      "summary": "Rupandehi, December 22 Stakeholders have called for coordinated efforts to develop Lumbini, the birthplace of Gautama Buddha, into an international centre for meditation, Vipassana and spiritual tourism. Speaking at a programme organised in Lumbini on Monday t...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/lumbini-proposed-as-international-centre-for-meditation-and-spiritual-tourism.html"
     }
   ],
   "protests": [
