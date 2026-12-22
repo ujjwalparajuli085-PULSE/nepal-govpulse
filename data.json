@@ -3,20 +3,80 @@
   "bsDate": "७ मंसिर २०८३, सोमबार",
   "leadDispatch": {
     "kicker": "Lead Dispatch • OnlineKhabar",
-    "title": "Traffic police impound 1,513 motorcycles with modified silencers in 38-day crackdown",
-    "summary": "Kathmandu, December 22 Traffic police have impounded 1,513 motorcycles fitted with modified silencers during a 38-day crackdown on noise pollution in the Kathmandu Valley. The campaign was launched on November 12 in response to growing public complaints about ...",
+    "title": "Parliamentary committee directs govt to address concerns of Bancharedanda landfill-affected residents",
+    "summary": "Kathmandu, December 22 The Infrastructure Development Committee of the House of Representatives has directed the government to ensure proper management of residents affected by the sanitary landfill site at Bancharedanda. A meeting of the committee held at Sin...",
     "primaryLinkText": "Read on OnlineKhabar",
-    "primaryLinkUrl": "https://english.onlinekhabar.com/police-impound-modified-silencer.html"
+    "primaryLinkUrl": "https://english.onlinekhabar.com/parliamentary-committee-directs-govt-to-address-concerns-of-bancharedanda-landfill-affected-residents.html"
   },
   "breakingTicker": [
-    "Traffic police impound 1,513 motorcycles with modified silencers in 38-day crackdown",
-    "Bagmati distributes THC test kits to strengthen drug screening of drivers",
-    "How vulnerable is Nepal to MERS coronavirus after cases emerge in China?",
-    "Dhankuta all set for 14th Bhedetar Food Festival"
+    "Parliamentary committee directs govt to address concerns of Bancharedanda landfill-affected residents",
+    "CIB submits report on DDC irregularities, recommends prosecution of 51 individuals and eight firms",
+    "NEPSE rises 7.52 points as trading volume increases to Rs 3.53 billion",
+    "Kulman Ghising calls for one-day suspension of Parliament over deaths of four Nepali peacekeepers"
   ],
   "activities": [
     {
       "id": "act-live-0",
+      "category": "Domestic & Ministries",
+      "time": "Dec 22, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Parliamentary committee directs govt to address concerns of Bancharedanda landfill-affected residents",
+      "summary": "Kathmandu, December 22 The Infrastructure Development Committee of the House of Representatives has directed the government to ensure proper management of residents affected by the sanitary landfill site at Bancharedanda. A meeting of the committee held at Sin...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/parliamentary-committee-directs-govt-to-address-concerns-of-bancharedanda-landfill-affected-residents.html"
+    },
+    {
+      "id": "act-live-1",
+      "category": "Judiciary & Law",
+      "time": "Dec 22, 2026",
+      "agency": "OnlineKhabar",
+      "title": "CIB submits report on DDC irregularities, recommends prosecution of 51 individuals and eight firms",
+      "summary": "Kathmandu, December 22 The Central Investigation Bureau (CIB) of Nepal Police has submitted an investigation report to the government attorney’s office over alleged financial irregularities at the state-owned Dairy Development Corporation (DDC), involving ille...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/cib-submits-report-on-ddc-irregularities-recommends-prosecution-of-51-individuals-and-eight-firms.html"
+    },
+    {
+      "id": "act-live-2",
+      "category": "Domestic & Ministries",
+      "time": "Dec 22, 2026",
+      "agency": "OnlineKhabar",
+      "title": "NEPSE rises 7.52 points as trading volume increases to Rs 3.53 billion",
+      "summary": "Kathmandu, December 22 The Nepal Stock Exchange (NEPSE) index rose by 7.52 points to close at 2,568 points on Tuesday, supported by strong gains in the banking sector. The index had fallen by 10.14 points on the previous trading day, reaching its lowest level ...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/nepse-rises-7-52-points-as-trading-volume-increases-to-rs-3-53-billion.html"
+    },
+    {
+      "id": "act-live-3",
+      "category": "Media & Civic",
+      "time": "Dec 22, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Kulman Ghising calls for one-day suspension of Parliament over deaths of four Nepali peacekeepers",
+      "summary": "Kathmandu, December 22 Ujyalo Nepal Party Chair Kulman Ghising has urged Parliament to pass a condolence motion in honour of four Nepali peacekeepers killed in Syria and suspend its meeting for a day following the motion. In a statement on social media on Tues...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/kulman-ghising-suspension-parliament.html"
+    },
+    {
+      "id": "act-live-4",
+      "category": "Domestic & Ministries",
+      "time": "Dec 22, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Minister calls for uniform waste management standards across Nepal",
+      "summary": "Kathmandu, December 22 Infrastructure Development Minister Sunil Lamsal has called for a uniform waste management system across the country, saying common standards must be applied to waste collection vehicles, transfer stations and processing units. Speaking ...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/uniform-waste-management-standards.html"
+    },
+    {
+      "id": "act-live-5",
+      "category": "Domestic & Ministries",
+      "time": "Dec 22, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Nepal imports rice and paddy worth Rs 12.64 billion in five months",
+      "summary": "Kathmandu, December 22 Nepal imported rice and paddy worth more than Rs 12.64 billion in the first five months of the current fiscal year 2026/27, according to the Department of Customs. The country imported a total of 196.10 million kilograms, equivalent to 1...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/rice-and-paddy-import-2026.html"
+    },
+    {
+      "id": "act-live-6",
       "category": "Judiciary & Law",
       "time": "Dec 22, 2026",
       "agency": "OnlineKhabar",
@@ -26,7 +86,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/police-impound-modified-silencer.html"
     },
     {
-      "id": "act-live-1",
+      "id": "act-live-7",
       "category": "Judiciary & Law",
       "time": "Dec 22, 2026",
       "agency": "OnlineKhabar",
@@ -36,7 +96,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/thc-test-kits-drug-screening-drivers.html"
     },
     {
-      "id": "act-live-2",
+      "id": "act-live-8",
       "category": "Official & Diplomatic",
       "time": "Dec 22, 2026",
       "agency": "OnlineKhabar",
@@ -46,7 +106,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/how-vulnerable-is-nepal-to-mers-coronavirus-after-cases-emerge-in-china.html"
     },
     {
-      "id": "act-live-3",
+      "id": "act-live-9",
       "category": "Domestic & Ministries",
       "time": "Dec 22, 2026",
       "agency": "OnlineKhabar",
@@ -56,7 +116,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/dhankuta-all-set-for-14th-bhedetar-food-festival.html"
     },
     {
-      "id": "act-live-4",
+      "id": "act-live-10",
       "category": "Domestic & Ministries",
       "time": "Dec 22, 2026",
       "agency": "OnlineKhabar",
@@ -66,7 +126,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/ai-creates-doubt-childrens-creativity.html"
     },
     {
-      "id": "act-live-5",
+      "id": "act-live-11",
       "category": "Domestic & Ministries",
       "time": "Dec 22, 2026",
       "agency": "OnlineKhabar",
@@ -74,66 +134,6 @@
       "summary": "Kathmandu, December 22 The bodies of four Nepali peacekeepers who were killed in shelling while serving with the United Nations Disengagement Observer Force (UNDOF) mission in Syria will be brought to Nepal on Wednesday. According to sources at the Ministry of...",
       "sourceName": "OnlineKhabar",
       "sourceUrl": "https://english.onlinekhabar.com/bodies-of-4-nepali-peacekeepers-killed-in-syria-to-arrive-in-kathmandu-on-wednesday.html"
-    },
-    {
-      "id": "act-live-6",
-      "category": "Judiciary & Law",
-      "time": "Dec 22, 2026",
-      "agency": "OnlineKhabar",
-      "title": "15 police officers selected for staff college course",
-      "summary": "Kathmandu, December 22 Fifteen police officers have been selected for the Nepal Police’s staff college course after passing the entrance examination for the upcoming session. According to a notice issued by Nepal Police, 15 of the 60 officers who sat the test ...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/police-officers-staff-college.html"
-    },
-    {
-      "id": "act-live-7",
-      "category": "Media & Civic",
-      "time": "Dec 22, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Ordinance-based governance disrespects Speaker and lawmakers, says Aaren Rai",
-      "summary": "Kathmandu, December 22 Aaren Rai, chief whip of the Shram Sanskriti Party, has accused the government of disrespecting Parliament, the Speaker and lawmakers by running the country through ordinances. He made the accusation while speaking to journalists after m...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/ordinance-based-governance-disrespects-speaker-and-lawmakers-says-aaren-rai.html"
-    },
-    {
-      "id": "act-live-8",
-      "category": "Domestic & Ministries",
-      "time": "Dec 22, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Finance Minister urges practical approach to amendments to finance-related laws",
-      "summary": "Kathmandu, December 22 Finance Minister Dr Swarnim Wagle has urged lawmakers to consider practical aspects while amending certain Nepali laws related to finance. Speaking during a discussion on the report of the Bill to Amend and Repeal Certain Nepal Acts at t...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/finance-minister-urges-practical-approach-to-amendments-to-finance-related-laws.html"
-    },
-    {
-      "id": "act-live-9",
-      "category": "Domestic & Ministries",
-      "time": "Dec 22, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Shah Rukh Khan’s ‘King’ earns Rs 36.85 crore from advance bookings before release",
-      "summary": "Two days remain before Bollywood superstar Shah Rukh Khan’s film ‘King’ hits theatres, but audience excitement is already building. The enthusiasm is reflected in advance ticket sales, with the film generating crores of rupees even before its release. Accordin...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/shah-rukh-khans-king-earns-rs-36-85-crore-from-advance-bookings-before-release.html"
-    },
-    {
-      "id": "act-live-10",
-      "category": "Domestic & Ministries",
-      "time": "Dec 22, 2026",
-      "agency": "OnlineKhabar",
-      "title": "BFA Show 2026 explores cultural heritage, collective memory and personal identity",
-      "summary": "Kathmandu, December 22 The annual BFA Show 2026, featuring works by graduating students of Sirjana College of Fine Arts, has brought together diverse artistic interpretations of cultural heritage, disappearing traditions, personal memories and community identi...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/bfa-show-2026-explores-cultural-heritage-collective-memory-and-personal-identity.html"
-    },
-    {
-      "id": "act-live-11",
-      "category": "Judiciary & Law",
-      "time": "Dec 22, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Jhapa prison inmate dies during treatment",
-      "summary": "Jhapa, December 22 An inmate of Jhapa Prison died during treatment on Monday. The deceased, Raju Thapa Magar, was the operator of Maa Durga Order Suppliers in Bhadrapur. He had been arrested in a case involving the seizure of melon seeds imported from a third ...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/jhapa-prison-inmate-dies.html"
     }
   ],
   "protests": [
