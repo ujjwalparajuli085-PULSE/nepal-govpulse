@@ -3,20 +3,110 @@
   "bsDate": "७ मंसिर २०८३, सोमबार",
   "leadDispatch": {
     "kicker": "Lead Dispatch • OnlineKhabar",
-    "title": "Speaker Aryal seeks direct air links between Kathmandu and Chinese business hubs",
-    "summary": "Kathmandu, December 22 Speaker of the House of Representatives Dol Prasad Aryal has called for direct air connections between Kathmandu and China’s business hubs. Addressing the 28th general meeting of the Nepal-China Chamber of Commerce and Industry, Aryal sa...",
+    "title": "Government has failed to heed inflation and flood victims, says Khushbu Oli",
+    "summary": "Kathmandu, December 22 Rastriya Prajatantra Party (RPP) Chief Whip Khushbu Oli has accused the government of failing to bring ordinances that address people’s immediate problems, despite governing through ordinances. Speaking to reporters on Tuesday after meet...",
     "primaryLinkText": "Read on OnlineKhabar",
-    "primaryLinkUrl": "https://english.onlinekhabar.com/aryal-direct-air-kathmandu-and-china.html"
+    "primaryLinkUrl": "https://english.onlinekhabar.com/government-has-failed-khushbu-oli.html"
   },
   "breakingTicker": [
-    "Speaker Aryal seeks direct air links between Kathmandu and Chinese business hubs",
-    "No site approved yet for AI data centre, says PM’s Office",
-    "Police destroy 1,438 kg of seized marijuana in Khotang",
-    "Nepal Police forms taskforce to investigate gender-based violence"
+    "Government has failed to heed inflation and flood victims, says Khushbu Oli",
+    "Nepal Bar Association marks 71st establishment day",
+    "Lumbini proposed as international centre for meditation and spiritual tourism",
+    "78 flood-affected families to receive housing and livelihood grants in Gorkha"
   ],
   "activities": [
     {
       "id": "act-live-0",
+      "category": "Media & Civic",
+      "time": "Dec 22, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Government has failed to heed inflation and flood victims, says Khushbu Oli",
+      "summary": "Kathmandu, December 22 Rastriya Prajatantra Party (RPP) Chief Whip Khushbu Oli has accused the government of failing to bring ordinances that address people’s immediate problems, despite governing through ordinances. Speaking to reporters on Tuesday after meet...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/government-has-failed-khushbu-oli.html"
+    },
+    {
+      "id": "act-live-1",
+      "category": "Domestic & Ministries",
+      "time": "Dec 22, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Nepal Bar Association marks 71st establishment day",
+      "summary": "Kathmandu, December 22 The Nepal Bar Association (NBA), the umbrella organisation of legal professionals across Nepal, is marking its 71st Establishment Day on Tuesday with a special programme in Kathmandu. Established in December 1956 (Poush 7, 2013 BS), the ...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/nepal-bar-association-marks-71st-establishment-day.html"
+    },
+    {
+      "id": "act-live-2",
+      "category": "Domestic & Ministries",
+      "time": "Dec 22, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Lumbini proposed as international centre for meditation and spiritual tourism",
+      "summary": "Rupandehi, December 22 Stakeholders have called for coordinated efforts to develop Lumbini, the birthplace of Gautama Buddha, into an international centre for meditation, Vipassana and spiritual tourism. Speaking at a programme organised in Lumbini on Monday t...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/lumbini-proposed-as-international-centre-for-meditation-and-spiritual-tourism.html"
+    },
+    {
+      "id": "act-live-3",
+      "category": "Domestic & Ministries",
+      "time": "Dec 22, 2026",
+      "agency": "OnlineKhabar",
+      "title": "78 flood-affected families to receive housing and livelihood grants in Gorkha",
+      "summary": "Gorkha, December 22 The government has decided to provide housing and livelihood assistance to 78 households affected by the Bhotekoshi and Budhigandaki floods in Gorkha district. A meeting of the District Disaster Relief Committee held on Monday decided to id...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/78-flood-affected-families-to-receive-housing-and-livelihood-grants-in-gorkha.html"
+    },
+    {
+      "id": "act-live-4",
+      "category": "Domestic & Ministries",
+      "time": "Dec 22, 2026",
+      "agency": "OnlineKhabar",
+      "title": "‘Agyat’ wins best Nepali book award",
+      "summary": "Colorado, December 22 Keshav Raj Gyawali’s novel Agyat has been named this year’s best Nepali book at the first Nepal Tea Festival, held in Colorado, US. It won the Nepali Diaspora Best Nepali Book Award 2026, which was introduced this year. The winner was ann...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/agyat-wins-best-nepali-book-award.html"
+    },
+    {
+      "id": "act-live-5",
+      "category": "Judiciary & Law",
+      "time": "Dec 22, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Umesh Shrestha flees before police raid, leaves phone behind to mislead investigators",
+      "summary": "Kathmandu, December 22 Police teams spent Monday monitoring former chief justice Cholendra Shumsher Rana and former Nepali Congress treasurer Umesh Shrestha, both suspected of having links to intermediary Inam Sapkota. However, the operation yielded contrastin...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/umesh-shrestha-flees-before-police-raid.html"
+    },
+    {
+      "id": "act-live-7",
+      "category": "Domestic & Ministries",
+      "time": "Dec 22, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Athletics Association to hold World Athletics Level 1 coaching course",
+      "summary": "Kathmandu, December 22 The Nepal Athletics Association is set to conduct a World Athletics Level 1 coaching course to produce coaches and strengthen technical capacity in the sport. The course will be held in two phases, from February 1 to 5 and February 8 to ...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/athletics-association-coaching-course.html"
+    },
+    {
+      "id": "act-live-8",
+      "category": "Domestic & Ministries",
+      "time": "Dec 22, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Documentary brings Nepali workers’ Qatar stories to the screen",
+      "summary": "Kathmandu, December 22 The 2022 FIFA World Cup was very special. Argentine star footballer Lionel Messi lifted the trophy, and Kylian Mbappe scored a hat-trick in the final. Argentina goalkeeper Emiliano Martínez became a hero by stopping a French penalty. For...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/nepali-workers-qatar-stories.html"
+    },
+    {
+      "id": "act-live-9",
+      "category": "Official & Diplomatic",
+      "time": "Dec 22, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Indian Women’s League: Rekha scores twice on debut as Nita win",
+      "summary": "Kathmandu, December 22 Nepal national team forward Rekha Poudel scored two goals on her debut for Nita Football Academy in the Indian Women’s League. Poudel, who was signed by Nita in mid-season, led her side to a 3-2 win over Garhwal United. She put Nita ahea...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/rekha-scores-twice-as-nita-win.html"
+    },
+    {
+      "id": "act-live-10",
       "category": "Official & Diplomatic",
       "time": "Dec 22, 2026",
       "agency": "OnlineKhabar",
@@ -26,7 +116,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/aryal-direct-air-kathmandu-and-china.html"
     },
     {
-      "id": "act-live-1",
+      "id": "act-live-11",
       "category": "Official & Diplomatic",
       "time": "Dec 22, 2026",
       "agency": "OnlineKhabar",
@@ -36,117 +126,27 @@
       "sourceUrl": "https://english.onlinekhabar.com/no-site-yet-for-ai-data-centre.html"
     },
     {
-      "id": "act-live-2",
-      "category": "Judiciary & Law",
-      "time": "Dec 22, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Police destroy 1,438 kg of seized marijuana in Khotang",
-      "summary": "Khotang, December 22 The District Police Office, Khotang, has destroyed 1,438 kg of illegal marijuana seized earlier this month. The consignment, worth about Rs 20 million, had been seized on December 3 from Nirmalidanda in Diktel Rupakot Majhuwagadhi Municipa...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/destroy-1438-marijuana-in-khotang.html"
-    },
-    {
-      "id": "act-live-3",
-      "category": "Judiciary & Law",
-      "time": "Dec 22, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Nepal Police forms taskforce to investigate gender-based violence",
-      "summary": "Kathmandu, December 22 Nepal Police has formed a Central Investigation Taskforce on Gender-Based Violence to strengthen responses to violence against women, children and senior citizens. The taskforce has been established in all 77 districts to improve police ...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/police-taskforce-gender-based-violence.html"
-    },
-    {
-      "id": "act-live-4",
-      "category": "Domestic & Ministries",
-      "time": "Dec 22, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Nepal Telecom announces 32 percent cash dividend, calls AGM",
-      "summary": "Kathmandu, December 22 Nepal Telecom has announced a cash dividend for its shareholders from the profit of the last fiscal year. The company has decided to distribute a cash dividend of 32 percent of its current paid-up capital, inclusive of tax. It has called...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/nepal-telecom-announces-dividend.html"
-    },
-    {
-      "id": "act-live-5",
-      "category": "Judiciary & Law",
-      "time": "Dec 22, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Son arrested for allegedly killing mother in Rukum West",
-      "summary": "Kathmandu, December 22 Police have arrested a 22-year-old man for allegedly killing his mother with a sharp weapon in Rukum West. The suspect, Sudarshan Malla, is accused of murdering 51-year-old Khimanbi Malla of Kotjahari, Chaurjahari Municipality-7. Accordi...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/arrested-for-allegedly-killing-mother.html"
-    },
-    {
-      "id": "act-live-6",
-      "category": "Domestic & Ministries",
-      "time": "Dec 22, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Gold price drops by Rs 3,000 per tola, silver falls by Rs 90",
-      "summary": "Kathmandu, December 22 The price of gold fell by Rs 3,000 per tola on Tuesday, according to the Federation of Nepal Gold and Silver Dealers’ Association. Gold is being traded at Rs 245,100 per tola, down from Rs 248,100 on Monday. Gold had reached its all-time...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/gold-price-drops-by-rs-3000-per-tola-silver-falls-by-rs-90.html"
-    },
-    {
-      "id": "act-live-7",
-      "category": "Domestic & Ministries",
-      "time": "Dec 22, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Siddhababa road section to remain closed at night for a month",
-      "summary": "Kathmandu, December 22 The road through the Siddhababa tunnel construction area will remain closed to most vehicles for seven hours every night for a month, starting Tuesday. The project office said the road would be closed daily from 10 pm to 5 am, from Decem...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/siddhababa-road-closed-at-night.html"
-    },
-    {
-      "id": "act-live-8",
-      "category": "Domestic & Ministries",
-      "time": "Dec 22, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Consumers left vulnerable to gold fraud amid lack of quality testing mechanism",
-      "summary": "Kathmandu, December 22 Consumers buying gold and silver jewellery in Nepal have little way of verifying whether the products meet the quality and weight standards claimed by sellers, leaving them vulnerable to fraud. Buyers who later try to sell jewellery purc...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/consumers-left-vulnerable-to-gold-fraud-amid-lack-of-quality-testing-mechanism.html"
-    },
-    {
-      "id": "act-live-11",
-      "category": "Judiciary & Law",
-      "time": "Dec 22, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Court rejects police request for arrest warrant against former CJ Cholendra Rana",
-      "summary": "Kathmandu, December 22 The Kathmandu District Court has refused to issue an arrest warrant against former chief justice Cholendra Shumsher Rana in connection with a money laundering investigation. Police had approached the court seeking permission to arrest Ra...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/court-reject-arrest-warrant-cholendra-rana.html"
-    },
-    {
       "id": "act-live-12",
-      "category": "Judiciary & Law",
-      "time": "Dec 22, 2026",
-      "agency": "Nepal News",
-      "title": "Nepal Police forms dedicated taskforce to probe gender-based violence",
-      "summary": "KATHMANDU: Nepal Police has formed a Central Investigation Taskforce on Gender-Based Violence. The move is aimed at ensuring a prompt response to incidents of violence against women, children and senior citizens, according to Nepal Police Central Spokesperson ...",
-      "sourceName": "Nepal News",
-      "sourceUrl": "https://english.nepalnews.com/s/nation/nepal-police-forms-dedicated-taskforce-to-probe-gender-based-violence/"
-    },
-    {
-      "id": "act-live-13",
       "category": "Domestic & Ministries",
       "time": "Dec 22, 2026",
       "agency": "Nepal News",
-      "title": "Dhangadhi to host three-day food festival",
-      "summary": "DHANGADHI: Dhangadhi will host a three-day food festival from December 25 to 27 to promote the distinctive cuisine, art, culture and tourism of Sudurpashchim Province. The Dhangadhi Food Festival–2083 is being organised jointly by Dhangadhi Sub-Metropolitan Ci...",
+      "title": "Finance Minister urges practical approach to amend financial laws",
+      "summary": "KATHMANDU: Minister for Finance Dr Swarnim Wagle has urged lawmakers to give due consideration to practical aspects while amending certain Nepal Acts related to finance. The Finance Minister made the call during a discussion on the report of the Bill to Amend ...",
       "sourceName": "Nepal News",
-      "sourceUrl": "https://english.nepalnews.com/s/nation/dhangadhi-to-host-three-day-food-festival/"
+      "sourceUrl": "https://english.nepalnews.com/s/nation/finance-minister-urges-practical-approach-to-amend-financial-laws/"
     }
   ],
   "protests": [
     {
-      "id": "prot-live-9",
+      "id": "prot-live-6",
       "zone": "National / Kathmandu",
       "location": "Kathmandu / Nepal",
       "date": "Dec 22, 2026",
-      "group": "Doctors wear black armbands demanding action on Dr Govinda KC’s demands",
-      "demand": "Kathmandu, December 22 Doctors across the country wore black armbands while attending to patients on Tuesday, demanding that the government address the demands raised by Dr Govinda KC and create an environment for him to end his hunger strike. The Nepal Medica...",
+      "group": "Siraha farmers begin relay hunger strike demanding higher sugarcane price",
+      "demand": "Siraha, December 22 Sugarcane farmers in Siraha have started a relay hunger strike, demanding a fair price for their crop. The farmers have pitched a tent outside the main gate of Himalaya Sugar Mills Limited at Panbari, Naraha Rural Municipality-2, to stage t...",
       "status": "Reported Today",
       "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/doctors-black-armband-govinda-kc.html"
+      "sourceUrl": "https://english.onlinekhabar.com/demanding-higher-sugarcane-price.html"
     }
   ],
   "rumors": [
