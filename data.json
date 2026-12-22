@@ -3,20 +3,110 @@
   "bsDate": "७ मंसिर २०८३, सोमबार",
   "leadDispatch": {
     "kicker": "Lead Dispatch • OnlineKhabar",
-    "title": "Court rejects police request for arrest warrant against former CJ Cholendra Rana",
-    "summary": "Kathmandu, December 22 The Kathmandu District Court has refused to issue an arrest warrant against former chief justice Cholendra Shumsher Rana in connection with a money laundering investigation. Police had approached the court seeking permission to arrest Ra...",
+    "title": "Speaker Aryal seeks direct air links between Kathmandu and Chinese business hubs",
+    "summary": "Kathmandu, December 22 Speaker of the House of Representatives Dol Prasad Aryal has called for direct air connections between Kathmandu and China’s business hubs. Addressing the 28th general meeting of the Nepal-China Chamber of Commerce and Industry, Aryal sa...",
     "primaryLinkText": "Read on OnlineKhabar",
-    "primaryLinkUrl": "https://english.onlinekhabar.com/court-reject-arrest-warrant-cholendra-rana.html"
+    "primaryLinkUrl": "https://english.onlinekhabar.com/aryal-direct-air-kathmandu-and-china.html"
   },
   "breakingTicker": [
-    "Court rejects police request for arrest warrant against former CJ Cholendra Rana",
-    "One-year ECD, multilingual teaching proposed in revised school framework",
-    "Why is electricity supply becoming increasingly unreliable in Kathmandu?",
-    "Opposition parties face constitutional question over ending special parliamentary session"
+    "Speaker Aryal seeks direct air links between Kathmandu and Chinese business hubs",
+    "No site approved yet for AI data centre, says PM’s Office",
+    "Police destroy 1,438 kg of seized marijuana in Khotang",
+    "Nepal Police forms taskforce to investigate gender-based violence"
   ],
   "activities": [
     {
+      "id": "act-live-0",
+      "category": "Official & Diplomatic",
+      "time": "Dec 22, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Speaker Aryal seeks direct air links between Kathmandu and Chinese business hubs",
+      "summary": "Kathmandu, December 22 Speaker of the House of Representatives Dol Prasad Aryal has called for direct air connections between Kathmandu and China’s business hubs. Addressing the 28th general meeting of the Nepal-China Chamber of Commerce and Industry, Aryal sa...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/aryal-direct-air-kathmandu-and-china.html"
+    },
+    {
+      "id": "act-live-1",
+      "category": "Official & Diplomatic",
+      "time": "Dec 22, 2026",
+      "agency": "OnlineKhabar",
+      "title": "No site approved yet for AI data centre, says PM’s Office",
+      "summary": "The Office of the Prime Minister and Council of Ministers has dismissed rumours that an artificial intelligence (AI) data centre is going to be set up in Manang, Mustang and other Himalayan districts. Issuing a notice on Tuesday, the office called the claims c...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/no-site-yet-for-ai-data-centre.html"
+    },
+    {
       "id": "act-live-2",
+      "category": "Judiciary & Law",
+      "time": "Dec 22, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Police destroy 1,438 kg of seized marijuana in Khotang",
+      "summary": "Khotang, December 22 The District Police Office, Khotang, has destroyed 1,438 kg of illegal marijuana seized earlier this month. The consignment, worth about Rs 20 million, had been seized on December 3 from Nirmalidanda in Diktel Rupakot Majhuwagadhi Municipa...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/destroy-1438-marijuana-in-khotang.html"
+    },
+    {
+      "id": "act-live-3",
+      "category": "Judiciary & Law",
+      "time": "Dec 22, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Nepal Police forms taskforce to investigate gender-based violence",
+      "summary": "Kathmandu, December 22 Nepal Police has formed a Central Investigation Taskforce on Gender-Based Violence to strengthen responses to violence against women, children and senior citizens. The taskforce has been established in all 77 districts to improve police ...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/police-taskforce-gender-based-violence.html"
+    },
+    {
+      "id": "act-live-4",
+      "category": "Domestic & Ministries",
+      "time": "Dec 22, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Nepal Telecom announces 32 percent cash dividend, calls AGM",
+      "summary": "Kathmandu, December 22 Nepal Telecom has announced a cash dividend for its shareholders from the profit of the last fiscal year. The company has decided to distribute a cash dividend of 32 percent of its current paid-up capital, inclusive of tax. It has called...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/nepal-telecom-announces-dividend.html"
+    },
+    {
+      "id": "act-live-5",
+      "category": "Judiciary & Law",
+      "time": "Dec 22, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Son arrested for allegedly killing mother in Rukum West",
+      "summary": "Kathmandu, December 22 Police have arrested a 22-year-old man for allegedly killing his mother with a sharp weapon in Rukum West. The suspect, Sudarshan Malla, is accused of murdering 51-year-old Khimanbi Malla of Kotjahari, Chaurjahari Municipality-7. Accordi...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/arrested-for-allegedly-killing-mother.html"
+    },
+    {
+      "id": "act-live-6",
+      "category": "Domestic & Ministries",
+      "time": "Dec 22, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Gold price drops by Rs 3,000 per tola, silver falls by Rs 90",
+      "summary": "Kathmandu, December 22 The price of gold fell by Rs 3,000 per tola on Tuesday, according to the Federation of Nepal Gold and Silver Dealers’ Association. Gold is being traded at Rs 245,100 per tola, down from Rs 248,100 on Monday. Gold had reached its all-time...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/gold-price-drops-by-rs-3000-per-tola-silver-falls-by-rs-90.html"
+    },
+    {
+      "id": "act-live-7",
+      "category": "Domestic & Ministries",
+      "time": "Dec 22, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Siddhababa road section to remain closed at night for a month",
+      "summary": "Kathmandu, December 22 The road through the Siddhababa tunnel construction area will remain closed to most vehicles for seven hours every night for a month, starting Tuesday. The project office said the road would be closed daily from 10 pm to 5 am, from Decem...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/siddhababa-road-closed-at-night.html"
+    },
+    {
+      "id": "act-live-8",
+      "category": "Domestic & Ministries",
+      "time": "Dec 22, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Consumers left vulnerable to gold fraud amid lack of quality testing mechanism",
+      "summary": "Kathmandu, December 22 Consumers buying gold and silver jewellery in Nepal have little way of verifying whether the products meet the quality and weight standards claimed by sellers, leaving them vulnerable to fraud. Buyers who later try to sell jewellery purc...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/consumers-left-vulnerable-to-gold-fraud-amid-lack-of-quality-testing-mechanism.html"
+    },
+    {
+      "id": "act-live-11",
       "category": "Judiciary & Law",
       "time": "Dec 22, 2026",
       "agency": "OnlineKhabar",
@@ -26,119 +116,29 @@
       "sourceUrl": "https://english.onlinekhabar.com/court-reject-arrest-warrant-cholendra-rana.html"
     },
     {
-      "id": "act-live-3",
-      "category": "Domestic & Ministries",
-      "time": "Dec 22, 2026",
-      "agency": "OnlineKhabar",
-      "title": "One-year ECD, multilingual teaching proposed in revised school framework",
-      "summary": "Kathmandu, December 22 A government-appointed task force has proposed reducing the duration of Early Childhood Development (ECD) education to one year under a revised national school curriculum framework. The National Curriculum Framework Review Task Force for...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/ecd-program-school-curriculum-framework.html"
-    },
-    {
-      "id": "act-live-4",
-      "category": "Domestic & Ministries",
-      "time": "Dec 22, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Why is electricity supply becoming increasingly unreliable in Kathmandu?",
-      "summary": "Energy Minister Biraj Bhakta Shrestha made a Facebook post on December 31, 2022, sharing a news report titled ‘Electricity Authority begins publishing load-shedding schedule’. He wrote that consumers should not rush to buy inverters and batteries if load-shedd...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/electricity-supply-unreliable-ktm.html"
-    },
-    {
-      "id": "act-live-5",
-      "category": "Domestic & Ministries",
-      "time": "Dec 22, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Opposition parties face constitutional question over ending special parliamentary session",
-      "summary": "Kathmandu, December 22 As opposition parties prepare to raise a series of issues during the special session of the House of Representatives, a constitutional and procedural question has emerged. What happens if the government does not recommend ending the sess...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/opposition-constitutional-question-parliament.html"
-    },
-    {
-      "id": "act-live-6",
-      "category": "Domestic & Ministries",
-      "time": "Dec 22, 2026",
-      "agency": "OnlineKhabar",
-      "title": "RSP bars Khagendra Sunar from performing duties as central committee member",
-      "summary": "Kathmandu, December 21 The Rastriya Swatantra Party (RSP) has barred lawmaker Khagendra Sunar from carrying out his duties as a central committee member until further notice. The decision was taken at a Central Secretariat meeting on Monday afternoon, party sp...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/rsp-bars-khagendra-sunar-central-committee-member.html"
-    },
-    {
-      "id": "act-live-7",
-      "category": "Domestic & Ministries",
-      "time": "Dec 22, 2026",
-      "agency": "OnlineKhabar",
-      "title": "As study destinations shift, Nepal’s overseas education bill keeps rising",
-      "summary": "Kathmandu, December 21 Niranjan Humagain left Nepal for the United States 12 years ago to pursue opportunities that he felt were difficult to find at home. Today, working in the information technology sector, he has little intention of returning permanently. F...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/nepal-overseas-education-bill-rising.html"
-    },
-    {
-      "id": "act-live-8",
-      "category": "Judiciary & Law",
-      "time": "Dec 22, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Senior police officer awarded for arresting 29 people in drug cases in a month",
-      "summary": "Kathmandu, December 21 Senior Sub-Inspector Balkrishna Sanjel of Nepal Police has been named the Best Police Officer of the Month for arresting 29 people in drug-related cases within a month. Sanjel, who is currently assigned to the Narcotics Control Bureau in...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/senior-police-officer-awarded.html"
-    },
-    {
-      "id": "act-live-11",
-      "category": "Media & Civic",
-      "time": "Dec 22, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Oli directs UML lawmakers to hold government accountable in Parliament",
-      "summary": "Kathmandu, December 21 The CPN-UML has decided to strongly challenge the government’s working style in the House of Representatives during the special session scheduled to begin on December 23. Speaking to journalists after a meeting of the party’s parliamenta...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/uml-question-govts-conduct.html"
-    },
-    {
       "id": "act-live-12",
       "category": "Judiciary & Law",
       "time": "Dec 22, 2026",
       "agency": "Nepal News",
-      "title": "Nepal Police establishes central task force to strengthen response to gender-based violence",
-      "summary": "KATHMANDU: Nepal Police has established a Central Investigation Task Force on Gender-Based Violence to ensure swift responses to incidents of violence against women, children and senior citizens and strengthen the investigation of such cases. The task force wa...",
+      "title": "Nepal Police forms dedicated taskforce to probe gender-based violence",
+      "summary": "KATHMANDU: Nepal Police has formed a Central Investigation Taskforce on Gender-Based Violence. The move is aimed at ensuring a prompt response to incidents of violence against women, children and senior citizens, according to Nepal Police Central Spokesperson ...",
       "sourceName": "Nepal News",
-      "sourceUrl": "https://english.nepalnews.com/s/nation/nepal-police-establishes-central-task-force-to-strengthen-response-to-gender-based-violence/"
+      "sourceUrl": "https://english.nepalnews.com/s/nation/nepal-police-forms-dedicated-taskforce-to-probe-gender-based-violence/"
     },
     {
       "id": "act-live-13",
       "category": "Domestic & Ministries",
       "time": "Dec 22, 2026",
       "agency": "Nepal News",
-      "title": "Siddhartha Highway to close for seven hours nightly starting today",
-      "summary": "PALPA: Starting tonight, the Siddhartha Highway will be closed to traffic for seven hours every night, from 10:00 pm to 5:00 am, from today. The new schedule will be effective till January 20. According to Nisha Belbase, acting project chief and engineer, the ...",
+      "title": "Dhangadhi to host three-day food festival",
+      "summary": "DHANGADHI: Dhangadhi will host a three-day food festival from December 25 to 27 to promote the distinctive cuisine, art, culture and tourism of Sudurpashchim Province. The Dhangadhi Food Festival–2083 is being organised jointly by Dhangadhi Sub-Metropolitan Ci...",
       "sourceName": "Nepal News",
-      "sourceUrl": "https://english.nepalnews.com/s/nation/siddhartha-highway-to-close-for-seven-hours-nightly-starting-today/"
-    },
-    {
-      "id": "act-live-14",
-      "category": "Official & Diplomatic",
-      "time": "Dec 22, 2026",
-      "agency": "Nepal News",
-      "title": "Foreign Minister Khanal meets Israeli President and Defense Minister, calls for independent investigation",
-      "summary": "KATHMANDU: Foreign Minister Shisir Khanal has demanded an independent investigation into the fatal attack on Nepali peacekeepers and called for action against those responsible. During separate meetings in Jerusalem with Israeli President Isaac Herzog and Defe...",
-      "sourceName": "Nepal News",
-      "sourceUrl": "https://english.nepalnews.com/s/diplomacy/foreign-minister-khanal-meets-israeli-president-and-defense-minister-calls-for-independent-investigation/"
-    },
-    {
-      "id": "act-live-15",
-      "category": "Domestic & Ministries",
-      "time": "Dec 22, 2026",
-      "agency": "Nepal News",
-      "title": "Six Parliamentary Committees to Meet Today, Bill Discussions on Agenda",
-      "summary": "The meetings, held at the Federal Parliament Secretariat in Singha Durbar, will cover a range of agendas including clause-wise discussions on bills, disaster management, and reviews of youth dialogue programs.",
-      "sourceName": "Nepal News",
-      "sourceUrl": "https://english.nepalnews.com/s/politics/six-parliamentary-committees-to-meet-today-bill-discussions-on-agenda/"
+      "sourceUrl": "https://english.nepalnews.com/s/nation/dhangadhi-to-host-three-day-food-festival/"
     }
   ],
   "protests": [
     {
-      "id": "prot-live-0",
+      "id": "prot-live-9",
       "zone": "National / Kathmandu",
       "location": "Kathmandu / Nepal",
       "date": "Dec 22, 2026",
@@ -147,33 +147,11 @@
       "status": "Reported Today",
       "sourceName": "OnlineKhabar",
       "sourceUrl": "https://english.onlinekhabar.com/doctors-black-armband-govinda-kc.html"
-    },
-    {
-      "id": "prot-live-9",
-      "zone": "National / Kathmandu",
-      "location": "Kathmandu / Nepal",
-      "date": "Dec 22, 2026",
-      "group": "Sugarcane farmers announce relay hunger strike, mill shutdown over prices",
-      "demand": "Kathmandu, December 21 Sugarcane farmers dissatisfied with the minimum purchase price fixed by the government have announced a second phase of protests, including relay hunger strikes and the closure of sugar mills. A meeting of the Nepal Sugarcane Producers F...",
-      "status": "Reported Today",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/sugarcane-farmers-announce-protest.html"
-    },
-    {
-      "id": "prot-live-10",
-      "zone": "National / Kathmandu",
-      "location": "Kathmandu / Nepal",
-      "date": "Dec 22, 2026",
-      "group": "Nepali Congress committee burns effigy, demands agriculture minister’s resignation",
-      "demand": "Kathmandu, December 21 The Kathmandu Metropolitan City Committee of the Nepali Congress staged a protest in Asan on Monday, burning an effigy of Agriculture Minister Geeta Chaudhary and demanding her resignation over the government’s failure to control rising ...",
-      "status": "Reported Today",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/congress-burns-effigy-agriculture-minister.html"
     }
   ],
   "rumors": [
     {
-      "id": "rum-live-1",
+      "id": "rum-live-10",
       "status": "Active Controversy",
       "title": "Govt denies plans to set up AI data centre in Manang, Mustang",
       "circulatingOn": "OnlineKhabar (Dec 22, 2026)",
