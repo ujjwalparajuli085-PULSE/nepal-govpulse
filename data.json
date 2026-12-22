@@ -3,20 +3,100 @@
   "bsDate": "७ मंसिर २०८३, सोमबार",
   "leadDispatch": {
     "kicker": "Lead Dispatch • OnlineKhabar",
-    "title": "Parliamentary committee directs govt to address concerns of Bancharedanda landfill-affected residents",
-    "summary": "Kathmandu, December 22 The Infrastructure Development Committee of the House of Representatives has directed the government to ensure proper management of residents affected by the sanitary landfill site at Bancharedanda. A meeting of the committee held at Sin...",
+    "title": "Declining marks at Pulchowk Campus prompt calls for review of evaluation system",
+    "summary": "Kathmandu, December 22 Students at Pulchowk Campus under the Institute of Engineering (IOE) have recorded a declining trend in examination marks, prompting the Free Students’ Union (FSU) to question the fairness and transparency of the institution’s evaluation...",
     "primaryLinkText": "Read on OnlineKhabar",
-    "primaryLinkUrl": "https://english.onlinekhabar.com/parliamentary-committee-directs-govt-to-address-concerns-of-bancharedanda-landfill-affected-residents.html"
+    "primaryLinkUrl": "https://english.onlinekhabar.com/pulchowk-campus-marks-declining.html"
   },
   "breakingTicker": [
-    "Parliamentary committee directs govt to address concerns of Bancharedanda landfill-affected residents",
-    "CIB submits report on DDC irregularities, recommends prosecution of 51 individuals and eight firms",
-    "NEPSE rises 7.52 points as trading volume increases to Rs 3.53 billion",
-    "Kulman Ghising calls for one-day suspension of Parliament over deaths of four Nepali peacekeepers"
+    "Declining marks at Pulchowk Campus prompt calls for review of evaluation system",
+    "Former FNJ president Taranath Dahal joins RSP, appointed Training Department secretary",
+    "Risk of glacial lake outburst floods and landslides from China to Nepal increasing, says disaster analyst Dulal",
+    "Fugitive arrested over Rs 5.34 million in fines and damages"
   ],
   "activities": [
     {
       "id": "act-live-0",
+      "category": "Domestic & Ministries",
+      "time": "Dec 22, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Declining marks at Pulchowk Campus prompt calls for review of evaluation system",
+      "summary": "Kathmandu, December 22 Students at Pulchowk Campus under the Institute of Engineering (IOE) have recorded a declining trend in examination marks, prompting the Free Students’ Union (FSU) to question the fairness and transparency of the institution’s evaluation...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/pulchowk-campus-marks-declining.html"
+    },
+    {
+      "id": "act-live-1",
+      "category": "Media & Civic",
+      "time": "Dec 22, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Former FNJ president Taranath Dahal joins RSP, appointed Training Department secretary",
+      "summary": "Kathmandu, December 22 Taranath Dahal, former president of the Federation of Nepali Journalists (FNJ), has joined the Rastriya Swatantra Party (RSP). Dahal, who was previously affiliated with the Nepali Congress, has now joined the RSP. A Secretariat meeting o...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/former-fnj-president-taranath-dahal-joins-rsp-appointed-training-department-secretary.html"
+    },
+    {
+      "id": "act-live-2",
+      "category": "Official & Diplomatic",
+      "time": "Dec 22, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Risk of glacial lake outburst floods and landslides from China to Nepal increasing, says disaster analyst Dulal",
+      "summary": "Kathmandu, December 22 Disaster risk reduction analyst Bipin Dulal has said that disasters such as glacial lake outburst floods, floods and landslides in Nepal are increasingly taking on a transboundary nature, with risks growing in areas bordering China. Spea...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/risk-of-glacial-lake-outburst-floods-and-landslides-from-china-to-nepal-increasing-says-disaster-analyst-dulal.html"
+    },
+    {
+      "id": "act-live-3",
+      "category": "Judiciary & Law",
+      "time": "Dec 22, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Fugitive arrested over Rs 5.34 million in fines and damages",
+      "summary": "Sunsari, December 22 Police arrested a man from Dharan on Tuesday, around 18 months after he went into hiding in a banking offence case. The arrested man has been identified as 42-year-old Deepak Nepal, a resident of Everest Line, Dharan-15. The Sunsari Distri...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/fugitive-arrested-over-rs-5-34-million-in-fines-and-damages.html"
+    },
+    {
+      "id": "act-live-4",
+      "category": "Domestic & Ministries",
+      "time": "Dec 22, 2026",
+      "agency": "OnlineKhabar",
+      "title": "KU appoints Chancellor’s representative, paving the way for permanent staff recruitment and promotions",
+      "summary": "Kathmandu, December 22 Prime Minister and Kathmandu University (KU) Chancellor Balendra Shah has appointed Professor Dr Indra Bahadur Karki as the Chancellor’s representative. With his appointment, the university said it would resume the stalled process of rec...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/ku-appoints-chancellors-representative-paving-the-way-for-permanent-staff-recruitment-and-promotions.html"
+    },
+    {
+      "id": "act-live-5",
+      "category": "Domestic & Ministries",
+      "time": "Dec 22, 2026",
+      "agency": "OnlineKhabar",
+      "title": "NRNs to get separate category on Nepali driving licences within days",
+      "summary": "Kathmandu, December 22 The Department of Transport Management is preparing to introduce a separate category for non-resident Nepalis (NRNs) on driving licences within the next few days. Speaking at a programme organised at the National Statistics Office on Tue...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/nrns-nepali-driving-licence-category.html"
+    },
+    {
+      "id": "act-live-7",
+      "category": "Domestic & Ministries",
+      "time": "Dec 22, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Nepal Tea Festival held in Colorado to promote Ilam tea in the US",
+      "summary": "The first-ever Nepal Tea Festival was held in Colorado, the United States, on Saturday, bringing together American and Nepali communities to promote tea produced in Ilam, Nepal. The festival was organised at the Superior Community Centre in collaboration with ...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/nepal-tea-festival-held-in-colorado-to-promote-ilam-tea-in-the-us.html"
+    },
+    {
+      "id": "act-live-8",
+      "category": "Domestic & Ministries",
+      "time": "Dec 22, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Revenue leakage will persist without action against errant traders, says RSP lawmaker Rana",
+      "summary": "Kathmandu, December 22 Rastriya Swatantra Party (RSP) lawmaker Vidushi Rana has said that revenue leakage cannot be controlled through the enactment and amendment of laws alone, stressing the need for an effective monitoring system. Speaking at a meeting of th...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/revenue-leakage-will-persist-without-action-against-errant-traders-says-rsp-lawmaker-rana.html"
+    },
+    {
+      "id": "act-live-9",
       "category": "Domestic & Ministries",
       "time": "Dec 22, 2026",
       "agency": "OnlineKhabar",
@@ -26,7 +106,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/parliamentary-committee-directs-govt-to-address-concerns-of-bancharedanda-landfill-affected-residents.html"
     },
     {
-      "id": "act-live-1",
+      "id": "act-live-10",
       "category": "Judiciary & Law",
       "time": "Dec 22, 2026",
       "agency": "OnlineKhabar",
@@ -36,7 +116,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/cib-submits-report-on-ddc-irregularities-recommends-prosecution-of-51-individuals-and-eight-firms.html"
     },
     {
-      "id": "act-live-2",
+      "id": "act-live-11",
       "category": "Domestic & Ministries",
       "time": "Dec 22, 2026",
       "agency": "OnlineKhabar",
@@ -46,94 +126,14 @@
       "sourceUrl": "https://english.onlinekhabar.com/nepse-rises-7-52-points-as-trading-volume-increases-to-rs-3-53-billion.html"
     },
     {
-      "id": "act-live-3",
-      "category": "Media & Civic",
-      "time": "Dec 22, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Kulman Ghising calls for one-day suspension of Parliament over deaths of four Nepali peacekeepers",
-      "summary": "Kathmandu, December 22 Ujyalo Nepal Party Chair Kulman Ghising has urged Parliament to pass a condolence motion in honour of four Nepali peacekeepers killed in Syria and suspend its meeting for a day following the motion. In a statement on social media on Tues...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/kulman-ghising-suspension-parliament.html"
-    },
-    {
-      "id": "act-live-4",
-      "category": "Domestic & Ministries",
-      "time": "Dec 22, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Minister calls for uniform waste management standards across Nepal",
-      "summary": "Kathmandu, December 22 Infrastructure Development Minister Sunil Lamsal has called for a uniform waste management system across the country, saying common standards must be applied to waste collection vehicles, transfer stations and processing units. Speaking ...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/uniform-waste-management-standards.html"
-    },
-    {
-      "id": "act-live-5",
-      "category": "Domestic & Ministries",
-      "time": "Dec 22, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Nepal imports rice and paddy worth Rs 12.64 billion in five months",
-      "summary": "Kathmandu, December 22 Nepal imported rice and paddy worth more than Rs 12.64 billion in the first five months of the current fiscal year 2026/27, according to the Department of Customs. The country imported a total of 196.10 million kilograms, equivalent to 1...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/rice-and-paddy-import-2026.html"
-    },
-    {
-      "id": "act-live-6",
-      "category": "Judiciary & Law",
-      "time": "Dec 22, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Traffic police impound 1,513 motorcycles with modified silencers in 38-day crackdown",
-      "summary": "Kathmandu, December 22 Traffic police have impounded 1,513 motorcycles fitted with modified silencers during a 38-day crackdown on noise pollution in the Kathmandu Valley. The campaign was launched on November 12 in response to growing public complaints about ...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/police-impound-modified-silencer.html"
-    },
-    {
-      "id": "act-live-7",
-      "category": "Judiciary & Law",
-      "time": "Dec 22, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Bagmati distributes THC test kits to strengthen drug screening of drivers",
-      "summary": "Hetauda, December 22 The Bagmati Province Government has provided 2,500 Tetrahydrocannabinol (THC) test kits to traffic police in Makawanpur and Chitwan districts to strengthen drug testing among drivers and help reduce road accidents. At a programme held in H...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/thc-test-kits-drug-screening-drivers.html"
-    },
-    {
-      "id": "act-live-8",
+      "id": "act-live-12",
       "category": "Official & Diplomatic",
       "time": "Dec 22, 2026",
-      "agency": "OnlineKhabar",
-      "title": "How vulnerable is Nepal to MERS coronavirus after cases emerge in China?",
-      "summary": "Middle East respiratory syndrome (MERS) coronavirus has been detected in Urumqi, Xinjiang, China, just a few days ago. On December 18, China’s National Disease Control and Prevention Administration informed the World Health Organization (WHO) that laboratory t...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/how-vulnerable-is-nepal-to-mers-coronavirus-after-cases-emerge-in-china.html"
-    },
-    {
-      "id": "act-live-9",
-      "category": "Domestic & Ministries",
-      "time": "Dec 22, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Dhankuta all set for 14th Bhedetar Food Festival",
-      "summary": "Dhankuta, December 22 The 14th Bhedetar Food Festival will be held in Bhedetar, a major tourist destination in Koshi Province’s Dhankuta district, from December 31 to January 2. The Hotel Association Bhedetar is organising the three-day festival to mark the be...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/dhankuta-all-set-for-14th-bhedetar-food-festival.html"
-    },
-    {
-      "id": "act-live-10",
-      "category": "Domestic & Ministries",
-      "time": "Dec 22, 2026",
-      "agency": "OnlineKhabar",
-      "title": "When AI creates, what happens to children’s creativity?",
-      "summary": "A machine can now paint a landscape, compose a song and write a story in the time it takes a child to sharpen a pencil. Parents and teachers in the city and beyond are asking whether there is any point in children learning to draw, write and make things at all...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/ai-creates-doubt-childrens-creativity.html"
-    },
-    {
-      "id": "act-live-11",
-      "category": "Domestic & Ministries",
-      "time": "Dec 22, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Bodies of 4 Nepali peacekeepers killed in Syria to arrive in Kathmandu on Wednesday",
-      "summary": "Kathmandu, December 22 The bodies of four Nepali peacekeepers who were killed in shelling while serving with the United Nations Disengagement Observer Force (UNDOF) mission in Syria will be brought to Nepal on Wednesday. According to sources at the Ministry of...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/bodies-of-4-nepali-peacekeepers-killed-in-syria-to-arrive-in-kathmandu-on-wednesday.html"
+      "agency": "Nepal News",
+      "title": "Rumours of AI data centres in Manang, Mustang: PMO",
+      "summary": "KATHMANDU: The Office of the Prime Minister and Council of Ministers (OPMCM) has dismissed rumours that the government plans to establish artificial intelligence (AI) data centres in Manang, Mustang and other Himalayan districts, describing them as ‘baseless’....",
+      "sourceName": "Nepal News",
+      "sourceUrl": "https://english.nepalnews.com/s/nation/rumours-of-ai-data-centres-in-manang-mustang-pmo/"
     }
   ],
   "protests": [
@@ -151,14 +151,14 @@
   ],
   "rumors": [
     {
-      "id": "rum-live-10",
+      "id": "rum-live-6",
       "status": "Active Controversy",
-      "title": "Govt denies plans to set up AI data centre in Manang, Mustang",
+      "title": "Minister Lamsal clarifies ‘hang contractors’ remark, says law will hold them accountable",
       "circulatingOn": "OnlineKhabar (Dec 22, 2026)",
-      "claim": "Govt denies plans to set up AI data centre in Manang, Mustang",
-      "verification": "Kathmandu, December 22 The Prime Minister’s Office has dismissed reports that the government is planning to establish an artificial intelligence (AI) data centre in Himalayan districts, including Manang and Mustang, calling the claims baseless. Issuing a state...",
+      "claim": "Minister Lamsal clarifies ‘hang contractors’ remark, says law will hold them accountable",
+      "verification": "Kathmandu, December 22 Minister for Infrastructure Development Sunil Lamsal has clarified his remarks about ‘hanging contractors’ and reprimanding Chief District Officers (CDOs), which went viral on social media. Journalists questioned Lamsal about his working...",
       "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/govt-denies-ai-data-centre-manang-mustang.html"
+      "sourceUrl": "https://english.onlinekhabar.com/minister-lamsal-clarifies-hang-contractors-remark-says-law-will-hold-them-accountable.html"
     }
   ],
   "forexRates": [
