@@ -3,20 +3,40 @@
   "bsDate": "७ मंसिर २०८३, सोमबार",
   "leadDispatch": {
     "kicker": "Lead Dispatch • OnlineKhabar",
-    "title": "Why is electricity supply becoming increasingly unreliable in Kathmandu?",
-    "summary": "Energy Minister Biraj Bhakta Shrestha made a Facebook post on December 31, 2022, sharing a news report titled ‘Electricity Authority begins publishing load-shedding schedule’. He wrote that consumers should not rush to buy inverters and batteries if load-shedd...",
+    "title": "Court rejects police request for arrest warrant against former CJ Cholendra Rana",
+    "summary": "Kathmandu, December 22 The Kathmandu District Court has refused to issue an arrest warrant against former chief justice Cholendra Shumsher Rana in connection with a money laundering investigation. Police had approached the court seeking permission to arrest Ra...",
     "primaryLinkText": "Read on OnlineKhabar",
-    "primaryLinkUrl": "https://english.onlinekhabar.com/electricity-supply-unreliable-ktm.html"
+    "primaryLinkUrl": "https://english.onlinekhabar.com/court-reject-arrest-warrant-cholendra-rana.html"
   },
   "breakingTicker": [
+    "Court rejects police request for arrest warrant against former CJ Cholendra Rana",
+    "One-year ECD, multilingual teaching proposed in revised school framework",
     "Why is electricity supply becoming increasingly unreliable in Kathmandu?",
-    "Opposition parties face constitutional question over ending special parliamentary session",
-    "RSP bars Khagendra Sunar from performing duties as central committee member",
-    "As study destinations shift, Nepal’s overseas education bill keeps rising"
+    "Opposition parties face constitutional question over ending special parliamentary session"
   ],
   "activities": [
     {
       "id": "act-live-0",
+      "category": "Judiciary & Law",
+      "time": "Dec 22, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Court rejects police request for arrest warrant against former CJ Cholendra Rana",
+      "summary": "Kathmandu, December 22 The Kathmandu District Court has refused to issue an arrest warrant against former chief justice Cholendra Shumsher Rana in connection with a money laundering investigation. Police had approached the court seeking permission to arrest Ra...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/court-reject-arrest-warrant-cholendra-rana.html"
+    },
+    {
+      "id": "act-live-1",
+      "category": "Domestic & Ministries",
+      "time": "Dec 22, 2026",
+      "agency": "OnlineKhabar",
+      "title": "One-year ECD, multilingual teaching proposed in revised school framework",
+      "summary": "Kathmandu, December 22 A government-appointed task force has proposed reducing the duration of Early Childhood Development (ECD) education to one year under a revised national school curriculum framework. The National Curriculum Framework Review Task Force for...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/ecd-program-school-curriculum-framework.html"
+    },
+    {
+      "id": "act-live-2",
       "category": "Domestic & Ministries",
       "time": "Dec 22, 2026",
       "agency": "OnlineKhabar",
@@ -26,7 +46,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/electricity-supply-unreliable-ktm.html"
     },
     {
-      "id": "act-live-1",
+      "id": "act-live-3",
       "category": "Domestic & Ministries",
       "time": "Dec 22, 2026",
       "agency": "OnlineKhabar",
@@ -36,7 +56,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/opposition-constitutional-question-parliament.html"
     },
     {
-      "id": "act-live-2",
+      "id": "act-live-4",
       "category": "Domestic & Ministries",
       "time": "Dec 22, 2026",
       "agency": "OnlineKhabar",
@@ -46,7 +66,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/rsp-bars-khagendra-sunar-central-committee-member.html"
     },
     {
-      "id": "act-live-3",
+      "id": "act-live-5",
       "category": "Domestic & Ministries",
       "time": "Dec 22, 2026",
       "agency": "OnlineKhabar",
@@ -56,7 +76,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/nepal-overseas-education-bill-rising.html"
     },
     {
-      "id": "act-live-4",
+      "id": "act-live-6",
       "category": "Judiciary & Law",
       "time": "Dec 22, 2026",
       "agency": "OnlineKhabar",
@@ -66,7 +86,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/senior-police-officer-awarded.html"
     },
     {
-      "id": "act-live-7",
+      "id": "act-live-9",
       "category": "Media & Civic",
       "time": "Dec 22, 2026",
       "agency": "OnlineKhabar",
@@ -76,7 +96,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/uml-question-govts-conduct.html"
     },
     {
-      "id": "act-live-8",
+      "id": "act-live-10",
       "category": "Domestic & Ministries",
       "time": "Dec 22, 2026",
       "agency": "OnlineKhabar",
@@ -86,7 +106,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/openai-suspend-experimental-ai-model-eim1.html"
     },
     {
-      "id": "act-live-9",
+      "id": "act-live-11",
       "category": "Domestic & Ministries",
       "time": "Dec 22, 2026",
       "agency": "OnlineKhabar",
@@ -96,49 +116,29 @@
       "sourceUrl": "https://english.onlinekhabar.com/finance-minister-reforms-airport-customs.html"
     },
     {
-      "id": "act-live-10",
-      "category": "Domestic & Ministries",
-      "time": "Dec 22, 2026",
-      "agency": "OnlineKhabar",
-      "title": "2 killed in EV accident in Siraha",
-      "summary": "Siraha, December 21 Two people, including the driver, were killed when an electric vehicle (EV) lost control and crashed at Chhajana Chowk in Sukhipur Municipality-2, Siraha. The deceased have been identified as 12-year-old Ashika Sah of Dhangadhimai Municipal...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/2-killed-in-ev-accident-in-siraha.html"
-    },
-    {
-      "id": "act-live-11",
-      "category": "Judiciary & Law",
-      "time": "Dec 22, 2026",
-      "agency": "OnlineKhabar",
-      "title": "62 fires in Jhapa cause property damage worth over Rs 343 million in 3 months",
-      "summary": "Jhapa, December 21 A total of 62 fire incidents were reported in Jhapa between October and December 21, causing property damage worth more than Rs 340 million. According to DSP Prakash Dahal, information officer at the District Police Office, 12 fire incidents...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/62-fires-in-jhapa-cause-property-damage-worth-over-rs-343-million-in-3-months.html"
-    },
-    {
       "id": "act-live-12",
       "category": "Domestic & Ministries",
       "time": "Dec 22, 2026",
       "agency": "Nepal News",
-      "title": "Six Parliamentary Committees to Meet Today, Bill Discussions on Agenda",
-      "summary": "The meetings, held at the Federal Parliament Secretariat in Singha Durbar, will cover a range of agendas including clause-wise discussions on bills, disaster management, and reviews of youth dialogue programs.",
+      "title": "Siddhartha Highway to close for seven hours nightly starting today",
+      "summary": "PALPA: Starting tonight, the Siddhartha Highway will be closed to traffic for seven hours every night, from 10:00 pm to 5:00 am, from today. The new schedule will be effective till January 20. According to Nisha Belbase, acting project chief and engineer, the ...",
       "sourceName": "Nepal News",
-      "sourceUrl": "https://english.nepalnews.com/s/politics/six-parliamentary-committees-to-meet-today-bill-discussions-on-agenda/"
+      "sourceUrl": "https://english.nepalnews.com/s/nation/siddhartha-highway-to-close-for-seven-hours-nightly-starting-today/"
     },
     {
       "id": "act-live-13",
-      "category": "Domestic & Ministries",
+      "category": "Official & Diplomatic",
       "time": "Dec 22, 2026",
       "agency": "Nepal News",
-      "title": "Nepal Bar Association marks 71st Establishment Day",
-      "summary": "KATHMANDU: The Nepal Bar Association (NBA), the umbrella organization representing legal professionals across Nepal, is marking its 71st Establishment Day on Tuesday with a special programme in Kathmandu. Established in December 1956 (Poush 7, 2013 BS), the as...",
+      "title": "Foreign Minister Khanal meets Israeli President and Defense Minister, calls for independent investigation",
+      "summary": "KATHMANDU: Foreign Minister Shisir Khanal has demanded an independent investigation into the fatal attack on Nepali peacekeepers and called for action against those responsible. During separate meetings in Jerusalem with Israeli President Isaac Herzog and Defe...",
       "sourceName": "Nepal News",
-      "sourceUrl": "https://english.nepalnews.com/s/nation/nepal-bar-association-marks-71st-establishment-day/"
+      "sourceUrl": "https://english.nepalnews.com/s/diplomacy/foreign-minister-khanal-meets-israeli-president-and-defense-minister-calls-for-independent-investigation/"
     }
   ],
   "protests": [
     {
-      "id": "prot-live-5",
+      "id": "prot-live-7",
       "zone": "National / Kathmandu",
       "location": "Kathmandu / Nepal",
       "date": "Dec 22, 2026",
@@ -149,7 +149,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/sugarcane-farmers-announce-protest.html"
     },
     {
-      "id": "prot-live-6",
+      "id": "prot-live-8",
       "zone": "National / Kathmandu",
       "location": "Kathmandu / Nepal",
       "date": "Dec 22, 2026",
