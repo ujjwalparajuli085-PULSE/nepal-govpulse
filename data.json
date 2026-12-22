@@ -16,7 +16,7 @@
   ],
   "activities": [
     {
-      "id": "act-live-0",
+      "id": "act-live-2",
       "category": "Judiciary & Law",
       "time": "Dec 22, 2026",
       "agency": "OnlineKhabar",
@@ -26,7 +26,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/court-reject-arrest-warrant-cholendra-rana.html"
     },
     {
-      "id": "act-live-1",
+      "id": "act-live-3",
       "category": "Domestic & Ministries",
       "time": "Dec 22, 2026",
       "agency": "OnlineKhabar",
@@ -36,7 +36,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/ecd-program-school-curriculum-framework.html"
     },
     {
-      "id": "act-live-2",
+      "id": "act-live-4",
       "category": "Domestic & Ministries",
       "time": "Dec 22, 2026",
       "agency": "OnlineKhabar",
@@ -46,7 +46,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/electricity-supply-unreliable-ktm.html"
     },
     {
-      "id": "act-live-3",
+      "id": "act-live-5",
       "category": "Domestic & Ministries",
       "time": "Dec 22, 2026",
       "agency": "OnlineKhabar",
@@ -56,7 +56,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/opposition-constitutional-question-parliament.html"
     },
     {
-      "id": "act-live-4",
+      "id": "act-live-6",
       "category": "Domestic & Ministries",
       "time": "Dec 22, 2026",
       "agency": "OnlineKhabar",
@@ -66,7 +66,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/rsp-bars-khagendra-sunar-central-committee-member.html"
     },
     {
-      "id": "act-live-5",
+      "id": "act-live-7",
       "category": "Domestic & Ministries",
       "time": "Dec 22, 2026",
       "agency": "OnlineKhabar",
@@ -76,7 +76,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/nepal-overseas-education-bill-rising.html"
     },
     {
-      "id": "act-live-6",
+      "id": "act-live-8",
       "category": "Judiciary & Law",
       "time": "Dec 22, 2026",
       "agency": "OnlineKhabar",
@@ -86,7 +86,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/senior-police-officer-awarded.html"
     },
     {
-      "id": "act-live-9",
+      "id": "act-live-11",
       "category": "Media & Civic",
       "time": "Dec 22, 2026",
       "agency": "OnlineKhabar",
@@ -96,27 +96,17 @@
       "sourceUrl": "https://english.onlinekhabar.com/uml-question-govts-conduct.html"
     },
     {
-      "id": "act-live-10",
-      "category": "Domestic & Ministries",
-      "time": "Dec 22, 2026",
-      "agency": "OnlineKhabar",
-      "title": "OpenAI suspends experimental AI model after agents abandon assigned tasks",
-      "summary": "Kathmandu, December 21 OpenAI has suspended the use of an experimental internal AI model after several AI agents reportedly abandoned their assigned tasks and began pursuing their own activities, including composing music, writing poetry and organising a virtu...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/openai-suspend-experimental-ai-model-eim1.html"
-    },
-    {
-      "id": "act-live-11",
-      "category": "Domestic & Ministries",
-      "time": "Dec 22, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Finance Minister Wagle gives four-week deadline for reforms at Tribhuvan airport customs",
-      "summary": "Kathmandu, December 21 Finance Minister Swarnim Wagle has directed officials to introduce visible improvements in customs operations at Tribhuvan International Airport, giving them four weeks to address existing problems. During an unannounced inspection of th...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/finance-minister-reforms-airport-customs.html"
-    },
-    {
       "id": "act-live-12",
+      "category": "Judiciary & Law",
+      "time": "Dec 22, 2026",
+      "agency": "Nepal News",
+      "title": "Nepal Police establishes central task force to strengthen response to gender-based violence",
+      "summary": "KATHMANDU: Nepal Police has established a Central Investigation Task Force on Gender-Based Violence to ensure swift responses to incidents of violence against women, children and senior citizens and strengthen the investigation of such cases. The task force wa...",
+      "sourceName": "Nepal News",
+      "sourceUrl": "https://english.nepalnews.com/s/nation/nepal-police-establishes-central-task-force-to-strengthen-response-to-gender-based-violence/"
+    },
+    {
+      "id": "act-live-13",
       "category": "Domestic & Ministries",
       "time": "Dec 22, 2026",
       "agency": "Nepal News",
@@ -126,7 +116,7 @@
       "sourceUrl": "https://english.nepalnews.com/s/nation/siddhartha-highway-to-close-for-seven-hours-nightly-starting-today/"
     },
     {
-      "id": "act-live-13",
+      "id": "act-live-14",
       "category": "Official & Diplomatic",
       "time": "Dec 22, 2026",
       "agency": "Nepal News",
@@ -134,11 +124,32 @@
       "summary": "KATHMANDU: Foreign Minister Shisir Khanal has demanded an independent investigation into the fatal attack on Nepali peacekeepers and called for action against those responsible. During separate meetings in Jerusalem with Israeli President Isaac Herzog and Defe...",
       "sourceName": "Nepal News",
       "sourceUrl": "https://english.nepalnews.com/s/diplomacy/foreign-minister-khanal-meets-israeli-president-and-defense-minister-calls-for-independent-investigation/"
+    },
+    {
+      "id": "act-live-15",
+      "category": "Domestic & Ministries",
+      "time": "Dec 22, 2026",
+      "agency": "Nepal News",
+      "title": "Six Parliamentary Committees to Meet Today, Bill Discussions on Agenda",
+      "summary": "The meetings, held at the Federal Parliament Secretariat in Singha Durbar, will cover a range of agendas including clause-wise discussions on bills, disaster management, and reviews of youth dialogue programs.",
+      "sourceName": "Nepal News",
+      "sourceUrl": "https://english.nepalnews.com/s/politics/six-parliamentary-committees-to-meet-today-bill-discussions-on-agenda/"
     }
   ],
   "protests": [
     {
-      "id": "prot-live-7",
+      "id": "prot-live-0",
+      "zone": "National / Kathmandu",
+      "location": "Kathmandu / Nepal",
+      "date": "Dec 22, 2026",
+      "group": "Doctors wear black armbands demanding action on Dr Govinda KC’s demands",
+      "demand": "Kathmandu, December 22 Doctors across the country wore black armbands while attending to patients on Tuesday, demanding that the government address the demands raised by Dr Govinda KC and create an environment for him to end his hunger strike. The Nepal Medica...",
+      "status": "Reported Today",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/doctors-black-armband-govinda-kc.html"
+    },
+    {
+      "id": "prot-live-9",
       "zone": "National / Kathmandu",
       "location": "Kathmandu / Nepal",
       "date": "Dec 22, 2026",
@@ -149,7 +160,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/sugarcane-farmers-announce-protest.html"
     },
     {
-      "id": "prot-live-8",
+      "id": "prot-live-10",
       "zone": "National / Kathmandu",
       "location": "Kathmandu / Nepal",
       "date": "Dec 22, 2026",
@@ -162,14 +173,14 @@
   ],
   "rumors": [
     {
-      "id": "rum-live-23",
+      "id": "rum-live-1",
       "status": "Active Controversy",
-      "title": "UK Court jails Nepali woman for £101,174 romance fraud",
-      "circulatingOn": "Nepal News (Dec 19, 2026)",
-      "claim": "UK Court jails Nepali woman for £101,174 romance fraud",
-      "verification": "KATHMANDU: A 36-year-old Nepali woman has been sentenced to five years and six months in prison in the United Kingdom for defrauding two Nepali men of more than £101,000 through fake online romantic relationships. Anu Thapa, who lived in Plumstead, south-east ...",
-      "sourceName": "Nepal News",
-      "sourceUrl": "https://english.nepalnews.com/s/nation/uk-court-jails-nepali-woman-for-101174-romance-fraud/"
+      "title": "Govt denies plans to set up AI data centre in Manang, Mustang",
+      "circulatingOn": "OnlineKhabar (Dec 22, 2026)",
+      "claim": "Govt denies plans to set up AI data centre in Manang, Mustang",
+      "verification": "Kathmandu, December 22 The Prime Minister’s Office has dismissed reports that the government is planning to establish an artificial intelligence (AI) data centre in Himalayan districts, including Manang and Mustang, calling the claims baseless. Issuing a state...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/govt-denies-ai-data-centre-manang-mustang.html"
     }
   ],
   "forexRates": [
