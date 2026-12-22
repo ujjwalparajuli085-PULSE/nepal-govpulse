@@ -3,20 +3,30 @@
   "bsDate": "७ मंसिर २०८३, सोमबार",
   "leadDispatch": {
     "kicker": "Lead Dispatch • OnlineKhabar",
-    "title": "RSP bars Khagendra Sunar from performing duties as central committee member",
-    "summary": "Kathmandu, December 21 The Rastriya Swatantra Party (RSP) has barred lawmaker Khagendra Sunar from carrying out his duties as a central committee member until further notice. The decision was taken at a Central Secretariat meeting on Monday afternoon, party sp...",
+    "title": "Opposition parties face constitutional question over ending special parliamentary session",
+    "summary": "Kathmandu, December 22 As opposition parties prepare to raise a series of issues during the special session of the House of Representatives, a constitutional and procedural question has emerged. What happens if the government does not recommend ending the sess...",
     "primaryLinkText": "Read on OnlineKhabar",
-    "primaryLinkUrl": "https://english.onlinekhabar.com/rsp-bars-khagendra-sunar-central-committee-member.html"
+    "primaryLinkUrl": "https://english.onlinekhabar.com/opposition-constitutional-question-parliament.html"
   },
   "breakingTicker": [
+    "Opposition parties face constitutional question over ending special parliamentary session",
     "RSP bars Khagendra Sunar from performing duties as central committee member",
     "As study destinations shift, Nepal’s overseas education bill keeps rising",
-    "Senior police officer awarded for arresting 29 people in drug cases in a month",
-    "Oli directs UML lawmakers to hold government accountable in Parliament"
+    "Senior police officer awarded for arresting 29 people in drug cases in a month"
   ],
   "activities": [
     {
       "id": "act-live-0",
+      "category": "Domestic & Ministries",
+      "time": "Dec 22, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Opposition parties face constitutional question over ending special parliamentary session",
+      "summary": "Kathmandu, December 22 As opposition parties prepare to raise a series of issues during the special session of the House of Representatives, a constitutional and procedural question has emerged. What happens if the government does not recommend ending the sess...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/opposition-constitutional-question-parliament.html"
+    },
+    {
+      "id": "act-live-1",
       "category": "Domestic & Ministries",
       "time": "Dec 22, 2026",
       "agency": "OnlineKhabar",
@@ -26,7 +36,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/rsp-bars-khagendra-sunar-central-committee-member.html"
     },
     {
-      "id": "act-live-1",
+      "id": "act-live-2",
       "category": "Domestic & Ministries",
       "time": "Dec 22, 2026",
       "agency": "OnlineKhabar",
@@ -36,7 +46,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/nepal-overseas-education-bill-rising.html"
     },
     {
-      "id": "act-live-2",
+      "id": "act-live-3",
       "category": "Judiciary & Law",
       "time": "Dec 22, 2026",
       "agency": "OnlineKhabar",
@@ -46,7 +56,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/senior-police-officer-awarded.html"
     },
     {
-      "id": "act-live-5",
+      "id": "act-live-6",
       "category": "Media & Civic",
       "time": "Dec 22, 2026",
       "agency": "OnlineKhabar",
@@ -56,7 +66,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/uml-question-govts-conduct.html"
     },
     {
-      "id": "act-live-6",
+      "id": "act-live-7",
       "category": "Domestic & Ministries",
       "time": "Dec 22, 2026",
       "agency": "OnlineKhabar",
@@ -66,7 +76,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/openai-suspend-experimental-ai-model-eim1.html"
     },
     {
-      "id": "act-live-7",
+      "id": "act-live-8",
       "category": "Domestic & Ministries",
       "time": "Dec 22, 2026",
       "agency": "OnlineKhabar",
@@ -76,7 +86,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/finance-minister-reforms-airport-customs.html"
     },
     {
-      "id": "act-live-8",
+      "id": "act-live-9",
       "category": "Domestic & Ministries",
       "time": "Dec 22, 2026",
       "agency": "OnlineKhabar",
@@ -86,7 +96,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/2-killed-in-ev-accident-in-siraha.html"
     },
     {
-      "id": "act-live-9",
+      "id": "act-live-10",
       "category": "Judiciary & Law",
       "time": "Dec 22, 2026",
       "agency": "OnlineKhabar",
@@ -96,7 +106,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/62-fires-in-jhapa-cause-property-damage-worth-over-rs-343-million-in-3-months.html"
     },
     {
-      "id": "act-live-10",
+      "id": "act-live-11",
       "category": "Domestic & Ministries",
       "time": "Dec 22, 2026",
       "agency": "OnlineKhabar",
@@ -104,16 +114,6 @@
       "summary": "Kathmandu, December 21 Kathmandu Metropolitan City’s development projects have been affected by disruptions in the public procurement process, with low capital expenditure likely to continue in the current fiscal year, Acting Mayor Sunita Dangol has said. Revi...",
       "sourceName": "OnlineKhabar",
       "sourceUrl": "https://english.onlinekhabar.com/public-procurement-hurdles-threat-spending.html"
-    },
-    {
-      "id": "act-live-11",
-      "category": "Domestic & Ministries",
-      "time": "Dec 22, 2026",
-      "agency": "OnlineKhabar",
-      "title": "NEPSE falls to lowest level since September 11",
-      "summary": "Kathmandu, December 21 All stock market indicators declined on Monday, the first trading day of the week. The Nepal Stock Exchange (NEPSE) index fell by 10.14 points, or 0.39 per cent, compared to the previous trading day. Following the decline, the NEPSE inde...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/nepse-falls-to-lowest-level-since-september-11.html"
     },
     {
       "id": "act-live-12",
@@ -138,7 +138,7 @@
   ],
   "protests": [
     {
-      "id": "prot-live-3",
+      "id": "prot-live-4",
       "zone": "National / Kathmandu",
       "location": "Kathmandu / Nepal",
       "date": "Dec 22, 2026",
@@ -149,7 +149,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/sugarcane-farmers-announce-protest.html"
     },
     {
-      "id": "prot-live-4",
+      "id": "prot-live-5",
       "zone": "National / Kathmandu",
       "location": "Kathmandu / Nepal",
       "date": "Dec 22, 2026",
