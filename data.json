@@ -3,20 +3,30 @@
   "bsDate": "७ मंसिर २०८३, सोमबार",
   "leadDispatch": {
     "kicker": "Lead Dispatch • OnlineKhabar",
-    "title": "Opposition parties face constitutional question over ending special parliamentary session",
-    "summary": "Kathmandu, December 22 As opposition parties prepare to raise a series of issues during the special session of the House of Representatives, a constitutional and procedural question has emerged. What happens if the government does not recommend ending the sess...",
+    "title": "Why is electricity supply becoming increasingly unreliable in Kathmandu?",
+    "summary": "Energy Minister Biraj Bhakta Shrestha made a Facebook post on December 31, 2022, sharing a news report titled ‘Electricity Authority begins publishing load-shedding schedule’. He wrote that consumers should not rush to buy inverters and batteries if load-shedd...",
     "primaryLinkText": "Read on OnlineKhabar",
-    "primaryLinkUrl": "https://english.onlinekhabar.com/opposition-constitutional-question-parliament.html"
+    "primaryLinkUrl": "https://english.onlinekhabar.com/electricity-supply-unreliable-ktm.html"
   },
   "breakingTicker": [
+    "Why is electricity supply becoming increasingly unreliable in Kathmandu?",
     "Opposition parties face constitutional question over ending special parliamentary session",
     "RSP bars Khagendra Sunar from performing duties as central committee member",
-    "As study destinations shift, Nepal’s overseas education bill keeps rising",
-    "Senior police officer awarded for arresting 29 people in drug cases in a month"
+    "As study destinations shift, Nepal’s overseas education bill keeps rising"
   ],
   "activities": [
     {
       "id": "act-live-0",
+      "category": "Domestic & Ministries",
+      "time": "Dec 22, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Why is electricity supply becoming increasingly unreliable in Kathmandu?",
+      "summary": "Energy Minister Biraj Bhakta Shrestha made a Facebook post on December 31, 2022, sharing a news report titled ‘Electricity Authority begins publishing load-shedding schedule’. He wrote that consumers should not rush to buy inverters and batteries if load-shedd...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/electricity-supply-unreliable-ktm.html"
+    },
+    {
+      "id": "act-live-1",
       "category": "Domestic & Ministries",
       "time": "Dec 22, 2026",
       "agency": "OnlineKhabar",
@@ -26,7 +36,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/opposition-constitutional-question-parliament.html"
     },
     {
-      "id": "act-live-1",
+      "id": "act-live-2",
       "category": "Domestic & Ministries",
       "time": "Dec 22, 2026",
       "agency": "OnlineKhabar",
@@ -36,7 +46,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/rsp-bars-khagendra-sunar-central-committee-member.html"
     },
     {
-      "id": "act-live-2",
+      "id": "act-live-3",
       "category": "Domestic & Ministries",
       "time": "Dec 22, 2026",
       "agency": "OnlineKhabar",
@@ -46,7 +56,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/nepal-overseas-education-bill-rising.html"
     },
     {
-      "id": "act-live-3",
+      "id": "act-live-4",
       "category": "Judiciary & Law",
       "time": "Dec 22, 2026",
       "agency": "OnlineKhabar",
@@ -56,7 +66,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/senior-police-officer-awarded.html"
     },
     {
-      "id": "act-live-6",
+      "id": "act-live-7",
       "category": "Media & Civic",
       "time": "Dec 22, 2026",
       "agency": "OnlineKhabar",
@@ -66,7 +76,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/uml-question-govts-conduct.html"
     },
     {
-      "id": "act-live-7",
+      "id": "act-live-8",
       "category": "Domestic & Ministries",
       "time": "Dec 22, 2026",
       "agency": "OnlineKhabar",
@@ -76,7 +86,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/openai-suspend-experimental-ai-model-eim1.html"
     },
     {
-      "id": "act-live-8",
+      "id": "act-live-9",
       "category": "Domestic & Ministries",
       "time": "Dec 22, 2026",
       "agency": "OnlineKhabar",
@@ -86,7 +96,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/finance-minister-reforms-airport-customs.html"
     },
     {
-      "id": "act-live-9",
+      "id": "act-live-10",
       "category": "Domestic & Ministries",
       "time": "Dec 22, 2026",
       "agency": "OnlineKhabar",
@@ -96,7 +106,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/2-killed-in-ev-accident-in-siraha.html"
     },
     {
-      "id": "act-live-10",
+      "id": "act-live-11",
       "category": "Judiciary & Law",
       "time": "Dec 22, 2026",
       "agency": "OnlineKhabar",
@@ -104,16 +114,6 @@
       "summary": "Jhapa, December 21 A total of 62 fire incidents were reported in Jhapa between October and December 21, causing property damage worth more than Rs 340 million. According to DSP Prakash Dahal, information officer at the District Police Office, 12 fire incidents...",
       "sourceName": "OnlineKhabar",
       "sourceUrl": "https://english.onlinekhabar.com/62-fires-in-jhapa-cause-property-damage-worth-over-rs-343-million-in-3-months.html"
-    },
-    {
-      "id": "act-live-11",
-      "category": "Domestic & Ministries",
-      "time": "Dec 22, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Public procurement hurdles threaten Kathmandu’s capital spending, says Deputy Mayor Dangol",
-      "summary": "Kathmandu, December 21 Kathmandu Metropolitan City’s development projects have been affected by disruptions in the public procurement process, with low capital expenditure likely to continue in the current fiscal year, Acting Mayor Sunita Dangol has said. Revi...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/public-procurement-hurdles-threat-spending.html"
     },
     {
       "id": "act-live-12",
@@ -138,7 +138,7 @@
   ],
   "protests": [
     {
-      "id": "prot-live-4",
+      "id": "prot-live-5",
       "zone": "National / Kathmandu",
       "location": "Kathmandu / Nepal",
       "date": "Dec 22, 2026",
@@ -149,7 +149,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/sugarcane-farmers-announce-protest.html"
     },
     {
-      "id": "prot-live-5",
+      "id": "prot-live-6",
       "zone": "National / Kathmandu",
       "location": "Kathmandu / Nepal",
       "date": "Dec 22, 2026",
