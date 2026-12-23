@@ -3,20 +3,30 @@
   "bsDate": "७ मंसिर २०८३, सोमबार",
   "leadDispatch": {
     "kicker": "Lead Dispatch • OnlineKhabar",
-    "title": "Former CJ Cholendra Rana taken to government attorney’s office after police statement",
-    "summary": "Kathmandu, December 23 Former Chief Justice Cholendra Shumsher Rana was taken to the District Government Attorney’s Office on Wednesday after giving a statement at the Kathmandu District Police Range. Rana appeared at the police office on Wednesday morning to ...",
+    "title": "Inam Sapkota’s expanding network draws politicians, officials into probe",
+    "summary": "Kathmandu, December 23 Nearly a dozen people are likely to be named as defendants in the Inam Sapkota case, with Kathmandu District Police Range having obtained arrest warrants against 11 individuals so far as part of its investigation. After nearly three mont...",
     "primaryLinkText": "Read on OnlineKhabar",
-    "primaryLinkUrl": "https://english.onlinekhabar.com/cholendra-rana-taken-govt-attorney-office.html"
+    "primaryLinkUrl": "https://english.onlinekhabar.com/inam-sapkota-network-high-profile.html"
   },
   "breakingTicker": [
+    "Inam Sapkota’s expanding network draws politicians, officials into probe",
     "Former CJ Cholendra Rana taken to government attorney’s office after police statement",
     "Supreme Court administration rejects Dr Govinda KC’s writ over Geta Medical College",
-    "Deuba faction urges Supreme Court to fast-track Nepali Congress legitimacy dispute",
-    "Consumer forum takes DDC to court over milk prices and alleged adulteration"
+    "Deuba faction urges Supreme Court to fast-track Nepali Congress legitimacy dispute"
   ],
   "activities": [
     {
-      "id": "act-live-1",
+      "id": "act-live-0",
+      "category": "Judiciary & Law",
+      "time": "Dec 23, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Inam Sapkota’s expanding network draws politicians, officials into probe",
+      "summary": "Kathmandu, December 23 Nearly a dozen people are likely to be named as defendants in the Inam Sapkota case, with Kathmandu District Police Range having obtained arrest warrants against 11 individuals so far as part of its investigation. After nearly three mont...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/inam-sapkota-network-high-profile.html"
+    },
+    {
+      "id": "act-live-2",
       "category": "Judiciary & Law",
       "time": "Dec 23, 2026",
       "agency": "OnlineKhabar",
@@ -26,7 +36,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/cholendra-rana-taken-govt-attorney-office.html"
     },
     {
-      "id": "act-live-2",
+      "id": "act-live-3",
       "category": "Judiciary & Law",
       "time": "Dec 23, 2026",
       "agency": "OnlineKhabar",
@@ -36,7 +46,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/supreme-court-reject-govinda-kc-writ.html"
     },
     {
-      "id": "act-live-3",
+      "id": "act-live-4",
       "category": "Judiciary & Law",
       "time": "Dec 23, 2026",
       "agency": "OnlineKhabar",
@@ -46,7 +56,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/fast-track-nepali-congress-dispute.html"
     },
     {
-      "id": "act-live-4",
+      "id": "act-live-5",
       "category": "Judiciary & Law",
       "time": "Dec 23, 2026",
       "agency": "OnlineKhabar",
@@ -56,7 +66,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/consumer-forum-takes-ddc-to-court.html"
     },
     {
-      "id": "act-live-5",
+      "id": "act-live-6",
       "category": "Domestic & Ministries",
       "time": "Dec 23, 2026",
       "agency": "OnlineKhabar",
@@ -66,7 +76,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/house-of-representatives-adjourned-2.html"
     },
     {
-      "id": "act-live-6",
+      "id": "act-live-7",
       "category": "Media & Civic",
       "time": "Dec 23, 2026",
       "agency": "OnlineKhabar",
@@ -76,7 +86,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/govt-tables-ordinances-special-session.html"
     },
     {
-      "id": "act-live-7",
+      "id": "act-live-8",
       "category": "Media & Civic",
       "time": "Dec 23, 2026",
       "agency": "OnlineKhabar",
@@ -86,7 +96,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/fnj-president-removed-parliament.html"
     },
     {
-      "id": "act-live-8",
+      "id": "act-live-9",
       "category": "Domestic & Ministries",
       "time": "Dec 23, 2026",
       "agency": "OnlineKhabar",
@@ -96,7 +106,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/iedi-to-establish-national-mentorship-network-to-support-startups.html"
     },
     {
-      "id": "act-live-9",
+      "id": "act-live-10",
       "category": "Judiciary & Law",
       "time": "Dec 23, 2026",
       "agency": "OnlineKhabar",
@@ -106,7 +116,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/arrest-warrant-hotel-himalaya-chair.html"
     },
     {
-      "id": "act-live-10",
+      "id": "act-live-11",
       "category": "Official & Diplomatic",
       "time": "Dec 23, 2026",
       "agency": "OnlineKhabar",
@@ -116,29 +126,19 @@
       "sourceUrl": "https://english.onlinekhabar.com/pun-says-opposition-will-continue-questioning-govt-despite-intimidation.html"
     },
     {
-      "id": "act-live-11",
-      "category": "Judiciary & Law",
-      "time": "Dec 23, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Arrest warrant issued against gold trader Mukesh Jodhani in Inam Sapkota case",
-      "summary": "An arrest warrant has also been issued against a gold trader from New Road in connection with the Inam Sapkota case. Police sources said the warrant was issued against New Road gold trader Mukesh Jodhani, the proprietor of Shree Krishna Jewellers. After invest...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/mukesh-jodhani-in-inam-sapkota-case.html"
-    },
-    {
       "id": "act-live-12",
-      "category": "Judiciary & Law",
+      "category": "Domestic & Ministries",
       "time": "Dec 23, 2026",
       "agency": "Nepal News",
-      "title": "Four injured in khukuri attack in Birtamod, one arrested",
-      "summary": "KATHMANDU: Four people were injured in a khukuri attack in front of Birtamod Municipal Hospital in Birtamod-3, Jhapa, on Wednesday. Police arrested the suspect, 25-year-old Pravin Karki from Kankai Municipality-8, at the scene. According to the District Police...",
+      "title": "Minister Shrestha pledges giving a pace to West Seti Project",
+      "summary": "KANCHANPUR: Minister for Energy, Water Resources and Irrigation, Biraj Bhakta Shrestha, said the government has forwarded a process for the construction of West Seti Hydropower Project. Inaugurating the 17th Sudurpaschim Industrial Trade, Agriculture Fair and ...",
       "sourceName": "Nepal News",
-      "sourceUrl": "https://english.nepalnews.com/s/crime-news/four-injured-in-khukuri-attack-in-birtamod-one-arrested/"
+      "sourceUrl": "https://english.nepalnews.com/s/nation/minister-shrestha-pledges-giving-a-pace-to-west-seti-project/"
     }
   ],
   "protests": [
     {
-      "id": "prot-live-0",
+      "id": "prot-live-1",
       "zone": "National / Kathmandu",
       "location": "Kathmandu / Nepal",
       "date": "Dec 23, 2026",
