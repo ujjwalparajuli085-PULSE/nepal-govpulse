@@ -3,20 +3,50 @@
   "bsDate": "७ मंसिर २०८३, सोमबार",
   "leadDispatch": {
     "kicker": "Lead Dispatch • OnlineKhabar",
-    "title": "Govt tables 11 ordinances in first meeting of Parliament’s special session",
-    "summary": "Kathmandu, December 23 The government on Wednesday presented 11 ordinances in the House of Representatives on the first day of the special session of Parliament, covering a range of areas including taxation, electricity, disaster management, infrastructure dev...",
+    "title": "Deuba faction urges Supreme Court to fast-track Nepali Congress legitimacy dispute",
+    "summary": "Kathmandu, December 23 The Deuba faction of the Nepali Congress has moved the Supreme Court, seeking an early resolution of the dispute over the party’s official status. The faction filed an application at the court on Wednesday, requesting an early hearing on...",
     "primaryLinkText": "Read on OnlineKhabar",
-    "primaryLinkUrl": "https://english.onlinekhabar.com/govt-tables-ordinances-special-session.html"
+    "primaryLinkUrl": "https://english.onlinekhabar.com/fast-track-nepali-congress-dispute.html"
   },
   "breakingTicker": [
-    "Govt tables 11 ordinances in first meeting of Parliament’s special session",
-    "FNJ president and general secretary removed from Parliament premises",
-    "IEDI to establish National Mentorship Network to support startups",
-    "Arrest warrant issued against Hotel Himalaya chair in Inam Sapkota case"
+    "Deuba faction urges Supreme Court to fast-track Nepali Congress legitimacy dispute",
+    "Consumer forum takes DDC to court over milk prices and alleged adulteration",
+    "House of Representatives meeting adjourned until Dec 28",
+    "Govt tables 11 ordinances in first meeting of Parliament’s special session"
   ],
   "activities": [
     {
       "id": "act-live-0",
+      "category": "Judiciary & Law",
+      "time": "Dec 23, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Deuba faction urges Supreme Court to fast-track Nepali Congress legitimacy dispute",
+      "summary": "Kathmandu, December 23 The Deuba faction of the Nepali Congress has moved the Supreme Court, seeking an early resolution of the dispute over the party’s official status. The faction filed an application at the court on Wednesday, requesting an early hearing on...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/fast-track-nepali-congress-dispute.html"
+    },
+    {
+      "id": "act-live-1",
+      "category": "Judiciary & Law",
+      "time": "Dec 23, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Consumer forum takes DDC to court over milk prices and alleged adulteration",
+      "summary": "Kathmandu, December 23 The state-owned Dairy Development Corporation (DDC), along with seven other institutions and officials, has been sued at the Consumer Court over allegations of excessive milk price hikes, the sale of substandard milk and the use of harmf...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/consumer-forum-takes-ddc-to-court.html"
+    },
+    {
+      "id": "act-live-2",
+      "category": "Domestic & Ministries",
+      "time": "Dec 23, 2026",
+      "agency": "OnlineKhabar",
+      "title": "House of Representatives meeting adjourned until Dec 28",
+      "summary": "Kathmandu, December 23 The House of Representatives meeting has been adjourned until December 28 after the first meeting of Parliament’s special session concluded on Wednesday. The meeting, which began on Wednesday, ended after the House passed a condolence mo...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/house-of-representatives-adjourned-2.html"
+    },
+    {
+      "id": "act-live-3",
       "category": "Media & Civic",
       "time": "Dec 23, 2026",
       "agency": "OnlineKhabar",
@@ -26,7 +56,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/govt-tables-ordinances-special-session.html"
     },
     {
-      "id": "act-live-1",
+      "id": "act-live-4",
       "category": "Media & Civic",
       "time": "Dec 23, 2026",
       "agency": "OnlineKhabar",
@@ -36,7 +66,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/fnj-president-removed-parliament.html"
     },
     {
-      "id": "act-live-2",
+      "id": "act-live-5",
       "category": "Domestic & Ministries",
       "time": "Dec 23, 2026",
       "agency": "OnlineKhabar",
@@ -46,7 +76,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/iedi-to-establish-national-mentorship-network-to-support-startups.html"
     },
     {
-      "id": "act-live-3",
+      "id": "act-live-6",
       "category": "Judiciary & Law",
       "time": "Dec 23, 2026",
       "agency": "OnlineKhabar",
@@ -56,7 +86,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/arrest-warrant-hotel-himalaya-chair.html"
     },
     {
-      "id": "act-live-4",
+      "id": "act-live-7",
       "category": "Official & Diplomatic",
       "time": "Dec 23, 2026",
       "agency": "OnlineKhabar",
@@ -66,7 +96,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/pun-says-opposition-will-continue-questioning-govt-despite-intimidation.html"
     },
     {
-      "id": "act-live-5",
+      "id": "act-live-8",
       "category": "Judiciary & Law",
       "time": "Dec 23, 2026",
       "agency": "OnlineKhabar",
@@ -76,7 +106,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/mukesh-jodhani-in-inam-sapkota-case.html"
     },
     {
-      "id": "act-live-6",
+      "id": "act-live-9",
       "category": "Judiciary & Law",
       "time": "Dec 23, 2026",
       "agency": "OnlineKhabar",
@@ -86,7 +116,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/dhangadhi-man-reported-abducted-found-in-indian-police-custody.html"
     },
     {
-      "id": "act-live-7",
+      "id": "act-live-10",
       "category": "Judiciary & Law",
       "time": "Dec 23, 2026",
       "agency": "OnlineKhabar",
@@ -96,7 +126,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/one-excavator-4-dump-trucks-seized-for-illegal-gravel-extraction-in-siraha.html"
     },
     {
-      "id": "act-live-8",
+      "id": "act-live-11",
       "category": "Domestic & Ministries",
       "time": "Dec 23, 2026",
       "agency": "OnlineKhabar",
@@ -104,36 +134,6 @@
       "summary": "Kathmandu, December 23 Nepal national cricket team captain Sandeep Lamichhane has climbed four more places in the ICC ODI bowling rankings. Having moved up four spots last week to reach 22nd, Sandeep climbed another four places this week to rise to 18th. His r...",
       "sourceName": "OnlineKhabar",
       "sourceUrl": "https://english.onlinekhabar.com/sandeep-climbs-18th-icc-odi-bowling.html"
-    },
-    {
-      "id": "act-live-9",
-      "category": "Domestic & Ministries",
-      "time": "Dec 23, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Balaju Distribution Centre upgrades transformers amid rising electricity demand",
-      "summary": "Kathmandu, December 23 The Balaju Distribution Centre of the Nepal Electricity Authority (NEA) has accelerated efforts to improve and upgrade the electricity distribution system to address technical problems caused by rising power demand amid extreme cold weat...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/balaju-distribution-centre-upgrades-transformers-amid-rising-electricity-demand.html"
-    },
-    {
-      "id": "act-live-10",
-      "category": "Domestic & Ministries",
-      "time": "Dec 23, 2026",
-      "agency": "OnlineKhabar",
-      "title": "KU School of Management concludes first Annual International Conference",
-      "summary": "Kathmandu December 23 Kathmandu University School of Management (KUSOM) has successfully concluded its Annual International Conference 2026. Held on December 19 and 20 under the theme “Navigating Business and Trade in a Changing Global Landscape,” the conferen...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/ku-annual-international-conference.html"
-    },
-    {
-      "id": "act-live-11",
-      "category": "Judiciary & Law",
-      "time": "Dec 23, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Police launch fraud investigation against Inam Sapkota",
-      "summary": "Kathmandu, December 23 Police have launched an additional investigation into middleman Inam Sapkota on charges of fraud, following a complaint accusing him of taking money by promising to secure favourable court verdicts. Sapkota had previously been under inve...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/fraud-investigation-inam-sapkota.html"
     }
   ],
   "protests": [
