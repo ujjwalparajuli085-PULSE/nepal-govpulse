@@ -16,7 +16,7 @@
   ],
   "activities": [
     {
-      "id": "act-live-0",
+      "id": "act-live-1",
       "category": "Judiciary & Law",
       "time": "Dec 23, 2026",
       "agency": "OnlineKhabar",
@@ -26,7 +26,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/cholendra-rana-taken-govt-attorney-office.html"
     },
     {
-      "id": "act-live-1",
+      "id": "act-live-2",
       "category": "Judiciary & Law",
       "time": "Dec 23, 2026",
       "agency": "OnlineKhabar",
@@ -36,7 +36,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/supreme-court-reject-govinda-kc-writ.html"
     },
     {
-      "id": "act-live-2",
+      "id": "act-live-3",
       "category": "Judiciary & Law",
       "time": "Dec 23, 2026",
       "agency": "OnlineKhabar",
@@ -46,7 +46,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/fast-track-nepali-congress-dispute.html"
     },
     {
-      "id": "act-live-3",
+      "id": "act-live-4",
       "category": "Judiciary & Law",
       "time": "Dec 23, 2026",
       "agency": "OnlineKhabar",
@@ -56,7 +56,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/consumer-forum-takes-ddc-to-court.html"
     },
     {
-      "id": "act-live-4",
+      "id": "act-live-5",
       "category": "Domestic & Ministries",
       "time": "Dec 23, 2026",
       "agency": "OnlineKhabar",
@@ -66,7 +66,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/house-of-representatives-adjourned-2.html"
     },
     {
-      "id": "act-live-5",
+      "id": "act-live-6",
       "category": "Media & Civic",
       "time": "Dec 23, 2026",
       "agency": "OnlineKhabar",
@@ -76,7 +76,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/govt-tables-ordinances-special-session.html"
     },
     {
-      "id": "act-live-6",
+      "id": "act-live-7",
       "category": "Media & Civic",
       "time": "Dec 23, 2026",
       "agency": "OnlineKhabar",
@@ -86,7 +86,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/fnj-president-removed-parliament.html"
     },
     {
-      "id": "act-live-7",
+      "id": "act-live-8",
       "category": "Domestic & Ministries",
       "time": "Dec 23, 2026",
       "agency": "OnlineKhabar",
@@ -96,7 +96,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/iedi-to-establish-national-mentorship-network-to-support-startups.html"
     },
     {
-      "id": "act-live-8",
+      "id": "act-live-9",
       "category": "Judiciary & Law",
       "time": "Dec 23, 2026",
       "agency": "OnlineKhabar",
@@ -106,7 +106,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/arrest-warrant-hotel-himalaya-chair.html"
     },
     {
-      "id": "act-live-9",
+      "id": "act-live-10",
       "category": "Official & Diplomatic",
       "time": "Dec 23, 2026",
       "agency": "OnlineKhabar",
@@ -116,7 +116,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/pun-says-opposition-will-continue-questioning-govt-despite-intimidation.html"
     },
     {
-      "id": "act-live-10",
+      "id": "act-live-11",
       "category": "Judiciary & Law",
       "time": "Dec 23, 2026",
       "agency": "OnlineKhabar",
@@ -126,38 +126,27 @@
       "sourceUrl": "https://english.onlinekhabar.com/mukesh-jodhani-in-inam-sapkota-case.html"
     },
     {
-      "id": "act-live-11",
-      "category": "Judiciary & Law",
+      "id": "act-live-12",
+      "category": "Official & Diplomatic",
       "time": "Dec 23, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Dhangadhi man reported abducted found in Indian police custody",
-      "summary": "Dhangadhi, December 23 A young man who went missing after losing contact with his family in Dhangadhi has been found to be in the custody of Indian police. Lokesh Khati, 22, originally from Bajhang and residing in Mitranagar, Dhangadhi Sub-Metropolitan City-3,...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/dhangadhi-man-reported-abducted-found-in-indian-police-custody.html"
+      "agency": "Nepal News",
+      "title": "China internet users reach 1.13 billion",
+      "summary": "KATHMANDU: The number of internet users in China reached 1.134 billion by September 2026, according to a new industry report. This figure brings the country’s internet penetration rate to 80.7 percent. The data was released on Wednesday by the China Internet N...",
+      "sourceName": "Nepal News",
+      "sourceUrl": "https://english.nepalnews.com/s/nation/china-internet-users-reach-1-13-billion/"
     }
   ],
   "protests": [
     {
-      "id": "prot-live-8",
+      "id": "prot-live-0",
       "zone": "National / Kathmandu",
       "location": "Kathmandu / Nepal",
       "date": "Dec 23, 2026",
-      "group": "Afghan Taliban says Pakistani airstrikes kill 12 civilians in Paktika",
-      "demand": "Kathmandu, December 23 Hamdullah Fitrat, deputy spokesperson for the Afghan Taliban, has claimed that Pakistan carried out airstrikes in Barmal district of Afghanistan’s Paktika province, killing 12 civilians. Around 20 people were injured in the attacks. In a...",
+      "group": "‘The govt has deceived me by going back on its agreements’",
+      "demand": "Kathmandu, December 23 Dr Govinda KC, who has long fought for reforms in medical education and the health sector, is currently staging his 26th hunger strike. Now 71, KC says his body is no longer as strong as it once was. On the 13th day of his hunger strike,...",
       "status": "Reported Today",
       "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/afghan-taliban-says-pakistani-airstrikes-kill-12-civilians-in-paktika.html"
-    },
-    {
-      "id": "prot-live-9",
-      "zone": "National / Kathmandu",
-      "location": "Kathmandu / Nepal",
-      "date": "Dec 23, 2026",
-      "group": "Opposition warns against double standards in justice for Gen Z protest cases",
-      "demand": "Kathmandu, December 23 Opposition parties have urged the government to ensure that cases related to the Gen Z protest are investigated and prosecuted without double standards based on an individual’s power or political influence. The concern has been raised in...",
-      "status": "Reported Today",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/opposition-double-standard-gen-z-protest.html"
+      "sourceUrl": "https://english.onlinekhabar.com/govt-deceived-dr-govinda-kc.html"
     }
   ],
   "rumors": [
