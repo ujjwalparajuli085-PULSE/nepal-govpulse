@@ -3,20 +3,70 @@
   "bsDate": "७ मंसिर २०८३, सोमबार",
   "leadDispatch": {
     "kicker": "Lead Dispatch • OnlineKhabar",
-    "title": "Arrest warrant issued against gold trader Mukesh Jodhani in Inam Sapkota case",
-    "summary": "An arrest warrant has also been issued against a gold trader from New Road in connection with the Inam Sapkota case. Police sources said the warrant was issued against New Road gold trader Mukesh Jodhani, the proprietor of Shree Krishna Jewellers. After invest...",
+    "title": "Govt tables 11 ordinances in first meeting of Parliament’s special session",
+    "summary": "Kathmandu, December 23 The government on Wednesday presented 11 ordinances in the House of Representatives on the first day of the special session of Parliament, covering a range of areas including taxation, electricity, disaster management, infrastructure dev...",
     "primaryLinkText": "Read on OnlineKhabar",
-    "primaryLinkUrl": "https://english.onlinekhabar.com/mukesh-jodhani-in-inam-sapkota-case.html"
+    "primaryLinkUrl": "https://english.onlinekhabar.com/govt-tables-ordinances-special-session.html"
   },
   "breakingTicker": [
-    "Arrest warrant issued against gold trader Mukesh Jodhani in Inam Sapkota case",
-    "Dhangadhi man reported abducted found in Indian police custody",
-    "One excavator, 4 dump trucks seized for illegal gravel extraction in Siraha",
-    "Sandeep Lamichhane climbs to 18th in ICC ODI bowling rankings with career-high rating"
+    "Govt tables 11 ordinances in first meeting of Parliament’s special session",
+    "FNJ president and general secretary removed from Parliament premises",
+    "IEDI to establish National Mentorship Network to support startups",
+    "Arrest warrant issued against Hotel Himalaya chair in Inam Sapkota case"
   ],
   "activities": [
     {
       "id": "act-live-0",
+      "category": "Media & Civic",
+      "time": "Dec 23, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Govt tables 11 ordinances in first meeting of Parliament’s special session",
+      "summary": "Kathmandu, December 23 The government on Wednesday presented 11 ordinances in the House of Representatives on the first day of the special session of Parliament, covering a range of areas including taxation, electricity, disaster management, infrastructure dev...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/govt-tables-ordinances-special-session.html"
+    },
+    {
+      "id": "act-live-1",
+      "category": "Media & Civic",
+      "time": "Dec 23, 2026",
+      "agency": "OnlineKhabar",
+      "title": "FNJ president and general secretary removed from Parliament premises",
+      "summary": "Kathmandu, December 23 Nepal Federation of Journalists (FNJ) President Nirmala Sharma and General Secretary Ramprasad Dahal were removed from the Federal Parliament premises by security personnel on Wednesday after submitting an appeal letter to lawmakers call...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/fnj-president-removed-parliament.html"
+    },
+    {
+      "id": "act-live-2",
+      "category": "Domestic & Ministries",
+      "time": "Dec 23, 2026",
+      "agency": "OnlineKhabar",
+      "title": "IEDI to establish National Mentorship Network to support startups",
+      "summary": "Kathmandu, December 23 The Industrial Enterprise Development Institute (IEDI), Tripureshwor, is preparing to establish a National Mentorship Network to provide technical and managerial guidance to startup businesses. The institute has invited applications from...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/iedi-to-establish-national-mentorship-network-to-support-startups.html"
+    },
+    {
+      "id": "act-live-3",
+      "category": "Judiciary & Law",
+      "time": "Dec 23, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Arrest warrant issued against Hotel Himalaya chair in Inam Sapkota case",
+      "summary": "Kathmandu, December 23 An arrest warrant has been issued against Nabin Tuladhar, chairman of Hotel Himalaya in Kupondole, in connection with the investigation into middleman Inam Sapkota. The Kathmandu District Police Range had sought permission from the Kathm...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/arrest-warrant-hotel-himalaya-chair.html"
+    },
+    {
+      "id": "act-live-4",
+      "category": "Official & Diplomatic",
+      "time": "Dec 23, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Pun says opposition will continue questioning govt despite intimidation",
+      "summary": "Kathmandu, December 23 Nepali Communist Party leader Barsha Man Pun has said the opposition will continue to question the government despite attempts to intimidate and suppress critics. Speaking at a programme organised by the All Nepal National Independent St...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/pun-says-opposition-will-continue-questioning-govt-despite-intimidation.html"
+    },
+    {
+      "id": "act-live-5",
       "category": "Judiciary & Law",
       "time": "Dec 23, 2026",
       "agency": "OnlineKhabar",
@@ -26,7 +76,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/mukesh-jodhani-in-inam-sapkota-case.html"
     },
     {
-      "id": "act-live-1",
+      "id": "act-live-6",
       "category": "Judiciary & Law",
       "time": "Dec 23, 2026",
       "agency": "OnlineKhabar",
@@ -36,7 +86,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/dhangadhi-man-reported-abducted-found-in-indian-police-custody.html"
     },
     {
-      "id": "act-live-2",
+      "id": "act-live-7",
       "category": "Judiciary & Law",
       "time": "Dec 23, 2026",
       "agency": "OnlineKhabar",
@@ -46,7 +96,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/one-excavator-4-dump-trucks-seized-for-illegal-gravel-extraction-in-siraha.html"
     },
     {
-      "id": "act-live-3",
+      "id": "act-live-8",
       "category": "Domestic & Ministries",
       "time": "Dec 23, 2026",
       "agency": "OnlineKhabar",
@@ -56,7 +106,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/sandeep-climbs-18th-icc-odi-bowling.html"
     },
     {
-      "id": "act-live-4",
+      "id": "act-live-9",
       "category": "Domestic & Ministries",
       "time": "Dec 23, 2026",
       "agency": "OnlineKhabar",
@@ -66,7 +116,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/balaju-distribution-centre-upgrades-transformers-amid-rising-electricity-demand.html"
     },
     {
-      "id": "act-live-5",
+      "id": "act-live-10",
       "category": "Domestic & Ministries",
       "time": "Dec 23, 2026",
       "agency": "OnlineKhabar",
@@ -76,7 +126,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/ku-annual-international-conference.html"
     },
     {
-      "id": "act-live-6",
+      "id": "act-live-11",
       "category": "Judiciary & Law",
       "time": "Dec 23, 2026",
       "agency": "OnlineKhabar",
@@ -84,56 +134,6 @@
       "summary": "Kathmandu, December 23 Police have launched an additional investigation into middleman Inam Sapkota on charges of fraud, following a complaint accusing him of taking money by promising to secure favourable court verdicts. Sapkota had previously been under inve...",
       "sourceName": "OnlineKhabar",
       "sourceUrl": "https://english.onlinekhabar.com/fraud-investigation-inam-sapkota.html"
-    },
-    {
-      "id": "act-live-7",
-      "category": "Official & Diplomatic",
-      "time": "Dec 23, 2026",
-      "agency": "OnlineKhabar",
-      "title": "9 workers die of carbon monoxide poisoning in India’s Odisha state",
-      "summary": "Kathmandu, December 23 Nine workers died after sleeping with a generator running inside a locked room in Sarangagada, Kandhamal district, in India’s Odisha state. They were taken to a local government hospital on Wednesday morning, where doctors declared all o...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/9-workers-die-of-carbon-monoxide-poisoning-in-indias-odisha-state.html"
-    },
-    {
-      "id": "act-live-10",
-      "category": "Domestic & Ministries",
-      "time": "Dec 23, 2026",
-      "agency": "OnlineKhabar",
-      "title": "From Malaysia to orange farming: Myagdi youth turns barren hillside into profitable orchard",
-      "summary": "Myagdi, December 23 Thirty-year-old Madhav Giri of Dharapani, Dhaulagiri Rural Municipality-7, has found success in orange farming after quitting his job in Malaysia, where he earned around Rs 100,000 a month, and returning to his village 10 years ago. What be...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/from-malaysia-to-orange-farming-myagdi-youth-turns-barren-hillside-into-profitable-orchard.html"
-    },
-    {
-      "id": "act-live-11",
-      "category": "Domestic & Ministries",
-      "time": "Dec 23, 2026",
-      "agency": "OnlineKhabar",
-      "title": "3 killed in motorcycle collision in Sarlahi",
-      "summary": "Kathmandu, December 23 Three people died when two motorcycles collided at Jirayaat Bazaar in Bagmati Municipality-4, Sarlahi. The motorcycles, one bearing registration number Pradesh 2-03-005 Pa 6372 and travelling from Bagmati towards Barahathawa, and the oth...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/3-killed-in-motorcycle-collision-in-sarlahi.html"
-    },
-    {
-      "id": "act-live-12",
-      "category": "Official & Diplomatic",
-      "time": "Dec 23, 2026",
-      "agency": "Nepal News",
-      "title": "Nepal Telecom billing procurement faces fresh China scrutiny",
-      "summary": "KATHMANDU: The Nepal Telecom’s billing system procurement process has once again become embroiled in controversy. When Nepal Telecom called for bids to bring in a new billing system at a cost of Rs 3.5 billion, only two Chinese companies submitted proposals. O...",
-      "sourceName": "Nepal News",
-      "sourceUrl": "https://english.nepalnews.com/s/business/nepal-telecom-billing-procurement-faces-fresh-china-scrutiny/"
-    },
-    {
-      "id": "act-live-13",
-      "category": "Media & Civic",
-      "time": "Dec 23, 2026",
-      "agency": "Nepal News",
-      "title": "Preparation on to bring integrated law in favour of working journalists",
-      "summary": "KATHMANDU: The government has stepped up its preparation to introduce a new integrated law for overall management and regulation of mass communications sector, as well as the protection of welfare of working journalists. The plan is to replace the Press and Pu...",
-      "sourceName": "Nepal News",
-      "sourceUrl": "https://english.nepalnews.com/s/nation/preparation-on-to-bring-integrated-law-in-favour-of-working-journalists/"
     }
   ],
   "protests": [
