@@ -3,20 +3,120 @@
   "bsDate": "७ मंसिर २०८३, सोमबार",
   "leadDispatch": {
     "kicker": "Lead Dispatch • OnlineKhabar",
-    "title": "Internal audit exposes disarray in RSP’s Madhesh organisation",
-    "summary": "The Rastriya Swatantra Party (RSP) rose to power by standing against the factionalism and quota-sharing of traditional parties. Now, with local elections approaching, its own internal audit has forced it to dissolve its entire organisational structure in Madhe...",
+    "title": "Live broadcast planned as ministry seeks to settle intern doctors’ allowance dispute",
+    "summary": "The Ministry of Education and Sports has called all stakeholders for talks to resolve the dispute over subsistence allowances for MBBS and BDS intern doctors. The discussion and interaction, scheduled for 2 pm on Wednesday, will be broadcast live for transpare...",
     "primaryLinkText": "Read on OnlineKhabar",
-    "primaryLinkUrl": "https://english.onlinekhabar.com/rsps-madhesh-organisation.html"
+    "primaryLinkUrl": "https://english.onlinekhabar.com/live-broadcast-intern-doctors.html"
   },
   "breakingTicker": [
-    "Internal audit exposes disarray in RSP’s Madhesh organisation",
-    "RSP-govt coordination gap emerges ahead of special parliamentary session",
-    "AI cheating, from smart glasses to wireless earphones, forces South Korea to redesign national exams",
-    "Arrest warrant issued against former energy minister Dipak Khadka in Inam Sapkota case"
+    "Live broadcast planned as ministry seeks to settle intern doctors’ allowance dispute",
+    "Hollywood icon Clint Eastwood dies at 96 after seven-decade career",
+    "Former chief justice Cholendra Rana records statement with police",
+    "NRB to issue bonds worth Rs 24 billion"
   ],
   "activities": [
     {
       "id": "act-live-0",
+      "category": "Domestic & Ministries",
+      "time": "Dec 23, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Live broadcast planned as ministry seeks to settle intern doctors’ allowance dispute",
+      "summary": "The Ministry of Education and Sports has called all stakeholders for talks to resolve the dispute over subsistence allowances for MBBS and BDS intern doctors. The discussion and interaction, scheduled for 2 pm on Wednesday, will be broadcast live for transpare...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/live-broadcast-intern-doctors.html"
+    },
+    {
+      "id": "act-live-1",
+      "category": "Domestic & Ministries",
+      "time": "Dec 23, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Hollywood icon Clint Eastwood dies at 96 after seven-decade career",
+      "summary": "Kathmandu, December 23 Hollywood actor and director Clint Eastwood has died at the age of 96 at his ranch in Carmel, California, the BBC has reported. A statement issued by his representative, Susie Arons, said Eastwood had died peacefully. Eastwood made his f...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/clint-eastwood-dies.html"
+    },
+    {
+      "id": "act-live-2",
+      "category": "Judiciary & Law",
+      "time": "Dec 23, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Former chief justice Cholendra Rana records statement with police",
+      "summary": "Kathmandu, December 23 Former chief justice Cholendra Shumsher Rana appeared at the District Police Complex, Kathmandu, on Wednesday to record his statement. He had been asked to appear at 10 am. Officers from the case section are taking his statement, accordi...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/former-cj-cholendra-rana-records.html"
+    },
+    {
+      "id": "act-live-3",
+      "category": "Domestic & Ministries",
+      "time": "Dec 23, 2026",
+      "agency": "OnlineKhabar",
+      "title": "NRB to issue bonds worth Rs 24 billion",
+      "summary": "Kathmandu, December 23 Nepal Rastra Bank (NRB) is set to issue bonds worth Rs 24 billion. The central bank will issue the ‘2084 Ka’ bonds through competitive bidding. According to its notice, interested banks and financial institutions can apply through the el...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/nrb-to-issue-bonds-rs-24-billion.html"
+    },
+    {
+      "id": "act-live-4",
+      "category": "Domestic & Ministries",
+      "time": "Dec 23, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Doctors stage sit-in to pressure the government over Dr KC’s demands",
+      "summary": "Kathmandu, December 23 The Nepal Medical Association (NMA) has stepped up pressure on the government to address the demands of Dr Govinda KC, who is on a fast unto death. Doctors and health workers at hospitals and health facilities across the country wore bla...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/doctors-stage-sit-in-to-pressure.html"
+    },
+    {
+      "id": "act-live-5",
+      "category": "Domestic & Ministries",
+      "time": "Dec 23, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Shashank says Kishunji’s ideals, morality and political values will always remain a source of inspiration",
+      "summary": "Kathmandu, December 23 Dr Shashank Koirala, president of the Deuba faction of the Nepali Congress, has said that he will continue striving throughout his life to follow in the footsteps of former prime minister Krishna Prasad Bhattarai. Remembering Bhattarai o...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/shashank-says-kishunjis-ideals-morality-and-political-values-will-always-remain-a-source-of-inspiration.html"
+    },
+    {
+      "id": "act-live-6",
+      "category": "Domestic & Ministries",
+      "time": "Dec 23, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Nuwakot CDO says permanent resettlement of flood victims could take up to 18 months",
+      "summary": "Nuwakot, December 23 The government on Tuesday decided to arrange land for the permanent resettlement of people affected by the Bhotekoshi floods in Rasuwa and Nuwakot. It approved the process of using and acquiring government, Nepal Electricity Authority and ...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/nuwakot-cdo-says-permanent-resettlement-of-flood-victims-could-take-up-to-18-months.html"
+    },
+    {
+      "id": "act-live-7",
+      "category": "Domestic & Ministries",
+      "time": "Dec 23, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Education Ministry directs consultancies to comply with law when providing services",
+      "summary": "Kathmandu, December 23 The Ministry of Education, Science and Technology has directed educational consultancies to provide services in accordance with the law. Issuing a notice on Tuesday, the ministry said it had received complaints that consultancies were co...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/consultancies-comply-with-law.html"
+    },
+    {
+      "id": "act-live-8",
+      "category": "Domestic & Ministries",
+      "time": "Dec 23, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Third edition of Everest Women’s Volleyball League to begin on January 15",
+      "summary": "Kathmandu, December 23 The third edition of the Red Bull Everest Women’s Volleyball League will be held from January 15 to 24. The tournament will take place at the covered hall of Dasharath Stadium in Tripureshwor, Kathmandu. The organisers said the dates wer...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/everest-womens-volleyball-league-2.html"
+    },
+    {
+      "id": "act-live-9",
+      "category": "Judiciary & Law",
+      "time": "Dec 23, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Man arrested on charge of raping minor daughter",
+      "summary": "Kathmandu, December 23 Police have arrested a 35-year-old man in Pokhara, Kaski, on the charge of raping his 15-year-old daughter. Deputy Superintendent of Police Prakash Shreemal said police arrested the man in Mahendrapul, Pokhara Metropolitan City-4, based ...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/arrested-on-charge-of-raping.html"
+    },
+    {
+      "id": "act-live-10",
       "category": "Domestic & Ministries",
       "time": "Dec 23, 2026",
       "agency": "OnlineKhabar",
@@ -26,119 +126,19 @@
       "sourceUrl": "https://english.onlinekhabar.com/rsps-madhesh-organisation.html"
     },
     {
-      "id": "act-live-2",
-      "category": "Domestic & Ministries",
-      "time": "Dec 23, 2026",
-      "agency": "OnlineKhabar",
-      "title": "RSP-govt coordination gap emerges ahead of special parliamentary session",
-      "summary": "Kathmandu, December 23 As opposition parties prepare to use a special session of Parliament to put the government under pressure, a lack of coordination between the government and the ruling Rastriya Swatantra Party (RSP) has become increasingly apparent. The ...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/rsp-govt-gap-special-parliamentary-session.html"
-    },
-    {
-      "id": "act-live-3",
-      "category": "Domestic & Ministries",
-      "time": "Dec 23, 2026",
-      "agency": "OnlineKhabar",
-      "title": "AI cheating, from smart glasses to wireless earphones, forces South Korea to redesign national exams",
-      "summary": "An unprecedented crackdown on AI-assisted cheating in South Korea’s recent national university entrance exam known as Suneung has exposed an even deeper problem with assessment itself. Concerns intensified days before more than half a million students sat for ...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/ai-cheating-smart-glass-korea-redesign-exams.html"
-    },
-    {
-      "id": "act-live-4",
-      "category": "Judiciary & Law",
-      "time": "Dec 23, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Arrest warrant issued against former energy minister Dipak Khadka in Inam Sapkota case",
-      "summary": "Kathmandu, December 22 An arrest warrant has also been issued against former Energy Minister Dipak Khadka in connection with the Inam Sapkota case. Police sought the warrant after investigators found links between Khadka, who is associated with the Sher Bahadu...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/arrest-warrant-dipak-khadka-inam.html"
-    },
-    {
-      "id": "act-live-5",
-      "category": "Official & Diplomatic",
-      "time": "Dec 23, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Israel apologises to Nepal, pledges support for injured peacekeepers",
-      "summary": "Kathmandu, December 22 Israeli Foreign Minister Yair Lapid has apologised to Nepal over the deaths of four Nepali peacekeepers in an attack in Syria and promised an impartial investigation into the incident. During a meeting with Nepal’s Foreign Minister Shish...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/israel-apologises-to-nepal.html"
-    },
-    {
-      "id": "act-live-6",
-      "category": "Domestic & Ministries",
-      "time": "Dec 23, 2026",
-      "agency": "OnlineKhabar",
-      "title": "IME partners with Tranzmit to expand cross-border payments and remittance services",
-      "summary": "Kathmandu, December 22 Nepali remittance service provider IME has signed an agreement with Tranzmit, a payment service provider based in the United States and Africa, to expand cross-border payment and remittance services. The partnership aims to make sending ...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/ime-partners-with-tranzmit.html"
-    },
-    {
-      "id": "act-live-7",
-      "category": "Judiciary & Law",
-      "time": "Dec 23, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Former Bagmati CM Indra Baniya appears in court, released on Rs 1 million bail",
-      "summary": "Kathmandu, December 22 Former Bagmati Province Chief Minister Indra Baniya has appeared before the Patan High Court after remaining out of contact following the issuance of an arrest warrant against him in a banking offence case. The court ordered his release ...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/indra-baniya-court-bail.html"
-    },
-    {
-      "id": "act-live-8",
-      "category": "Judiciary & Law",
-      "time": "Dec 23, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Two Bangladeshis held for attempting to enter Nepal without completing immigration procedures",
-      "summary": "Kathmandu, December 22 The Armed Police Force (APF) has detained two Bangladeshi nationals in Morang for attempting to enter Nepal without completing the required immigration procedures. An APF team, including a Border Interaction Team (BIT) deployed from the ...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/bangladeshi-held-immigration-procedures.html"
-    },
-    {
-      "id": "act-live-9",
-      "category": "Domestic & Ministries",
-      "time": "Dec 23, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Govt to use public and private land to resettle Rasuwa, Nuwakot flood victims",
-      "summary": "Kathmandu, December 22 The government has approved land arrangements for the permanent resettlement of people displaced by floods in Rasuwa and Nuwakot districts. The decisions were taken at a Cabinet meeting held at the Office of the Prime Minister and Counci...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/govt-public-private-land-flood-victims.html"
-    },
-    {
-      "id": "act-live-10",
-      "category": "Judiciary & Law",
-      "time": "Dec 23, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Court rejects Cholendra Rana’s arrest warrant, police summon him for questioning",
-      "summary": "Kathmandu, December 22 The Kathmandu District Police Range has summoned former Chief Justice Cholendra Rana for questioning in connection with three alleged offences linked to the Inam Sapkota case. Police have asked Rana to appear at the police office at 10 a...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/cholendra-ranas-police-summon.html"
-    },
-    {
-      "id": "act-live-11",
-      "category": "Domestic & Ministries",
-      "time": "Dec 23, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Govt scraps Department of Railways, transfers its functions to Railway Board",
-      "summary": "Kathmandu, December 22 The government has decided to scrap the Department of Railways. A Cabinet meeting held on Tuesday afternoon took the decision, Communications Minister Bikram Timilsina said. According to the Cabinet decision, the department will be scrap...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/govt-scraps-department-of-railways.html"
-    },
-    {
       "id": "act-live-12",
-      "category": "Domestic & Ministries",
+      "category": "Judiciary & Law",
       "time": "Dec 23, 2026",
       "agency": "Nepal News",
-      "title": "KMC collects over Rs 5 billion in revenue",
-      "summary": "KATHMANDU: Kathmandu Metropolitan City (KMC) has collected Rs 5.09 billion in revenue as of December 18 in the current fiscal year 2026/27. Of the total revenue collection, Rs 3.43 billion was generated through internal sources. The total revenue collection in...",
+      "title": "17 held in Kavre resort raid, including 12 Chinese, two Bangladeshi nationals",
+      "summary": "BANEPA: Police have arrested 17 people, including 12 Chinese and two Bangladeshi nationals, from a resort in Dhulikhel Municipality-9 of Kavrepalanchok district over suspected activities involving electronic equipment. A joint team of the District Administrati...",
       "sourceName": "Nepal News",
-      "sourceUrl": "https://english.nepalnews.com/s/business/kmc-collects-over-rs-5-billion-in-revenue/"
+      "sourceUrl": "https://english.nepalnews.com/s/crime-news/17-held-in-kavre-resort-raid-including-12-chinese-two-bangladeshi-nationals/"
     }
   ],
   "protests": [
     {
-      "id": "prot-live-1",
+      "id": "prot-live-11",
       "zone": "National / Kathmandu",
       "location": "Kathmandu / Nepal",
       "date": "Dec 23, 2026",
