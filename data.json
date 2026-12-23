@@ -3,20 +3,30 @@
   "bsDate": "७ मंसिर २०८३, सोमबार",
   "leadDispatch": {
     "kicker": "Lead Dispatch • OnlineKhabar",
-    "title": "Deuba faction urges Supreme Court to fast-track Nepali Congress legitimacy dispute",
-    "summary": "Kathmandu, December 23 The Deuba faction of the Nepali Congress has moved the Supreme Court, seeking an early resolution of the dispute over the party’s official status. The faction filed an application at the court on Wednesday, requesting an early hearing on...",
+    "title": "Supreme Court administration rejects Dr Govinda KC’s writ over Geta Medical College",
+    "summary": "Kathmandu, December 23 The Supreme Court administration has refused to register a writ petition filed by Dr Govinda KC over the operation of Geta Medical College in Kailali. KC had approached the court seeking an order that the medical college should begin ope...",
     "primaryLinkText": "Read on OnlineKhabar",
-    "primaryLinkUrl": "https://english.onlinekhabar.com/fast-track-nepali-congress-dispute.html"
+    "primaryLinkUrl": "https://english.onlinekhabar.com/supreme-court-reject-govinda-kc-writ.html"
   },
   "breakingTicker": [
+    "Supreme Court administration rejects Dr Govinda KC’s writ over Geta Medical College",
     "Deuba faction urges Supreme Court to fast-track Nepali Congress legitimacy dispute",
     "Consumer forum takes DDC to court over milk prices and alleged adulteration",
-    "House of Representatives meeting adjourned until Dec 28",
-    "Govt tables 11 ordinances in first meeting of Parliament’s special session"
+    "House of Representatives meeting adjourned until Dec 28"
   ],
   "activities": [
     {
       "id": "act-live-0",
+      "category": "Judiciary & Law",
+      "time": "Dec 23, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Supreme Court administration rejects Dr Govinda KC’s writ over Geta Medical College",
+      "summary": "Kathmandu, December 23 The Supreme Court administration has refused to register a writ petition filed by Dr Govinda KC over the operation of Geta Medical College in Kailali. KC had approached the court seeking an order that the medical college should begin ope...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/supreme-court-reject-govinda-kc-writ.html"
+    },
+    {
+      "id": "act-live-1",
       "category": "Judiciary & Law",
       "time": "Dec 23, 2026",
       "agency": "OnlineKhabar",
@@ -26,7 +36,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/fast-track-nepali-congress-dispute.html"
     },
     {
-      "id": "act-live-1",
+      "id": "act-live-2",
       "category": "Judiciary & Law",
       "time": "Dec 23, 2026",
       "agency": "OnlineKhabar",
@@ -36,7 +46,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/consumer-forum-takes-ddc-to-court.html"
     },
     {
-      "id": "act-live-2",
+      "id": "act-live-3",
       "category": "Domestic & Ministries",
       "time": "Dec 23, 2026",
       "agency": "OnlineKhabar",
@@ -46,17 +56,17 @@
       "sourceUrl": "https://english.onlinekhabar.com/house-of-representatives-adjourned-2.html"
     },
     {
-      "id": "act-live-3",
+      "id": "act-live-4",
       "category": "Media & Civic",
       "time": "Dec 23, 2026",
       "agency": "OnlineKhabar",
-      "title": "Govt tables 11 ordinances in first meeting of Parliament’s special session",
-      "summary": "Kathmandu, December 23 The government on Wednesday presented 11 ordinances in the House of Representatives on the first day of the special session of Parliament, covering a range of areas including taxation, electricity, disaster management, infrastructure dev...",
+      "title": "Govt tables 15 ordinances in first meeting of Parliament",
+      "summary": "Kathmandu, December 23 The government presented 15 ordinances in the first meeting of the House of Representatives convened following a requisition by opposition parties. The ordinances, issued while Parliament was not in session, were presented by the concern...",
       "sourceName": "OnlineKhabar",
       "sourceUrl": "https://english.onlinekhabar.com/govt-tables-ordinances-special-session.html"
     },
     {
-      "id": "act-live-4",
+      "id": "act-live-5",
       "category": "Media & Civic",
       "time": "Dec 23, 2026",
       "agency": "OnlineKhabar",
@@ -66,7 +76,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/fnj-president-removed-parliament.html"
     },
     {
-      "id": "act-live-5",
+      "id": "act-live-6",
       "category": "Domestic & Ministries",
       "time": "Dec 23, 2026",
       "agency": "OnlineKhabar",
@@ -76,7 +86,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/iedi-to-establish-national-mentorship-network-to-support-startups.html"
     },
     {
-      "id": "act-live-6",
+      "id": "act-live-7",
       "category": "Judiciary & Law",
       "time": "Dec 23, 2026",
       "agency": "OnlineKhabar",
@@ -86,7 +96,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/arrest-warrant-hotel-himalaya-chair.html"
     },
     {
-      "id": "act-live-7",
+      "id": "act-live-8",
       "category": "Official & Diplomatic",
       "time": "Dec 23, 2026",
       "agency": "OnlineKhabar",
@@ -96,7 +106,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/pun-says-opposition-will-continue-questioning-govt-despite-intimidation.html"
     },
     {
-      "id": "act-live-8",
+      "id": "act-live-9",
       "category": "Judiciary & Law",
       "time": "Dec 23, 2026",
       "agency": "OnlineKhabar",
@@ -106,7 +116,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/mukesh-jodhani-in-inam-sapkota-case.html"
     },
     {
-      "id": "act-live-9",
+      "id": "act-live-10",
       "category": "Judiciary & Law",
       "time": "Dec 23, 2026",
       "agency": "OnlineKhabar",
@@ -116,7 +126,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/dhangadhi-man-reported-abducted-found-in-indian-police-custody.html"
     },
     {
-      "id": "act-live-10",
+      "id": "act-live-11",
       "category": "Judiciary & Law",
       "time": "Dec 23, 2026",
       "agency": "OnlineKhabar",
@@ -124,16 +134,6 @@
       "summary": "Siraha, December 23 Municipal police have seized one excavator and four dump trucks found illegally extracting and transporting gravel without obtaining stock verification at the Gagan River in Golbazar Municipality-2, Siraha. However, some of the seized dump ...",
       "sourceName": "OnlineKhabar",
       "sourceUrl": "https://english.onlinekhabar.com/one-excavator-4-dump-trucks-seized-for-illegal-gravel-extraction-in-siraha.html"
-    },
-    {
-      "id": "act-live-11",
-      "category": "Domestic & Ministries",
-      "time": "Dec 23, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Sandeep Lamichhane climbs to 18th in ICC ODI bowling rankings with career-high rating",
-      "summary": "Kathmandu, December 23 Nepal national cricket team captain Sandeep Lamichhane has climbed four more places in the ICC ODI bowling rankings. Having moved up four spots last week to reach 22nd, Sandeep climbed another four places this week to rise to 18th. His r...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/sandeep-climbs-18th-icc-odi-bowling.html"
     }
   ],
   "protests": [
