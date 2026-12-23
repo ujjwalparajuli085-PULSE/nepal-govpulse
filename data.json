@@ -3,20 +3,90 @@
   "bsDate": "७ मंसिर २०८३, सोमबार",
   "leadDispatch": {
     "kicker": "Lead Dispatch • OnlineKhabar",
-    "title": "Live broadcast planned as ministry seeks to settle intern doctors’ allowance dispute",
-    "summary": "The Ministry of Education and Sports has called all stakeholders for talks to resolve the dispute over subsistence allowances for MBBS and BDS intern doctors. The discussion and interaction, scheduled for 2 pm on Wednesday, will be broadcast live for transpare...",
+    "title": "Five life insurers announce dividends",
+    "summary": "Kathmandu, December 23 Five listed life insurance companies have announced dividends for their shareholders. They are IME Life Insurance, Sun Nepal Life Insurance, Prabhu Mahalaxmi Life Insurance, Sanima Reliance Life Insurance and Citizen Life Insurance. All ...",
     "primaryLinkText": "Read on OnlineKhabar",
-    "primaryLinkUrl": "https://english.onlinekhabar.com/live-broadcast-intern-doctors.html"
+    "primaryLinkUrl": "https://english.onlinekhabar.com/five-life-insurers-announce-dividends.html"
   },
   "breakingTicker": [
-    "Live broadcast planned as ministry seeks to settle intern doctors’ allowance dispute",
-    "Hollywood icon Clint Eastwood dies at 96 after seven-decade career",
-    "Former chief justice Cholendra Rana records statement with police",
-    "NRB to issue bonds worth Rs 24 billion"
+    "Five life insurers announce dividends",
+    "Bodies of Nepali peacekeepers killed in Syria brought home",
+    "Agricultural Development Bank announces lower dividend than last year",
+    "Home Ministry Gurung moves ahead with drafts to overhaul prison system"
   ],
   "activities": [
     {
       "id": "act-live-0",
+      "category": "Official & Diplomatic",
+      "time": "Dec 23, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Five life insurers announce dividends",
+      "summary": "Kathmandu, December 23 Five listed life insurance companies have announced dividends for their shareholders. They are IME Life Insurance, Sun Nepal Life Insurance, Prabhu Mahalaxmi Life Insurance, Sanima Reliance Life Insurance and Citizen Life Insurance. All ...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/five-life-insurers-announce-dividends.html"
+    },
+    {
+      "id": "act-live-1",
+      "category": "Official & Diplomatic",
+      "time": "Dec 23, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Bodies of Nepali peacekeepers killed in Syria brought home",
+      "summary": "Kathmandu, December 23 The bodies of the four Nepali peacekeepers killed in an Israeli attack in Syria have been brought to Nepal. Prime Minister Balendra Shah, Foreign Minister Shisir Khanal, Chief of the Army Staff Ashok Raj Sigdel and others paid tribute to...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/bodies-of-nepali-peacekeepers-home.html"
+    },
+    {
+      "id": "act-live-2",
+      "category": "Domestic & Ministries",
+      "time": "Dec 23, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Agricultural Development Bank announces lower dividend than last year",
+      "summary": "Kathmandu, December 23 The Agricultural Development Bank has announced a dividend for its shareholders. The bank has declared a 5 percent cash dividend, inclusive of tax, on its current paid-up capital. It has also decided to distribute an annual cash dividend...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/agricultural-development-dividend.html"
+    },
+    {
+      "id": "act-live-3",
+      "category": "Official & Diplomatic",
+      "time": "Dec 23, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Home Ministry Gurung moves ahead with drafts to overhaul prison system",
+      "summary": "Kathmandu, December 23 The Ministry of Home Affairs has begun discussions on three key documents aimed at long-term, systemic reform of prison management. They are expected to form the policy basis for a national master plan. The drafts are the Government of N...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/drafts-to-overhaul-prison-system.html"
+    },
+    {
+      "id": "act-live-4",
+      "category": "Domestic & Ministries",
+      "time": "Dec 23, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Gold prices rise, silver falls",
+      "summary": "Kathmandu, December 23 The price of gold rose on Wednesday, while that of silver fell. According to the Federation of Nepal Gold and Silver Dealers’ Associations, gold went up by Rs 500 per tola. The federation has set today’s rate at Rs 245,600 per tola, up f...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/gold-prices-rise-silver-falls.html"
+    },
+    {
+      "id": "act-live-5",
+      "category": "Domestic & Ministries",
+      "time": "Dec 23, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Butwal Lumbini appoint Serbia’s Alen Tupajic as head coach",
+      "summary": "Kathmandu, December 23 Nepal Football League (NFL) side Butwal Lumbini Football Club have appointed Serbian coach Alen Tupajic as their head coach. The club unveiled him in the role on Wednesday. Tupajic, 51, holds a UEFA Pro Licence. Born in Arandjelovac, Ser...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/aalen-tupajic-as-head-coach.html"
+    },
+    {
+      "id": "act-live-6",
+      "category": "Domestic & Ministries",
+      "time": "Dec 23, 2026",
+      "agency": "OnlineKhabar",
+      "title": "ANFA to write to FIFA seeking lifting of suspension",
+      "summary": "Kathmandu, December 22 The All Nepal Football Association (ANFA) has decided to write to FIFA seeking the lifting of its suspension. An emergency meeting held at the ANFA Complex in Satdobato on Tuesday decided to take the initiative with the world football go...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/anfa-to-write-to-fifa.html"
+    },
+    {
+      "id": "act-live-7",
       "category": "Domestic & Ministries",
       "time": "Dec 23, 2026",
       "agency": "OnlineKhabar",
@@ -26,7 +96,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/live-broadcast-intern-doctors.html"
     },
     {
-      "id": "act-live-1",
+      "id": "act-live-8",
       "category": "Domestic & Ministries",
       "time": "Dec 23, 2026",
       "agency": "OnlineKhabar",
@@ -36,7 +106,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/clint-eastwood-dies.html"
     },
     {
-      "id": "act-live-2",
+      "id": "act-live-9",
       "category": "Judiciary & Law",
       "time": "Dec 23, 2026",
       "agency": "OnlineKhabar",
@@ -46,7 +116,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/former-cj-cholendra-rana-records.html"
     },
     {
-      "id": "act-live-3",
+      "id": "act-live-10",
       "category": "Domestic & Ministries",
       "time": "Dec 23, 2026",
       "agency": "OnlineKhabar",
@@ -56,7 +126,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/nrb-to-issue-bonds-rs-24-billion.html"
     },
     {
-      "id": "act-live-4",
+      "id": "act-live-11",
       "category": "Domestic & Ministries",
       "time": "Dec 23, 2026",
       "agency": "OnlineKhabar",
@@ -64,76 +134,6 @@
       "summary": "Kathmandu, December 23 The Nepal Medical Association (NMA) has stepped up pressure on the government to address the demands of Dr Govinda KC, who is on a fast unto death. Doctors and health workers at hospitals and health facilities across the country wore bla...",
       "sourceName": "OnlineKhabar",
       "sourceUrl": "https://english.onlinekhabar.com/doctors-stage-sit-in-to-pressure.html"
-    },
-    {
-      "id": "act-live-5",
-      "category": "Domestic & Ministries",
-      "time": "Dec 23, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Shashank says Kishunji’s ideals, morality and political values will always remain a source of inspiration",
-      "summary": "Kathmandu, December 23 Dr Shashank Koirala, president of the Deuba faction of the Nepali Congress, has said that he will continue striving throughout his life to follow in the footsteps of former prime minister Krishna Prasad Bhattarai. Remembering Bhattarai o...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/shashank-says-kishunjis-ideals-morality-and-political-values-will-always-remain-a-source-of-inspiration.html"
-    },
-    {
-      "id": "act-live-6",
-      "category": "Domestic & Ministries",
-      "time": "Dec 23, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Nuwakot CDO says permanent resettlement of flood victims could take up to 18 months",
-      "summary": "Nuwakot, December 23 The government on Tuesday decided to arrange land for the permanent resettlement of people affected by the Bhotekoshi floods in Rasuwa and Nuwakot. It approved the process of using and acquiring government, Nepal Electricity Authority and ...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/nuwakot-cdo-says-permanent-resettlement-of-flood-victims-could-take-up-to-18-months.html"
-    },
-    {
-      "id": "act-live-7",
-      "category": "Domestic & Ministries",
-      "time": "Dec 23, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Education Ministry directs consultancies to comply with law when providing services",
-      "summary": "Kathmandu, December 23 The Ministry of Education, Science and Technology has directed educational consultancies to provide services in accordance with the law. Issuing a notice on Tuesday, the ministry said it had received complaints that consultancies were co...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/consultancies-comply-with-law.html"
-    },
-    {
-      "id": "act-live-8",
-      "category": "Domestic & Ministries",
-      "time": "Dec 23, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Third edition of Everest Women’s Volleyball League to begin on January 15",
-      "summary": "Kathmandu, December 23 The third edition of the Red Bull Everest Women’s Volleyball League will be held from January 15 to 24. The tournament will take place at the covered hall of Dasharath Stadium in Tripureshwor, Kathmandu. The organisers said the dates wer...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/everest-womens-volleyball-league-2.html"
-    },
-    {
-      "id": "act-live-9",
-      "category": "Judiciary & Law",
-      "time": "Dec 23, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Man arrested on charge of raping minor daughter",
-      "summary": "Kathmandu, December 23 Police have arrested a 35-year-old man in Pokhara, Kaski, on the charge of raping his 15-year-old daughter. Deputy Superintendent of Police Prakash Shreemal said police arrested the man in Mahendrapul, Pokhara Metropolitan City-4, based ...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/arrested-on-charge-of-raping.html"
-    },
-    {
-      "id": "act-live-10",
-      "category": "Domestic & Ministries",
-      "time": "Dec 23, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Internal audit exposes disarray in RSP’s Madhesh organisation",
-      "summary": "The Rastriya Swatantra Party (RSP) rose to power by standing against the factionalism and quota-sharing of traditional parties. Now, with local elections approaching, its own internal audit has forced it to dissolve its entire organisational structure in Madhe...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/rsps-madhesh-organisation.html"
-    },
-    {
-      "id": "act-live-12",
-      "category": "Judiciary & Law",
-      "time": "Dec 23, 2026",
-      "agency": "Nepal News",
-      "title": "17 held in Kavre resort raid, including 12 Chinese, two Bangladeshi nationals",
-      "summary": "BANEPA: Police have arrested 17 people, including 12 Chinese and two Bangladeshi nationals, from a resort in Dhulikhel Municipality-9 of Kavrepalanchok district over suspected activities involving electronic equipment. A joint team of the District Administrati...",
-      "sourceName": "Nepal News",
-      "sourceUrl": "https://english.nepalnews.com/s/crime-news/17-held-in-kavre-resort-raid-including-12-chinese-two-bangladeshi-nationals/"
     }
   ],
   "protests": [
