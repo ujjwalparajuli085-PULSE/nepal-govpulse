@@ -3,20 +3,40 @@
   "bsDate": "७ मंसिर २०८३, सोमबार",
   "leadDispatch": {
     "kicker": "Lead Dispatch • OnlineKhabar",
-    "title": "AI cheating, from smart glasses to wireless earphones, forces South Korea to redesign national exams",
-    "summary": "An unprecedented crackdown on AI-assisted cheating in South Korea’s recent national university entrance exam known as Suneung has exposed an even deeper problem with assessment itself. Concerns intensified days before more than half a million students sat for ...",
+    "title": "Internal audit exposes disarray in RSP’s Madhesh organisation",
+    "summary": "The Rastriya Swatantra Party (RSP) rose to power by standing against the factionalism and quota-sharing of traditional parties. Now, with local elections approaching, its own internal audit has forced it to dissolve its entire organisational structure in Madhe...",
     "primaryLinkText": "Read on OnlineKhabar",
-    "primaryLinkUrl": "https://english.onlinekhabar.com/ai-cheating-smart-glass-korea-redesign-exams.html"
+    "primaryLinkUrl": "https://english.onlinekhabar.com/rsps-madhesh-organisation.html"
   },
   "breakingTicker": [
+    "Internal audit exposes disarray in RSP’s Madhesh organisation",
+    "RSP-govt coordination gap emerges ahead of special parliamentary session",
     "AI cheating, from smart glasses to wireless earphones, forces South Korea to redesign national exams",
-    "Arrest warrant issued against former energy minister Dipak Khadka in Inam Sapkota case",
-    "Israel apologises to Nepal, pledges support for injured peacekeepers",
-    "IME partners with Tranzmit to expand cross-border payments and remittance services"
+    "Arrest warrant issued against former energy minister Dipak Khadka in Inam Sapkota case"
   ],
   "activities": [
     {
       "id": "act-live-0",
+      "category": "Domestic & Ministries",
+      "time": "Dec 23, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Internal audit exposes disarray in RSP’s Madhesh organisation",
+      "summary": "The Rastriya Swatantra Party (RSP) rose to power by standing against the factionalism and quota-sharing of traditional parties. Now, with local elections approaching, its own internal audit has forced it to dissolve its entire organisational structure in Madhe...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/rsps-madhesh-organisation.html"
+    },
+    {
+      "id": "act-live-2",
+      "category": "Domestic & Ministries",
+      "time": "Dec 23, 2026",
+      "agency": "OnlineKhabar",
+      "title": "RSP-govt coordination gap emerges ahead of special parliamentary session",
+      "summary": "Kathmandu, December 23 As opposition parties prepare to use a special session of Parliament to put the government under pressure, a lack of coordination between the government and the ruling Rastriya Swatantra Party (RSP) has become increasingly apparent. The ...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/rsp-govt-gap-special-parliamentary-session.html"
+    },
+    {
+      "id": "act-live-3",
       "category": "Domestic & Ministries",
       "time": "Dec 23, 2026",
       "agency": "OnlineKhabar",
@@ -26,7 +46,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/ai-cheating-smart-glass-korea-redesign-exams.html"
     },
     {
-      "id": "act-live-1",
+      "id": "act-live-4",
       "category": "Judiciary & Law",
       "time": "Dec 23, 2026",
       "agency": "OnlineKhabar",
@@ -36,7 +56,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/arrest-warrant-dipak-khadka-inam.html"
     },
     {
-      "id": "act-live-2",
+      "id": "act-live-5",
       "category": "Official & Diplomatic",
       "time": "Dec 23, 2026",
       "agency": "OnlineKhabar",
@@ -46,7 +66,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/israel-apologises-to-nepal.html"
     },
     {
-      "id": "act-live-3",
+      "id": "act-live-6",
       "category": "Domestic & Ministries",
       "time": "Dec 23, 2026",
       "agency": "OnlineKhabar",
@@ -56,7 +76,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/ime-partners-with-tranzmit.html"
     },
     {
-      "id": "act-live-4",
+      "id": "act-live-7",
       "category": "Judiciary & Law",
       "time": "Dec 23, 2026",
       "agency": "OnlineKhabar",
@@ -66,7 +86,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/indra-baniya-court-bail.html"
     },
     {
-      "id": "act-live-5",
+      "id": "act-live-8",
       "category": "Judiciary & Law",
       "time": "Dec 23, 2026",
       "agency": "OnlineKhabar",
@@ -76,7 +96,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/bangladeshi-held-immigration-procedures.html"
     },
     {
-      "id": "act-live-6",
+      "id": "act-live-9",
       "category": "Domestic & Ministries",
       "time": "Dec 23, 2026",
       "agency": "OnlineKhabar",
@@ -86,7 +106,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/govt-public-private-land-flood-victims.html"
     },
     {
-      "id": "act-live-7",
+      "id": "act-live-10",
       "category": "Judiciary & Law",
       "time": "Dec 23, 2026",
       "agency": "OnlineKhabar",
@@ -96,7 +116,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/cholendra-ranas-police-summon.html"
     },
     {
-      "id": "act-live-8",
+      "id": "act-live-11",
       "category": "Domestic & Ministries",
       "time": "Dec 23, 2026",
       "agency": "OnlineKhabar",
@@ -106,47 +126,27 @@
       "sourceUrl": "https://english.onlinekhabar.com/govt-scraps-department-of-railways.html"
     },
     {
-      "id": "act-live-9",
+      "id": "act-live-12",
       "category": "Domestic & Ministries",
       "time": "Dec 23, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Declining marks at Pulchowk Campus prompt calls for review of evaluation system",
-      "summary": "Kathmandu, December 22 Students at Pulchowk Campus under the Institute of Engineering (IOE) have recorded a declining trend in examination marks, prompting the Free Students’ Union (FSU) to question the fairness and transparency of the institution’s evaluation...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/pulchowk-campus-marks-declining.html"
-    },
-    {
-      "id": "act-live-10",
-      "category": "Media & Civic",
-      "time": "Dec 23, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Former FNJ president Taranath Dahal joins RSP, appointed Training Department secretary",
-      "summary": "Kathmandu, December 22 Taranath Dahal, former president of the Federation of Nepali Journalists (FNJ), has joined the Rastriya Swatantra Party (RSP). Dahal, who was previously affiliated with the Nepali Congress, has now joined the RSP. A Secretariat meeting o...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/former-fnj-president-taranath-dahal-joins-rsp-appointed-training-department-secretary.html"
-    },
-    {
-      "id": "act-live-11",
-      "category": "Official & Diplomatic",
-      "time": "Dec 23, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Risk of glacial lake outburst floods and landslides from China to Nepal increasing, says disaster analyst Dulal",
-      "summary": "Kathmandu, December 22 Disaster risk reduction analyst Bipin Dulal has said that disasters such as glacial lake outburst floods, floods and landslides in Nepal are increasingly taking on a transboundary nature, with risks growing in areas bordering China. Spea...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/risk-of-glacial-lake-outburst-floods-and-landslides-from-china-to-nepal-increasing-says-disaster-analyst-dulal.html"
+      "agency": "Nepal News",
+      "title": "KMC collects over Rs 5 billion in revenue",
+      "summary": "KATHMANDU: Kathmandu Metropolitan City (KMC) has collected Rs 5.09 billion in revenue as of December 18 in the current fiscal year 2026/27. Of the total revenue collection, Rs 3.43 billion was generated through internal sources. The total revenue collection in...",
+      "sourceName": "Nepal News",
+      "sourceUrl": "https://english.nepalnews.com/s/business/kmc-collects-over-rs-5-billion-in-revenue/"
     }
   ],
   "protests": [
     {
-      "id": "prot-live-6",
+      "id": "prot-live-1",
       "zone": "National / Kathmandu",
       "location": "Kathmandu / Nepal",
-      "date": "Dec 22, 2026",
-      "group": "Siraha farmers begin relay hunger strike demanding higher sugarcane price",
-      "demand": "Siraha, December 22 Sugarcane farmers in Siraha have started a relay hunger strike, demanding a fair price for their crop. The farmers have pitched a tent outside the main gate of Himalaya Sugar Mills Limited at Panbari, Naraha Rural Municipality-2, to stage t...",
+      "date": "Dec 23, 2026",
+      "group": "Sah accuses Rabi Lamichhane’s faction of trying to weaken Balen government",
+      "demand": "Kathmandu, December 23 Aam Janata Party (AJP) chair and former minister Prabhu Sah has accused the government of failing to bring those involved in corruption and the killings during the Gen Z protests to justice. Sah made the remarks while addressing a warnin...",
       "status": "Reported Today",
       "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/demanding-higher-sugarcane-price.html"
+      "sourceUrl": "https://english.onlinekhabar.com/sah-rabi-undermine-balen.html"
     }
   ],
   "rumors": [
