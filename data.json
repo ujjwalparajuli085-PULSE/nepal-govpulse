@@ -1,24 +1,34 @@
 {
-  "adDate": "Monday, December 28, 2026",
+  "adDate": "Tuesday, December 29, 2026",
   "bsDate": "७ मंसिर २०८३, सोमबार",
   "leadDispatch": {
     "kicker": "Lead Dispatch • OnlineKhabar",
-    "title": "Former CJ Cholendra Rana, Inam Sapkota and 9 others face four charges",
-    "summary": "Kathmandu, December 28 A case has been filed against former Chief Justice Cholendra Shumsher Rana, Inam Sapkota, nine other individuals and one company on four separate charges. The District Government Attorney’s Office in Kathmandu filed an integrated charge ...",
+    "title": "What are the charges against the 10 defendants, including former chief justice Cholendra Shumsher Rana?",
+    "summary": "Kathmandu, December 28 The District Government Attorney’s Office in Kathmandu has filed cases against 10 individuals, including former Chief Justice Cholendra Shumsher Rana, businessman Inam Sapkota, Nepali Congress leaders Umesh Shrestha and Dipak Khadka, on ...",
     "primaryLinkText": "Read on OnlineKhabar",
-    "primaryLinkUrl": "https://english.onlinekhabar.com/cholendra-inam-sapkota-face-charges.html"
+    "primaryLinkUrl": "https://english.onlinekhabar.com/what-are-the-charges-against-the-10-defendants-including-former-chief-justice-cholendra-shumsher-rana.html"
   },
   "breakingTicker": [
+    "What are the charges against the 10 defendants, including former chief justice Cholendra Shumsher Rana?",
     "Former CJ Cholendra Rana, Inam Sapkota and 9 others face four charges",
     "Art and fashion exhibition ‘Stroke and Thread’ opens in Kathmandu",
-    "Wagle says government working to change economic structures driving inflation",
-    "Police conclude Cholendra Rana, Inam Sapkota group influenced court cases"
+    "Wagle says government working to change economic structures driving inflation"
   ],
   "activities": [
     {
       "id": "act-live-0",
       "category": "Domestic & Ministries",
-      "time": "Dec 28, 2026",
+      "time": "Dec 29, 2026",
+      "agency": "OnlineKhabar",
+      "title": "What are the charges against the 10 defendants, including former chief justice Cholendra Shumsher Rana?",
+      "summary": "Kathmandu, December 28 The District Government Attorney’s Office in Kathmandu has filed cases against 10 individuals, including former Chief Justice Cholendra Shumsher Rana, businessman Inam Sapkota, Nepali Congress leaders Umesh Shrestha and Dipak Khadka, on ...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/what-are-the-charges-against-the-10-defendants-including-former-chief-justice-cholendra-shumsher-rana.html"
+    },
+    {
+      "id": "act-live-1",
+      "category": "Domestic & Ministries",
+      "time": "Dec 29, 2026",
       "agency": "OnlineKhabar",
       "title": "Former CJ Cholendra Rana, Inam Sapkota and 9 others face four charges",
       "summary": "Kathmandu, December 28 A case has been filed against former Chief Justice Cholendra Shumsher Rana, Inam Sapkota, nine other individuals and one company on four separate charges. The District Government Attorney’s Office in Kathmandu filed an integrated charge ...",
@@ -26,9 +36,9 @@
       "sourceUrl": "https://english.onlinekhabar.com/cholendra-inam-sapkota-face-charges.html"
     },
     {
-      "id": "act-live-1",
+      "id": "act-live-2",
       "category": "Domestic & Ministries",
-      "time": "Dec 28, 2026",
+      "time": "Dec 29, 2026",
       "agency": "OnlineKhabar",
       "title": "Art and fashion exhibition ‘Stroke and Thread’ opens in Kathmandu",
       "summary": "Kathmandu An art exhibition titled ‘Stroke and Thread – Where Art Meets Fashion’ has opened at the Nepal Art Council in Babarmahal, Kathmandu, bringing together visual artists and fashion designers to explore the relationship between art and fashion. Organised...",
@@ -36,9 +46,9 @@
       "sourceUrl": "https://english.onlinekhabar.com/art-and-fashion-exhibition-stroke-and-thread-opens-in-kathmandu.html"
     },
     {
-      "id": "act-live-2",
+      "id": "act-live-3",
       "category": "Domestic & Ministries",
-      "time": "Dec 28, 2026",
+      "time": "Dec 29, 2026",
       "agency": "OnlineKhabar",
       "title": "Wagle says government working to change economic structures driving inflation",
       "summary": "Kathmandu, December 28 Finance Minister Dr Swarnim Wagle has said the government is moving beyond merely speaking out against rising prices and is working to change the economic structures that contribute to inflation. Responding to questions raised during a d...",
@@ -46,9 +56,9 @@
       "sourceUrl": "https://english.onlinekhabar.com/govt-change-structures-drive-inflation.html"
     },
     {
-      "id": "act-live-3",
+      "id": "act-live-4",
       "category": "Judiciary & Law",
-      "time": "Dec 28, 2026",
+      "time": "Dec 29, 2026",
       "agency": "OnlineKhabar",
       "title": "Police conclude Cholendra Rana, Inam Sapkota group influenced court cases",
       "summary": "Kathmandu, December 28 Nepal Police has concluded that a group involving Inam Sapkota and former Chief Justice Cholendra Shumsher Rana interfered in cases pending before the courts and attempted to influence judicial decisions, according to an investigation re...",
@@ -56,9 +66,9 @@
       "sourceUrl": "https://english.onlinekhabar.com/cholendra-inam-sapkota-influenced-court-cases.html"
     },
     {
-      "id": "act-live-4",
+      "id": "act-live-5",
       "category": "Domestic & Ministries",
-      "time": "Dec 28, 2026",
+      "time": "Dec 29, 2026",
       "agency": "OnlineKhabar",
       "title": "Nepal Moto Assembly 2027 to feature parade of over 400 riders in Chobhar",
       "summary": "Kathmandu, December 28 Nepal Moto Assembly 2027, a festival bringing together motorcycle enthusiasts, riding communities and music lovers, is scheduled to take place at Chobhar Ground in Kirtipur, Kathmandu, on January 16. Organised by Savi Entertainment, the ...",
@@ -66,9 +76,9 @@
       "sourceUrl": "https://english.onlinekhabar.com/nepal-moto-assembly-2027-to-feature-parade-of-over-400-riders-in-chobhar.html"
     },
     {
-      "id": "act-live-5",
+      "id": "act-live-6",
       "category": "Domestic & Ministries",
-      "time": "Dec 28, 2026",
+      "time": "Dec 29, 2026",
       "agency": "OnlineKhabar",
       "title": "Rs 5 million allocated to complete BP Memorial Park in Sindhuli",
       "summary": "Kathmandu, December 28 The federal government has allocated Rs 5 million to complete the unfinished construction of the BP Memorial Park in Dumja, located in Sunkoshi Rural Municipality of Sindhuli district. Ashish Gajurel, a member of the House of Representat...",
@@ -76,9 +86,9 @@
       "sourceUrl": "https://english.onlinekhabar.com/rs-5-million-allocated-to-complete-bp-memorial-park-in-sindhuli.html"
     },
     {
-      "id": "act-live-6",
+      "id": "act-live-7",
       "category": "Judiciary & Law",
-      "time": "Dec 28, 2026",
+      "time": "Dec 29, 2026",
       "agency": "OnlineKhabar",
       "title": "Supreme Court Bar Association election to see contest between 2 panels",
       "summary": "Kathmandu, December 28 A total of 30 candidates are contesting the election for the 15-member executive committee of the Supreme Court Bar Association, scheduled for this Saturday. According to a notice published by the Election Committee on Monday, two candid...",
@@ -86,9 +96,9 @@
       "sourceUrl": "https://english.onlinekhabar.com/supreme-court-bar-association-election-to-see-contest-between-2-panels.html"
     },
     {
-      "id": "act-live-7",
+      "id": "act-live-8",
       "category": "Domestic & Ministries",
-      "time": "Dec 28, 2026",
+      "time": "Dec 29, 2026",
       "agency": "OnlineKhabar",
       "title": "Land administration services launched in 55 local govts",
       "summary": "Kathmandu, December 28 The Ministry of Land Management, Cooperatives and Poverty Alleviation has said that land administration services are now being provided through 55 local governments. The services were introduced through local governments following the mi...",
@@ -96,9 +106,9 @@
       "sourceUrl": "https://english.onlinekhabar.com/land-administration-services-launched-in-55-local-govts.html"
     },
     {
-      "id": "act-live-8",
+      "id": "act-live-9",
       "category": "Domestic & Ministries",
-      "time": "Dec 28, 2026",
+      "time": "Dec 29, 2026",
       "agency": "OnlineKhabar",
       "title": "Security personnel begin CSSR training to boost disaster response",
       "summary": "Kathmandu, December 28 An eight-working-day training course on Collapsed Structure Search and Rescue (CSSR) began on Monday. The National Disaster Risk Reduction and Management Authority (NDRRMA) is organising, monitoring and supervising the programme. The Arm...",
@@ -106,9 +116,9 @@
       "sourceUrl": "https://english.onlinekhabar.com/security-personnel-cssr-training.html"
     },
     {
-      "id": "act-live-10",
+      "id": "act-live-11",
       "category": "Domestic & Ministries",
-      "time": "Dec 28, 2026",
+      "time": "Dec 29, 2026",
       "agency": "OnlineKhabar",
       "title": "Finance Committee seeks explanation from Investment Board over delayed projects",
       "summary": "Kathmandu, December 28 The House of Representatives’ Finance Committee has sought an explanation from the Investment Board Nepal over the trend of approving investment projects but failing to move them into the implementation phase. The committee raised concer...",
@@ -116,32 +126,22 @@
       "sourceUrl": "https://english.onlinekhabar.com/finance-committee-seeks-explanation-from-investment-board-over-delayed-projects.html"
     },
     {
-      "id": "act-live-11",
-      "category": "Domestic & Ministries",
-      "time": "Dec 28, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Oli says President has ceased to be guardian of constitution",
-      "summary": "Kathmandu, December 28 CPN-UML Chairman and former Prime Minister KP Sharma Oli has said President Ram Chandra Paudel no longer holds the position of custodian and protector of the constitution. According to Oli, this has been so since the then House of Repres...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/oli-says-president-has-ceased.html"
-    },
-    {
       "id": "act-live-12",
-      "category": "Domestic & Ministries",
-      "time": "Dec 28, 2026",
+      "category": "Official & Diplomatic",
+      "time": "Dec 29, 2026",
       "agency": "Nepal News",
-      "title": "Humla temperature drops to minus nine degree Celsius; snowfall brings joy to farmers despite inconveniences",
-      "summary": "HUMLA: Temperature in Humla, a high-altitude district in the Karnali Province, has dropped to minus nine degree Celsius, affecting normal life. The temperature plummeted following continuous rain and snowfall for the past few days. The high-lands in the distri...",
+      "title": "Former chief justice Rana accused of investing illicit funds in foreign company",
+      "summary": "KATHMANDU: The Kathmandu District Government Attorney’s Office has accused former chief justice Cholendra Shumsher Rana of investing proceeds from alleged illegal earnings in land, hydropower and a foreign company. According to the charge sheet, Rana allegedly...",
       "sourceName": "Nepal News",
-      "sourceUrl": "https://english.nepalnews.com/s/weather/humla-temperature-drops-to-minus-nine-degree-celsius-snowfall-brings-joy-to-farmers-despite-inconveniences/"
+      "sourceUrl": "https://english.nepalnews.com/s/politics/former-chief-justice-rana-accused-of-investing-illicit-funds-in-foreign-company/"
     }
   ],
   "protests": [
     {
-      "id": "prot-live-9",
+      "id": "prot-live-10",
       "zone": "National / Kathmandu",
       "location": "Kathmandu / Nepal",
-      "date": "Dec 28, 2026",
+      "date": "Dec 29, 2026",
       "group": "Trump says US launches ‘precision’ strike on Cuba, threatens further attack",
       "demand": "Kathmandu, December 28 US President Donald Trump said on Monday that the United States had launched a “precision” military strike against Cuba, claiming it had destroyed a military facility and naval shipyard in the capital, Havana. An AFP reporter in Havana h...",
       "status": "Reported Today",
@@ -171,56 +171,56 @@
     {
       "currency": "USD (U.S. Dollar)",
       "unit": "1",
-      "buy": "148.40",
-      "sell": "149.00"
+      "buy": "149.30",
+      "sell": "149.90"
     },
     {
       "currency": "EUR (European Euro)",
       "unit": "1",
-      "buy": "158.77",
-      "sell": "159.41"
+      "buy": "159.51",
+      "sell": "160.15"
     },
     {
       "currency": "GBP (UK Pound Sterling)",
       "unit": "1",
-      "buy": "189.94",
-      "sell": "190.71"
+      "buy": "190.62",
+      "sell": "191.38"
     },
     {
       "currency": "AUD (Australian Dollar)",
       "unit": "1",
-      "buy": "96.81",
-      "sell": "97.20"
+      "buy": "96.95",
+      "sell": "97.34"
     },
     {
       "currency": "JPY (Japanese Yen)",
       "unit": "10",
-      "buy": "9.16",
+      "buy": "9.17",
       "sell": "9.20"
     },
     {
       "currency": "CNY (Chinese Yuan)",
       "unit": "1",
-      "buy": "22.21",
-      "sell": "22.30"
+      "buy": "22.34",
+      "sell": "22.43"
     },
     {
       "currency": "SAR (Saudi Arabian Riyal)",
       "unit": "1",
-      "buy": "39.55",
-      "sell": "39.71"
+      "buy": "39.78",
+      "sell": "39.94"
     },
     {
       "currency": "QAR (Qatari Riyal)",
       "unit": "1",
-      "buy": "40.71",
-      "sell": "40.87"
+      "buy": "40.95",
+      "sell": "41.12"
     },
     {
       "currency": "AED (UAE Dirham)",
       "unit": "1",
-      "buy": "40.41",
-      "sell": "40.57"
+      "buy": "40.65",
+      "sell": "40.81"
     }
   ]
 }
