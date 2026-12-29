@@ -3,20 +3,60 @@
   "bsDate": "७ मंसिर २०८३, सोमबार",
   "leadDispatch": {
     "kicker": "Lead Dispatch • OnlineKhabar",
-    "title": "What are the charges against the 10 defendants, including former chief justice Cholendra Shumsher Rana?",
-    "summary": "Kathmandu, December 28 The District Government Attorney’s Office in Kathmandu has filed cases against 10 individuals, including former Chief Justice Cholendra Shumsher Rana, businessman Inam Sapkota, Nepali Congress leaders Umesh Shrestha and Dipak Khadka, on ...",
+    "title": "Opposition demands parliamentary probe into PM Balen’s chief adviser Kumar Ben",
+    "summary": "Kathmandu, December 29 Opposition parties have stepped up pressure on Prime Minister Balen Shah’s government, demanding a parliamentary investigation into the alleged role of his chief political adviser, Kumar Ben, in the functioning of state institutions. Dur...",
     "primaryLinkText": "Read on OnlineKhabar",
-    "primaryLinkUrl": "https://english.onlinekhabar.com/what-are-the-charges-against-the-10-defendants-including-former-chief-justice-cholendra-shumsher-rana.html"
+    "primaryLinkUrl": "https://english.onlinekhabar.com/opposition-probe-kumar-ben.html"
   },
   "breakingTicker": [
-    "What are the charges against the 10 defendants, including former chief justice Cholendra Shumsher Rana?",
-    "Former CJ Cholendra Rana, Inam Sapkota and 9 others face four charges",
-    "Art and fashion exhibition ‘Stroke and Thread’ opens in Kathmandu",
-    "Wagle says government working to change economic structures driving inflation"
+    "Opposition demands parliamentary probe into PM Balen’s chief adviser Kumar Ben",
+    "Police question Nanda Bahadur Singh for five hours",
+    "Nepal’s judiciary under scrutiny as police expose alleged network of judicial interference",
+    "Nanda Bahadur Singh claimed he topped TU vice-chancellor race. Official records contradict him"
   ],
   "activities": [
     {
       "id": "act-live-0",
+      "category": "Domestic & Ministries",
+      "time": "Dec 29, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Opposition demands parliamentary probe into PM Balen’s chief adviser Kumar Ben",
+      "summary": "Kathmandu, December 29 Opposition parties have stepped up pressure on Prime Minister Balen Shah’s government, demanding a parliamentary investigation into the alleged role of his chief political adviser, Kumar Ben, in the functioning of state institutions. Dur...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/opposition-probe-kumar-ben.html"
+    },
+    {
+      "id": "act-live-1",
+      "category": "Judiciary & Law",
+      "time": "Dec 29, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Police question Nanda Bahadur Singh for five hours",
+      "summary": "Kathmandu, December 29 Former Mid-Western University vice-chancellor Prof Dr Nanda Bahadur Singh says police detained him for around five hours and questioned him over his claims that Rs 50 million was sought in a deal to secure the Tribhuvan University vice-c...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/police-question-nanda-bahadur-singh.html"
+    },
+    {
+      "id": "act-live-2",
+      "category": "Judiciary & Law",
+      "time": "Dec 29, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Nepal’s judiciary under scrutiny as police expose alleged network of judicial interference",
+      "summary": "Kathmandu, December 29 Less than 100 days after taking office, Chief Justice Dr Manoj Kumar Sharma had pledged to reform the judiciary and ensure that justice was never compromised. The political leadership was making similar assurances. Government ministers h...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/judiciary-scrutiny-cholendra-setting.html"
+    },
+    {
+      "id": "act-live-3",
+      "category": "Domestic & Ministries",
+      "time": "Dec 29, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Nanda Bahadur Singh claimed he topped TU vice-chancellor race. Official records contradict him",
+      "summary": "Kathmandu, December 29 Former Mid-Western University vice-chancellor Professor Dr Nanda Bahadur Singh was ranked second in the final evaluation for the Tribhuvan University vice-chancellor position, contradicting his claim that he had secured the highest score...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/nanda-bahadur-singh-false-statement.html"
+    },
+    {
+      "id": "act-live-4",
       "category": "Domestic & Ministries",
       "time": "Dec 29, 2026",
       "agency": "OnlineKhabar",
@@ -26,7 +66,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/what-are-the-charges-against-the-10-defendants-including-former-chief-justice-cholendra-shumsher-rana.html"
     },
     {
-      "id": "act-live-1",
+      "id": "act-live-5",
       "category": "Domestic & Ministries",
       "time": "Dec 29, 2026",
       "agency": "OnlineKhabar",
@@ -36,7 +76,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/cholendra-inam-sapkota-face-charges.html"
     },
     {
-      "id": "act-live-2",
+      "id": "act-live-6",
       "category": "Domestic & Ministries",
       "time": "Dec 29, 2026",
       "agency": "OnlineKhabar",
@@ -46,7 +86,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/art-and-fashion-exhibition-stroke-and-thread-opens-in-kathmandu.html"
     },
     {
-      "id": "act-live-3",
+      "id": "act-live-7",
       "category": "Domestic & Ministries",
       "time": "Dec 29, 2026",
       "agency": "OnlineKhabar",
@@ -56,7 +96,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/govt-change-structures-drive-inflation.html"
     },
     {
-      "id": "act-live-4",
+      "id": "act-live-8",
       "category": "Judiciary & Law",
       "time": "Dec 29, 2026",
       "agency": "OnlineKhabar",
@@ -66,7 +106,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/cholendra-inam-sapkota-influenced-court-cases.html"
     },
     {
-      "id": "act-live-5",
+      "id": "act-live-9",
       "category": "Domestic & Ministries",
       "time": "Dec 29, 2026",
       "agency": "OnlineKhabar",
@@ -76,7 +116,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/nepal-moto-assembly-2027-to-feature-parade-of-over-400-riders-in-chobhar.html"
     },
     {
-      "id": "act-live-6",
+      "id": "act-live-10",
       "category": "Domestic & Ministries",
       "time": "Dec 29, 2026",
       "agency": "OnlineKhabar",
@@ -86,7 +126,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/rs-5-million-allocated-to-complete-bp-memorial-park-in-sindhuli.html"
     },
     {
-      "id": "act-live-7",
+      "id": "act-live-11",
       "category": "Judiciary & Law",
       "time": "Dec 29, 2026",
       "agency": "OnlineKhabar",
@@ -94,46 +134,6 @@
       "summary": "Kathmandu, December 28 A total of 30 candidates are contesting the election for the 15-member executive committee of the Supreme Court Bar Association, scheduled for this Saturday. According to a notice published by the Election Committee on Monday, two candid...",
       "sourceName": "OnlineKhabar",
       "sourceUrl": "https://english.onlinekhabar.com/supreme-court-bar-association-election-to-see-contest-between-2-panels.html"
-    },
-    {
-      "id": "act-live-8",
-      "category": "Domestic & Ministries",
-      "time": "Dec 29, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Land administration services launched in 55 local govts",
-      "summary": "Kathmandu, December 28 The Ministry of Land Management, Cooperatives and Poverty Alleviation has said that land administration services are now being provided through 55 local governments. The services were introduced through local governments following the mi...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/land-administration-services-launched-in-55-local-govts.html"
-    },
-    {
-      "id": "act-live-9",
-      "category": "Domestic & Ministries",
-      "time": "Dec 29, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Security personnel begin CSSR training to boost disaster response",
-      "summary": "Kathmandu, December 28 An eight-working-day training course on Collapsed Structure Search and Rescue (CSSR) began on Monday. The National Disaster Risk Reduction and Management Authority (NDRRMA) is organising, monitoring and supervising the programme. The Arm...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/security-personnel-cssr-training.html"
-    },
-    {
-      "id": "act-live-11",
-      "category": "Domestic & Ministries",
-      "time": "Dec 29, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Finance Committee seeks explanation from Investment Board over delayed projects",
-      "summary": "Kathmandu, December 28 The House of Representatives’ Finance Committee has sought an explanation from the Investment Board Nepal over the trend of approving investment projects but failing to move them into the implementation phase. The committee raised concer...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/finance-committee-seeks-explanation-from-investment-board-over-delayed-projects.html"
-    },
-    {
-      "id": "act-live-12",
-      "category": "Official & Diplomatic",
-      "time": "Dec 29, 2026",
-      "agency": "Nepal News",
-      "title": "Former chief justice Rana accused of investing illicit funds in foreign company",
-      "summary": "KATHMANDU: The Kathmandu District Government Attorney’s Office has accused former chief justice Cholendra Shumsher Rana of investing proceeds from alleged illegal earnings in land, hydropower and a foreign company. According to the charge sheet, Rana allegedly...",
-      "sourceName": "Nepal News",
-      "sourceUrl": "https://english.nepalnews.com/s/politics/former-chief-justice-rana-accused-of-investing-illicit-funds-in-foreign-company/"
     }
   ],
   "protests": [
