@@ -1,24 +1,64 @@
 {
-  "adDate": "Tuesday, December 29, 2026",
+  "adDate": "Wednesday, December 30, 2026",
   "bsDate": "७ मंसिर २०८३, सोमबार",
   "leadDispatch": {
     "kicker": "Lead Dispatch • OnlineKhabar",
-    "title": "NC seeks parliamentary probe into Home Minister Sudan Gurung",
-    "summary": "Kathmandu, December 29 The Nepali Congress has demanded a high-level parliamentary investigation into Home Minister Sudan Gurung and Prime Minister’s Chief Adviser Kumar Ben, alleging that they may have misused state power. The demand was made by Congress Chie...",
+    "title": "Contractor seeks two-year extension to complete Gautam Buddha International Cricket Stadium",
+    "summary": "Kathmandu, December 29 The contractor building the Gautam Buddha International Cricket Stadium in Bharatpur, Chitwan, has sought an additional two years to complete the project, even though the stadium is already 73 per cent complete. Himalayan Kalinchowk JV, ...",
     "primaryLinkText": "Read on OnlineKhabar",
-    "primaryLinkUrl": "https://english.onlinekhabar.com/nc-parliamentary-probe-sudan-gurung.html"
+    "primaryLinkUrl": "https://english.onlinekhabar.com/extension-complete-gautam-buddha-international-cricket-stadium.html"
   },
   "breakingTicker": [
-    "NC seeks parliamentary probe into Home Minister Sudan Gurung",
-    "Govt targets Rs 4 trillion in construction contracts over next three years, says minister",
-    "Kagbeni-Muktinath road reopens after snowfall",
-    "Sharma criticises govt recommendation to end Parliament’s special session"
+    "Contractor seeks two-year extension to complete Gautam Buddha International Cricket Stadium",
+    "Home Minister says investigating powerful figures does not put democracy at risk",
+    "Nanda Bahadur & Pranaya give contradictory accounts over alleged Rs 50 million bribe",
+    "Police investigate 45 foreign nationals arrested at alleged scam centre for crypto transactions and fraud"
   ],
   "activities": [
     {
-      "id": "act-live-0",
+      "id": "act-live-1",
       "category": "Domestic & Ministries",
-      "time": "Dec 29, 2026",
+      "time": "Dec 30, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Contractor seeks two-year extension to complete Gautam Buddha International Cricket Stadium",
+      "summary": "Kathmandu, December 29 The contractor building the Gautam Buddha International Cricket Stadium in Bharatpur, Chitwan, has sought an additional two years to complete the project, even though the stadium is already 73 per cent complete. Himalayan Kalinchowk JV, ...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/extension-complete-gautam-buddha-international-cricket-stadium.html"
+    },
+    {
+      "id": "act-live-2",
+      "category": "Domestic & Ministries",
+      "time": "Dec 30, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Home Minister says investigating powerful figures does not put democracy at risk",
+      "summary": "Kathmandu, December 29 Home Minister Sudan Gurung has said that investigations into powerful and formerly powerful individuals often lead to claims of misuse of state power and threats to democracy, arguing that bringing people under legal scrutiny is a normal...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/sudan-gurung-investigating-lawfully.html"
+    },
+    {
+      "id": "act-live-3",
+      "category": "Judiciary & Law",
+      "time": "Dec 30, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Nanda Bahadur & Pranaya give contradictory accounts over alleged Rs 50 million bribe",
+      "summary": "Kathmandu, December 29 Police have questioned former Mid-Western University vice-chancellor Prof Dr Nanda Bahadur Singh and Pranaya Singh for a second consecutive day over allegations that a Rs 50 million bribe was sought during the appointment process for Tri...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/nanda-bahadur-pranaya-contradict.html"
+    },
+    {
+      "id": "act-live-4",
+      "category": "Judiciary & Law",
+      "time": "Dec 30, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Police investigate 45 foreign nationals arrested at alleged scam centre for crypto transactions and fraud",
+      "summary": "Kathmandu, December 29 Police have launched an investigation into cryptocurrency transactions and fraud involving 45 foreign nationals arrested during raids on an alleged scam centre operating out of a rented resort. The Kathmandu District Court has granted po...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/scam-centre-crypto-transactions.html"
+    },
+    {
+      "id": "act-live-5",
+      "category": "Domestic & Ministries",
+      "time": "Dec 30, 2026",
       "agency": "OnlineKhabar",
       "title": "NC seeks parliamentary probe into Home Minister Sudan Gurung",
       "summary": "Kathmandu, December 29 The Nepali Congress has demanded a high-level parliamentary investigation into Home Minister Sudan Gurung and Prime Minister’s Chief Adviser Kumar Ben, alleging that they may have misused state power. The demand was made by Congress Chie...",
@@ -26,9 +66,9 @@
       "sourceUrl": "https://english.onlinekhabar.com/nc-parliamentary-probe-sudan-gurung.html"
     },
     {
-      "id": "act-live-1",
+      "id": "act-live-6",
       "category": "Media & Civic",
-      "time": "Dec 29, 2026",
+      "time": "Dec 30, 2026",
       "agency": "OnlineKhabar",
       "title": "Govt targets Rs 4 trillion in construction contracts over next three years, says minister",
       "summary": "Kathmandu, December 29 Infrastructure Development Minister Sunil Lamsal has said the government plans to initiate construction contracts worth Rs 4 trillion over the next three years, arguing that legal reforms introduced through ordinances are necessary to ac...",
@@ -36,9 +76,9 @@
       "sourceUrl": "https://english.onlinekhabar.com/govt-targets-4-trillion-construction-contracts.html"
     },
     {
-      "id": "act-live-2",
+      "id": "act-live-7",
       "category": "Domestic & Ministries",
-      "time": "Dec 29, 2026",
+      "time": "Dec 30, 2026",
       "agency": "OnlineKhabar",
       "title": "Kagbeni-Muktinath road reopens after snowfall",
       "summary": "Mustang, December 26 The Kagbeni-Muktinath road, which had been closed since Monday night due to snowfall, has resumed operation. Traffic had been disrupted after heavy snowfall covered a nearly seven-kilometre stretch between Kalobhir and Muktinath in Waragun...",
@@ -46,9 +86,9 @@
       "sourceUrl": "https://english.onlinekhabar.com/kagbeni-muktinath-road-reopens-after-snowfall.html"
     },
     {
-      "id": "act-live-3",
+      "id": "act-live-8",
       "category": "Domestic & Ministries",
-      "time": "Dec 29, 2026",
+      "time": "Dec 30, 2026",
       "agency": "OnlineKhabar",
       "title": "Sharma criticises govt recommendation to end Parliament’s special session",
       "summary": "Kathmandu, December 29 Nepali Congress Senior Vice-President Bishwa Prakash Sharma has objected to the government’s decision to recommend ending the special session of Parliament, saying it reflects an intolerant attitude towards serious public concerns. In a ...",
@@ -56,9 +96,9 @@
       "sourceUrl": "https://english.onlinekhabar.com/sharma-criticises-govt-end-special-session.html"
     },
     {
-      "id": "act-live-4",
+      "id": "act-live-9",
       "category": "Domestic & Ministries",
-      "time": "Dec 29, 2026",
+      "time": "Dec 30, 2026",
       "agency": "OnlineKhabar",
       "title": "2 simple yoga poses to practise every morning to reduce stress",
       "summary": "People are increasingly experiencing stress due to today’s busy lifestyles. Stress is a condition that affects not only the mind and brain but can also lead to serious health problems. If you are also experiencing stress, you can try the following yoga poses. ...",
@@ -66,9 +106,9 @@
       "sourceUrl": "https://english.onlinekhabar.com/2-simple-yoga-poses-to-practise-every-morning-to-reduce-stress.html"
     },
     {
-      "id": "act-live-5",
+      "id": "act-live-10",
       "category": "Domestic & Ministries",
-      "time": "Dec 29, 2026",
+      "time": "Dec 30, 2026",
       "agency": "OnlineKhabar",
       "title": "144 students graduate at Gandaki University’s second convocation",
       "summary": "Gandaki, December 29 A total of 144 students graduated from five academic programmes at Gandaki University’s second convocation ceremony held on Monday. The graduates included 13 students from the Bachelor of Sports Management programme, 51 from Bachelor of In...",
@@ -76,9 +116,9 @@
       "sourceUrl": "https://english.onlinekhabar.com/144-students-graduate-at-gandaki-universitys-second-convocation.html"
     },
     {
-      "id": "act-live-6",
+      "id": "act-live-11",
       "category": "Official & Diplomatic",
-      "time": "Dec 29, 2026",
+      "time": "Dec 30, 2026",
       "agency": "OnlineKhabar",
       "title": "Jumla collects Rs 110 million in revenue in five months",
       "summary": "Jumla, December 29 The Inland Revenue Office, Jumla, has collected Rs 110.53 million in revenue during the first five months of the current fiscal year 2026/27. According to the office, the amount represents 73.45 per cent of its revenue target of Rs 158.77 mi...",
@@ -86,67 +126,27 @@
       "sourceUrl": "https://english.onlinekhabar.com/jumla-collects-rs-110-million-in-revenue-in-five-months.html"
     },
     {
-      "id": "act-live-7",
-      "category": "Official & Diplomatic",
-      "time": "Dec 29, 2026",
-      "agency": "OnlineKhabar",
-      "title": "4 Indian soldiers killed in avalanche in Jammu and Kashmir",
-      "summary": "Kathmandu, December 29 Four Indian soldiers have died after an avalanche triggered by heavy snowfall struck an army post in the Machil sector of Kupwara district in Jammu and Kashmir. The deceased have been identified as Subedar Narmendra Singh, Naib Subedar H...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/4-indian-soldiers-killed-in-avalanche-in-jammu-and-kashmir.html"
-    },
-    {
-      "id": "act-live-8",
-      "category": "Official & Diplomatic",
-      "time": "Dec 29, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Lower Seti Hydropower Project to resume exploratory tunnel construction",
-      "summary": "Tanahun, December 29 Tanahun Hydropower Limited is preparing to resume construction of the exploratory tunnel for the 126-megawatt Lower Seti Hydropower Project. Chhabi Gaire, managing director of Tanahun Hydropower Limited, said the contractor had mobilised t...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/lower-seti-hydropower-project-to-resume-exploratory-tunnel-construction.html"
-    },
-    {
-      "id": "act-live-9",
+      "id": "act-live-12",
       "category": "Domestic & Ministries",
-      "time": "Dec 29, 2026",
-      "agency": "OnlineKhabar",
-      "title": "NEPSE falls 19.98 points to lowest close since mid-September",
-      "summary": "Kathmandu, December 29 The Nepal Stock Exchange (NEPSE) index fell 19.98 points on Tuesday to close at 2,556, its lowest level since September 10. Turnover dropped to Rs 4.67 billion from Rs 4.98 billion the previous day. Share prices of 83 companies rose, 189...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/nepse-falls-19-98-points.html"
-    },
-    {
-      "id": "act-live-10",
-      "category": "Domestic & Ministries",
-      "time": "Dec 29, 2026",
-      "agency": "OnlineKhabar",
-      "title": "KMC upgrading public toilets in the capital",
-      "summary": "Kathmandu, December 29 Kathmandu Metropolitan City (KMC) is planning to improve public toilets across the city after a recent study found problems with accessibility, cleanliness and management. The study of 169 public toilets found that 127 were not disabilit...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/kmc-upgrading-public-toilets-in-the-capital.html"
-    },
-    {
-      "id": "act-live-11",
-      "category": "Media & Civic",
-      "time": "Dec 29, 2026",
-      "agency": "OnlineKhabar",
-      "title": "Law Minister Gautam defends ordinances in Parliament",
-      "summary": "Kathmandu, December 29 Minister for Law, Justice and Parliamentary Affairs Sobita Gautam has said the government is aware of its constitutional limits and urged that its ability to act not be curtailed. She was responding in Parliament to motions registered by...",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/minister-gautam-defends-ordinances.html"
+      "time": "Dec 30, 2026",
+      "agency": "Nepal News",
+      "title": "Inside Inam and Cholendra’s millionaire trail",
+      "summary": "KATHMANDU: While working as a primary-level science teacher at Millsberry International School, Inam Sapkota received a monthly salary of around Rs 33,000. Hired on contract around April 2024, he resigned in the last quarter of the same year. School payroll re...",
+      "sourceName": "Nepal News",
+      "sourceUrl": "https://english.nepalnews.com/s/crime-news/inside-inam-and-cholendras-millionaire-trail/"
     }
   ],
   "protests": [
     {
-      "id": "prot-live-10",
+      "id": "prot-live-0",
       "zone": "National / Kathmandu",
       "location": "Kathmandu / Nepal",
-      "date": "Dec 29, 2026",
-      "group": "Trump says US launches ‘precision’ strike on Cuba, threatens further attack",
-      "demand": "Kathmandu, December 28 US President Donald Trump said on Monday that the United States had launched a “precision” military strike against Cuba, claiming it had destroyed a military facility and naval shipyard in the capital, Havana. An AFP reporter in Havana h...",
+      "date": "Dec 30, 2026",
+      "group": "Opposition protests government’s move to end special session before proposals are discussed",
+      "demand": "Kathmandu, December 29 Opposition parties have objected in Parliament to the government’s recommendation to end the ongoing special session of the House of Representatives, questioning the purpose of convening the session if the proposals tabled during it are ...",
       "status": "Reported Today",
       "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/trump-strike-cuba-attack.html"
+      "sourceUrl": "https://english.onlinekhabar.com/opposition-protests-special-session.html"
     }
   ],
   "rumors": [
@@ -171,56 +171,56 @@
     {
       "currency": "USD (U.S. Dollar)",
       "unit": "1",
-      "buy": "149.30",
-      "sell": "149.90"
+      "buy": "149.42",
+      "sell": "150.02"
     },
     {
       "currency": "EUR (European Euro)",
       "unit": "1",
-      "buy": "159.51",
-      "sell": "160.15"
+      "buy": "159.43",
+      "sell": "160.07"
     },
     {
       "currency": "GBP (UK Pound Sterling)",
       "unit": "1",
-      "buy": "190.62",
-      "sell": "191.38"
+      "buy": "191.09",
+      "sell": "191.85"
     },
     {
       "currency": "AUD (Australian Dollar)",
       "unit": "1",
-      "buy": "96.95",
-      "sell": "97.34"
+      "buy": "97.47",
+      "sell": "97.86"
     },
     {
       "currency": "JPY (Japanese Yen)",
       "unit": "10",
-      "buy": "9.17",
-      "sell": "9.20"
+      "buy": "9.18",
+      "sell": "9.22"
     },
     {
       "currency": "CNY (Chinese Yuan)",
       "unit": "1",
-      "buy": "22.34",
-      "sell": "22.43"
+      "buy": "22.39",
+      "sell": "22.48"
     },
     {
       "currency": "SAR (Saudi Arabian Riyal)",
       "unit": "1",
-      "buy": "39.78",
-      "sell": "39.94"
+      "buy": "39.81",
+      "sell": "39.97"
     },
     {
       "currency": "QAR (Qatari Riyal)",
       "unit": "1",
-      "buy": "40.95",
-      "sell": "41.12"
+      "buy": "40.99",
+      "sell": "41.15"
     },
     {
       "currency": "AED (UAE Dirham)",
       "unit": "1",
-      "buy": "40.65",
-      "sell": "40.81"
+      "buy": "40.68",
+      "sell": "40.84"
     }
   ]
 }
