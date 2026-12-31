@@ -3,20 +3,30 @@
   "bsDate": "७ मंसिर २०८३, सोमबार",
   "leadDispatch": {
     "kicker": "Lead Dispatch • OnlineKhabar",
-    "title": "Congress demands probe into officials, PM’s aides over Inam Sapkota case",
-    "summary": "Kathmandu, December 30 The Nepali Congress has accused the Prime Minister’s Office of protecting individuals who allegedly interfered in the investigation into the Inam Sapkota case, demanding an inquiry into officials and political figures suspected of influe...",
+    "title": "Is Nepal moving towards democratic renewal or simply changing governments?",
+    "summary": "Nepal’s present transition poses a question that reaches beyond the displacement of established parties by a new political force: under what conditions does political change mature into democratic and economic renewal? A fresh mandate may unsettle entrenched a...",
     "primaryLinkText": "Read on OnlineKhabar",
-    "primaryLinkUrl": "https://english.onlinekhabar.com/congress-probe-inam-sapkota-case.html"
+    "primaryLinkUrl": "https://english.onlinekhabar.com/is-nepal-moving-towards-democratic-renewal-or-simply-changing-governments.html"
   },
   "breakingTicker": [
+    "Is Nepal moving towards democratic renewal or simply changing governments?",
     "Congress demands probe into officials, PM’s aides over Inam Sapkota case",
     "Work on floodlights at Gautam Buddha Cricket Stadium to begin this fiscal year",
-    "Home Minister Gurung warns corrupt individuals, says those who betrayed country are on the run",
-    "Siddhartha Rana clinches gold in international karate competition"
+    "Home Minister Gurung warns corrupt individuals, says those who betrayed country are on the run"
   ],
   "activities": [
     {
       "id": "act-live-0",
+      "category": "Domestic & Ministries",
+      "time": "Dec 31, 2026",
+      "agency": "OnlineKhabar",
+      "title": "Is Nepal moving towards democratic renewal or simply changing governments?",
+      "summary": "Nepal’s present transition poses a question that reaches beyond the displacement of established parties by a new political force: under what conditions does political change mature into democratic and economic renewal? A fresh mandate may unsettle entrenched a...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/is-nepal-moving-towards-democratic-renewal-or-simply-changing-governments.html"
+    },
+    {
+      "id": "act-live-1",
       "category": "Domestic & Ministries",
       "time": "Dec 31, 2026",
       "agency": "OnlineKhabar",
@@ -26,7 +36,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/congress-probe-inam-sapkota-case.html"
     },
     {
-      "id": "act-live-1",
+      "id": "act-live-2",
       "category": "Domestic & Ministries",
       "time": "Dec 31, 2026",
       "agency": "OnlineKhabar",
@@ -36,7 +46,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/floodlights-gautam-buddha-cricket-stadium.html"
     },
     {
-      "id": "act-live-2",
+      "id": "act-live-3",
       "category": "Official & Diplomatic",
       "time": "Dec 31, 2026",
       "agency": "OnlineKhabar",
@@ -46,7 +56,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/home-minister-gurung-warns-corrupt-individuals-says-those-who-betrayed-country-are-on-the-run.html"
     },
     {
-      "id": "act-live-3",
+      "id": "act-live-4",
       "category": "Official & Diplomatic",
       "time": "Dec 31, 2026",
       "agency": "OnlineKhabar",
@@ -56,7 +66,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/siddhartha-rana-clinches-gold-in-international-karate-competition.html"
     },
     {
-      "id": "act-live-4",
+      "id": "act-live-5",
       "category": "Official & Diplomatic",
       "time": "Dec 31, 2026",
       "agency": "OnlineKhabar",
@@ -66,7 +76,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/nepali-tile-brands-receive-indian-quality-certification-boosting-export-prospects.html"
     },
     {
-      "id": "act-live-5",
+      "id": "act-live-6",
       "category": "Domestic & Ministries",
       "time": "Dec 31, 2026",
       "agency": "OnlineKhabar",
@@ -76,7 +86,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/finance-minister-wagle-vows-to-end-corruption-and-improve-customs-office-image.html"
     },
     {
-      "id": "act-live-6",
+      "id": "act-live-7",
       "category": "Domestic & Ministries",
       "time": "Dec 31, 2026",
       "agency": "OnlineKhabar",
@@ -86,7 +96,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/congress-to-end-leader-based-election-ticket-distribution-says-rajendra-kc.html"
     },
     {
-      "id": "act-live-7",
+      "id": "act-live-8",
       "category": "Domestic & Ministries",
       "time": "Dec 31, 2026",
       "agency": "OnlineKhabar",
@@ -96,7 +106,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/finance-minister-strict-tax-enforcement.html"
     },
     {
-      "id": "act-live-8",
+      "id": "act-live-9",
       "category": "Domestic & Ministries",
       "time": "Dec 31, 2026",
       "agency": "OnlineKhabar",
@@ -106,7 +116,7 @@
       "sourceUrl": "https://english.onlinekhabar.com/gandaki-speaker-urges-equal-priority-for-reconstruction-in-trishuli-and-budhi-gandaki-areas.html"
     },
     {
-      "id": "act-live-10",
+      "id": "act-live-11",
       "category": "Media & Civic",
       "time": "Dec 31, 2026",
       "agency": "OnlineKhabar",
@@ -120,20 +130,10 @@
       "category": "Domestic & Ministries",
       "time": "Dec 31, 2026",
       "agency": "Nepal News",
-      "title": "Gandaki CM Pandey insists on connecting Tamu culture to tourism",
-      "summary": "POKHARA: Pokhara, Dec 30: Chief Minister of Gandaki Province, Surendra Raj Pandey, has floated an idea of connecting the culture and heritage of Tamu community to tourism, local employment and entrepreneurship. Speaking at a concluding ceremony of the Tamu Lho...",
+      "title": "Nepali Congress Bans Panel-Based Campaigning in Internal Elections",
+      "summary": "KATHMANDU: The Nepali Congress has banned candidates from forming collective panels for internal election campaigning to ensure the process remains fair, transparent and dignified. The party’s central election committee issued a circular prohibiting candidates...",
       "sourceName": "Nepal News",
-      "sourceUrl": "https://english.nepalnews.com/s/tourism/gandaki-cm-pandey-insists-on-connecting-tamu-culture-to-tourism/"
-    },
-    {
-      "id": "act-live-13",
-      "category": "Domestic & Ministries",
-      "time": "Dec 31, 2026",
-      "agency": "Nepal News",
-      "title": "25,000 more voters listed in Mahottari since last election",
-      "summary": "MAHOTTARI: Mahottari district listed 25,000 more voters since the last House of Representatives election held on March 5. An election officer Ranjita Jha at the District Election Office here informed that of the new registration, 9,652 individuals, who applied...",
-      "sourceName": "Nepal News",
-      "sourceUrl": "https://english.nepalnews.com/s/nation/25000-more-voters-listed-in-mahottari-since-last-election/"
+      "sourceUrl": "https://english.nepalnews.com/s/politics/nepali-congress-bans-panel-based-campaigning-in-internal-elections/"
     }
   ],
   "protests": [
@@ -151,7 +151,7 @@
   ],
   "rumors": [
     {
-      "id": "rum-live-9",
+      "id": "rum-live-10",
       "status": "Active Controversy",
       "title": "Arrest warrant issued against Rudra Pandey",
       "circulatingOn": "OnlineKhabar (Dec 31, 2026)",
