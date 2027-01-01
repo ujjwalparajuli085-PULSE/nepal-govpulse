@@ -1,24 +1,34 @@
 {
-  "adDate": "Friday, January 01, 2027",
+  "adDate": "Saturday, January 02, 2027",
   "bsDate": "७ मंसिर २०८३, सोमबार",
   "leadDispatch": {
     "kicker": "Lead Dispatch • OnlineKhabar",
-    "title": "Eight arrested with pistol, ammunition and drugs in Kathmandu police operation",
-    "summary": "Kathmandu, January 1 Eight people have been arrested with a pistol, around 20 rounds of ammunition and illegal drugs in a police operation in Kathmandu. According to an official at the Kathmandu District Police Range, police seized one pistol, around 20 rounds...",
+    "title": "Home Minister discusses digital border management with Indian ambassador",
+    "summary": "Kathmandu, January 1 Home Minister Sudan Gurung held a courtesy meeting with Indian Ambassador to Nepal Sudhakar Dalela at the Ministry of Home Affairs in Singha Durbar on Friday. The two discussed ways to strengthen Nepal-India relations, expand bilateral coo...",
     "primaryLinkText": "Read on OnlineKhabar",
-    "primaryLinkUrl": "https://english.onlinekhabar.com/arrested-pistol-ammunition-drugs.html"
+    "primaryLinkUrl": "https://english.onlinekhabar.com/home-minister-border-indian-ambassador.html"
   },
   "breakingTicker": [
+    "Home Minister discusses digital border management with Indian ambassador",
     "Eight arrested with pistol, ammunition and drugs in Kathmandu police operation",
     "Body of missing seven-year-old Riyansh Dhakal found 22 days after disappearance from school",
-    "Former labour minister Yadav, ex-chief secretary among five sent to judicial custody in Malaysia recruitment fraud case",
-    "Court sends Inam Sapkota to judicial custody in fraud, organised crime case"
+    "Former labour minister Yadav, ex-chief secretary among five sent to judicial custody in Malaysia recruitment fraud case"
   ],
   "activities": [
     {
       "id": "act-live-0",
       "category": "Judiciary & Law",
-      "time": "Jan 01, 2027",
+      "time": "Jan 02, 2027",
+      "agency": "OnlineKhabar",
+      "title": "Home Minister discusses digital border management with Indian ambassador",
+      "summary": "Kathmandu, January 1 Home Minister Sudan Gurung held a courtesy meeting with Indian Ambassador to Nepal Sudhakar Dalela at the Ministry of Home Affairs in Singha Durbar on Friday. The two discussed ways to strengthen Nepal-India relations, expand bilateral coo...",
+      "sourceName": "OnlineKhabar",
+      "sourceUrl": "https://english.onlinekhabar.com/home-minister-border-indian-ambassador.html"
+    },
+    {
+      "id": "act-live-1",
+      "category": "Judiciary & Law",
+      "time": "Jan 02, 2027",
       "agency": "OnlineKhabar",
       "title": "Eight arrested with pistol, ammunition and drugs in Kathmandu police operation",
       "summary": "Kathmandu, January 1 Eight people have been arrested with a pistol, around 20 rounds of ammunition and illegal drugs in a police operation in Kathmandu. According to an official at the Kathmandu District Police Range, police seized one pistol, around 20 rounds...",
@@ -26,9 +36,9 @@
       "sourceUrl": "https://english.onlinekhabar.com/arrested-pistol-ammunition-drugs.html"
     },
     {
-      "id": "act-live-1",
+      "id": "act-live-2",
       "category": "Judiciary & Law",
-      "time": "Jan 01, 2027",
+      "time": "Jan 02, 2027",
       "agency": "OnlineKhabar",
       "title": "Body of missing seven-year-old Riyansh Dhakal found 22 days after disappearance from school",
       "summary": "Kathmandu, January 1 The body of seven-year-old Riyansh Dhakal, who went missing from his school in Dhankuta 22 days ago, has been found in a stream in the district. Deputy Superintendent of Police Hemant Bhandari, spokesperson for the District Police Office, ...",
@@ -36,9 +46,9 @@
       "sourceUrl": "https://english.onlinekhabar.com/body-of-missing-seven-year-old-riyansh-dhakal-found-22-days-after-disappearance-from-school.html"
     },
     {
-      "id": "act-live-2",
+      "id": "act-live-3",
       "category": "Domestic & Ministries",
-      "time": "Jan 01, 2027",
+      "time": "Jan 02, 2027",
       "agency": "OnlineKhabar",
       "title": "Former labour minister Yadav, ex-chief secretary among five sent to judicial custody in Malaysia recruitment fraud case",
       "summary": "Kathmandu, January 1 Former labour minister Rameshwar Raya Yadav and former chief secretary Eknarayan Aryal are among five people sent to judicial custody pending trial in an alleged fraud case involving Nepali workers travelling to Malaysia. The Kathmandu Dis...",
@@ -46,9 +56,9 @@
       "sourceUrl": "https://english.onlinekhabar.com/yadav-chief-secretary-custody-malaysia.html"
     },
     {
-      "id": "act-live-3",
+      "id": "act-live-4",
       "category": "Judiciary & Law",
-      "time": "Jan 01, 2027",
+      "time": "Jan 02, 2027",
       "agency": "OnlineKhabar",
       "title": "Court sends Inam Sapkota to judicial custody in fraud, organised crime case",
       "summary": "Kathmandu, January 1 The Kathmandu District Court has ordered Inam Sapkota to be sent to judicial custody pending trial in a case involving alleged fraud, organised crime and money laundering. A bench of Judge Mohan Subedi issued the order after a detention he...",
@@ -56,9 +66,9 @@
       "sourceUrl": "https://english.onlinekhabar.com/court-inam-sapkota-custody.html"
     },
     {
-      "id": "act-live-4",
+      "id": "act-live-5",
       "category": "Judiciary & Law",
-      "time": "Jan 01, 2027",
+      "time": "Jan 02, 2027",
       "agency": "OnlineKhabar",
       "title": "Sushil Bhatta, Mahesh Shrestha released on bail in Inam Sapkota case",
       "summary": "Kathmandu, January 1 The Kathmandu District Court has ordered the release of former Investment Board Nepal CEO Sushil Bhatta and Mahesh Shrestha, brother of Nepali Congress former treasurer Umesh Shrestha, on bail in a fraud, organised crime and money launderi...",
@@ -66,9 +76,9 @@
       "sourceUrl": "https://english.onlinekhabar.com/bhatta-shrestha-bail-inam-sapkota.html"
     },
     {
-      "id": "act-live-5",
+      "id": "act-live-6",
       "category": "Domestic & Ministries",
-      "time": "Jan 01, 2027",
+      "time": "Jan 02, 2027",
       "agency": "OnlineKhabar",
       "title": "NEPSE sheds 7.49 points as market declines for second consecutive day",
       "summary": "Kathmandu, January 1 The Nepal Stock Exchange (NEPSE) continued its downward trend on Friday, losing 7.49 points after falling nearly 18 points on Thursday. The market has failed to respond positively despite the government’s policy reforms aimed at improving ...",
@@ -76,9 +86,9 @@
       "sourceUrl": "https://english.onlinekhabar.com/nepse-sheds-7-49-points-as-market-declines-for-second-consecutive-day.html"
     },
     {
-      "id": "act-live-7",
+      "id": "act-live-8",
       "category": "Judiciary & Law",
-      "time": "Jan 01, 2027",
+      "time": "Jan 02, 2027",
       "agency": "OnlineKhabar",
       "title": "Police conclude Akriti Shah was raped and murdered, seek life imprisonment for accused",
       "summary": "Kathmandu, January 1 The District Government Attorney’s Office has filed a case at the Kathmandu District Court against Dhirendra Bam, accused of raping and murdering Akriti Shah. Police have completed their investigation and submitted the case file to the gov...",
@@ -86,9 +96,9 @@
       "sourceUrl": "https://english.onlinekhabar.com/akriti-shah-raped-murdered-life-imprisonment.html"
     },
     {
-      "id": "act-live-8",
+      "id": "act-live-9",
       "category": "Domestic & Ministries",
-      "time": "Jan 01, 2027",
+      "time": "Jan 02, 2027",
       "agency": "OnlineKhabar",
       "title": "Best electric scooters in Nepal in 2027: Prices, range and features compared",
       "summary": "The days when two-wheelers in Nepal automatically meant petrol engines are slowly giving way to a quieter, cleaner and increasingly popular alternative: electric scooters. With lower running costs, quieter rides and fewer routine maintenance headaches, electri...",
@@ -96,9 +106,9 @@
       "sourceUrl": "https://english.onlinekhabar.com/electric-scooters-price-nepal-2027.html"
     },
     {
-      "id": "act-live-9",
+      "id": "act-live-10",
       "category": "Domestic & Ministries",
-      "time": "Jan 01, 2027",
+      "time": "Jan 02, 2027",
       "agency": "OnlineKhabar",
       "title": "Govt gives agencies one week to submit reports on efforts to exit FATF grey list",
       "summary": "Kathmandu, January 1 The government has directed all concerned regulatory and investigative agencies to submit progress reports within a week as part of efforts to remove Nepal from the Financial Action Task Force (FATF) grey list. Hemraj Aryal, joint secretar...",
@@ -107,41 +117,31 @@
     },
     {
       "id": "act-live-12",
-      "category": "Domestic & Ministries",
-      "time": "Jan 01, 2027",
+      "category": "Official & Diplomatic",
+      "time": "Jan 02, 2027",
       "agency": "Nepal News",
-      "title": "Over 2,000 drivers booked for traffic violations in Kathmandu on New Year",
-      "summary": "KATHMANDU: A total of 2,181 drivers were booked for traffic rule violations in the Kathmandu Valley on the first day of the English New Year 2027. This figure marks the highest number of daily traffic penalties recorded in the current fiscal year 2083/84, acco...",
+      "title": "Tourists flock to Bandipur to celebrate New Year 2027",
+      "summary": "KATHMANDU: The tourist town of Bandipur in Tanahun has seen a surge in domestic and international visitors to celebrate the arrival of the English New Year 2027. The influx of tourists has significantly boosted activity across local hotels, restaurants, and th...",
       "sourceName": "Nepal News",
-      "sourceUrl": "https://english.nepalnews.com/s/capital/over-2000-drivers-booked-for-traffic-violations-in-kathmandu-on-new-year/"
+      "sourceUrl": "https://english.nepalnews.com/s/travel-tourism/tourists-flock-to-bandipur-to-celebrate-new-year-2027/"
     },
     {
       "id": "act-live-13",
-      "category": "Domestic & Ministries",
-      "time": "Jan 01, 2027",
+      "category": "Official & Diplomatic",
+      "time": "Jan 02, 2027",
       "agency": "Nepal News",
-      "title": "Reform rhetoric meets bureaucratic inertia",
-      "summary": "KATHMANDU: One of the major commitments Prime Minister Balendra Shah (Balen) made public when assuming leadership of the government was ending lines for service seekers at government offices. His announcement was to eliminate the tendency of files getting stuc...",
+      "title": "Mustang receives 326,000 foreign tourists in 2026",
+      "summary": "MUSTANG: A total of 326,448 foreign tourists visited Mustang in the 12 months of 2026. The Annapurna Conservation Area Project (ACAP), Jomsom, reported that foreign tourist arrivals in 2026 increased by 102.58 percent compared to 2025 in the district. Between ...",
       "sourceName": "Nepal News",
-      "sourceUrl": "https://english.nepalnews.com/s/politics/reform-rhetoric-meets-bureaucratic-inertia/"
-    },
-    {
-      "id": "act-live-14",
-      "category": "Domestic & Ministries",
-      "time": "Jan 01, 2027",
-      "agency": "Nepal News",
-      "title": "Nepal News Evening Economic Brief – January 01, 2027",
-      "summary": "KATHMANDU: Nepal News presents today’s snapshot of Nepal’s economic activities. Get quick updates on major market movements, policy shifts, and financial developments shaping the economy of Nepal. Here are the key economic highlights for today: NRB Absorbs Rs1...",
-      "sourceName": "Nepal News",
-      "sourceUrl": "https://english.nepalnews.com/s/business/nepal-news-evening-economic-brief-january-01-2027/"
+      "sourceUrl": "https://english.nepalnews.com/s/travel-tourism/mustang-receives-326000-foreign-tourists-in-2026/"
     }
   ],
   "protests": [
     {
-      "id": "prot-live-6",
+      "id": "prot-live-7",
       "zone": "National / Kathmandu",
       "location": "Kathmandu / Nepal",
-      "date": "Jan 01, 2027",
+      "date": "Jan 02, 2027",
       "group": "Vehicles damaged during Gen Z protests to be removed from parliament building premises",
       "demand": "Kathmandu, January 1 Vehicles and other government property completely damaged during the Gen Z protests in September 2025 will be removed from the premises of the Parliament building. Hemraj Aryal, joint secretary and spokesperson for the Office of the Prime ...",
       "status": "Reported Today",
@@ -149,23 +149,23 @@
       "sourceUrl": "https://english.onlinekhabar.com/vehicles-damaged-during-gen-z-protests-to-be-removed-from-parliament-building-premises.html"
     },
     {
-      "id": "prot-live-11",
+      "id": "prot-live-17",
       "zone": "National / Kathmandu",
       "location": "Kathmandu / Nepal",
-      "date": "Jan 01, 2027",
-      "group": "Israeli strikes and gunfire kill 10, including 2 children, in Gaza",
-      "demand": "Gaza, January 1 Ten people, including two children, were killed in Israeli airstrikes and gunfire in Gaza on Friday, according to the Palestinian territory’s emergency services. According to Gaza’s Civil Defence Agency, two people were killed and four others i...",
+      "date": "Jan 02, 2027",
+      "group": "NHRC urges government to pay heed to Dipa Nepali’s concerns",
+      "demand": "KATHMANDU: The National Human Rights Commission (NHRC) has urged the government to address the demands put forth by Dipa Nepali, who has been staging a Satyagraha (non-violent protest) for the past 258 days. The demands include the elimination of caste-based d...",
       "status": "Reported Today",
-      "sourceName": "OnlineKhabar",
-      "sourceUrl": "https://english.onlinekhabar.com/israeli-strikes-and-gunfire-kill-10-including-2-children-in-gaza.html"
+      "sourceName": "Nepal News",
+      "sourceUrl": "https://english.nepalnews.com/s/nation/nhrc-urges-government-to-pay-heed-to-dipa-nepalis-concerns/"
     }
   ],
   "rumors": [
     {
-      "id": "rum-live-10",
+      "id": "rum-live-11",
       "status": "Active Controversy",
       "title": "CIAA files corruption case against ayurvedic doctor over alleged fake academic certificates",
-      "circulatingOn": "OnlineKhabar (Jan 01, 2027)",
+      "circulatingOn": "OnlineKhabar (Jan 02, 2027)",
       "claim": "CIAA files corruption case against ayurvedic doctor over alleged fake academic certificates",
       "verification": "Kathmandu, January 1 The Commission for the Investigation of Abuse of Authority (CIAA) has filed a corruption case against an Ayurvedic doctor accused of entering government service using fake academic certificates obtained from India. The anti-corruption body...",
       "sourceName": "OnlineKhabar",
@@ -182,56 +182,56 @@
     {
       "currency": "USD (U.S. Dollar)",
       "unit": "1",
-      "buy": "149.24",
-      "sell": "149.84"
+      "buy": "149.40",
+      "sell": "150.00"
     },
     {
       "currency": "EUR (European Euro)",
       "unit": "1",
-      "buy": "158.24",
-      "sell": "158.88"
+      "buy": "157.48",
+      "sell": "158.12"
     },
     {
       "currency": "GBP (UK Pound Sterling)",
       "unit": "1",
-      "buy": "189.85",
-      "sell": "190.61"
+      "buy": "189.39",
+      "sell": "190.15"
     },
     {
       "currency": "AUD (Australian Dollar)",
       "unit": "1",
-      "buy": "96.77",
-      "sell": "97.16"
+      "buy": "96.75",
+      "sell": "97.14"
     },
     {
       "currency": "JPY (Japanese Yen)",
       "unit": "10",
-      "buy": "9.18",
-      "sell": "9.22"
+      "buy": "9.17",
+      "sell": "9.20"
     },
     {
       "currency": "CNY (Chinese Yuan)",
       "unit": "1",
-      "buy": "22.39",
-      "sell": "22.48"
+      "buy": "22.41",
+      "sell": "22.50"
     },
     {
       "currency": "SAR (Saudi Arabian Riyal)",
       "unit": "1",
-      "buy": "39.75",
-      "sell": "39.91"
+      "buy": "39.81",
+      "sell": "39.97"
     },
     {
       "currency": "QAR (Qatari Riyal)",
       "unit": "1",
-      "buy": "40.93",
-      "sell": "41.09"
+      "buy": "40.97",
+      "sell": "41.13"
     },
     {
       "currency": "AED (UAE Dirham)",
       "unit": "1",
-      "buy": "40.63",
-      "sell": "40.80"
+      "buy": "40.68",
+      "sell": "40.84"
     }
   ]
 }
