@@ -120,20 +120,20 @@
       "category": "Official & Diplomatic",
       "time": "Jan 02, 2027",
       "agency": "Nepal News",
-      "title": "Nepali Congress Makes Five Demands to Ensure Safety of Nepalis in the Middle East",
-      "summary": "In a five-point demand, the party called for stronger diplomatic initiatives and effective arrangements to protect Nepalis working, studying and residing in the conflict-affected region.",
+      "title": "Safety of Nepalis in West Asia, government’s top priority: Foreign Minister Khanal",
+      "summary": "In light of potential risks, the Ministry of Foreign Affairs and Nepali diplomatic missions abroad have been placed on high alert, while the government stands ready to facilitate the rescue, safe relocation, and provision of humanitarian assistance to Nepali c...",
       "sourceName": "Nepal News",
-      "sourceUrl": "https://english.nepalnews.com/s/nation/nepali-congress-makes-five-demands-to-ensure-safety-of-nepalis-in-the-middle-east/"
+      "sourceUrl": "https://english.nepalnews.com/s/nation/safety-of-nepalis-in-west-asia-governments-top-priority-foreign-minister-khanal/"
     },
     {
       "id": "act-live-13",
       "category": "Domestic & Ministries",
       "time": "Jan 02, 2027",
       "agency": "Nepal News",
-      "title": "Patan Museum named among world’s top 100 Art Museums",
-      "summary": "LALITPUR: Patan Museum has been ranked among the world’s 100 best art museums, marking a major achievement for the country’s cultural heritage and artistic traditions. The museum, located in Lalitpur Metropolitan City-12, secured 83rd position in the 2026 rank...",
+      "title": "Provincial govt. prioritizes preservation and promotion of Tharu culture: CM Acharya",
+      "summary": "DANG: Lumbini Province Chief Minister Chet Narayan Acharya has asserted that the provincial government has accorded top priority to preserving and promoting the Tharu community’s indigenous traditions, language, culture and civilization. The CM delivered the s...",
       "sourceName": "Nepal News",
-      "sourceUrl": "https://english.nepalnews.com/s/travel-tourism/patan-museum-named-among-worlds-top-100-art-museums/"
+      "sourceUrl": "https://english.nepalnews.com/s/nation/provincial-govt-prioritizes-preservation-and-promotion-of-tharu-culture-cm-acharya/"
     }
   ],
   "protests": [
@@ -147,28 +147,6 @@
       "status": "Reported Today",
       "sourceName": "OnlineKhabar",
       "sourceUrl": "https://english.onlinekhabar.com/vehicles-damaged-during-gen-z-protests-to-be-removed-from-parliament-building-premises.html"
-    },
-    {
-      "id": "prot-live-19",
-      "zone": "National / Kathmandu",
-      "location": "Kathmandu / Nepal",
-      "date": "Jan 02, 2027",
-      "group": "US Drops ‘Mother of All Bombs’ Amid Fresh Strikes on Iran",
-      "demand": "WASHINGTON DC: The United States dropped ‘Mother of all Bombs’, GBU-43, over Iran as US and Israeli militaries carried out fresh strikes under the operation codenamed ‘True Alliance’ on Saturday, according to CENTCOM. “During the initial hour of CENTCOM’s resu...",
-      "status": "Reported Today",
-      "sourceName": "Nepal News",
-      "sourceUrl": "https://english.nepalnews.com/s/international/us-drops-mother-of-all-bombs-amid-fresh-strikes-on-iran/"
-    },
-    {
-      "id": "prot-live-22",
-      "zone": "National / Kathmandu",
-      "location": "Kathmandu / Nepal",
-      "date": "Jan 02, 2027",
-      "group": "Trump calls Iran’s IRGC “cancer” that must be “eradicated” as US-Israel launch fresh strikes in Iran",
-      "demand": "WASHINGTON DC: US President Donald Trump on Friday (local time) confirmed that the United States had launched a major missile, aerial and drone strike against Iran, calling the Islamic Revolutionary Guard Corps (IRGC) a “cancer” that “must be eradicated” and w...",
-      "status": "Reported Today",
-      "sourceName": "Nepal News",
-      "sourceUrl": "https://english.nepalnews.com/s/international/trump-calls-irans-irgc-cancer-that-must-be-eradicated-as-us-israel-launch-fresh-strikes-in-iran/"
     }
   ],
   "rumors": [
@@ -181,6 +159,16 @@
       "verification": "Kathmandu, January 1 The Commission for the Investigation of Abuse of Authority (CIAA) has filed a corruption case against an Ayurvedic doctor accused of entering government service using fake academic certificates obtained from India. The anti-corruption body...",
       "sourceName": "OnlineKhabar",
       "sourceUrl": "https://english.onlinekhabar.com/ciaa-files-corruption-case-against-ayurvedic-doctor-over-alleged-fake-academic-certificates.html"
+    },
+    {
+      "id": "rum-live-17",
+      "status": "Active Controversy",
+      "title": "MoFA issues six-point advisory for Nepalis in West Asia",
+      "circulatingOn": "Nepal News (Jan 02, 2027)",
+      "claim": "MoFA issues six-point advisory for Nepalis in West Asia",
+      "verification": "Urging one and all to refrain from engaging in activities prohibited by security authorities such as capturing or sharing videos and images that could incite rumors or any other restricted actions, the government has requested to contact the nearest Nepali dip...",
+      "sourceName": "Nepal News",
+      "sourceUrl": "https://english.nepalnews.com/s/nation/mofa-issues-six-point-advisory-for-nepalis-in-west-asia/"
     }
   ],
   "forexRates": [
