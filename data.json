@@ -117,23 +117,23 @@
     },
     {
       "id": "act-live-12",
-      "category": "Domestic & Ministries",
+      "category": "Official & Diplomatic",
       "time": "Jan 02, 2027",
       "agency": "Nepal News",
-      "title": "Conservationists demand relocation of festival venue",
-      "summary": "MAKWANPUR: Conservationists and local residents have demanded the relocation of venue allotted for the 11th National Industrial Trade Festival, which is scheduled to be held from January 22 to February 6. The venue allotted is the Rapti River bank of Hetauda. ...",
+      "title": "Nepali Congress Makes Five Demands to Ensure Safety of Nepalis in the Middle East",
+      "summary": "In a five-point demand, the party called for stronger diplomatic initiatives and effective arrangements to protect Nepalis working, studying and residing in the conflict-affected region.",
       "sourceName": "Nepal News",
-      "sourceUrl": "https://english.nepalnews.com/s/nation/conservationists-demand-relocation-of-festival-venue/"
+      "sourceUrl": "https://english.nepalnews.com/s/nation/nepali-congress-makes-five-demands-to-ensure-safety-of-nepalis-in-the-middle-east/"
     },
     {
       "id": "act-live-13",
       "category": "Domestic & Ministries",
       "time": "Jan 02, 2027",
       "agency": "Nepal News",
-      "title": "Triyuga Municipality rescues 17 street people",
-      "summary": "UDAYAPUR: Triyuga Municipality in the district has recently rescued 17 homeless persons who were staying in street. The local government rescued them for their rehabilitation and treatment. They were later sent to a charity called Manav Sewa Ashram, Biratnagar...",
+      "title": "Patan Museum named among world’s top 100 Art Museums",
+      "summary": "LALITPUR: Patan Museum has been ranked among the world’s 100 best art museums, marking a major achievement for the country’s cultural heritage and artistic traditions. The museum, located in Lalitpur Metropolitan City-12, secured 83rd position in the 2026 rank...",
       "sourceName": "Nepal News",
-      "sourceUrl": "https://english.nepalnews.com/s/nation/258159/"
+      "sourceUrl": "https://english.nepalnews.com/s/travel-tourism/patan-museum-named-among-worlds-top-100-art-museums/"
     }
   ],
   "protests": [
@@ -153,11 +153,22 @@
       "zone": "National / Kathmandu",
       "location": "Kathmandu / Nepal",
       "date": "Jan 02, 2027",
-      "group": "NHRC urges government to pay heed to Dipa Nepali’s concerns",
-      "demand": "KATHMANDU: The National Human Rights Commission (NHRC) has urged the government to address the demands put forth by Dipa Nepali, who has been staging a Satyagraha (non-violent protest) for the past 258 days. The demands include the elimination of caste-based d...",
+      "group": "US Drops ‘Mother of All Bombs’ Amid Fresh Strikes on Iran",
+      "demand": "WASHINGTON DC: The United States dropped ‘Mother of all Bombs’, GBU-43, over Iran as US and Israeli militaries carried out fresh strikes under the operation codenamed ‘True Alliance’ on Saturday, according to CENTCOM. “During the initial hour of CENTCOM’s resu...",
       "status": "Reported Today",
       "sourceName": "Nepal News",
-      "sourceUrl": "https://english.nepalnews.com/s/nation/nhrc-urges-government-to-pay-heed-to-dipa-nepalis-concerns/"
+      "sourceUrl": "https://english.nepalnews.com/s/international/us-drops-mother-of-all-bombs-amid-fresh-strikes-on-iran/"
+    },
+    {
+      "id": "prot-live-22",
+      "zone": "National / Kathmandu",
+      "location": "Kathmandu / Nepal",
+      "date": "Jan 02, 2027",
+      "group": "Trump calls Iran’s IRGC “cancer” that must be “eradicated” as US-Israel launch fresh strikes in Iran",
+      "demand": "WASHINGTON DC: US President Donald Trump on Friday (local time) confirmed that the United States had launched a major missile, aerial and drone strike against Iran, calling the Islamic Revolutionary Guard Corps (IRGC) a “cancer” that “must be eradicated” and w...",
+      "status": "Reported Today",
+      "sourceName": "Nepal News",
+      "sourceUrl": "https://english.nepalnews.com/s/international/trump-calls-irans-irgc-cancer-that-must-be-eradicated-as-us-israel-launch-fresh-strikes-in-iran/"
     }
   ],
   "rumors": [
